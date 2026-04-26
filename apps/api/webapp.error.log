@@ -1,0 +1,86 @@
+Traceback (most recent call last):
+  File "C:\Users\kesha\OneDrive\Documents\CUET\cuet-rag (2) NEW\cuet-rag\cuet-rag\llm.py", line 58, in safe_invoke_llm
+    raw = llm.invoke(prompt_text)
+  File "C:\Users\kesha\OneDrive\Documents\CUET\cuet-rag (2) NEW\cuet-rag\cuet-rag\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 454, in invoke
+    self.generate_prompt(
+    ~~~~~~~~~~~~~~~~~~~~^
+        [self._convert_input(input)],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ).generations[0][0],
+    ^
+  File "C:\Users\kesha\OneDrive\Documents\CUET\cuet-rag (2) NEW\cuet-rag\cuet-rag\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1185, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kesha\OneDrive\Documents\CUET\cuet-rag (2) NEW\cuet-rag\cuet-rag\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 995, in generate
+    self._generate_with_cache(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        m,
+        ^^
+    ...<2 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "C:\Users\kesha\OneDrive\Documents\CUET\cuet-rag (2) NEW\cuet-rag\cuet-rag\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1297, in _generate_with_cache
+    result = self._generate(
+        messages, stop=stop, run_manager=run_manager, **kwargs
+    )
+  File "C:\Users\kesha\OneDrive\Documents\CUET\cuet-rag (2) NEW\cuet-rag\cuet-rag\.venv\Lib\site-packages\langchain_groq\chat_models.py", line 621, in _generate
+    response = self.client.create(messages=message_dicts, **params)
+  File "C:\Users\kesha\OneDrive\Documents\CUET\cuet-rag (2) NEW\cuet-rag\cuet-rag\.venv\Lib\site-packages\groq\resources\chat\completions.py", line 461, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/openai/v1/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<45 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\kesha\OneDrive\Documents\CUET\cuet-rag (2) NEW\cuet-rag\cuet-rag\.venv\Lib\site-packages\groq\_base_client.py", line 1242, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kesha\OneDrive\Documents\CUET\cuet-rag (2) NEW\cuet-rag\cuet-rag\.venv\Lib\site-packages\groq\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+groq.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kp2ngynzf6treh4fmemddp4z` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99966, Requested 3072. Please try again in 43m44.832s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\kesha\OneDrive\Documents\CUET\cuet-rag (2) NEW\cuet-rag\cuet-rag\webapp.py", line 333, in do_POST
+    result = get_engine().answer_question(query)
+  File "C:\Users\kesha\OneDrive\Documents\CUET\cuet-rag (2) NEW\cuet-rag\cuet-rag\rag_pipeline.py", line 337, in answer_question
+    candidates = [future.result() for future in futures]
+                  ~~~~~~~~~~~~~^^
+  File "C:\Users\kesha\AppData\Roaming\uv\python\cpython-3.13.12-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\kesha\AppData\Roaming\uv\python\cpython-3.13.12-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\kesha\AppData\Roaming\uv\python\cpython-3.13.12-windows-x86_64-none\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\kesha\OneDrive\Documents\CUET\cuet-rag (2) NEW\cuet-rag\cuet-rag\rag_pipeline.py", line 286, in _answer_for_rewrite
+    answer = safe_invoke_llm(
+             ~~~~~~~~~~~~~~~^
+        ANSWER_PROMPT.format(context=context[:12000], question=question),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self._llm(),
+        ^^^^^^^^^^^^
+    ).strip()
+    ^
+  File "C:\Users\kesha\OneDrive\Documents\CUET\cuet-rag (2) NEW\cuet-rag\cuet-rag\llm.py", line 69, in safe_invoke_llm
+    print(
+    ~~~~~^
+        f"[WARN] {err_name} on attempt {attempt}/{max_retries}. "
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        f"Retrying in {wait}s ..."
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\kesha\AppData\Roaming\uv\python\cpython-3.13.12-windows-x86_64-none\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u26a0' in position 0: character maps to <undefined>

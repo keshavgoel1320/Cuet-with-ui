@@ -1,0 +1,78 @@
+# llm.py — LLM initialisation + safe invocation with retry
+# ─────────────────────────────────────────────────────────
+# • create_llm()        — from priority file
+# • safe_invoke_llm()   — ★ PULLED FROM SECONDARY FILE ★
+#                          (retry + exponential backoff)
+
+import time
+from langchain_groq import ChatGroq
+from config import GROQ_API_KEY, MODEL_NAME
+
+
+def create_llm() -> ChatGroq:
+    """
+    Instantiate the Groq-hosted LLM.
+
+    Uses ChatGroq (message-based) rather than the older Groq
+    string wrapper.  ``safe_invoke_llm`` handles extracting
+    the text content from the response object.
+    """
+    if not GROQ_API_KEY:
+        raise ValueError(
+            "Missing GROQ_API_KEY. Set it in your environment before running CUET-RAG."
+        )
+
+    return ChatGroq(
+        model=MODEL_NAME,
+        groq_api_key=GROQ_API_KEY,
+        temperature=0.3,
+    )
+
+
+# ── ★ Feature pulled from secondary file ★ ─────────────
+
+def safe_invoke_llm(prompt_text: str, llm, max_retries: int = 5) -> str:
+    """
+    Call the LLM with automatic retry and exponential back-off.
+
+    Handles common transient errors (rate-limits, timeouts, 5xx)
+    so that multi-step pipelines don't crash mid-way.
+
+    Parameters
+    ----------
+    prompt_text : str
+        The prompt string to send.
+    llm : ChatGroq | Any
+        A LangChain-compatible LLM instance.
+    max_retries : int
+        Maximum number of attempts (default 5).
+
+    Returns
+    -------
+    str
+        The text content of the LLM response, or ``""`` on
+        final failure.
+    """
+    for attempt in range(1, max_retries + 1):
+        try:
+            raw = llm.invoke(prompt_text)
+            # Handle both ChatGroq (AIMessage) and Groq (str) outputs
+            import re
+            if hasattr(raw, "content"):
+                text = raw.content
+            elif hasattr(raw, "text"):
+                text = raw.text
+            else:
+                text = str(raw)
+            return re.sub(r"<think>.*?</think>", "", text, flags=re.DOTALL).strip()
+        except Exception as exc:
+            err_name = type(exc).__name__
+            if attempt < max_retries:
+                wait = 10 * (2 ** (attempt - 1))   # 10 s → 20 s → 40 s → 80 s
+                msg = f"[WARN] {err_name} on attempt {attempt}/{max_retries}. Retrying in {wait}s ..."
+                print(msg.encode("ascii", "ignore").decode())
+                time.sleep(wait)
+            else:
+                msg = f"[FAIL] {err_name} after {max_retries} attempts. Returning empty string."
+                print(msg.encode("ascii", "ignore").decode())
+                return ""
