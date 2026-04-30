@@ -25,6 +25,8 @@ BASE_RETRIEVAL_K = 6
 MAX_CONTEXT_DOCS = 5
 CONFIDENCE_THRESHOLD = 0.68
 MAX_REFINEMENT_ROUNDS = 3
+API_MAX_WORKERS = int(os.environ.get("API_MAX_WORKERS", 10))
+RESPONSE_CACHE_SIZE = int(os.environ.get("RESPONSE_CACHE_SIZE", 500))
 
 # Answer length / format classification
 USE_LLM_LENGTH_FALLBACK = False  # Set True to use LLM when regex can't classify

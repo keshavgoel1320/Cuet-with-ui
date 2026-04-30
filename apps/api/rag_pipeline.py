@@ -294,9 +294,10 @@ class RAGEngine:
         self.embeddings = create_embeddings()
         self.db = build_faiss_index(self.docs, self.embeddings)
         self.bm25, self.bm25_corpus = build_bm25_index(self.docs)
+        self._cached_llm = create_llm()  # reuse one connection pool
 
     def _llm(self):
-        return create_llm()
+        return self._cached_llm
 
     def rewrite_queries(self, question: str) -> list[str]:
         raw = safe_invoke_llm(REWRITE_PROMPT.format(question=question), self._llm())

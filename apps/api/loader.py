@@ -176,7 +176,8 @@ def load_and_split(
     selected_slugs = _normalise_book_slugs(book_slugs)
     all_docs: list[Document] = []
 
-    for book_dir in sorted(path for path in output_dir.iterdir() if path.is_dir()):
+    for chunk_file in output_dir.rglob("chunks.json"):
+        book_dir = chunk_file.parent
         if selected_slugs and book_dir.name not in selected_slugs:
             continue
         try:

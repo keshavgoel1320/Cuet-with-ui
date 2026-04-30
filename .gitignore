@@ -33,5 +33,11 @@ Thumbs.db
 *.swo
 
 # Large data/outputs
-# packages/marker-pipeline/output/
-# data/artifacts/output/
+packages/marker-pipeline/output/
+data/artifacts/output/
+
+# Tool Caches
+.uv_cache/
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/

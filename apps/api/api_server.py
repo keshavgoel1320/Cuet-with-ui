@@ -7,15 +7,22 @@ Usage:
 
 from __future__ import annotations
 
+import asyncio
 import logging
 import traceback
+from concurrent.futures import ThreadPoolExecutor
+from functools import lru_cache
 
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
+import config
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
+
+# Dedicated thread pool for CPU-heavy RAG work so the event loop stays free
+_rag_pool = ThreadPoolExecutor(max_workers=config.API_MAX_WORKERS, thread_name_prefix="rag")
 
 app = FastAPI(
     title="CUET RAG API",
@@ -72,6 +79,22 @@ def _get_engine():
     return _engine
 
 
+@app.on_event("startup")
+async def _eager_load_engine():
+    """Pre-load the RAG engine in a background thread at server startup."""
+    loop = asyncio.get_event_loop()
+    loop.run_in_executor(_rag_pool, _get_engine)
+
+
+@lru_cache(maxsize=config.RESPONSE_CACHE_SIZE)
+def _get_cached_answer(engine, question: str, ocr_text: str):
+    """Synchronous wrapper for RAG engine to allow LRU caching."""
+    return engine.answer_question(
+        question=question,
+        image_data=ocr_text,
+    )
+
+
 # ── Endpoints ───────────────────────────────────────────
 @app.get("/health")
 def health():
@@ -79,16 +102,43 @@ def health():
 
 
 @app.post("/api/ask", response_model=AskResponse)
-def ask_question(req: AskRequest):
+async def ask_question(req: AskRequest):
     if not req.question.strip() and not req.image_data.strip():
         raise HTTPException(status_code=400, detail="Question is required")
 
     try:
         engine = _get_engine()
-        result = engine.answer_question(
-            question=req.question.strip(),
-            image_data=req.image_data.strip(),
+
+        # ── Process image if provided ───────────────────────
+        ocr_text = ""
+        if req.image_data.strip():
+            logger.info("Processing image input via OCR...")
+            from ocr import extract_text_from_image
+            import base64
+            
+            # Handle data URL format (e.g., data:image/png;base64,...)
+            raw_data = req.image_data
+            if "," in raw_data:
+                raw_data = raw_data.split(",")[1]
+            
+            try:
+                img_bytes = base64.b64decode(raw_data)
+                ocr_text = extract_text_from_image(img_bytes)
+                logger.info("OCR extraction complete. Length: %d chars", len(ocr_text))
+            except Exception as e:
+                logger.error("Failed to decode base64 image: %s", e)
+
+        # Run the heavy RAG pipeline in a thread so the event loop stays free
+        # We use a cached wrapper to make repeat questions instant
+        loop = asyncio.get_event_loop()
+        result = await loop.run_in_executor(
+            _rag_pool,
+            _get_cached_answer,
+            engine,
+            req.question.strip(),
+            ocr_text
         )
+
         return AskResponse(
             answer_markdown=result.get("answer_markdown", ""),
             confidence=result.get("confidence", 0.0),

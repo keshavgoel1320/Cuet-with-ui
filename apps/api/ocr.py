@@ -18,7 +18,7 @@ from config import GROQ_API_KEY
 
 
 # ── Vision model config ─────────────────────────────────
-VISION_MODEL = "meta-llama/llama-4-scout-17b-16e-instruct"
+VISION_MODEL = "llama-3.2-11b-vision-preview"
 MAX_IMAGE_SIZE_BYTES = 4 * 1024 * 1024  # Groq base64 limit: 4 MB
 
 # Prompt designed to extract ALL text faithfully, preserving tables and
