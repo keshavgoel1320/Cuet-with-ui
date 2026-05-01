@@ -1,0 +1,151 @@
+.practice {
+  padding: var(--space-8) var(--space-6);
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+}
+
+.header {
+  margin-bottom: var(--space-8);
+}
+
+.header h1 {
+  margin-bottom: var(--space-2);
+}
+
+.header p {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+/* ── Subject List ──────────────────────────────────────── */
+.subjectList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.subjectRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-4) var(--space-5);
+  background: var(--bg-card);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-lg);
+  text-decoration: none;
+  transition: all var(--transition-base);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.subjectRow:hover {
+  border-color: var(--border-active);
+  transform: translateX(4px);
+  box-shadow: var(--shadow-md);
+}
+
+.subjectLeft {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  min-width: 0;
+}
+
+.subjectIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  flex-shrink: 0;
+}
+
+.subjectInfo {
+  min-width: 0;
+}
+
+.subjectInfo h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 2px;
+}
+
+.subjectInfo p {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.subjectRight {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-shrink: 0;
+}
+
+.arrow {
+  font-size: 1.4rem;
+  color: var(--text-muted);
+  transition: all var(--transition-fast);
+}
+
+.subjectRow:hover .arrow {
+  color: var(--accent);
+  transform: translateX(2px);
+}
+
+/* ── Responsive ────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .practice {
+    padding: var(--space-4) var(--space-3);
+  }
+
+  .header {
+    margin-bottom: var(--space-5);
+  }
+
+  .header h1 {
+    font-size: 1.3rem;
+  }
+
+  .header p {
+    font-size: 0.88rem;
+  }
+
+  .subjectRow {
+    padding: var(--space-3) var(--space-4);
+  }
+
+  .subjectIcon {
+    width: 42px;
+    height: 42px;
+    font-size: 1.2rem;
+  }
+
+  .subjectInfo h3 {
+    font-size: 0.95rem;
+  }
+
+  .subjectInfo p {
+    font-size: 0.78rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .practice {
+    padding: var(--space-3) var(--space-2);
+  }
+
+  .subjectRow {
+    padding: var(--space-3);
+    gap: var(--space-3);
+  }
+
+  .subjectIcon {
+    width: 38px;
+    height: 38px;
+    font-size: 1.1rem;
+  }
+}

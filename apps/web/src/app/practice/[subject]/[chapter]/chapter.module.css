@@ -1,0 +1,720 @@
+.questionPage {
+  padding: var(--space-6) var(--space-6);
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+/* ── Breadcrumb ────────────────────────────────────────── */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-bottom: var(--space-6);
+  flex-wrap: wrap;
+}
+
+.breadcrumb a {
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.breadcrumb a:hover {
+  color: var(--accent);
+}
+
+.breadcrumbSep {
+  color: var(--border-primary);
+}
+
+.breadcrumbCurrent {
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+/* ── Question Header ───────────────────────────────────── */
+.questionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-6);
+  gap: var(--space-3);
+}
+
+.questionHeaderLeft {
+  min-width: 0;
+}
+
+.questionHeaderLeft h1 {
+  font-size: 1.3rem;
+  margin-bottom: var(--space-2);
+}
+
+.questionMeta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.questionNav {
+  display: flex;
+  gap: var(--space-2);
+  flex-shrink: 0;
+}
+
+/* ── Question Card ─────────────────────────────────────── */
+.questionCard {
+  background: var(--bg-card);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  margin-bottom: var(--space-5);
+  animation: fadeInUp var(--transition-slow) ease-out;
+}
+
+.questionBody {
+  padding: var(--space-6);
+}
+
+.questionNumber {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-1) var(--space-3);
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-radius: var(--radius-full);
+  font-size: 0.78rem;
+  font-weight: 700;
+  margin-bottom: var(--space-4);
+}
+
+.questionText {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: var(--text-primary);
+  margin-bottom: var(--space-6);
+  word-break: break-word;
+}
+
+/* ── Options ───────────────────────────────────────────── */
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.option {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  padding: var(--space-4) var(--space-5);
+  background: var(--bg-secondary);
+  border: 2px solid var(--border-primary);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  color: var(--text-primary);
+  text-align: left;
+  width: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.option:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.optionSelected {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.optionCorrect {
+  border-color: var(--success);
+  background: var(--success-soft);
+}
+
+.optionIncorrect {
+  border-color: var(--error);
+  background: var(--error-soft);
+}
+
+.optionLabel {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-full);
+  border: 2px solid var(--border-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.82rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  transition: all var(--transition-fast);
+}
+
+.option:hover .optionLabel,
+.optionSelected .optionLabel {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.optionCorrect .optionLabel {
+  border-color: var(--success);
+  background: var(--success);
+  color: white;
+}
+
+.optionIncorrect .optionLabel {
+  border-color: var(--error);
+  background: var(--error);
+  color: white;
+}
+
+.optionText {
+  flex: 1;
+  padding-top: 3px;
+  line-height: 1.5;
+  min-width: 0;
+  word-break: break-word;
+}
+
+/* ── Solution ──────────────────────────────────────────── */
+.solutionPanel {
+  border-top: 1px solid var(--border-secondary);
+  padding: var(--space-6);
+  background: var(--bg-tertiary);
+  animation: fadeInUp var(--transition-base) ease-out;
+}
+
+.solutionHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.solutionIcon {
+  font-size: 1.2rem;
+}
+
+.solutionTitle {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.solutionText {
+  font-size: 0.92rem;
+  line-height: 1.8;
+  color: var(--text-secondary);
+  word-break: break-word;
+}
+
+/* ── Action Bar ────────────────────────────────────────── */
+.actionBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.actionBarLeft {
+  display: flex;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.actionBarRight {
+  display: flex;
+  gap: var(--space-2);
+}
+
+/* ── Progress ──────────────────────────────────────────── */
+.progressSection {
+  background: var(--bg-card);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+}
+
+.progressHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-3);
+}
+
+.progressLabel {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.progressCount {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+/* ── Responsive ────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .questionPage {
+    padding: var(--space-4) var(--space-3);
+  }
+
+  .breadcrumb {
+    font-size: 0.75rem;
+    margin-bottom: var(--space-4);
+    gap: var(--space-1);
+  }
+
+  .questionHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: var(--space-4);
+  }
+
+  .questionHeaderLeft h1 {
+    font-size: 1.1rem;
+  }
+
+  .questionBody {
+    padding: var(--space-4);
+  }
+
+  .questionText {
+    font-size: 0.95rem;
+    margin-bottom: var(--space-4);
+  }
+
+  .solutionPanel {
+    padding: var(--space-4);
+  }
+
+  .solutionText {
+    font-size: 0.88rem;
+    line-height: 1.7;
+  }
+
+  .option {
+    padding: var(--space-3) var(--space-4);
+    gap: var(--space-3);
+    font-size: 0.9rem;
+  }
+
+  .optionLabel {
+    width: 26px;
+    height: 26px;
+    font-size: 0.78rem;
+  }
+
+  .questionNav {
+    display: none;
+  }
+
+  .actionBar {
+    gap: var(--space-2);
+  }
+
+  .actionBarLeft,
+  .actionBarRight {
+    flex-wrap: wrap;
+  }
+
+  .progressSection {
+    padding: var(--space-4);
+  }
+}
+
+@media (max-width: 480px) {
+  .questionPage {
+    padding: var(--space-3) var(--space-2);
+  }
+
+  .questionBody {
+    padding: var(--space-3);
+  }
+
+  .option {
+    padding: var(--space-3);
+    gap: var(--space-2);
+  }
+
+  .solutionPanel {
+    padding: var(--space-3);
+  }
+}
+
+/* ═══════════════════════════════════════════════════════
+   AI Explanation Panel
+   ═══════════════════════════════════════════════════════ */
+
+/* ── Loading spinner ─────────────────────────────────── */
+.btnLoading {
+  pointer-events: none;
+  opacity: 0.8;
+}
+
+.spinner {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--border-primary);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+  margin-right: var(--space-2);
+  vertical-align: middle;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ── Error panel ─────────────────────────────────────── */
+.aiErrorPanel {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  margin-top: var(--space-5);
+  padding: var(--space-4) var(--space-5);
+  background: var(--error-soft);
+  border: 1px solid var(--error);
+  border-radius: var(--radius-lg);
+  animation: fadeInUp var(--transition-base) ease-out;
+}
+
+.aiErrorIcon {
+  font-size: 1.3rem;
+  flex-shrink: 0;
+  padding-top: 2px;
+}
+
+.aiErrorContent {
+  flex: 1;
+  font-size: 0.88rem;
+  min-width: 0;
+}
+
+.aiErrorContent strong {
+  display: block;
+  margin-bottom: var(--space-2);
+  color: var(--error);
+}
+
+.aiErrorText {
+  margin: 0;
+  padding: var(--space-3);
+  background: var(--bg-secondary);
+  border-radius: var(--radius-md);
+  font-size: 0.82rem;
+  white-space: pre-wrap;
+  color: var(--text-secondary);
+  border: none;
+  line-height: 1.6;
+  word-break: break-word;
+  overflow-x: auto;
+}
+
+/* ── AI Panel ────────────────────────────────────────── */
+.aiPanel {
+  margin-top: var(--space-5);
+  background: var(--bg-card);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  animation: fadeInUp var(--transition-slow) ease-out;
+  box-shadow: 0 0 20px -4px rgba(59, 130, 246, 0.15);
+}
+
+.aiPanelHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+  background: var(--accent-soft);
+  border-bottom: 1px solid var(--border-secondary);
+  flex-wrap: wrap;
+}
+
+.aiPanelTitle {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--accent);
+}
+
+.aiPanelIcon {
+  font-size: 1.1rem;
+}
+
+.aiPanelMeta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.confBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.confHigh {
+  background: var(--success-soft);
+  color: var(--success);
+}
+
+.confMedium {
+  background: var(--warning-soft);
+  color: var(--warning);
+}
+
+.confLow {
+  background: var(--error-soft);
+  color: var(--error);
+}
+
+.aiModel {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  padding: var(--space-1) var(--space-2);
+  background: var(--bg-secondary);
+  border-radius: var(--radius-sm);
+}
+
+/* ── AI Answer Content ───────────────────────────────── */
+.aiAnswer {
+  padding: var(--space-5) var(--space-5) var(--space-4);
+  font-size: 0.92rem;
+  line-height: 1.85;
+  color: var(--text-primary);
+  overflow-x: auto;
+  word-break: break-word;
+}
+
+.aiAnswer p {
+  margin: 0 0 var(--space-3);
+}
+
+.aiAnswer strong {
+  color: var(--accent);
+}
+
+.aiH3 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: var(--space-4) 0 var(--space-2);
+  color: var(--text-primary);
+}
+
+.aiH4 {
+  font-size: 0.92rem;
+  font-weight: 700;
+  margin: var(--space-3) 0 var(--space-2);
+  color: var(--text-secondary);
+}
+
+.aiList {
+  padding-left: var(--space-5);
+  margin: var(--space-2) 0 var(--space-3);
+}
+
+.aiList li {
+  margin-bottom: var(--space-1);
+}
+
+.aiInlineCode {
+  background: var(--bg-tertiary);
+  padding: 2px 6px;
+  border-radius: var(--radius-sm);
+  font-size: 0.88em;
+  font-family: var(--font-mono);
+}
+
+/* ── Code blocks (formula / calculation / journal) ───── */
+.aiCodeBlock {
+  position: relative;
+  background: #1a1b2e;
+  border-radius: var(--radius-md);
+  padding: var(--space-5) var(--space-4) var(--space-4);
+  margin: var(--space-3) 0;
+  font-family: var(--font-mono);
+  font-size: 0.88rem;
+  line-height: 1.7;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.aiCodeBlock pre {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  color: #d4d8e8;
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+
+.aiCodeLabel {
+  position: absolute;
+  top: var(--space-2);
+  left: var(--space-3);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #7f849c;
+  font-weight: 600;
+}
+
+/* ── Sources ─────────────────────────────────────────── */
+.aiSources {
+  padding: var(--space-4) var(--space-5);
+  border-top: 1px solid var(--border-secondary);
+  background: var(--bg-tertiary);
+}
+
+.aiSourcesTitle {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  margin-bottom: var(--space-3);
+}
+
+.aiSourceItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) 0;
+  font-size: 0.82rem;
+  flex-wrap: wrap;
+}
+
+.aiSourceBook {
+  padding: var(--space-1) var(--space-2);
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 0.78rem;
+  flex-shrink: 0;
+}
+
+.aiSourcePage {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  flex-shrink: 0;
+}
+
+.aiSourceHeading {
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  font-style: italic;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ── Citation details ────────────────────────────────── */
+.aiCitationsDetails {
+  padding: var(--space-3) var(--space-5) var(--space-4);
+  border-top: 1px solid var(--border-secondary);
+}
+
+.aiCitationsDetails summary {
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  padding: var(--space-2) 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.aiCitationsDetails summary:hover {
+  color: var(--accent);
+}
+
+.aiCitationsText {
+  margin: var(--space-3) 0 0;
+  padding: var(--space-3);
+  background: var(--bg-secondary);
+  border-radius: var(--radius-md);
+  font-size: 0.8rem;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  color: var(--text-secondary);
+  border: none;
+  word-break: break-word;
+  max-height: 250px;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ── AI Panel responsive ─────────────────────────────── */
+@media (max-width: 768px) {
+  .aiPanelHeader {
+    padding: var(--space-3) var(--space-4);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-2);
+  }
+
+  .aiPanelTitle {
+    font-size: 0.88rem;
+  }
+
+  .aiAnswer {
+    padding: var(--space-4);
+    font-size: 0.88rem;
+    line-height: 1.75;
+  }
+
+  .aiSources {
+    padding: var(--space-3) var(--space-4);
+  }
+
+  .aiSourceItem {
+    font-size: 0.78rem;
+    gap: var(--space-2);
+  }
+
+  .aiCitationsDetails {
+    padding: var(--space-3) var(--space-4) var(--space-3);
+  }
+
+  .aiErrorPanel {
+    flex-direction: column;
+    gap: var(--space-2);
+    padding: var(--space-3) var(--space-4);
+  }
+
+  .aiCodeBlock {
+    font-size: 0.8rem;
+    padding: var(--space-4) var(--space-3) var(--space-3);
+  }
+}
+
+@media (max-width: 480px) {
+  .aiAnswer {
+    padding: var(--space-3);
+    font-size: 0.85rem;
+  }
+
+  .aiCodeBlock pre {
+    font-size: 0.75rem;
+  }
+}

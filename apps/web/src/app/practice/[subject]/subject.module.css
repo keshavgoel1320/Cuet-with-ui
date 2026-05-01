@@ -1,0 +1,401 @@
+.chapterPage {
+  display: flex;
+  min-height: 100dvh;
+}
+
+/* ── Subject Sidebar (within page) ─────────────────────── */
+.subjectSidebar {
+  width: 220px;
+  background: var(--bg-secondary);
+  border-right: 1px solid var(--border-primary);
+  padding: var(--space-4) 0;
+  flex-shrink: 0;
+  position: sticky;
+  top: 0;
+  height: 100dvh;
+  overflow-y: auto;
+}
+
+.subjectSidebarHeader {
+  padding: var(--space-3) var(--space-5);
+  margin-bottom: var(--space-2);
+}
+
+.subjectSidebarHeader h3 {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.subjectSidebarHeader p {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.subjectTab {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-5);
+  width: 100%;
+  border: none;
+  background: none;
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  text-decoration: none;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  border-left: 3px solid transparent;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.subjectTab:hover {
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+}
+
+.subjectTabActive {
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+  font-weight: 600;
+  border-left-color: var(--accent);
+}
+
+.subjectTabDot {
+  width: 10px;
+  height: 10px;
+  border-radius: var(--radius-full);
+  flex-shrink: 0;
+}
+
+.subjectTabChevron {
+  margin-left: auto;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+/* ── Chapter Content Area ──────────────────────────────── */
+.chapterContent {
+  flex: 1;
+  padding: var(--space-6) var(--space-8);
+  max-width: 900px;
+  min-width: 0; /* prevent flex overflow */
+}
+
+.chapterHeader {
+  margin-bottom: var(--space-6);
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  margin-bottom: var(--space-4);
+  transition: color var(--transition-fast);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.backLink:hover {
+  color: var(--accent);
+}
+
+.chapterHeaderTitle {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin-bottom: var(--space-2);
+}
+
+.chapterHeaderIcon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  flex-shrink: 0;
+}
+
+.chapterHeaderTitle h1 {
+  font-size: 1.5rem;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.chapterMeta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  flex-wrap: wrap;
+}
+
+.chapterMetaDot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--text-muted);
+}
+
+/* ── Filters ───────────────────────────────────────────── */
+.filters {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+  flex-wrap: wrap;
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--border-secondary);
+}
+
+.filterBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  font-size: 0.82rem;
+  font-weight: 500;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-primary);
+  background: var(--bg-secondary);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+  white-space: nowrap;
+}
+
+.filterBtn:hover {
+  border-color: var(--accent);
+  color: var(--text-primary);
+}
+
+.filterBtnActive {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.sortBtn {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  font-size: 0.82rem;
+  font-weight: 500;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-primary);
+  background: var(--bg-secondary);
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.chapterCount {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: var(--space-4);
+}
+
+/* ── Chapter List ──────────────────────────────────────── */
+.chapterList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.chapterRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-4) var(--space-5);
+  background: var(--bg-card);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  transition: all var(--transition-base);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.chapterRow:hover {
+  border-color: var(--border-active);
+  background: var(--bg-card-hover);
+  transform: translateX(2px);
+}
+
+.chapterRowIcon {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.chapterRowName {
+  flex: 1;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.chapterRowStats {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  flex-shrink: 0;
+}
+
+.chapterRowStat {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.chapterRowStatYear {
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.chapterRowStatCount {
+  font-weight: 700;
+}
+
+.chapterRowStatSep {
+  color: var(--border-primary);
+}
+
+.chapterRowTotal {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.chapterRowArrow {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  flex-shrink: 0;
+  transition: all var(--transition-fast);
+}
+
+.chapterRow:hover .chapterRowArrow {
+  color: var(--accent);
+  transform: translateX(2px);
+}
+
+/* ── Bottom Actions ────────────────────────────────────── */
+.bottomActions {
+  display: flex;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--border-secondary);
+}
+
+/* ── Responsive ────────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .subjectSidebar {
+    display: none;
+  }
+
+  .chapterContent {
+    padding: var(--space-5) var(--space-4);
+  }
+}
+
+@media (max-width: 768px) {
+  .chapterContent {
+    padding: var(--space-4) var(--space-3);
+  }
+
+  .chapterHeaderTitle h1 {
+    font-size: 1.2rem;
+  }
+
+  .chapterRowStats {
+    display: none;
+  }
+
+  .chapterRowTotal {
+    font-size: 0.75rem;
+  }
+
+  .chapterRow {
+    padding: var(--space-3) var(--space-4);
+    gap: var(--space-3);
+  }
+
+  .chapterRowIcon {
+    width: 32px;
+    height: 32px;
+    font-size: 0.9rem;
+  }
+
+  .chapterRowName {
+    font-size: 0.88rem;
+  }
+
+  .filters {
+    gap: var(--space-2);
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: var(--space-3);
+  }
+
+  .filters::-webkit-scrollbar {
+    display: none;
+  }
+
+  .filterBtn {
+    flex-shrink: 0;
+  }
+
+  .backLink {
+    font-size: 0.82rem;
+  }
+
+  .chapterHeaderIcon {
+    width: 38px;
+    height: 38px;
+    font-size: 1.1rem;
+  }
+
+  .bottomActions {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 480px) {
+  .chapterContent {
+    padding: var(--space-3) var(--space-2);
+  }
+
+  .chapterRow {
+    padding: var(--space-3);
+  }
+}

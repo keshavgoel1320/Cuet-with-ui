@@ -1,0 +1,28 @@
+{
+  "name": "CUET Prep — PYQ Practice & AI Study",
+  "short_name": "CUET Prep",
+  "description": "Chapter-wise PYQ practice, AI-powered NCERT explanations, and analytics for CUET UG entrance exam preparation.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0d14",
+  "theme_color": "#3b82f6",
+  "orientation": "any",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education"],
+  "lang": "en",
+  "dir": "ltr"
+}

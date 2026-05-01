@@ -1,0 +1,195 @@
+/* ═══════════════════════════════════════════════════════
+   App-wide constants & data definitions
+   ═══════════════════════════════════════════════════════ */
+
+export interface Subject {
+  id: string;
+  name: string;
+  slug: string;
+  icon: string;
+  color: string;
+  bgColor: string;
+  chapters: Chapter[];
+}
+
+export interface Chapter {
+  id: string;
+  name: string;
+  slug: string;
+  sortOrder: number;
+  ncertBookSlug?: string;
+  questionCounts?: {
+    [year: string]: number; // e.g. "2025": 8
+  };
+  totalQuestions?: number;
+}
+
+export interface Question {
+  id: string;
+  subjectId: string;
+  chapterId: string;
+  topicId?: string;
+  sourceType: 'pyq' | 'ncert_exercise' | 'custom' | 'nta_mock';
+  sourceExam?: string;
+  sourceYear?: number;
+  sourceShift?: string;
+  questionText: string;
+  questionHtml?: string;
+  questionImageUrl?: string;
+  questionType: 'mcq' | 'integer' | 'assertion_reason';
+  options: QuestionOption[];
+  correctOption: number; // 1-4
+  solutionText?: string;
+  solutionHtml?: string;
+  difficulty: 'easy' | 'medium' | 'hard';
+  marksCorrect: number;
+  marksIncorrect: number;
+  ncertChunkIds?: string[];
+  ncertBookSlug?: string;
+  attemptCount?: number;
+  correctCount?: number;
+  avgTimeSeconds?: number;
+}
+
+export interface QuestionOption {
+  number: number;
+  text: string;
+  html?: string;
+  imageUrl?: string;
+}
+
+export interface TestSession {
+  id: string;
+  testType: 'chapter_wise' | 'custom' | 'full_mock' | 'daily_challenge';
+  title: string;
+  subjectIds: string[];
+  chapterIds: string[];
+  questionCount: number;
+  timeLimitSeconds?: number;
+  startedAt: string;
+  completedAt?: string;
+  totalCorrect: number;
+  totalIncorrect: number;
+  totalUnattempted: number;
+  totalScore: number;
+  maxScore: number;
+  accuracy?: number;
+  isCompleted: boolean;
+}
+
+export interface UserAnswer {
+  questionId: string;
+  selectedOption: number | null;
+  isCorrect: boolean | null;
+  timeSpentSeconds: number;
+  isBookmarked: boolean;
+  isFlagged: boolean;
+}
+
+/* ── Subject data ──────────────────────────────────────── */
+
+export const SUBJECTS: Subject[] = [
+  {
+    id: 'economics',
+    name: 'Economics',
+    slug: 'economics',
+    icon: '📊',
+    color: 'var(--subject-economics)',
+    bgColor: 'var(--subject-economics-bg)',
+    chapters: [
+      { id: 'eco-1', name: 'Indian Economy on the Eve of Independence', slug: 'indian-economy-eve-independence', sortOrder: 1, ncertBookSlug: 'leac200' },
+      { id: 'eco-2', name: 'Indian Economy 1950-1990', slug: 'indian-economy-1950-1990', sortOrder: 2, ncertBookSlug: 'leac200' },
+      { id: 'eco-3', name: 'Liberalisation, Privatisation and Globalisation', slug: 'lpg', sortOrder: 3, ncertBookSlug: 'leac200' },
+      { id: 'eco-4', name: 'Poverty', slug: 'poverty', sortOrder: 4, ncertBookSlug: 'leac200' },
+      { id: 'eco-5', name: 'Human Capital Formation', slug: 'human-capital', sortOrder: 5, ncertBookSlug: 'leac200' },
+      { id: 'eco-6', name: 'Rural Development', slug: 'rural-development', sortOrder: 6, ncertBookSlug: 'leac200' },
+      { id: 'eco-7', name: 'Employment', slug: 'employment', sortOrder: 7, ncertBookSlug: 'leac201' },
+      { id: 'eco-8', name: 'Infrastructure', slug: 'infrastructure', sortOrder: 8, ncertBookSlug: 'leac201' },
+      { id: 'eco-9', name: 'Environment & Sustainable Development', slug: 'environment-sustainable', sortOrder: 9, ncertBookSlug: 'leac201' },
+      { id: 'eco-10', name: 'Comparative Development Experiences', slug: 'comparative-development', sortOrder: 10, ncertBookSlug: 'leac201' },
+      { id: 'eco-11', name: 'Introduction to Microeconomics', slug: 'intro-micro', sortOrder: 11, ncertBookSlug: 'leac202' },
+      { id: 'eco-12', name: 'Theory of Consumer Behaviour', slug: 'consumer-behaviour', sortOrder: 12, ncertBookSlug: 'leac202' },
+      { id: 'eco-13', name: 'Production and Costs', slug: 'production-costs', sortOrder: 13, ncertBookSlug: 'leac202' },
+      { id: 'eco-14', name: 'Theory of the Firm', slug: 'theory-of-firm', sortOrder: 14, ncertBookSlug: 'leac202' },
+      { id: 'eco-15', name: 'Market Equilibrium', slug: 'market-equilibrium', sortOrder: 15, ncertBookSlug: 'leac202' },
+      { id: 'eco-16', name: 'Non-Competitive Markets', slug: 'non-competitive-markets', sortOrder: 16, ncertBookSlug: 'leac202' },
+    ],
+  },
+  {
+    id: 'english',
+    name: 'English',
+    slug: 'english',
+    icon: '📖',
+    color: 'var(--subject-english)',
+    bgColor: 'var(--subject-english-bg)',
+    chapters: [
+      { id: 'eng-1', name: 'Reading Comprehension', slug: 'reading-comprehension', sortOrder: 1 },
+      { id: 'eng-2', name: 'Verbal Ability', slug: 'verbal-ability', sortOrder: 2 },
+      { id: 'eng-3', name: 'Vocabulary', slug: 'vocabulary', sortOrder: 3 },
+      { id: 'eng-4', name: 'Grammar & Usage', slug: 'grammar-usage', sortOrder: 4 },
+      { id: 'eng-5', name: 'Rearrangement of Sentences', slug: 'sentence-rearrangement', sortOrder: 5 },
+      { id: 'eng-6', name: 'Cloze Test', slug: 'cloze-test', sortOrder: 6 },
+    ],
+  },
+  {
+    id: 'bst',
+    name: 'Business Studies',
+    slug: 'bst',
+    icon: '💼',
+    color: 'var(--subject-bst)',
+    bgColor: 'var(--subject-bst-bg)',
+    chapters: [
+      { id: 'bst-1', name: 'Nature & Significance of Management', slug: 'nature-significance-mgmt', sortOrder: 1 },
+      { id: 'bst-2', name: 'Principles of Management', slug: 'principles-mgmt', sortOrder: 2 },
+      { id: 'bst-3', name: 'Business Environment', slug: 'business-environment', sortOrder: 3 },
+      { id: 'bst-4', name: 'Planning', slug: 'planning', sortOrder: 4 },
+      { id: 'bst-5', name: 'Organising', slug: 'organising', sortOrder: 5 },
+      { id: 'bst-6', name: 'Staffing', slug: 'staffing', sortOrder: 6 },
+      { id: 'bst-7', name: 'Directing', slug: 'directing', sortOrder: 7 },
+      { id: 'bst-8', name: 'Controlling', slug: 'controlling', sortOrder: 8 },
+      { id: 'bst-9', name: 'Financial Management', slug: 'financial-management', sortOrder: 9 },
+      { id: 'bst-10', name: 'Financial Markets', slug: 'financial-markets', sortOrder: 10 },
+      { id: 'bst-11', name: 'Marketing Management', slug: 'marketing-management', sortOrder: 11 },
+      { id: 'bst-12', name: 'Consumer Protection', slug: 'consumer-protection', sortOrder: 12 },
+    ],
+  },
+  {
+    id: 'gat',
+    name: 'General Aptitude',
+    slug: 'gat',
+    icon: '🧠',
+    color: 'var(--subject-gat)',
+    bgColor: 'var(--subject-gat-bg)',
+    chapters: [
+      { id: 'gat-1', name: 'General Knowledge', slug: 'general-knowledge', sortOrder: 1 },
+      { id: 'gat-2', name: 'Current Affairs', slug: 'current-affairs', sortOrder: 2 },
+      { id: 'gat-3', name: 'Logical Reasoning', slug: 'logical-reasoning', sortOrder: 3 },
+      { id: 'gat-4', name: 'Quantitative Reasoning', slug: 'quantitative-reasoning', sortOrder: 4 },
+      { id: 'gat-5', name: 'Numerical Ability', slug: 'numerical-ability', sortOrder: 5 },
+      { id: 'gat-6', name: 'General Mental Ability', slug: 'general-mental-ability', sortOrder: 6 },
+    ],
+  },
+];
+
+export const EXAM_INFO = {
+  name: 'CUET UG',
+  fullName: 'Common University Entrance Test (UG)',
+  conductor: 'NTA (National Testing Agency)',
+  mode: 'Computer Based Test (CBT)',
+  questionFormat: 'Multiple Choice Questions (MCQs)',
+  questionsPerPaper: 50,
+  marksPerQuestion: 5,
+  negativeMarking: -1,
+  totalMarksPerPaper: 250,
+  durationMinutes: 60,
+  maxSubjects: 5,
+};
+
+export const NAV_ITEMS = [
+  { label: 'Home', href: '/', icon: '🏠' },
+  { label: 'Practice', href: '/practice', icon: '📝' },
+  { label: 'Tests', href: '/tests', icon: '⏱️' },
+  { label: 'Ask NCERT', href: '/ask', icon: '🤖' },
+  { label: 'Analytics', href: '/analytics', icon: '📈' },
+  { label: 'Bookmarks', href: '/bookmarks', icon: '🔖' },
+];
