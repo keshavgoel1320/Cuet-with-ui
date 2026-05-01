@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useRef, useCallback } from 'react';
+import { askRAG, type RAGError } from '@/lib/rag-client';
 import styles from './ask.module.css';
 
 /* ── Types ──────────────────────────────────────────────── */
@@ -82,25 +83,7 @@ export default function AskPage() {
     }
 
     try {
-      const res = await fetch('/api/rag', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          question: finalQuery,
-          image_data: imageBase64,
-        }),
-      });
-
-      const data = await res.json();
-
-      if (!res.ok) {
-        if (res.status === 503) {
-          setError('The AI backend is not running. Start it with:\ncd apps/api && uv run uvicorn api_server:app --port 8001');
-        } else {
-          setError(data.error || data.detail || 'Failed to get response');
-        }
-        return;
-      }
+      const data = await askRAG(finalQuery, imageBase64);
 
       setResponse({
         answer_markdown: data.answer_markdown,
@@ -120,8 +103,13 @@ export default function AskPage() {
           heading: s.heading || '',
         })),
       });
-    } catch {
-      setError('Could not connect to the AI service. Make sure the RAG server is running on port 8001.');
+    } catch (err) {
+      const ragErr = err as RAGError;
+      if (ragErr.status === 503) {
+        setError(ragErr.detail || ragErr.error);
+      } else {
+        setError(ragErr.error || 'Failed to get response');
+      }
     } finally {
       setLoading(false);
     }

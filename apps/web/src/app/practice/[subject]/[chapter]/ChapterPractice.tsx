@@ -8,6 +8,7 @@
 import { useState, useCallback } from 'react';
 import Link from 'next/link';
 import type { Subject, Chapter } from '@/lib/constants';
+import { askRAG, type RAGError } from '@/lib/rag-client';
 import styles from './chapter.module.css';
 
 /* ── Demo questions for the prototype ──────────────────── */
@@ -159,24 +160,7 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
     ].join('\n');
 
     try {
-      const response = await fetch('/api/rag', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ question: contextualQuestion }),
-      });
-
-      const data = await response.json();
-
-      if (!response.ok) {
-        if (response.status === 503) {
-          setAiError(
-            'The AI backend is not running. Start it with:\ncd apps/api && uv run uvicorn api_server:app --port 8001'
-          );
-        } else {
-          setAiError(data.error || data.detail || 'Failed to get explanation');
-        }
-        return;
-      }
+      const data = await askRAG(contextualQuestion);
 
       setAiExplanation({
         answer_markdown: data.answer_markdown,
@@ -189,8 +173,15 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
           heading: s.heading || '',
         })),
       });
-    } catch {
-      setAiError('Could not connect to the AI service. Make sure the RAG server is running on port 8001.');
+    } catch (err) {
+      const ragErr = err as RAGError;
+      if (ragErr.status === 503) {
+        setAiError(
+          ragErr.detail || ragErr.error
+        );
+      } else {
+        setAiError(ragErr.error || 'Failed to get explanation');
+      }
     } finally {
       setAiLoading(false);
     }
