@@ -1,21 +1,10 @@
-.iframePage {
-  width: 100%;
-  height: 100dvh;
+.page {
+  padding: var(--space-8) var(--space-6);
+  max-width: 800px;
+  margin: 0 auto;
   display: flex;
   flex-direction: column;
-}
-
-@media (max-width: 1024px) {
-  .iframePage {
-    height: calc(100dvh - var(--header-height, 56px));
-  }
-}
-
-.iframe {
-  width: 100%;
-  flex: 1;
-  border: none;
-  background: var(--bg-primary);
+  min-height: calc(100dvh - var(--header-height));
 }
 
 .header {
@@ -65,7 +54,7 @@
   margin-bottom: var(--space-3);
 }
 
-.welcomeMessage > p {
+.welcomeMessage>p {
   font-size: 0.9rem;
   color: var(--text-secondary);
   margin-bottom: var(--space-6);
@@ -121,7 +110,9 @@
 }
 
 @keyframes spin {
-  to { transform: rotate(360deg); }
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 .loadingText {
@@ -154,7 +145,8 @@
 .errorContent {
   flex: 1;
   font-size: 0.88rem;
-  min-width: 0; /* prevent overflow */
+  min-width: 0;
+  /* prevent overflow */
 }
 
 .errorText {
@@ -305,24 +297,46 @@
   white-space: pre-wrap;
   overflow-x: auto;
 }
-.formulaBox { border-left: 3px solid #89b4fa; }
-.calculationBox { border-left: 3px solid #f9e2af; }
-.journalBox { border-left: 3px solid #a6e3a1; }
-.genericBox { border-left: 3px solid #7f849c; }
+
+.formulaBox {
+  border-left: 3px solid #89b4fa;
+}
+
+.calculationBox {
+  border-left: 3px solid #f9e2af;
+}
+
+.journalBox {
+  border-left: 3px solid #a6e3a1;
+}
+
+.genericBox {
+  border-left: 3px solid #7f849c;
+}
 
 .blockLabel {
   position: absolute;
-  top: 8px; left: 12px;
+  top: 8px;
+  left: 12px;
   font-size: 0.7rem;
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: #7f849c;
   font-weight: 600;
 }
-.blockContent { margin-top: 4px; }
 
-.aiList { padding-left: var(--space-5); margin: var(--space-3) 0; }
-.aiList li { margin-bottom: var(--space-2); }
+.blockContent {
+  margin-top: 4px;
+}
+
+.aiList {
+  padding-left: var(--space-5);
+  margin: var(--space-3) 0;
+}
+
+.aiList li {
+  margin-bottom: var(--space-2);
+}
 
 /* ── Type / Image badges ──────────────────────────────── */
 .typeBadge {
@@ -335,6 +349,7 @@
   color: #0369a1;
   margin-left: 8px;
 }
+
 .imageBadge {
   display: inline-block;
   padding: 3px 10px;
@@ -355,12 +370,14 @@
   padding: 14px 16px;
   margin: 0 var(--space-6);
 }
+
 .ocrBlock summary {
   cursor: pointer;
   font-weight: 600;
   color: #92400e;
   font-size: 0.95rem;
 }
+
 .ocrText {
   margin: 8px 0 0;
   white-space: pre-wrap;
@@ -380,12 +397,14 @@
   padding: var(--space-4) var(--space-6);
   border-top: 1px solid var(--border-primary);
 }
+
 .metaItem {
   border: 1px solid var(--border-primary);
   border-radius: 6px;
   padding: 10px 12px;
   background: var(--bg-tertiary);
 }
+
 .metaLabel {
   display: block;
   font-size: 0.75rem;
@@ -393,6 +412,7 @@
   color: var(--text-muted);
   margin-bottom: 4px;
 }
+
 .metaValue {
   display: block;
   font-size: 0.85rem;
@@ -405,6 +425,7 @@
   padding: var(--space-4) var(--space-6);
   border-top: 1px solid var(--border-primary);
 }
+
 .sectionTitle {
   font-size: 0.92rem;
   font-weight: 700;
@@ -412,6 +433,7 @@
   cursor: pointer;
   color: var(--text-primary);
 }
+
 .citationText {
   font-size: 0.8rem;
   color: var(--text-muted);
@@ -431,6 +453,7 @@
   padding: var(--space-4) var(--space-6);
   border-top: 1px solid var(--border-primary);
 }
+
 .sourceCard {
   border: 1px solid var(--border-primary);
   border-radius: 6px;
@@ -438,15 +461,32 @@
   margin-bottom: 10px;
   background: var(--bg-tertiary);
 }
+
 .sourceCardHeader {
   font-weight: 700;
   font-size: 0.9rem;
   margin-bottom: 4px;
 }
-.sourceBook { font-weight: 700; color: var(--accent); }
-.sourcePage { color: var(--text-secondary); }
-.sourceHeading { color: var(--text-muted); font-size: 0.82rem; }
-.sourceSep { color: var(--text-muted); margin: 0 6px; }
+
+.sourceBook {
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.sourcePage {
+  color: var(--text-secondary);
+}
+
+.sourceHeading {
+  color: var(--text-muted);
+  font-size: 0.82rem;
+}
+
+.sourceSep {
+  color: var(--text-muted);
+  margin: 0 6px;
+}
+
 .sourceScores {
   display: flex;
   gap: 12px;
@@ -454,13 +494,18 @@
   color: var(--text-muted);
   margin-top: 6px;
 }
-.sourceTextDetails { margin-top: 8px; }
+
+.sourceTextDetails {
+  margin-top: 8px;
+}
+
 .sourceTextDetails summary {
   cursor: pointer;
   font-size: 0.8rem;
   font-weight: 600;
   color: var(--text-secondary);
 }
+
 .sourceText {
   margin-top: 6px;
   font-size: 0.8rem;
@@ -481,29 +526,39 @@
   gap: 10px;
   flex-wrap: wrap;
 }
+
 .previewCard {
   position: relative;
-  width: 90px; height: 90px;
+  width: 90px;
+  height: 90px;
   border-radius: 8px;
   overflow: hidden;
   border: 2px solid var(--border-primary);
   background: var(--bg-tertiary);
   transition: border-color 0.2s;
 }
-.previewCard:hover { border-color: var(--accent); }
+
+.previewCard:hover {
+  border-color: var(--accent);
+}
+
 .previewCard img {
-  width: 100%; height: 100%;
+  width: 100%;
+  height: 100%;
   object-fit: cover;
   display: block;
 }
+
 .previewRemoveBtn {
   position: absolute;
-  top: 2px; right: 2px;
-  background: rgba(0,0,0,0.6);
+  top: 2px;
+  right: 2px;
+  background: rgba(0, 0, 0, 0.6);
   color: white;
   border: none;
   border-radius: 50%;
-  width: 20px; height: 20px;
+  width: 20px;
+  height: 20px;
   font-size: 14px;
   cursor: pointer;
   display: flex;
@@ -512,7 +567,10 @@
   padding: 0;
   line-height: 1;
 }
-.previewRemoveBtn:hover { background: rgba(220,38,38,0.8); }
+
+.previewRemoveBtn:hover {
+  background: rgba(220, 38, 38, 0.8);
+}
 
 /* ── Ask another button ────────────────────────────────── */
 .askAnotherBtn {
@@ -604,9 +662,11 @@
   border: none;
   outline: none;
   font-family: var(--font-sans);
-  font-size: 16px; /* Prevent iOS zoom */
+  font-size: 16px;
+  /* Prevent iOS zoom */
   color: var(--text-primary);
-  min-width: 0; /* prevent flex overflow */
+  min-width: 0;
+  /* prevent flex overflow */
 }
 
 .chatInput::placeholder {

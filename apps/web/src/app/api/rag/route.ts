@@ -1,39 +1,57 @@
 /* ═══════════════════════════════════════════════════════
    Next.js API Route — Proxy to the Python RAG server
    POST /api/rag  →  Python FastAPI :8001/api/ask
+
+   Supports both formats:
+   - Simple:  { question: "..." }
+   - Full:    { query: "...", images: [{name, data, type}, ...] }
    ═══════════════════════════════════════════════════════ */
 
 import { NextRequest, NextResponse } from 'next/server';
 
 const RAG_API_URL = process.env.RAG_API_URL || 'http://127.0.0.1:8001';
 
-// Allow up to 60 seconds for RAG processing (default is ~10s in some runtimes)
-export const maxDuration = 60;
+// Allow up to 120 seconds for RAG processing (OCR + multi-iteration)
+export const maxDuration = 120;
+
+// (Body parsing is handled natively by the App Router Request object)
 
 export async function POST(request: NextRequest) {
   try {
     const body = await request.json();
-    const question = body.question?.trim();
 
-    if (!question) {
+    // Normalise: accept both "question" and "query" fields
+    const query = (body.query || body.question || '').trim();
+    const images = body.images || [];
+    const imageData = body.image_data || '';
+
+    if (!query && images.length === 0 && !imageData.trim()) {
       return NextResponse.json(
-        { error: 'Question is required' },
+        { error: 'Question or image is required' },
         { status: 400 }
       );
     }
 
-    // 55-second timeout — generous enough for multi-iteration RAG
+    // 110-second timeout — generous enough for OCR + multi-iteration RAG
     const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), 55_000);
+    const timeout = setTimeout(() => controller.abort(), 110_000);
 
     try {
+      // Build the payload matching the Python API's AskRequest schema
+      const payload: Record<string, unknown> = { query };
+
+      if (images.length > 0) {
+        // Multi-image format (webapp.py style)
+        payload.images = images;
+      } else if (imageData.trim()) {
+        // Simple single-image format
+        payload.image_data = imageData;
+      }
+
       const ragResponse = await fetch(`${RAG_API_URL}/api/ask`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          question: question,
-          image_data: body.image_data || '',
-        }),
+        body: JSON.stringify(payload),
         signal: controller.signal,
         // Disable Next.js fetch caching for API mutations
         cache: 'no-store',
