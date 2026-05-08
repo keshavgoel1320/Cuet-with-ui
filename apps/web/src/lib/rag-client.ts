@@ -9,6 +9,35 @@
 const RAG_API_URL =
   process.env.NEXT_PUBLIC_RAG_API_URL || 'http://127.0.0.1:8001';
 
+/* ── Types matching the full webapp.py response ─────────── */
+
+export interface RAGSource {
+  book_slug: string;
+  page_label: string;
+  heading: string;
+  text?: string;
+  semantic_score?: number;
+  lexical_score?: number;
+  combined_score?: number;
+  elements?: Array<{
+    type: string;
+    elem_id?: string;
+    raw_content?: string;
+    caption?: string;
+    relative_file_path?: string;
+  }>;
+}
+
+export interface RAGRewriteCandidate {
+  rewrite: string;
+  iteration: number;
+  confidence: number;
+  retrieval_confidence: number;
+  answer_support_confidence: number;
+  citations: string;
+  chunks: RAGSource[];
+}
+
 export interface RAGResponse {
   answer_markdown: string;
   confidence: number;
@@ -21,11 +50,11 @@ export interface RAGResponse {
   word_target: number | null;
   iterations_used: number;
   selected_rewrite: string;
-  sources: Array<{
-    book_slug: string;
-    page_label: string;
-    heading: string;
-  }>;
+  sources: RAGSource[];
+  rewrites_considered: RAGRewriteCandidate[];
+  // OCR fields (only present when images were sent)
+  ocr_extracted_text?: string;
+  input_type?: 'text' | 'image';
 }
 
 export interface RAGError {
@@ -34,25 +63,45 @@ export interface RAGError {
   status: number;
 }
 
+export interface ImagePayload {
+  name: string;
+  data: string;  // base64
+  type: string;  // mime type
+}
+
 /**
  * Send a question directly to the Python RAG server.
- * No Next.js proxy hop — same speed as the native webapp.py.
+ * Supports both text-only and multi-image queries.
+ *
+ * For images, pass an array of ImagePayload objects (matches
+ * the original webapp.py format exactly).
  */
 export async function askRAG(
   question: string,
   imageData: string = '',
+  images: ImagePayload[] = [],
 ): Promise<RAGResponse> {
   const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), 55_000);
+  const timeout = setTimeout(() => controller.abort(), 90_000); // 90s for OCR+RAG
 
   try {
+    // Build request body — supports both formats
+    const body: Record<string, unknown> = {};
+
+    if (images.length > 0) {
+      // Multi-image format (original webapp.py style)
+      body.query = question;
+      body.images = images;
+    } else {
+      // Simple format
+      body.question = question;
+      body.image_data = imageData;
+    }
+
     const res = await fetch(`${RAG_API_URL}/api/ask`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        question,
-        image_data: imageData,
-      }),
+      body: JSON.stringify(body),
       signal: controller.signal,
     });
 
@@ -92,10 +141,7 @@ export async function askRAG(
     }
 
     // Connection refused — server not running
-    if (
-      err instanceof TypeError &&
-      (err.message.includes('fetch') || err.message.includes('ECONNREFUSED'))
-    ) {
+    if (err instanceof TypeError) {
       const error: RAGError = {
         error: 'RAG service unavailable',
         detail:

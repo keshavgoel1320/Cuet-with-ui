@@ -1,10 +1,21 @@
-.page {
-  padding: var(--space-8) var(--space-6);
-  max-width: 800px;
-  margin: 0 auto;
+.iframePage {
+  width: 100%;
+  height: 100dvh;
   display: flex;
   flex-direction: column;
-  min-height: calc(100dvh - var(--header-height));
+}
+
+@media (max-width: 1024px) {
+  .iframePage {
+    height: calc(100dvh - var(--header-height, 56px));
+  }
+}
+
+.iframe {
+  width: 100%;
+  flex: 1;
+  border: none;
+  background: var(--bg-primary);
 }
 
 .header {
@@ -280,173 +291,228 @@
   font-family: var(--font-mono, monospace);
 }
 
-.aiCodeBlock {
+/* ── Styled dark blocks (matches webapp.py exactly) ────── */
+.styledBlock {
   position: relative;
-  background: var(--bg-tertiary);
-  border: 1px solid var(--border-primary);
-  border-radius: var(--radius-md);
-  margin: var(--space-4) 0;
-  padding: var(--space-5) var(--space-4);
-  padding-top: var(--space-8);
+  background: #1e1e2e;
+  color: #cdd6f4;
+  border-radius: 10px;
+  padding: 32px 18px 16px;
+  margin: 14px 0;
+  font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'Consolas', monospace;
+  font-size: 0.92rem;
+  line-height: 1.7;
+  white-space: pre-wrap;
   overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
+}
+.formulaBox { border-left: 3px solid #89b4fa; }
+.calculationBox { border-left: 3px solid #f9e2af; }
+.journalBox { border-left: 3px solid #a6e3a1; }
+.genericBox { border-left: 3px solid #7f849c; }
+
+.blockLabel {
+  position: absolute;
+  top: 8px; left: 12px;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #7f849c;
+  font-weight: 600;
+}
+.blockContent { margin-top: 4px; }
+
+.aiList { padding-left: var(--space-5); margin: var(--space-3) 0; }
+.aiList li { margin-bottom: var(--space-2); }
+
+/* ── Type / Image badges ──────────────────────────────── */
+.typeBadge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  background: #e0f2fe;
+  color: #0369a1;
+  margin-left: 8px;
+}
+.imageBadge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  background: #fef3c7;
+  color: #92400e;
+  margin-left: 8px;
 }
 
-.aiCodeBlock pre {
-  margin: 0;
-  font-size: 0.85rem;
-  line-height: 1.6;
-  font-family: var(--font-mono, monospace);
+/* ── OCR extracted text block ─────────────────────────── */
+.ocrBlock {
+  background: #fffbeb;
+  border: 1px solid #fbbf24;
+  border-left: 3px solid #f59e0b;
+  border-radius: 6px;
+  padding: 14px 16px;
+  margin: 0 var(--space-6);
+}
+.ocrBlock summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #92400e;
+  font-size: 0.95rem;
+}
+.ocrText {
+  margin: 8px 0 0;
   white-space: pre-wrap;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: #78350f;
+}
+
+/* ── Metadata grid (matches webapp.py) ────────────────── */
+.metaGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+  padding: var(--space-4) var(--space-6);
+  border-top: 1px solid var(--border-primary);
+}
+.metaItem {
+  border: 1px solid var(--border-primary);
+  border-radius: 6px;
+  padding: 10px 12px;
+  background: var(--bg-tertiary);
+}
+.metaLabel {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+.metaValue {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--text-primary);
   word-break: break-word;
 }
 
-.aiCodeLabel {
-  position: absolute;
-  top: 0;
-  left: 0;
-  padding: 2px 10px;
-  font-size: 0.68rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  background: var(--accent);
-  color: white;
-  border-radius: var(--radius-md) 0 var(--radius-md) 0;
-}
-
-.aiList {
-  padding-left: var(--space-5);
-  margin: var(--space-3) 0;
-}
-
-.aiList li {
-  margin-bottom: var(--space-2);
-}
-
-/* ── Confidence breakdown bars ─────────────────────────── */
-.confBreakdown {
-  display: flex;
-  gap: var(--space-6);
-  padding: var(--space-4) var(--space-6);
-  border-top: 1px solid var(--border-primary);
-  background: var(--bg-tertiary);
-}
-
-.confItem {
-  flex: 1;
-  display: flex;
-  align-items: center;
-  gap: var(--space-3);
-  min-width: 0; /* prevent overflow */
-}
-
-.confLabel {
-  font-size: 0.72rem;
-  font-weight: 600;
-  color: var(--text-muted);
-  white-space: nowrap;
-  min-width: 90px;
-}
-
-.confBar {
-  flex: 1;
-  height: 6px;
-  background: var(--border-primary);
-  border-radius: 3px;
-  overflow: hidden;
-  min-width: 40px;
-}
-
-.confFill {
-  height: 100%;
-  background: var(--accent);
-  border-radius: 3px;
-  transition: width 0.6s ease;
-}
-
-.confValue {
-  font-size: 0.72rem;
-  font-weight: 700;
-  color: var(--text-secondary);
-  min-width: 32px;
-  text-align: right;
-}
-
-/* ── Sources ───────────────────────────────────────────── */
-.sourcesPanel {
+/* ── Citations section ────────────────────────────────── */
+.citationsSection {
   padding: var(--space-4) var(--space-6);
   border-top: 1px solid var(--border-primary);
 }
-
-.sourcesTitle {
-  font-size: 0.82rem;
+.sectionTitle {
+  font-size: 0.92rem;
   font-weight: 700;
   margin-bottom: var(--space-3);
-}
-
-.sourcesList {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-2);
-}
-
-.sourceItem {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-2);
-  padding: var(--space-1) var(--space-3);
-  background: var(--bg-tertiary);
-  border: 1px solid var(--border-primary);
-  border-radius: var(--radius-full);
-  font-size: 0.72rem;
-  max-width: 100%;
-}
-
-.sourceBook {
-  font-weight: 700;
-  color: var(--accent);
-  flex-shrink: 0;
-}
-
-.sourcePage {
-  color: var(--text-secondary);
-  flex-shrink: 0;
-}
-
-.sourceHeading {
-  color: var(--text-muted);
-  max-width: 200px;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-/* ── Citation trail ────────────────────────────────────── */
-.citationDetails {
-  padding: var(--space-4) var(--space-6);
-  border-top: 1px solid var(--border-primary);
-  font-size: 0.8rem;
-}
-
-.citationDetails summary {
   cursor: pointer;
-  font-weight: 600;
-  color: var(--text-secondary);
-  user-select: none;
-  -webkit-tap-highlight-color: transparent;
+  color: var(--text-primary);
 }
-
 .citationText {
-  margin-top: var(--space-3);
-  font-size: 0.75rem;
+  font-size: 0.8rem;
   color: var(--text-muted);
   white-space: pre-wrap;
   word-break: break-word;
   max-height: 300px;
   overflow-y: auto;
-  -webkit-overflow-scrolling: touch;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-primary);
+  border-radius: 6px;
+  padding: 12px;
+  line-height: 1.6;
 }
+
+/* ── Sources section ──────────────────────────────────── */
+.sourcesSection {
+  padding: var(--space-4) var(--space-6);
+  border-top: 1px solid var(--border-primary);
+}
+.sourceCard {
+  border: 1px solid var(--border-primary);
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 10px;
+  background: var(--bg-tertiary);
+}
+.sourceCardHeader {
+  font-weight: 700;
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+}
+.sourceBook { font-weight: 700; color: var(--accent); }
+.sourcePage { color: var(--text-secondary); }
+.sourceHeading { color: var(--text-muted); font-size: 0.82rem; }
+.sourceSep { color: var(--text-muted); margin: 0 6px; }
+.sourceScores {
+  display: flex;
+  gap: 12px;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 6px;
+}
+.sourceTextDetails { margin-top: 8px; }
+.sourceTextDetails summary {
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+.sourceText {
+  margin-top: 6px;
+  font-size: 0.8rem;
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-height: 200px;
+  overflow-y: auto;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-primary);
+  border-radius: 6px;
+  padding: 10px;
+  line-height: 1.6;
+}
+
+/* ── Multi-image preview strip ────────────────────────── */
+.previewStrip {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.previewCard {
+  position: relative;
+  width: 90px; height: 90px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 2px solid var(--border-primary);
+  background: var(--bg-tertiary);
+  transition: border-color 0.2s;
+}
+.previewCard:hover { border-color: var(--accent); }
+.previewCard img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.previewRemoveBtn {
+  position: absolute;
+  top: 2px; right: 2px;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 20px; height: 20px;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  line-height: 1;
+}
+.previewRemoveBtn:hover { background: rgba(220,38,38,0.8); }
 
 /* ── Ask another button ────────────────────────────────── */
 .askAnotherBtn {
@@ -469,40 +535,6 @@
   background: var(--accent-soft);
 }
 
-/* ── Image Preview ─────────────────────────────────────── */
-.imagePreview {
-  position: relative;
-  display: inline-flex;
-  align-self: flex-start;
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  border: 2px solid var(--accent);
-  max-width: 200px;
-}
-
-.imagePreview img {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-
-.imageRemoveBtn {
-  position: absolute;
-  top: 4px;
-  right: 4px;
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  background: rgba(0, 0, 0, 0.7);
-  color: white;
-  border: none;
-  font-size: 0.75rem;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  -webkit-tap-highlight-color: transparent;
-}
 
 /* ── Mode buttons ──────────────────────────────────────── */
 .modeButtons {

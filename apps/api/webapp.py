@@ -16,7 +16,7 @@ from config import ARTIFACT_OUTPUT_FOLDER
 from rag_pipeline import get_engine
 
 
-HOST = "127.0.0.1"
+HOST = "0.0.0.0"
 PORT = int(os.environ.get("CUET_RAG_PORT", "8000"))
 OUTPUT_ROOT = Path(ARTIFACT_OUTPUT_FOLDER).resolve()
 
@@ -107,6 +107,33 @@ HTML = """<!doctype html>
       opacity: 0;
       cursor: pointer;
       font-size: 0;
+    }
+
+    /* ── Mobile responsiveness ── */
+    @media (max-width: 768px) {
+      main {
+        padding: 12px 10px 24px;
+      }
+      h1 {
+        font-size: 1.4rem;
+        margin-bottom: 8px;
+      }
+      .band {
+        padding: 12px;
+        margin-bottom: 12px;
+        border-radius: 8px;
+      }
+      textarea {
+        min-height: 80px;
+        font-size: 16px; /* prevent iOS zoom */
+      }
+      .input-row {
+        flex-direction: column;
+      }
+      .input-row button {
+        width: 100%;
+        padding: 14px;
+      }
     }
 
     /* ── Image preview strip ── */
@@ -235,6 +262,9 @@ HTML = """<!doctype html>
       border-radius: 6px;
       padding: 12px;
     }
+    .chunkText {
+      font-size: 0.9rem;
+    }
     img {
       width: 100%;
       height: auto;
@@ -279,7 +309,7 @@ HTML = """<!doctype html>
       position: absolute;
       top: 8px;
       left: 12px;
-      font-size: 0.7rem;
+      font-size: 0.65rem;
       text-transform: uppercase;
       letter-spacing: 0.06em;
       color: #7f849c;
