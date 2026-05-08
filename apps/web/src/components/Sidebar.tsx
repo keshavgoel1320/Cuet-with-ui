@@ -4,9 +4,10 @@
 
 'use client';
 
-import { useEffect, useCallback } from 'react';
+import { useEffect } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import { useSession, signOut } from 'next-auth/react';
 import { NAV_ITEMS, SUBJECTS } from '@/lib/constants';
 import { useSidebarStore, useThemeStore } from '@/lib/store';
 import styles from './Sidebar.module.css';
@@ -15,6 +16,7 @@ export default function Sidebar() {
   const pathname = usePathname();
   const { isOpen, isMobile, toggle, setOpen, setMobile } = useSidebarStore();
   const { theme, toggleTheme } = useThemeStore();
+  const { data: session, status } = useSession();
 
   useEffect(() => {
     const checkMobile = () => {
@@ -138,11 +140,48 @@ export default function Sidebar() {
           </div>
         </nav>
 
-        {/* Bottom: theme toggle + streak */}
+        {/* Bottom: user + theme toggle */}
         <div className={styles.sidebarBottom}>
-          <div className={styles.streakBadge}>
-            🔥 0 day streak
-          </div>
+          {/* User section */}
+          {status === 'authenticated' && session?.user ? (
+            <div className={styles.userSection}>
+              <div className={styles.userInfo}>
+                {session.user.image ? (
+                  /* eslint-disable-next-line @next/next/no-img-element */
+                  <img
+                    src={session.user.image}
+                    alt={session.user.name || 'User'}
+                    className={styles.userAvatar}
+                    referrerPolicy="no-referrer"
+                  />
+                ) : (
+                  <div className={styles.userAvatarFallback}>
+                    {(session.user.name || 'U')[0].toUpperCase()}
+                  </div>
+                )}
+                <div className={styles.userMeta}>
+                  <span className={styles.userName}>
+                    {session.user.name || 'Student'}
+                  </span>
+                  <span className={styles.userTier}>Free Plan</span>
+                </div>
+              </div>
+              <button
+                className={styles.signOutBtn}
+                onClick={() => signOut({ callbackUrl: '/login' })}
+                title="Sign out"
+                id="sign-out-btn"
+              >
+                ↗
+              </button>
+            </div>
+          ) : status === 'unauthenticated' ? (
+            <Link href="/login" className={styles.loginBtn} id="sidebar-login-btn">
+              Sign in
+            </Link>
+          ) : (
+            <div className={styles.streakBadge}>Loading...</div>
+          )}
           <button
             className={styles.themeToggle}
             onClick={toggleTheme}

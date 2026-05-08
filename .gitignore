@@ -86,3 +86,8 @@ data/artifacts/output/
 # Misc
 # ========================
 *.pem
+
+# ========================
+# Logs (structured JSON log files)
+# ========================
+logs/

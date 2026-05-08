@@ -5,6 +5,7 @@ Mirrors the original webapp.py as closely as possible:
 - Same image handling: accepts base64 images, runs OCR, then RAG
 - No response caching — direct pass-through to engine
 - CORS open for direct browser access (no Next.js proxy needed)
+- Structured request logging and developer log middleware
 
 Usage:
     cd apps/api
@@ -15,18 +16,23 @@ from __future__ import annotations
 
 import asyncio
 import base64
-import logging
+import time
 import traceback
 from concurrent.futures import ThreadPoolExecutor
 from typing import Any
+from uuid import uuid4
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 import config
+from logger import setup_logging, get_logger
 
-logging.basicConfig(level=logging.INFO)
-logger = logging.getLogger(__name__)
+# ── Initialize structured logging ───────────────────────
+setup_logging(level="INFO", dev_mode=True)
+log = get_logger("api")
+rag_log = get_logger("rag")
+req_log = get_logger("requests")
 
 _rag_pool = ThreadPoolExecutor(max_workers=config.API_MAX_WORKERS, thread_name_prefix="rag")
 
@@ -42,6 +48,56 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+
+# ── Request logging middleware ──────────────────────────
+@app.middleware("http")
+async def log_requests(request: Request, call_next):
+    """Log every HTTP request with timing, status, and a unique request ID."""
+    request_id = str(uuid4())[:8]
+    start = time.monotonic()
+
+    # Attach request_id so downstream handlers can use it
+    request.state.request_id = request_id
+
+    req_log.info(
+        f"→ {request.method} {request.url.path}",
+        extra={"extra_data": {
+            "request_id": request_id,
+            "method": request.method,
+            "path": str(request.url.path),
+            "query": str(request.url.query) if request.url.query else None,
+            "client": request.client.host if request.client else None,
+        }},
+    )
+
+    try:
+        response = await call_next(request)
+    except Exception as exc:
+        duration_ms = round((time.monotonic() - start) * 1000, 1)
+        req_log.error(
+            f"✗ {request.method} {request.url.path} — unhandled exception",
+            extra={"extra_data": {
+                "request_id": request_id,
+                "duration_ms": duration_ms,
+                "error": str(exc),
+            }},
+        )
+        raise
+
+    duration_ms = round((time.monotonic() - start) * 1000, 1)
+    log_fn = req_log.warning if response.status_code >= 400 else req_log.info
+    log_fn(
+        f"← {request.method} {request.url.path} {response.status_code} ({duration_ms}ms)",
+        extra={"extra_data": {
+            "request_id": request_id,
+            "status": response.status_code,
+            "duration_ms": duration_ms,
+        }},
+    )
+
+    response.headers["X-Request-ID"] = request_id
+    return response
 
 
 # ── Request models ──────────────────────────────────────
@@ -77,10 +133,10 @@ _engine = None
 def _get_engine():
     global _engine
     if _engine is None:
-        logger.info("Loading RAG engine (first request — this takes ~30s)...")
+        log.info("Loading RAG engine (first request — this takes ~30s)...")
         from rag_pipeline import RAGEngine
         _engine = RAGEngine()
-        logger.info("RAG engine loaded successfully.")
+        log.info("RAG engine loaded successfully.")
     return _engine
 
 
@@ -102,6 +158,7 @@ def _run_ask(query: str, images: list[ImageData], image_data_raw: str) -> dict[s
     from ocr import extract_text_from_images, extract_text_from_image
 
     ocr_text = ""
+    start = time.monotonic()
 
     # Path 1: Multiple images (original webapp.py format)
     if images:
@@ -111,12 +168,15 @@ def _run_ask(query: str, images: list[ImageData], image_data_raw: str) -> dict[s
                 raw_b64 = img_obj.data
                 image_bytes_list.append(base64.b64decode(raw_b64))
             except Exception as e:
-                logger.warning("Skipping bad image: %s", e)
+                rag_log.warning(f"Skipping bad image: {e}")
 
         if image_bytes_list:
-            logger.info("Running OCR on %d image(s)...", len(image_bytes_list))
+            rag_log.info(f"Running OCR on {len(image_bytes_list)} image(s)...")
             ocr_text = extract_text_from_images(image_bytes_list)
-            logger.info("OCR complete. Extracted %d chars.", len(ocr_text))
+            rag_log.info(
+                f"OCR complete",
+                extra={"extra_data": {"chars_extracted": len(ocr_text), "image_count": len(image_bytes_list)}},
+            )
 
     # Path 2: Single image as base64 string (simple format)
     elif image_data_raw.strip():
@@ -127,16 +187,40 @@ def _run_ask(query: str, images: list[ImageData], image_data_raw: str) -> dict[s
 
         try:
             img_bytes = base64.b64decode(raw)
-            logger.info("Running OCR on single image...")
+            rag_log.info("Running OCR on single image...")
             ocr_text = extract_text_from_image(img_bytes)
-            logger.info("OCR complete. Extracted %d chars.", len(ocr_text))
+            rag_log.info(
+                "OCR complete",
+                extra={"extra_data": {"chars_extracted": len(ocr_text)}},
+            )
         except Exception as e:
-            logger.error("Failed to decode base64 image: %s", e)
+            rag_log.error(f"Failed to decode base64 image: {e}")
 
     # ── Build final query and call engine ────────────────
+    rag_log.info(
+        "Starting RAG pipeline",
+        extra={"extra_data": {
+            "query": query[:100],
+            "has_ocr": bool(ocr_text),
+            "input_type": "image" if ocr_text else "text",
+        }},
+    )
+
     result = _get_engine().answer_question(
         question=query,
         image_data=ocr_text,
+    )
+
+    duration_ms = round((time.monotonic() - start) * 1000, 1)
+    rag_log.info(
+        "RAG pipeline complete",
+        extra={"extra_data": {
+            "query": query[:100],
+            "confidence": result.get("confidence"),
+            "iterations": result.get("iterations_used"),
+            "model": result.get("model"),
+            "duration_ms": duration_ms,
+        }},
     )
 
     # Add OCR metadata to response (matches webapp.py)
@@ -171,5 +255,8 @@ async def ask_question(req: AskRequest):
         )
         return result
     except Exception as exc:
-        logger.error("RAG engine error: %s", traceback.format_exc())
+        rag_log.error(
+            "RAG engine error",
+            extra={"extra_data": {"error": str(exc), "traceback": traceback.format_exc()}},
+        )
         raise HTTPException(status_code=500, detail=str(exc))

@@ -9,7 +9,7 @@
 
 import { NextRequest, NextResponse } from 'next/server';
 
-const RAG_API_URL = process.env.RAG_API_URL || 'http://127.0.0.1:8001';
+const RAG_API_URL = process.env.RAG_API_URL || 'http://0.0.0.0:8001';
 
 // Allow up to 120 seconds for RAG processing (OCR + multi-iteration)
 export const maxDuration = 120;
@@ -91,7 +91,7 @@ export async function POST(request: NextRequest) {
       return NextResponse.json(
         {
           error: 'RAG service unavailable',
-          detail: 'The AI backend is not running. Start it with: cd apps/api && uv run uvicorn api_server:app --port 8001',
+          detail: 'The AI backend is not running. Start it with: cd apps/api && uv run uvicorn api_server:app --host 0.0.0.0 --port 8001',
         },
         { status: 503 }
       );
