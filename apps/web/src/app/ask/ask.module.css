@@ -859,3 +859,68 @@
     font-size: 0.78rem;
   }
 }
+
+/* ── Usage Banner ─────────────────────────────────────── */
+.usageBanner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  background: var(--bg-card);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-lg);
+  margin-bottom: var(--space-4);
+  font-size: 0.82rem;
+  flex-wrap: wrap;
+}
+
+.usageTier {
+  padding: 2px 10px;
+  border-radius: var(--radius-full);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.usageText {
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.usageBar {
+  flex: 1;
+  min-width: 80px;
+  height: 6px;
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.usageBarFill {
+  height: 100%;
+  background: var(--accent-gradient);
+  border-radius: var(--radius-full);
+  transition: width 0.4s ease;
+}
+
+.usageWarning {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: hsl(38, 80%, 50%);
+}
+
+.usageDepleted {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: hsl(0, 65%, 55%);
+}
+
+@media (max-width: 768px) {
+  .usageBanner {
+    font-size: 0.78rem;
+    padding: var(--space-2) var(--space-3);
+  }
+}

@@ -1,6 +1,8 @@
 'use client';
 
 import { useState, useRef, useCallback, useEffect } from 'react';
+import { useSession } from 'next-auth/react';
+import { useUser } from '@/hooks/useUser';
 import styles from './ask.module.css';
 
 /* ── Types matching webapp.py / api_server.py response ── */
@@ -63,6 +65,12 @@ interface RAGResponse {
   sources?: Source[];
   ocr_extracted_text?: string;
   input_type?: string;
+  _usage?: {
+    queriesToday: number;
+    dailyLimit: number;
+    remaining: number;
+    tier: string;
+  };
 }
 
 /* ── Suggested questions ── */
@@ -176,6 +184,12 @@ export default function AskPage() {
     sources: false,
   });
 
+  // ── Auth + Usage tracking ──────────────────────────
+  const { status } = useSession();
+  const user = useUser();
+  const [currentSessionId, setCurrentSessionId] = useState<string | null>(null);
+  const [usageInfo, setUsageInfo] = useState<{ queriesToday: number; dailyLimit: number; remaining: number; tier: string } | null>(null);
+
   const fileInputRef = useRef<HTMLInputElement>(null);
   const textareaRef = useRef<HTMLTextAreaElement>(null);
 
@@ -220,6 +234,12 @@ export default function AskPage() {
     const hasImages = images.length > 0;
 
     if (!trimmedQuery && !hasImages) return;
+
+    // Check usage limits before sending
+    if (usageInfo && usageInfo.remaining <= 0) {
+      setError(`Daily limit reached (${usageInfo.dailyLimit} queries). Upgrade your plan for more.`);
+      return;
+    }
 
     setLoading(true);
     setError(null);
@@ -268,6 +288,53 @@ export default function AskPage() {
       }
 
       setResult(data);
+
+      // Update usage info from response
+      if (data._usage) {
+        setUsageInfo(data._usage);
+      }
+
+      // ── Session persistence: save Q&A to database ──
+      if (status === 'authenticated') {
+        try {
+          let sessionId = currentSessionId;
+
+          // Create session if none exists
+          if (!sessionId) {
+            const sessionRes = await fetch('/api/rag-sessions', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ title: trimmedQuery || 'Image query' }),
+            });
+            if (sessionRes.ok) {
+              const sessionData = await sessionRes.json();
+              sessionId = sessionData.session.id;
+              setCurrentSessionId(sessionId);
+            }
+          }
+
+          // Save messages
+          if (sessionId) {
+            await fetch(`/api/rag-sessions/${sessionId}/messages`, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                question: trimmedQuery || '[Image query]',
+                answer: data.answer_markdown,
+                metadata: {
+                  confidence: data.confidence,
+                  model: data.model,
+                  iterations: data.iterations_used,
+                  input_type: data.input_type,
+                },
+              }),
+            });
+          }
+        } catch {
+          // Don't fail the UX if persistence fails
+        }
+      }
+
       // Clear images after success
       images.forEach(img => URL.revokeObjectURL(img.preview));
       setImages([]);
@@ -276,7 +343,7 @@ export default function AskPage() {
     } finally {
       setLoading(false);
     }
-  }, [query, images]);
+  }, [query, images, status, currentSessionId, usageInfo]);
 
   const handleKeyDown = useCallback((e: React.KeyboardEvent) => {
     if (e.key === 'Enter' && !e.shiftKey) {
@@ -289,6 +356,7 @@ export default function AskPage() {
     setResult(null);
     setError(null);
     setQuery('');
+    setCurrentSessionId(null); // Start fresh session
     setExpandedSections({ citations: false, rewrites: false, sources: false });
     textareaRef.current?.focus();
   }, []);
@@ -298,6 +366,25 @@ export default function AskPage() {
     if (value >= 0.5) return styles.confMedium;
     return styles.confLow;
   };
+
+  // Fetch initial usage info
+  useEffect(() => {
+    if (status === 'authenticated' && !usageInfo) {
+      fetch('/api/usage')
+        .then(r => r.ok ? r.json() : null)
+        .then(data => {
+          if (data) {
+            setUsageInfo({
+              queriesToday: data.queriesToday,
+              dailyLimit: data.dailyLimit,
+              remaining: data.remaining,
+              tier: data.tier,
+            });
+          }
+        })
+        .catch(() => {});
+    }
+  }, [status, usageInfo]);
 
   /* ── Render ── */
   return (
@@ -311,6 +398,28 @@ export default function AskPage() {
           Ask questions or upload images of textbook pages.
         </p>
       </div>
+
+      {/* Usage banner */}
+      {usageInfo && (
+        <div className={styles.usageBanner}>
+          <span className={styles.usageTier}>{usageInfo.tier}</span>
+          <span className={styles.usageText}>
+            {usageInfo.queriesToday}/{usageInfo.dailyLimit} queries used today
+          </span>
+          <div className={styles.usageBar}>
+            <div
+              className={styles.usageBarFill}
+              style={{ width: `${Math.min(100, (usageInfo.queriesToday / usageInfo.dailyLimit) * 100)}%` }}
+            />
+          </div>
+          {usageInfo.remaining <= 3 && usageInfo.remaining > 0 && (
+            <span className={styles.usageWarning}>⚠️ {usageInfo.remaining} remaining</span>
+          )}
+          {usageInfo.remaining <= 0 && (
+            <span className={styles.usageDepleted}>🚫 Daily limit reached</span>
+          )}
+        </div>
+      )}
 
       <div className={styles.chatContainer}>
         {/* ── Welcome / Input State ── */}

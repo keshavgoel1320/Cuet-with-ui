@@ -1,6 +1,12 @@
 /* ═══════════════════════════════════════════════════════
-   Next.js API Route — Proxy to the Python RAG server
+   Next.js API Route — Authenticated proxy to Python RAG
    POST /api/rag  →  Python FastAPI :8001/api/ask
+
+   Phase 2-3 updates:
+   - Extracts user identity from auth session
+   - Forwards user_id + tier to FastAPI for priority scheduling
+   - Enforces rate limits before proxying
+   - Returns usage info in response headers
 
    Supports both formats:
    - Simple:  { question: "..." }
@@ -8,17 +14,66 @@
    ═══════════════════════════════════════════════════════ */
 
 import { NextRequest, NextResponse } from 'next/server';
+import { auth } from '@/auth';
+import { prisma } from '@/lib/prisma';
 
 const RAG_API_URL = process.env.RAG_API_URL || 'http://0.0.0.0:8001';
 
 // Allow up to 120 seconds for RAG processing (OCR + multi-iteration)
 export const maxDuration = 120;
 
-// (Body parsing is handled natively by the App Router Request object)
+/** Rate limits per tier (daily) */
+const RATE_LIMITS = {
+  FREE: 10,
+  PRO: 100,
+  PREMIUM: 999999,
+} as const;
 
 export async function POST(request: NextRequest) {
   try {
     const body = await request.json();
+
+    // ── Auth: extract user identity ─────────────────────
+    const session = await auth();
+    const userId = session?.user?.id || 'anonymous';
+    let tier: 'FREE' | 'PRO' | 'PREMIUM' = 'FREE';
+
+    // ── Rate limiting: check before forwarding ──────────
+    if (session?.user?.id) {
+      const membership = await prisma.membership.findUnique({
+        where: { userId: session.user.id },
+      });
+
+      if (membership) {
+        tier = membership.tier;
+
+        // Reset counter if new day
+        const today = new Date();
+        today.setHours(0, 0, 0, 0);
+        const resetDate = new Date(membership.ragQueriesResetAt);
+        resetDate.setHours(0, 0, 0, 0);
+
+        if (resetDate < today) {
+          await prisma.membership.update({
+            where: { userId: session.user.id },
+            data: { ragQueriesToday: 0, ragQueriesResetAt: today },
+          });
+        } else {
+          const limit = RATE_LIMITS[tier];
+          if (membership.ragQueriesToday >= limit) {
+            return NextResponse.json(
+              {
+                error: 'Daily limit reached',
+                detail: `Your ${tier} plan allows ${limit} queries/day. Upgrade for more.`,
+                queriesToday: membership.ragQueriesToday,
+                dailyLimit: limit,
+              },
+              { status: 429 }
+            );
+          }
+        }
+      }
+    }
 
     // Normalise: accept both "question" and "query" fields
     const query = (body.query || body.question || '').trim();
@@ -38,7 +93,11 @@ export async function POST(request: NextRequest) {
 
     try {
       // Build the payload matching the Python API's AskRequest schema
-      const payload: Record<string, unknown> = { query };
+      const payload: Record<string, unknown> = {
+        query,
+        user_id: userId,
+        tier,
+      };
 
       if (images.length > 0) {
         // Multi-image format (webapp.py style)
@@ -50,7 +109,11 @@ export async function POST(request: NextRequest) {
 
       const ragResponse = await fetch(`${RAG_API_URL}/api/ask`, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: {
+          'Content-Type': 'application/json',
+          'X-User-ID': userId,
+          'X-User-Tier': tier,
+        },
         body: JSON.stringify(payload),
         signal: controller.signal,
         // Disable Next.js fetch caching for API mutations
@@ -68,6 +131,42 @@ export async function POST(request: NextRequest) {
       }
 
       const data = await ragResponse.json();
+
+      // ── Post-success: increment usage counter ────────
+      if (session?.user?.id) {
+        try {
+          const updated = await prisma.membership.update({
+            where: { userId: session.user.id },
+            data: { ragQueriesToday: { increment: 1 } },
+          });
+
+          // Log usage event
+          await prisma.usageLog.create({
+            data: {
+              userId: session.user.id,
+              action: 'rag_query',
+              metadata: {
+                query: query.substring(0, 100),
+                confidence: data.confidence,
+                model: data.model,
+                input_type: data.input_type || 'text',
+                iterations: data.iterations_used,
+              },
+            },
+          });
+
+          // Add usage info to response
+          data._usage = {
+            queriesToday: updated.ragQueriesToday,
+            dailyLimit: RATE_LIMITS[tier],
+            remaining: Math.max(0, RATE_LIMITS[tier] - updated.ragQueriesToday),
+            tier,
+          };
+        } catch {
+          // Don't fail the response if usage tracking fails
+        }
+      }
+
       return NextResponse.json(data);
     } catch (fetchError: unknown) {
       clearTimeout(timeout);

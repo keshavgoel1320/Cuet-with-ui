@@ -10,6 +10,7 @@ import { usePathname } from 'next/navigation';
 import { useSession, signOut } from 'next-auth/react';
 import { NAV_ITEMS, SUBJECTS } from '@/lib/constants';
 import { useSidebarStore, useThemeStore } from '@/lib/store';
+import { useUser } from '@/hooks/useUser';
 import styles from './Sidebar.module.css';
 
 export default function Sidebar() {
@@ -17,6 +18,7 @@ export default function Sidebar() {
   const { isOpen, isMobile, toggle, setOpen, setMobile } = useSidebarStore();
   const { theme, toggleTheme } = useThemeStore();
   const { data: session, status } = useSession();
+  const user = useUser();
 
   useEffect(() => {
     const checkMobile = () => {
@@ -163,7 +165,9 @@ export default function Sidebar() {
                   <span className={styles.userName}>
                     {session.user.name || 'Student'}
                   </span>
-                  <span className={styles.userTier}>Free Plan</span>
+                  <span className={styles.userTier}>
+                    {user.membership?.tier || 'Free'} Plan
+                  </span>
                 </div>
               </div>
               <button

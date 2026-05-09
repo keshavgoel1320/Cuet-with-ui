@@ -22,11 +22,12 @@ from concurrent.futures import ThreadPoolExecutor
 from typing import Any
 from uuid import uuid4
 
-from fastapi import FastAPI, HTTPException, Request
+from fastapi import FastAPI, HTTPException, Request, Header
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 import config
 from logger import setup_logging, get_logger
+from scheduler import FairScheduler, Priority, RateLimitExceeded
 
 # ── Initialize structured logging ───────────────────────
 setup_logging(level="INFO", dev_mode=True)
@@ -35,6 +36,19 @@ rag_log = get_logger("rag")
 req_log = get_logger("requests")
 
 _rag_pool = ThreadPoolExecutor(max_workers=config.API_MAX_WORKERS, thread_name_prefix="rag")
+
+# ── Fair scheduler (Phase 4) ────────────────────────────
+scheduler = FairScheduler(
+    max_concurrent=config.API_MAX_WORKERS,
+    max_per_user=2,
+    executor=_rag_pool,
+)
+
+TIER_TO_PRIORITY = {
+    "FREE": Priority.FREE,
+    "PRO": Priority.PRO,
+    "PREMIUM": Priority.PREMIUM,
+}
 
 app = FastAPI(
     title="CUET RAG API",
@@ -236,11 +250,29 @@ def _run_ask(query: str, images: list[ImageData], image_data_raw: str) -> dict[s
 # ── Endpoints ───────────────────────────────────────────
 @app.get("/health")
 def health():
-    return {"status": "ok", "engine_loaded": _engine is not None}
+    return {
+        "status": "ok",
+        "engine_loaded": _engine is not None,
+        "scheduler": scheduler.get_stats(),
+    }
+
+
+@app.get("/scheduler/stats")
+def scheduler_stats():
+    """Monitoring endpoint for the fair scheduler."""
+    return scheduler.get_stats()
 
 
 @app.post("/api/ask")
-async def ask_question(req: AskRequest):
+async def ask_question(
+    req: AskRequest,
+    request: Request,
+):
+    # Extract user identity from headers (forwarded by Next.js proxy)
+    user_id = request.headers.get("x-user-id", "anonymous")
+    user_tier = request.headers.get("x-user-tier", "FREE").upper()
+    priority = TIER_TO_PRIORITY.get(user_tier, Priority.FREE)
+
     # Normalise: accept both "query" and "question" fields
     query = (req.query or req.question or "").strip()
 
@@ -248,12 +280,14 @@ async def ask_question(req: AskRequest):
         raise HTTPException(status_code=400, detail="Query or image is required")
 
     try:
-        loop = asyncio.get_event_loop()
-        result = await loop.run_in_executor(
-            _rag_pool,
-            lambda: _run_ask(query, req.images, req.image_data),
+        result = await scheduler.submit(
+            work_fn=lambda: _run_ask(query, req.images, req.image_data),
+            user_id=user_id,
+            priority=priority,
         )
         return result
+    except RateLimitExceeded:
+        raise HTTPException(status_code=429, detail="Rate limit exceeded")
     except Exception as exc:
         rag_log.error(
             "RAG engine error",

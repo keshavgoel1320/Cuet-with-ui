@@ -10,7 +10,6 @@
   },
   "dependencies": {
     "@auth/prisma-adapter": "^2.11.2",
-    "@prisma/client": "^7.8.0",
     "@supabase/ssr": "^0.10.2",
     "@supabase/supabase-js": "^2.104.0",
     "dexie": "^4.4.2",
@@ -24,13 +23,14 @@
     "zustand": "^5.0.12"
   },
   "devDependencies": {
+    "@prisma/client": "^6.19.3",
     "@types/katex": "^0.16.8",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.2.4",
-    "prisma": "^7.8.0",
+    "prisma": "^6.19.3",
     "typescript": "^5"
   }
 }
