@@ -229,14 +229,12 @@ export default function AskPage() {
     textareaRef.current?.focus();
   }, []);
 
-  // Stage-aware loading messages
-  const STAGE_MESSAGES: Record<string, string> = {
-    queued: 'Request queued, waiting for engine…',
-    ocr: '🔍 Extracting text from images via OCR…',
-    retrieval: '📚 Searching NCERT textbooks for relevant passages…',
-    generation: '✍️ Generating answer with confidence scoring…',
-    complete: '✅ Answer ready!',
-  };
+  // Stage-aware loading messages — timer-based for perceived progress
+  const STAGE_SEQUENCE = [
+    '📚 Searching NCERT textbooks for relevant passages…',
+    '✍️ Generating answer with confidence scoring…',
+    '🔍 Refining and verifying answer quality…',
+  ];
 
   const handleSubmit = useCallback(async () => {
     const trimmedQuery = query.trim();
@@ -255,15 +253,23 @@ export default function AskPage() {
     setResult(null);
     setLoadingMessage(
       hasImages
-        ? 'Preparing images for OCR…'
-        : 'Connecting to AI engine…'
+        ? '🔍 Extracting text from images via OCR…'
+        : '📚 Searching NCERT textbooks for relevant passages…'
     );
+
+    // Timer-based stage progression for perceived responsiveness
+    let stageIdx = hasImages ? 0 : 1;
+    const stageTimer = setInterval(() => {
+      if (stageIdx < STAGE_SEQUENCE.length) {
+        setLoadingMessage(STAGE_SEQUENCE[stageIdx]);
+        stageIdx++;
+      }
+    }, 3000);
 
     try {
       let payload: Record<string, unknown>;
 
       if (hasImages) {
-        // Build base64 image array matching webapp.py format
         const imageDataArray = await Promise.all(
           images.map(async (img) => {
             const arrayBuf = await img.file.arrayBuffer();
@@ -290,85 +296,27 @@ export default function AskPage() {
       const ragApiUrl = process.env.NEXT_PUBLIC_RAG_API_URL || '';
       const isLocalAccess = typeof window !== 'undefined' &&
         (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
-      const canCallDirect = isLocalAccess && ragApiUrl;
+      const useDirectApi = isLocalAccess && ragApiUrl;
 
       let data: RAGResponse;
 
-      if (canCallDirect) {
-        // ── SSE streaming path: stage-aware progress ──
-        data = await new Promise<RAGResponse>((resolve, reject) => {
-          const controller = new AbortController();
-          const timeout = setTimeout(() => controller.abort(), 120_000);
-
-          fetch(`${ragApiUrl}/api/ask/stream?slim=1`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(payload),
-            signal: controller.signal,
-          }).then(async (response) => {
-            clearTimeout(timeout);
-
-            if (!response.ok) {
-              const errData = await response.json().catch(() => ({}));
-              reject(new Error(errData.detail || errData.error || 'RAG request failed'));
-              return;
-            }
-
-            const reader = response.body?.getReader();
-            if (!reader) {
-              reject(new Error('No response body'));
-              return;
-            }
-
-            const decoder = new TextDecoder();
-            let buffer = '';
-
-            // eslint-disable-next-line no-constant-condition
-            while (true) {
-              const { done, value } = await reader.read();
-              if (done) break;
-
-              buffer += decoder.decode(value, { stream: true });
-              const lines = buffer.split('\n');
-              buffer = lines.pop() || '';
-
-              for (const line of lines) {
-                if (!line.startsWith('data: ')) continue;
-                try {
-                  const event = JSON.parse(line.slice(6));
-
-                  // Stage event → update loading message
-                  if (event.stage && STAGE_MESSAGES[event.stage]) {
-                    setLoadingMessage(STAGE_MESSAGES[event.stage]);
-                  }
-
-                  // Result event → resolve
-                  if (event.result) {
-                    resolve(event.result as RAGResponse);
-                    return;
-                  }
-
-                  // Error event → reject
-                  if (event.error) {
-                    reject(new Error(event.error));
-                    return;
-                  }
-                } catch {
-                  // Skip malformed SSE lines
-                }
-              }
-            }
-
-            reject(new Error('Stream ended without result'));
-          }).catch((err) => {
-            clearTimeout(timeout);
-            reject(err);
-          });
+      if (useDirectApi) {
+        // Direct call to FastAPI — same as webapp.py, no proxy overhead
+        const response = await fetch(`${ragApiUrl}/api/ask?slim=1`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload),
         });
-      } else {
-        // ── Fallback: proxy through Next.js /api/rag ──
-        setLoadingMessage('Running retrieval and answer generation…');
 
+        const responseData = await response.json();
+
+        if (!response.ok) {
+          throw new Error(responseData.detail || responseData.error || 'RAG request failed');
+        }
+
+        data = responseData;
+      } else {
+        // Fallback: proxy through Next.js /api/rag
         const response = await fetch('/api/rag', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
@@ -384,6 +332,7 @@ export default function AskPage() {
         data = responseData;
       }
 
+      clearInterval(stageTimer);
       setResult(data);
       setLoading(false); // Show result IMMEDIATELY
 
@@ -394,7 +343,7 @@ export default function AskPage() {
 
       // ── Background: track usage + persist session (fire-and-forget) ──
       if (status === 'authenticated') {
-        // Track usage via lightweight endpoint (don't block UI)
+        // Track usage via lightweight endpoint
         fetch('/api/usage', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
@@ -464,6 +413,7 @@ export default function AskPage() {
       images.forEach(img => URL.revokeObjectURL(img.preview));
       setImages([]);
     } catch (err) {
+      clearInterval(stageTimer);
       setError(err instanceof Error ? err.message : 'An unknown error occurred');
       setLoading(false);
     }

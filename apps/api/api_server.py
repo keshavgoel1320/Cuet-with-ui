@@ -16,18 +16,17 @@ from __future__ import annotations
 
 import asyncio
 import base64
-import json as json_mod
 import mimetypes
 import time
 import traceback
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-from typing import Any, Callable
+from typing import Any
 from uuid import uuid4
 
 from fastapi import FastAPI, HTTPException, Request, Header
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import FileResponse, StreamingResponse
+from fastapi.responses import FileResponse
 from pydantic import BaseModel
 import config
 from logger import setup_logging, get_logger
@@ -171,21 +170,13 @@ async def _eager_load_engine():
     log.info("Engine loaded and ready to serve requests")
 
 
-def _run_ask(
-    query: str,
-    images: list[ImageData],
-    image_data_raw: str,
-    on_stage: Callable[[str], None] | None = None,
-) -> dict[str, Any]:
+def _run_ask(query: str, images: list[ImageData], image_data_raw: str) -> dict[str, Any]:
     """Synchronous worker — runs in the thread pool.
 
     Handles OCR + RAG exactly like webapp.py:
     1. Decode base64 images → bytes
     2. Run extract_text_from_images() to get OCR text
     3. Pass query + ocr_text to engine.answer_question()
-
-    Args:
-        on_stage: Optional callback invoked with stage names for SSE streaming.
     """
 
     ocr_text = ""
@@ -193,8 +184,6 @@ def _run_ask(
 
     # Path 1: Multiple images (original webapp.py format)
     if images:
-        if on_stage:
-            on_stage("ocr")
         image_bytes_list = []
         for img_obj in images:
             try:
@@ -213,8 +202,6 @@ def _run_ask(
 
     # Path 2: Single image as base64 string (simple format)
     elif image_data_raw.strip():
-        if on_stage:
-            on_stage("ocr")
         raw = image_data_raw.strip()
         # Strip data URI prefix if present: "data:image/png;base64,..."
         if "," in raw and raw.startswith("data:"):
@@ -232,9 +219,6 @@ def _run_ask(
             rag_log.error(f"Failed to decode base64 image: {e}")
 
     # ── Build final query and call engine ────────────────
-    if on_stage:
-        on_stage("retrieval")
-
     rag_log.info(
         "Starting RAG pipeline",
         extra={"extra_data": {
@@ -243,9 +227,6 @@ def _run_ask(
             "input_type": "image" if ocr_text else "text",
         }},
     )
-
-    if on_stage:
-        on_stage("generation")
 
     result = _get_engine().answer_question(
         question=query,
@@ -387,77 +368,3 @@ async def ask_question(
         raise HTTPException(status_code=500, detail=str(exc))
 
 
-@app.post("/api/ask/stream")
-async def ask_question_stream(
-    req: AskRequest,
-    request: Request,
-):
-    """SSE streaming endpoint — sends stage events + final result progressively.
-
-    Event types:
-      stage  — {"stage": "ocr|retrieval|generation|complete"}
-      result — the full RAG result JSON
-      error  — {"error": "..."}
-
-    Usage:
-      const es = new EventSource(...)  // or fetch with ReadableStream
-    """
-    user_id = request.headers.get("x-user-id", "anonymous")
-    user_tier = request.headers.get("x-user-tier", "FREE").upper()
-    slim = request.query_params.get("slim", "").lower() in ("1", "true", "yes")
-    query = (req.query or req.question or "").strip()
-
-    if not query and not req.images and not req.image_data.strip():
-        raise HTTPException(status_code=400, detail="Query or image is required")
-
-    # Queue for stage events from the worker thread
-    stage_queue: asyncio.Queue[str | None] = asyncio.Queue()
-
-    def on_stage(stage_name: str):
-        """Called from the worker thread to signal stage transitions."""
-        asyncio.get_event_loop().call_soon_threadsafe(stage_queue.put_nowait, stage_name)
-
-    async def event_generator():
-        # Send initial stage
-        yield f"data: {json_mod.dumps({'stage': 'queued'})}\n\n"
-
-        # Start the work in the thread pool
-        loop = asyncio.get_event_loop()
-        work_future = loop.run_in_executor(
-            _rag_pool,
-            lambda: _run_ask(query, req.images, req.image_data, on_stage=on_stage),
-        )
-
-        # Stream stage events while waiting for the result
-        while not work_future.done():
-            try:
-                stage = await asyncio.wait_for(stage_queue.get(), timeout=0.5)
-                if stage:
-                    yield f"data: {json_mod.dumps({'stage': stage})}\n\n"
-            except asyncio.TimeoutError:
-                # Send keepalive comment to prevent connection timeout
-                yield ": keepalive\n\n"
-
-        # Drain any remaining stage events
-        while not stage_queue.empty():
-            stage = stage_queue.get_nowait()
-            if stage:
-                yield f"data: {json_mod.dumps({'stage': stage})}\n\n"
-
-        try:
-            result = work_future.result()
-            final = _slim_result(result) if slim else result
-            yield f"data: {json_mod.dumps({'stage': 'complete'})}\n\n"
-            yield f"data: {json_mod.dumps({'result': final})}\n\n"
-        except Exception as exc:
-            yield f"data: {json_mod.dumps({'error': str(exc)})}\n\n"
-
-    return StreamingResponse(
-        event_generator(),
-        media_type="text/event-stream",
-        headers={
-            "Cache-Control": "no-cache",
-            "Connection": "keep-alive",
-            "X-Accel-Buffering": "no",
-        },
-    )
