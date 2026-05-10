@@ -9,12 +9,12 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-# ── Groq API ────────────────────────────────────────────
-GROQ_API_KEY = os.environ.get(
-    "GROQ_API_KEY",
+# ── OpenRouter API ──────────────────────────────────────
+OPENROUTER_API_KEY = os.environ.get(
+    "OPENROUTER_API_KEY",
     ""
 )
-MODEL_NAME = os.environ.get("GROQ_MODEL", "llama-3.3-70b-versatile")
+MODEL_NAME = os.environ.get("OPENROUTER_MODEL", "meta-llama/llama-3.3-70b-instruct")
 
 # ── Embeddings ──────────────────────────────────────────
 EMBEDDING_MODEL = "BAAI/bge-base-en-v1.5"

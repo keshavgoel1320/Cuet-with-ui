@@ -1,11 +1,11 @@
-# ocr.py — Image-to-text extraction via Groq Vision API
+# ocr.py — Image-to-text extraction via OpenRouter Vision API
 # ──────────────────────────────────────────────────────
 # • extract_text_from_image()  — bytes → cleaned text string
 # • extract_text_from_images() — multiple images → single merged text
 #
-# Uses Groq's llama-3.2-90b-vision-preview model to extract text from
+# Uses OpenRouter's vision model to extract text from
 # images via the cloud API.  Zero local compute — all processing runs
-# on Groq's inference servers.
+# on OpenRouter's inference servers.
 
 from __future__ import annotations
 
@@ -14,12 +14,12 @@ import io
 import time
 from typing import Sequence
 
-from config import GROQ_API_KEY
+from config import OPENROUTER_API_KEY
 
 
 # ── Vision model config ─────────────────────────────────
-VISION_MODEL = "llama-3.2-11b-vision-preview"
-MAX_IMAGE_SIZE_BYTES = 4 * 1024 * 1024  # Groq base64 limit: 4 MB
+VISION_MODEL = "meta-llama/llama-3.2-11b-vision-instruct"
+MAX_IMAGE_SIZE_BYTES = 4 * 1024 * 1024  # OpenRouter base64 limit
 
 # Prompt designed to extract ALL text faithfully, preserving tables and
 # numbered lists — the exact weak spots of traditional OCR.
@@ -39,19 +39,22 @@ EXTRACTION_PROMPT = (
 
 
 def _get_client():
-    """Create a Groq client instance."""
-    from groq import Groq
+    """Create an OpenRouter client instance."""
+    from openai import OpenAI
 
-    if not GROQ_API_KEY:
+    if not OPENROUTER_API_KEY:
         raise ValueError(
-            "Missing GROQ_API_KEY. Set it in your environment before using image input."
+            "Missing OPENROUTER_API_KEY. Set it in your environment before using image input."
         )
-    return Groq(api_key=GROQ_API_KEY)
+    return OpenAI(
+        api_key=OPENROUTER_API_KEY,
+        base_url="https://openrouter.ai/api/v1"
+    )
 
 
 def _compress_if_needed(image_bytes: bytes) -> tuple[str, str]:
     """
-    Ensure the image is under the Groq base64 size limit.
+    Ensure the image is under the OpenRouter base64 size limit.
 
     Returns (base64_string, mime_type).  If the image is already small
     enough, it's returned as-is.  Otherwise it's re-saved as JPEG with
@@ -99,7 +102,7 @@ def _compress_if_needed(image_bytes: bytes) -> tuple[str, str]:
 
 def extract_text_from_image(image_bytes: bytes) -> str:
     """
-    Extract text from a single image using Groq Vision API.
+    Extract text from a single image using OpenRouter Vision API.
 
     Parameters
     ----------
