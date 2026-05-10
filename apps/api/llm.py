@@ -31,7 +31,7 @@ def create_llm() -> ChatOpenAI:
 
 # ── ★ Feature pulled from secondary file ★ ─────────────
 
-def safe_invoke_llm(prompt_text: str, llm, max_retries: int = 5) -> str:
+def safe_invoke_llm(prompt_text: str, llm, max_retries: int = 3) -> str:
     """
     Call the LLM with automatic retry and exponential back-off.
 
@@ -45,7 +45,8 @@ def safe_invoke_llm(prompt_text: str, llm, max_retries: int = 5) -> str:
     llm : ChatOpenAI | Any
         A LangChain-compatible LLM instance.
     max_retries : int
-        Maximum number of attempts (default 5).
+        Maximum number of attempts (default 3 — tuned for interactive
+        latency; use a higher value for batch/offline jobs).
 
     Returns
     -------
@@ -68,7 +69,7 @@ def safe_invoke_llm(prompt_text: str, llm, max_retries: int = 5) -> str:
         except Exception as exc:
             err_name = type(exc).__name__
             if attempt < max_retries:
-                wait = 10 * (2 ** (attempt - 1))   # 10 s → 20 s → 40 s → 80 s
+                wait = 2 * (2 ** (attempt - 1))   # 2 s → 4 s → 8 s
                 msg = f"[WARN] {err_name} on attempt {attempt}/{max_retries}. Retrying in {wait}s ..."
                 print(msg.encode("ascii", "ignore").decode())
                 time.sleep(wait)

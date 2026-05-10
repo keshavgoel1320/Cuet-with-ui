@@ -229,13 +229,22 @@ export default function AskPage() {
     textareaRef.current?.focus();
   }, []);
 
+  // Stage-aware loading messages
+  const STAGE_MESSAGES: Record<string, string> = {
+    queued: 'Request queued, waiting for engine…',
+    ocr: '🔍 Extracting text from images via OCR…',
+    retrieval: '📚 Searching NCERT textbooks for relevant passages…',
+    generation: '✍️ Generating answer with confidence scoring…',
+    complete: '✅ Answer ready!',
+  };
+
   const handleSubmit = useCallback(async () => {
     const trimmedQuery = query.trim();
     const hasImages = images.length > 0;
 
     if (!trimmedQuery && !hasImages) return;
 
-    // Check usage limits before sending
+    // Check usage limits before sending (client-side guard)
     if (usageInfo && usageInfo.remaining <= 0) {
       setError(`Daily limit reached (${usageInfo.dailyLimit} queries). Upgrade your plan for more.`);
       return;
@@ -246,8 +255,8 @@ export default function AskPage() {
     setResult(null);
     setLoadingMessage(
       hasImages
-        ? 'Extracting text from images via OCR, then running RAG pipeline…'
-        : 'Running retrieval, answer generation, confidence scoring, and refinement…'
+        ? 'Preparing images for OCR…'
+        : 'Connecting to AI engine…'
     );
 
     try {
@@ -275,64 +284,180 @@ export default function AskPage() {
         payload = { query: trimmedQuery };
       }
 
-      const response = await fetch('/api/rag', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload),
-      });
+      // ── Speed path: call FastAPI directly when reachable ──
+      // Bypasses Next.js proxy (auth, DB lookups, relay) for ~4s savings.
+      // Falls back to /api/rag proxy for non-local access (e.g. ngrok).
+      const ragApiUrl = process.env.NEXT_PUBLIC_RAG_API_URL || '';
+      const isLocalAccess = typeof window !== 'undefined' &&
+        (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
+      const canCallDirect = isLocalAccess && ragApiUrl;
 
-      const data = await response.json();
+      let data: RAGResponse;
 
-      if (!response.ok) {
-        throw new Error(data.error || data.detail || 'Request failed');
+      if (canCallDirect) {
+        // ── SSE streaming path: stage-aware progress ──
+        data = await new Promise<RAGResponse>((resolve, reject) => {
+          const controller = new AbortController();
+          const timeout = setTimeout(() => controller.abort(), 120_000);
+
+          fetch(`${ragApiUrl}/api/ask/stream?slim=1`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload),
+            signal: controller.signal,
+          }).then(async (response) => {
+            clearTimeout(timeout);
+
+            if (!response.ok) {
+              const errData = await response.json().catch(() => ({}));
+              reject(new Error(errData.detail || errData.error || 'RAG request failed'));
+              return;
+            }
+
+            const reader = response.body?.getReader();
+            if (!reader) {
+              reject(new Error('No response body'));
+              return;
+            }
+
+            const decoder = new TextDecoder();
+            let buffer = '';
+
+            // eslint-disable-next-line no-constant-condition
+            while (true) {
+              const { done, value } = await reader.read();
+              if (done) break;
+
+              buffer += decoder.decode(value, { stream: true });
+              const lines = buffer.split('\n');
+              buffer = lines.pop() || '';
+
+              for (const line of lines) {
+                if (!line.startsWith('data: ')) continue;
+                try {
+                  const event = JSON.parse(line.slice(6));
+
+                  // Stage event → update loading message
+                  if (event.stage && STAGE_MESSAGES[event.stage]) {
+                    setLoadingMessage(STAGE_MESSAGES[event.stage]);
+                  }
+
+                  // Result event → resolve
+                  if (event.result) {
+                    resolve(event.result as RAGResponse);
+                    return;
+                  }
+
+                  // Error event → reject
+                  if (event.error) {
+                    reject(new Error(event.error));
+                    return;
+                  }
+                } catch {
+                  // Skip malformed SSE lines
+                }
+              }
+            }
+
+            reject(new Error('Stream ended without result'));
+          }).catch((err) => {
+            clearTimeout(timeout);
+            reject(err);
+          });
+        });
+      } else {
+        // ── Fallback: proxy through Next.js /api/rag ──
+        setLoadingMessage('Running retrieval and answer generation…');
+
+        const response = await fetch('/api/rag', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload),
+        });
+
+        const responseData = await response.json();
+
+        if (!response.ok) {
+          throw new Error(responseData.error || responseData.detail || 'Request failed');
+        }
+
+        data = responseData;
       }
 
       setResult(data);
+      setLoading(false); // Show result IMMEDIATELY
 
       // Update usage info from response
       if (data._usage) {
         setUsageInfo(data._usage);
       }
 
-      // ── Session persistence: save Q&A to database ──
+      // ── Background: track usage + persist session (fire-and-forget) ──
       if (status === 'authenticated') {
-        try {
-          let sessionId = currentSessionId;
+        // Track usage via lightweight endpoint (don't block UI)
+        fetch('/api/usage', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            action: 'rag_query',
+            metadata: {
+              query: trimmedQuery.substring(0, 100),
+              confidence: data.confidence,
+              model: data.model,
+              input_type: data.input_type || 'text',
+              iterations: data.iterations_used,
+            },
+          }),
+        }).then(res => {
+          if (res.ok) return res.json();
+        }).then(usageData => {
+          if (usageData?.queriesToday !== undefined) {
+            setUsageInfo(prev => prev ? {
+              ...prev,
+              queriesToday: usageData.queriesToday,
+              remaining: usageData.remaining ?? prev.remaining,
+            } : prev);
+          }
+        }).catch(() => {});
 
-          // Create session if none exists
-          if (!sessionId) {
-            const sessionRes = await fetch('/api/rag-sessions', {
-              method: 'POST',
-              headers: { 'Content-Type': 'application/json' },
-              body: JSON.stringify({ title: trimmedQuery || 'Image query' }),
-            });
-            if (sessionRes.ok) {
-              const sessionData = await sessionRes.json();
-              sessionId = sessionData.session.id;
-              setCurrentSessionId(sessionId);
+        // Session persistence (fire-and-forget)
+        (async () => {
+          try {
+            let sessionId = currentSessionId;
+
+            if (!sessionId) {
+              const sessionRes = await fetch('/api/rag-sessions', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ title: trimmedQuery || 'Image query' }),
+              });
+              if (sessionRes.ok) {
+                const sessionData = await sessionRes.json();
+                sessionId = sessionData.session.id;
+                setCurrentSessionId(sessionId);
+              }
             }
-          }
 
-          // Save messages
-          if (sessionId) {
-            await fetch(`/api/rag-sessions/${sessionId}/messages`, {
-              method: 'POST',
-              headers: { 'Content-Type': 'application/json' },
-              body: JSON.stringify({
-                question: trimmedQuery || '[Image query]',
-                answer: data.answer_markdown,
-                metadata: {
-                  confidence: data.confidence,
-                  model: data.model,
-                  iterations: data.iterations_used,
-                  input_type: data.input_type,
-                },
-              }),
-            });
+            if (sessionId) {
+              await fetch(`/api/rag-sessions/${sessionId}/messages`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                  question: trimmedQuery || '[Image query]',
+                  answer: data.answer_markdown,
+                  metadata: {
+                    confidence: data.confidence,
+                    model: data.model,
+                    iterations: data.iterations_used,
+                    input_type: data.input_type,
+                  },
+                }),
+              });
+            }
+          } catch {
+            // Don't fail the UX if persistence fails
           }
-        } catch {
-          // Don't fail the UX if persistence fails
-        }
+        })();
       }
 
       // Clear images after success
@@ -340,7 +465,6 @@ export default function AskPage() {
       setImages([]);
     } catch (err) {
       setError(err instanceof Error ? err.message : 'An unknown error occurred');
-    } finally {
       setLoading(false);
     }
   }, [query, images, status, currentSessionId, usageInfo]);

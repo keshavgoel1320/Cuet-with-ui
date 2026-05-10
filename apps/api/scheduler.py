@@ -102,6 +102,44 @@ class FairScheduler:
         """
         self.total_submitted += 1
 
+        # ── Fast-path: if no contention, run directly ───
+        if (
+            self.queue.empty()
+            and self.active_count < self.max_concurrent
+            and self.user_active[user_id] < self.max_per_user
+        ):
+            log.info(
+                "Request fast-path (no queue contention)",
+                extra={"extra_data": {
+                    "user_id": user_id[:8] if user_id else "anon",
+                    "priority": priority.name,
+                    "active": self.active_count,
+                }},
+            )
+            self.active_count += 1
+            self.user_active[user_id] += 1
+            start = time.monotonic()
+            try:
+                loop = asyncio.get_event_loop()
+                result = await loop.run_in_executor(self.executor, work_fn)
+                self.total_completed += 1
+                duration_ms = round((time.monotonic() - start) * 1000, 1)
+                log.info(
+                    "Request completed (fast-path)",
+                    extra={"extra_data": {
+                        "user_id": user_id[:8] if user_id else "anon",
+                        "duration_ms": duration_ms,
+                    }},
+                )
+                return result
+            except Exception as e:
+                self.total_errors += 1
+                raise
+            finally:
+                self.active_count -= 1
+                self.user_active[user_id] -= 1
+
+        # ── Standard path: enqueue for fair scheduling ──
         future = asyncio.get_event_loop().create_future()
         item = QueuedRequest(
             priority=priority,
@@ -115,7 +153,7 @@ class FairScheduler:
         asyncio.create_task(self._process_queue())
 
         log.info(
-            f"Request queued",
+            "Request queued",
             extra={"extra_data": {
                 "user_id": user_id[:8] if user_id else "anon",
                 "priority": priority.name,

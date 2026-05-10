@@ -37,6 +37,7 @@ export async function POST(request: NextRequest) {
     const session = await auth();
     const userId = session?.user?.id || 'anonymous';
     let tier: 'FREE' | 'PRO' | 'PREMIUM' = 'FREE';
+    let currentQueries = 0;
 
     // ── Rate limiting: check before forwarding ──────────
     if (session?.user?.id) {
@@ -46,6 +47,7 @@ export async function POST(request: NextRequest) {
 
       if (membership) {
         tier = membership.tier;
+        currentQueries = membership.ragQueriesToday;
 
         // Reset counter if new day
         const today = new Date();
@@ -54,10 +56,12 @@ export async function POST(request: NextRequest) {
         resetDate.setHours(0, 0, 0, 0);
 
         if (resetDate < today) {
-          await prisma.membership.update({
+          currentQueries = 0;
+          // Fire-and-forget reset — don't block the request
+          prisma.membership.update({
             where: { userId: session.user.id },
             data: { ragQueriesToday: 0, ragQueriesResetAt: today },
-          });
+          }).catch(() => {});
         } else {
           const limit = RATE_LIMITS[tier];
           if (membership.ragQueriesToday >= limit) {
@@ -132,39 +136,35 @@ export async function POST(request: NextRequest) {
 
       const data = await ragResponse.json();
 
-      // ── Post-success: increment usage counter ────────
+      // ── Post-success: return immediately, persist in background ──
       if (session?.user?.id) {
-        try {
-          const updated = await prisma.membership.update({
-            where: { userId: session.user.id },
-            data: { ragQueriesToday: { increment: 1 } },
-          });
+        // Compute usage estimate from data we already have
+        data._usage = {
+          queriesToday: currentQueries + 1,
+          dailyLimit: RATE_LIMITS[tier],
+          remaining: Math.max(0, RATE_LIMITS[tier] - (currentQueries + 1)),
+          tier,
+        };
 
-          // Log usage event
-          await prisma.usageLog.create({
-            data: {
-              userId: session.user.id,
-              action: 'rag_query',
-              metadata: {
-                query: query.substring(0, 100),
-                confidence: data.confidence,
-                model: data.model,
-                input_type: data.input_type || 'text',
-                iterations: data.iterations_used,
-              },
+        // Fire-and-forget: increment counter + log usage (don't block response)
+        prisma.membership.update({
+          where: { userId: session.user.id },
+          data: { ragQueriesToday: { increment: 1 } },
+        }).catch(() => {});
+
+        prisma.usageLog.create({
+          data: {
+            userId: session.user.id,
+            action: 'rag_query',
+            metadata: {
+              query: query.substring(0, 100),
+              confidence: data.confidence,
+              model: data.model,
+              input_type: data.input_type || 'text',
+              iterations: data.iterations_used,
             },
-          });
-
-          // Add usage info to response
-          data._usage = {
-            queriesToday: updated.ragQueriesToday,
-            dailyLimit: RATE_LIMITS[tier],
-            remaining: Math.max(0, RATE_LIMITS[tier] - updated.ragQueriesToday),
-            tier,
-          };
-        } catch {
-          // Don't fail the response if usage tracking fails
-        }
+          },
+        }).catch(() => {});
       }
 
       return NextResponse.json(data);
