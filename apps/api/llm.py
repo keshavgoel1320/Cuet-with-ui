@@ -5,26 +5,26 @@
 #                          (retry + exponential backoff)
 
 import time
-from langchain_openai import ChatOpenAI
-from config import OPENROUTER_API_KEY, MODEL_NAME
+from langchain_cerebras import ChatCerebras
+from config import CEREBRAS_API_KEY, MODEL_NAME
 
 
-def create_llm() -> ChatOpenAI:
+def create_llm() -> ChatCerebras:
     """
-    Instantiate the OpenRouter-hosted LLM.
+    Instantiate the Cerebras-hosted LLM.
 
-    Uses ChatOpenAI (message-based). ``safe_invoke_llm`` handles extracting
-    the text content from the response object.
+    Uses ChatCerebras from langchain-cerebras.
+    ``safe_invoke_llm`` handles extracting the text content
+    from the response object.
     """
-    if not OPENROUTER_API_KEY:
+    if not CEREBRAS_API_KEY:
         raise ValueError(
-            "Missing OPENROUTER_API_KEY. Set it in your environment before running CUET-RAG."
+            "Missing CEREBRAS_API_KEY. Set it in your environment before running CUET-RAG."
         )
 
-    return ChatOpenAI(
+    return ChatCerebras(
         model=MODEL_NAME,
-        openai_api_key=OPENROUTER_API_KEY,
-        openai_api_base="https://openrouter.ai/api/v1",
+        cerebras_api_key=CEREBRAS_API_KEY,
         temperature=0.3,
     )
 
@@ -42,7 +42,7 @@ def safe_invoke_llm(prompt_text: str, llm, max_retries: int = 3) -> str:
     ----------
     prompt_text : str
         The prompt string to send.
-    llm : ChatOpenAI | Any
+    llm : ChatCerebras | Any
         A LangChain-compatible LLM instance.
     max_retries : int
         Maximum number of attempts (default 3 — tuned for interactive
@@ -57,7 +57,7 @@ def safe_invoke_llm(prompt_text: str, llm, max_retries: int = 3) -> str:
     for attempt in range(1, max_retries + 1):
         try:
             raw = llm.invoke(prompt_text)
-            # Handle both ChatOpenAI (AIMessage) and string outputs
+            # Handle both ChatCerebras (AIMessage) and string outputs
             import re
             if hasattr(raw, "content"):
                 text = raw.content

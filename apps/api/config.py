@@ -9,12 +9,18 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-# ── OpenRouter API ──────────────────────────────────────
+# ── Cerebras API (main LLM) ────────────────────────────
+CEREBRAS_API_KEY = os.environ.get(
+    "CEREBRAS_API_KEY",
+    ""
+)
+MODEL_NAME = os.environ.get("CEREBRAS_MODEL", "llama3.1-8b")
+
+# ── OpenRouter API (OCR vision only) ───────────────────
 OPENROUTER_API_KEY = os.environ.get(
     "OPENROUTER_API_KEY",
     ""
 )
-MODEL_NAME = os.environ.get("OPENROUTER_MODEL", "meta-llama/llama-3.3-70b-instruct")
 
 # ── Embeddings ──────────────────────────────────────────
 EMBEDDING_MODEL = "BAAI/bge-base-en-v1.5"

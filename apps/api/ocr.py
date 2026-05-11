@@ -3,9 +3,9 @@
 # • extract_text_from_image()  — bytes → cleaned text string
 # • extract_text_from_images() — multiple images → single merged text
 #
-# Uses OpenRouter's vision model to extract text from
-# images via the cloud API.  Zero local compute — all processing runs
-# on OpenRouter's inference servers.
+# NOTE: OCR stays on OpenRouter because Cerebras does not offer vision
+# models.  The main LLM pipeline uses Cerebras (see llm.py / config.py).
+# Zero local compute — all processing runs on OpenRouter's inference servers.
 
 from __future__ import annotations
 
