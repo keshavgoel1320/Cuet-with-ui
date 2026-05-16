@@ -1,0 +1,374 @@
+{
+  "table_of_contents": [
+    {
+      "title": "CHAPTER 1",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          258.130859375,
+          76.0595703125
+        ],
+        [
+          337.1028747558594,
+          76.0595703125
+        ],
+        [
+          337.1028747558594,
+          90.67950439453125
+        ],
+        [
+          258.130859375,
+          90.67950439453125
+        ]
+      ]
+    },
+    {
+      "title": "INDIAN ECONOMY ON THE EVE OF INDEPENDENCE",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          119.30000305175781,
+          108.79949951171875
+        ],
+        [
+          476.1015625,
+          108.79949951171875
+        ],
+        [
+          476.1015625,
+          122.8394775390625
+        ],
+        [
+          119.30000305175781,
+          122.8394775390625
+        ]
+      ]
+    },
+    {
+      "title": "Low Level of Economic Development under Colonial Rule",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          74.5,
+          207.40826416015625
+        ],
+        [
+          390.1319885253906,
+          207.40826416015625
+        ],
+        [
+          390.1319885253906,
+          219.521484375
+        ],
+        [
+          74.5,
+          219.521484375
+        ]
+      ]
+    },
+    {
+      "title": "Estimates of India's Per Capita Income During Colonial Rule",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          74.5,
+          499.7782897949219
+        ],
+        [
+          406.0320129394531,
+          499.7782897949219
+        ],
+        [
+          406.0320129394531,
+          511.8914794921875
+        ],
+        [
+          74.5,
+          511.8914794921875
+        ]
+      ]
+    },
+    {
+      "title": "Agriculture Sector on the Eve of Independence",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          74.5,
+          568.8082885742188
+        ],
+        [
+          332.0759582519531,
+          568.8082885742188
+        ],
+        [
+          332.0759582519531,
+          580.9214782714844
+        ],
+        [
+          74.5,
+          580.9214782714844
+        ]
+      ]
+    },
+    {
+      "title": "Industrial Sector on the eve of independence",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          74.5,
+          160.728271484375
+        ],
+        [
+          319.7039794921875,
+          160.728271484375
+        ],
+        [
+          319.7039794921875,
+          172.84149169921875
+        ],
+        [
+          74.5,
+          172.84149169921875
+        ]
+      ]
+    },
+    {
+      "title": "Foreign Trade under British Rule",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          74.66399383544922,
+          456.6982727050781
+        ],
+        [
+          264.82421875,
+          456.6982727050781
+        ],
+        [
+          264.82421875,
+          468.81146240234375
+        ],
+        [
+          74.66399383544922,
+          468.81146240234375
+        ]
+      ]
+    },
+    {
+      "title": "Demographic Condition",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          73.91796875,
+          668.7682647705078
+        ],
+        [
+          216.2639923095703,
+          668.7682647705078
+        ],
+        [
+          216.2639923095703,
+          680.8814697265625
+        ],
+        [
+          73.91796875,
+          680.8814697265625
+        ]
+      ]
+    },
+    {
+      "title": "Occupational Structure",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          74.5,
+          133.24822998046875
+        ],
+        [
+          213.0234375,
+          133.24822998046875
+        ],
+        [
+          213.0234375,
+          145.3614501953125
+        ],
+        [
+          74.5,
+          145.3614501953125
+        ]
+      ]
+    },
+    {
+      "title": "Infrastructure",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          74.66399383544922,
+          304.8782958984375
+        ],
+        [
+          166.35598754882812,
+          304.8782958984375
+        ],
+        [
+          166.35598754882812,
+          316.99151611328125
+        ],
+        [
+          74.66399383544922,
+          316.99151611328125
+        ]
+      ]
+    },
+    {
+      "title": "Positive contributions made by British",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          74.5,
+          460.8982849121094
+        ],
+        [
+          289.1999816894531,
+          460.8982849121094
+        ],
+        [
+          289.1999816894531,
+          473.011474609375
+        ],
+        [
+          74.5,
+          473.011474609375
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          145
+        ],
+        [
+          "Line",
+          44
+        ],
+        [
+          "ListItem",
+          20
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "Text",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          136
+        ],
+        [
+          "Line",
+          45
+        ],
+        [
+          "ListItem",
+          20
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          134
+        ],
+        [
+          "Line",
+          41
+        ],
+        [
+          "ListItem",
+          21
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/12th_commerce__economics__01_unit_i_indian_economy_on_the_eve_of_independence__1_unit_i_indian_economy_on_the_eve_of_independence"
+}

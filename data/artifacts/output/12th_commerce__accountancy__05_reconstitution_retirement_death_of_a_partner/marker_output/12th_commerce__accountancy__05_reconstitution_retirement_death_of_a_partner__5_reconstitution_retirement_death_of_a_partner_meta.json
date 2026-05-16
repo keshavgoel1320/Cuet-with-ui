@@ -1,0 +1,1494 @@
+{
+  "table_of_contents": [
+    {
+      "title": "RETIREMENT AND DEATH OF PARTNER",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          159.57421875,
+          106.43951416015625
+        ],
+        [
+          439.0228576660156,
+          106.43951416015625
+        ],
+        [
+          439.0228576660156,
+          120.4794921875
+        ],
+        [
+          159.57421875,
+          120.4794921875
+        ]
+      ]
+    },
+    {
+      "title": "Calculation of New Profit Sharing Ratio",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          96.8203125,
+          497.41827392578125
+        ],
+        [
+          320.7919921875,
+          497.41827392578125
+        ],
+        [
+          320.7919921875,
+          509.5314636230469
+        ],
+        [
+          96.8203125,
+          509.5314636230469
+        ]
+      ]
+    },
+    {
+      "title": "Gaining Ratio",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          97.119140625,
+          238.52825927734375
+        ],
+        [
+          187.531982421875,
+          238.52825927734375
+        ],
+        [
+          187.531982421875,
+          250.6414794921875
+        ],
+        [
+          97.119140625,
+          250.6414794921875
+        ]
+      ]
+    },
+    {
+      "title": "Difference between Sacrificing Ratio and Gaining Ratio",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          97.22399139404297,
+          359.9982604980469
+        ],
+        [
+          400.4000244140625,
+          359.9982604980469
+        ],
+        [
+          400.4000244140625,
+          372.41015625
+        ],
+        [
+          97.22399139404297,
+          372.41015625
+        ]
+      ]
+    },
+    {
+      "title": "Treatment of Goodwill",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          97.22399139404297,
+          77.728271484375
+        ],
+        [
+          232.57998657226562,
+          77.728271484375
+        ],
+        [
+          232.57998657226562,
+          89.84149169921875
+        ],
+        [
+          97.22399139404297,
+          89.84149169921875
+        ]
+      ]
+    },
+    {
+      "title": "Situation 1: If goodwill already appears in the books of the firm at the \ntime of retirement/death of partner",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          131.484375,
+          173.62286376953125
+        ],
+        [
+          507.9639892578125,
+          173.62286376953125
+        ],
+        [
+          507.9639892578125,
+          201.8671875
+        ],
+        [
+          131.484375,
+          201.8671875
+        ]
+      ]
+    },
+    {
+      "title": "Step 1: Write-off the existing goodwill",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          153.0,
+          221.48150634765625
+        ],
+        [
+          343.51397705078125,
+          221.48150634765625
+        ],
+        [
+          343.51397705078125,
+          233.48150634765625
+        ],
+        [
+          153.0,
+          233.48150634765625
+        ]
+      ]
+    },
+    {
+      "title": "Step 2: Adjusting goodwill through Partner's Capital Account",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          160.171875,
+          380.1514587402344
+        ],
+        [
+          466.7859802246094,
+          380.1514587402344
+        ],
+        [
+          466.7859802246094,
+          392.51953125
+        ],
+        [
+          160.171875,
+          392.51953125
+        ]
+      ]
+    },
+    {
+      "title": "Situation 3: If JLP already appears in the Old Balance Sheet",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          135.0703125,
+          78.462890625
+        ],
+        [
+          459.7819519042969,
+          78.462890625
+        ],
+        [
+          459.7819519042969,
+          90.6815185546875
+        ],
+        [
+          135.0703125,
+          90.6815185546875
+        ]
+      ]
+    },
+    {
+      "title": "Treatment of JLP (in case of Death)",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          97.22399139404297,
+          173.728271484375
+        ],
+        [
+          299.2460021972656,
+          173.728271484375
+        ],
+        [
+          299.2460021972656,
+          185.84149169921875
+        ],
+        [
+          97.22399139404297,
+          185.84149169921875
+        ]
+      ]
+    },
+    {
+      "title": "Situation 1: If the surrender value of JLP is not appearing in the Old \nBalance Sheet.",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          135.0703125,
+          237.94287109375
+        ],
+        [
+          505.4739990234375,
+          237.94287109375
+        ],
+        [
+          505.4739990234375,
+          266.1514892578125
+        ],
+        [
+          135.0703125,
+          266.1514892578125
+        ]
+      ]
+    },
+    {
+      "title": "Situation 2: If the surrender value of JLP is already appearing in the \nOld Balance Sheet.",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          133.875,
+          492.75286865234375
+        ],
+        [
+          505.156005859375,
+          492.75286865234375
+        ],
+        [
+          505.156005859375,
+          520.9314575195312
+        ],
+        [
+          133.875,
+          520.9314575195312
+        ]
+      ]
+    },
+    {
+      "title": "Revaluation of Assets and Liabilities",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          96.8203125,
+          141.15234375
+        ],
+        [
+          302.4140625,
+          141.15234375
+        ],
+        [
+          302.4140625,
+          153.32147216796875
+        ],
+        [
+          96.8203125,
+          153.32147216796875
+        ]
+      ]
+    },
+    {
+      "title": "Revaluation A/c",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          296.4375,
+          156.62109375
+        ],
+        [
+          378.79400634765625,
+          156.62109375
+        ],
+        [
+          378.79400634765625,
+          169.04150390625
+        ],
+        [
+          296.4375,
+          169.04150390625
+        ]
+      ]
+    },
+    {
+      "title": "Partners' Capital Account- Continuing and Retiring (or Deceased) Partner's \nCapital Account",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          97.22399139404297,
+          77.728271484375
+        ],
+        [
+          510.5660400390625,
+          77.728271484375
+        ],
+        [
+          510.5660400390625,
+          105.6815185546875
+        ],
+        [
+          97.22399139404297,
+          105.6815185546875
+        ]
+      ]
+    },
+    {
+      "title": "Partners' Capital A/c\nDr. Cr.",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          79.22399139404297,
+          109.4014892578125
+        ],
+        [
+          582.3400268554688,
+          109.4014892578125
+        ],
+        [
+          582.3400268554688,
+          135.2015380859375
+        ],
+        [
+          79.22399139404297,
+          135.2015380859375
+        ]
+      ]
+    },
+    {
+      "title": "Note:",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          78.890625,
+          136.281494140625
+        ],
+        [
+          110.09999084472656,
+          136.281494140625
+        ],
+        [
+          110.09999084472656,
+          148.281494140625
+        ],
+        [
+          78.890625,
+          148.281494140625
+        ]
+      ]
+    },
+    {
+      "title": "Modes of Payment to the Retiring and Deceased Partner",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          96.8203125,
+          278.82421875
+        ],
+        [
+          403.81402587890625,
+          278.82421875
+        ],
+        [
+          403.81402587890625,
+          290.9914855957031
+        ],
+        [
+          96.8203125,
+          290.9914855957031
+        ]
+      ]
+    },
+    {
+      "title": "Loan Account- Retiring and Deceased Partner",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          96.8203125,
+          663.99609375
+        ],
+        [
+          352.7960205078125,
+          663.99609375
+        ],
+        [
+          352.7960205078125,
+          676.121467590332
+        ],
+        [
+          96.8203125,
+          676.121467590332
+        ]
+      ]
+    },
+    {
+      "title": "Retiring Partner's Loan Account\nor\nDeceased Partner's Executors' Loan Account",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          235.00999450683594,
+          92.42578125
+        ],
+        [
+          467.5780334472656,
+          92.42578125
+        ],
+        [
+          467.5780334472656,
+          133.1614990234375
+        ],
+        [
+          235.00999450683594,
+          133.1614990234375
+        ]
+      ]
+    },
+    {
+      "title": "For more than one year",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          114.15234375,
+          292.43145751953125
+        ],
+        [
+          233.10800170898438,
+          292.43145751953125
+        ],
+        [
+          233.10800170898438,
+          304.43145751953125
+        ],
+        [
+          114.15234375,
+          304.43145751953125
+        ]
+      ]
+    },
+    {
+      "title": "Retiring Partner's Loan Account \nor\nDeceased Partner's Executors' Loan Account",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          237.4099884033203,
+          307.828125
+        ],
+        [
+          469.9779968261719,
+          307.828125
+        ],
+        [
+          469.9779968261719,
+          352.0714416503906
+        ],
+        [
+          237.4099884033203,
+          352.0714416503906
+        ]
+      ]
+    },
+    {
+      "title": "Adjustment of Capital Balances of the Remaining Partners",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          96.8203125,
+          77.728271484375
+        ],
+        [
+          417.1640625,
+          77.728271484375
+        ],
+        [
+          417.1640625,
+          89.84149169921875
+        ],
+        [
+          96.8203125,
+          89.84149169921875
+        ]
+      ]
+    },
+    {
+      "title": "Total Capital of New Firm is Mentioned in the Question",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          134.47265625,
+          110.142822265625
+        ],
+        [
+          428.82794189453125,
+          110.142822265625
+        ],
+        [
+          428.82794189453125,
+          122.3614501953125
+        ],
+        [
+          134.47265625,
+          122.3614501953125
+        ]
+      ]
+    },
+    {
+      "title": "Total Capital of New Firm is not Mentioned in the Question",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          135.0703125,
+          493.9528503417969
+        ],
+        [
+          447.926025390625,
+          493.9528503417969
+        ],
+        [
+          447.926025390625,
+          506.21484375
+        ],
+        [
+          135.0703125,
+          506.21484375
+        ]
+      ]
+    },
+    {
+      "title": "Retirement or Death during an Accounting Period (other than Jan. 01, Dec. 31, \nMarch 31 and April 01)",
+      "heading_level": null,
+      "page_id": 12,
+      "polygon": [
+        [
+          96.8203125,
+          204.56829833984375
+        ],
+        [
+          518.781982421875,
+          204.56829833984375
+        ],
+        [
+          518.781982421875,
+          232.6414794921875
+        ],
+        [
+          96.8203125,
+          232.6414794921875
+        ]
+      ]
+    },
+    {
+      "title": "Time Basis",
+      "heading_level": null,
+      "page_id": 12,
+      "polygon": [
+        [
+          133.875,
+          379.932861328125
+        ],
+        [
+          207.4399871826172,
+          379.932861328125
+        ],
+        [
+          207.4399871826172,
+          392.1514587402344
+        ],
+        [
+          133.875,
+          392.1514587402344
+        ]
+      ]
+    },
+    {
+      "title": "Sales or Turnover Basis",
+      "heading_level": null,
+      "page_id": 12,
+      "polygon": [
+        [
+          134.173828125,
+          560.1928558349609
+        ],
+        [
+          273.5119934082031,
+          560.1928558349609
+        ],
+        [
+          273.5119934082031,
+          572.4114685058594
+        ],
+        [
+          134.173828125,
+          572.4114685058594
+        ]
+      ]
+    },
+    {
+      "title": "Executors' Account",
+      "heading_level": null,
+      "page_id": 13,
+      "polygon": [
+        [
+          97.22399139404297,
+          140.765625
+        ],
+        [
+          216.13999938964844,
+          140.765625
+        ],
+        [
+          216.13999938964844,
+          153.32147216796875
+        ],
+        [
+          97.22399139404297,
+          153.32147216796875
+        ]
+      ]
+    },
+    {
+      "title": "(a) When payment is made in Cash",
+      "heading_level": null,
+      "page_id": 13,
+      "polygon": [
+        [
+          114.75,
+          235.8984375
+        ],
+        [
+          289.5559997558594,
+          235.8984375
+        ],
+        [
+          289.5559997558594,
+          248.48150634765625
+        ],
+        [
+          114.75,
+          248.48150634765625
+        ]
+      ]
+    },
+    {
+      "title": "Deceased Partner's Executors' Account",
+      "heading_level": null,
+      "page_id": 13,
+      "polygon": [
+        [
+          242.6484375,
+          252.23150634765625
+        ],
+        [
+          488.8828125,
+          252.23150634765625
+        ],
+        [
+          488.8828125,
+          266.44921875
+        ],
+        [
+          242.6484375,
+          266.44921875
+        ]
+      ]
+    },
+    {
+      "title": "(b) When amount due is transferred to Executors' Loan A/c\nDeceased Partner's Executors' Account",
+      "heading_level": null,
+      "page_id": 13,
+      "polygon": [
+        [
+          115.2199935913086,
+          422.8714599609375
+        ],
+        [
+          452.5899963378906,
+          422.8714599609375
+        ],
+        [
+          452.5899963378906,
+          450.7314453125
+        ],
+        [
+          115.2199935913086,
+          450.7314453125
+        ]
+      ]
+    },
+    {
+      "title": "Cash Account",
+      "heading_level": null,
+      "page_id": 14,
+      "polygon": [
+        [
+          97.22399139404297,
+          77.728271484375
+        ],
+        [
+          187.06640625,
+          77.728271484375
+        ],
+        [
+          187.06640625,
+          89.84149169921875
+        ],
+        [
+          97.22399139404297,
+          89.84149169921875
+        ]
+      ]
+    },
+    {
+      "title": "Cash Account",
+      "heading_level": null,
+      "page_id": 14,
+      "polygon": [
+        [
+          316.3699951171875,
+          109.44140625
+        ],
+        [
+          389.671875,
+          109.44140625
+        ],
+        [
+          389.671875,
+          121.521484375
+        ],
+        [
+          316.3699951171875,
+          121.521484375
+        ]
+      ]
+    },
+    {
+      "title": "Balance Sheet",
+      "heading_level": null,
+      "page_id": 14,
+      "polygon": [
+        [
+          96.521484375,
+          456.6182556152344
+        ],
+        [
+          186.84799194335938,
+          456.6182556152344
+        ],
+        [
+          186.84799194335938,
+          468.7314453125
+        ],
+        [
+          96.521484375,
+          468.7314453125
+        ]
+      ]
+    },
+    {
+      "title": "Format of Balance Sheet",
+      "heading_level": null,
+      "page_id": 14,
+      "polygon": [
+        [
+          288.77001953125,
+          484.45147705078125
+        ],
+        [
+          417.9859924316406,
+          484.45147705078125
+        ],
+        [
+          417.9859924316406,
+          496.45147705078125
+        ],
+        [
+          288.77001953125,
+          496.45147705078125
+        ]
+      ]
+    },
+    {
+      "title": "Retirement And Death of Partner",
+      "heading_level": null,
+      "page_id": 15,
+      "polygon": [
+        [
+          79.22399139404297,
+          49.5
+        ],
+        [
+          405.7650451660156,
+          49.5
+        ],
+        [
+          405.7650451660156,
+          61.9200439453125
+        ],
+        [
+          79.22399139404297,
+          61.9200439453125
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          105
+        ],
+        [
+          "Line",
+          33
+        ],
+        [
+          "ListItem",
+          14
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          133
+        ],
+        [
+          "Line",
+          54
+        ],
+        [
+          "TableCell",
+          18
+        ],
+        [
+          "Equation",
+          4
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          105
+        ],
+        [
+          "Line",
+          30
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          125
+        ],
+        [
+          "Line",
+          31
+        ],
+        [
+          "Text",
+          11
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          138
+        ],
+        [
+          "Line",
+          31
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          84
+        ],
+        [
+          "TableCell",
+          60
+        ],
+        [
+          "Line",
+          38
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Footnote",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          202
+        ],
+        [
+          "Line",
+          38
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Footnote",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          133
+        ],
+        [
+          "Line",
+          35
+        ],
+        [
+          "TableCell",
+          8
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          192
+        ],
+        [
+          "TableCell",
+          102
+        ],
+        [
+          "Line",
+          55
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 9,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          127
+        ],
+        [
+          "Line",
+          31
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 10,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          99
+        ],
+        [
+          "Line",
+          31
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 11,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          124
+        ],
+        [
+          "Line",
+          37
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 12,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          112
+        ],
+        [
+          "Line",
+          37
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Equation",
+          3
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 13,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          176
+        ],
+        [
+          "TableCell",
+          80
+        ],
+        [
+          "Line",
+          47
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 14,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "TableCell",
+          180
+        ],
+        [
+          "Span",
+          143
+        ],
+        [
+          "Line",
+          52
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 15,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          41
+        ],
+        [
+          "TableCell",
+          36
+        ],
+        [
+          "Line",
+          16
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Form",
+          1
+        ],
+        [
+          "Text",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/12th_commerce__accountancy__05_reconstitution_retirement_death_of_a_partner__5_reconstitution_retirement_death_of_a_partner"
+}

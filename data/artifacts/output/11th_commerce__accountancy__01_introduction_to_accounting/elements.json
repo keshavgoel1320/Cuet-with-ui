@@ -1,0 +1,123 @@
+{
+  "figure_dbf3b44f": {
+    "elem_id": "figure_dbf3b44f",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**INTRODUCTION TO ACCOUNTING**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_dbf3b44f.png"
+  },
+  "figure_3c187dd8": {
+    "elem_id": "figure_3c187dd8",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**INTRODUCTION TO ACCOUNTING**",
+    "section": "**Accountancy**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_3c187dd8.png"
+  },
+  "figure_52031732": {
+    "elem_id": "figure_52031732",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**INTRODUCTION TO ACCOUNTING**",
+    "section": "**Difference Between Book Keeping and Accounting**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_52031732.png"
+  },
+  "figure_48c14925": {
+    "elem_id": "figure_48c14925",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**INTRODUCTION TO ACCOUNTING**",
+    "section": "**Users of Accounting Information**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_48c14925.png"
+  },
+  "table_8616b2bb": {
+    "elem_id": "table_8616b2bb",
+    "type": "table",
+    "page": 1,
+    "chapter": "**INTRODUCTION TO ACCOUNTING**",
+    "section": "**Users of Accounting Information**",
+    "subsection": null,
+    "raw_content": "| Internal Users | Interest                        | Reasons                              |\n|----------------|---------------------------------|--------------------------------------|\n| Owners         | Return on capital and profit or | To assess the profitability and      |\n|                | loss made                       | viability of the capital invested by |\n|                |                                 | them in the business.                |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_b8f11c6b": {
+    "elem_id": "table_b8f11c6b",
+    "type": "table",
+    "page": 1,
+    "chapter": "**INTRODUCTION TO ACCOUNTING**",
+    "section": "**Users of Accounting Information**",
+    "subsection": null,
+    "raw_content": "| Management    | Return on investment,               | To draft various policies       |\n|---------------|-------------------------------------|---------------------------------|\n|               | expenditure, assets and liabilities | measures, facilitating planning |\n|               |                                     | and decision making process.    |\n|               |                                     | Also helps the management for   |\n|               |                                     | cost controlling and to remove  |\n|               |                                     | inefficiencies.                 |\n| Employees and | Amount of profit earned             | Timely payment of wages and     |\n| Workers       |                                     | salaries, bonus, increment in   |\n|               |                                     | wages and salaries              |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_6c6b40bd": {
+    "elem_id": "table_6c6b40bd",
+    "type": "table",
+    "page": 1,
+    "chapter": "**INTRODUCTION TO ACCOUNTING**",
+    "section": "**Users of Accounting Information**",
+    "subsection": null,
+    "raw_content": "| External users   | Interest                         | Reasons                            |\n|------------------|----------------------------------|------------------------------------|\n| Lenders          | Profitability and solvency       | To assess the credit worthiness of |\n|                  | position                         | the business and ensure timely     |\n|                  |                                  | repayment of loans from the        |\n|                  |                                  | business,                          |\n| Creditors        | Liquidity position               | Timely repayment of amount         |\n|                  |                                  | lend to the business and ensuring  |\n|                  |                                  | the safety and security of their   |\n|                  |                                  | amount.                            |\n| Future Investors | Return on investment             | To ensure the safety of their      |\n|                  |                                  | funds and future returns of their  |\n|                  |                                  | investment.                        |\n| Tax Authorities  | Amount of profit earned          | To levy tax proportionately to     |\n|                  |                                  | the profit earned.                 |\n| Researcher       | Accounting records and data      | To conduct various researches.     |\n| Consumers        | Price fixing policy and cost per | To know whether the business is    |\n|                  | unit of the product              | charging fair prices.              |\n| Public           | Contribution to social welfare   | Proportion of the profit spent on  |\n|                  | and upliftment projects          | development and welfare of the     |\n|                  |                                  | society                            |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_8421e0dc": {
+    "elem_id": "figure_8421e0dc",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**INTRODUCTION TO ACCOUNTING**",
+    "section": "**Classification of Assets**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_8421e0dc.png"
+  },
+  "figure_74acbbaf": {
+    "elem_id": "figure_74acbbaf",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**INTRODUCTION TO ACCOUNTING**",
+    "section": "**Classification of Assets**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_74acbbaf.png"
+  },
+  "figure_9ae36fa5": {
+    "elem_id": "figure_9ae36fa5",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**INTRODUCTION TO ACCOUNTING**",
+    "section": "**Classification of Assets**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_9ae36fa5.png"
+  },
+  "figure_1d47309c": {
+    "elem_id": "figure_1d47309c",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**INTRODUCTION TO ACCOUNTING**",
+    "section": "**Classification of Assets**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_1d47309c.png"
+  }
+}

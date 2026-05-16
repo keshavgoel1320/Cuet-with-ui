@@ -1,0 +1,56 @@
+[
+  {
+    "chunk_id": "ff7282ba-30dd-4842-949b-831ade1a4c95",
+    "text": "It refers to the statement that is prepared for a particular period to reconcile bank balance as per the Cash Book with (bank) balance as per the Pass Book or vice versa. It reveals the causes of difference between the two.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Meaning**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk defines the Bank Reconciliation Statement as a document prepared to reconcile differences between the cash book and pass book balances for a specific period. What is a Bank Reconciliation Statement? What is the purpose of preparing a Bank Reconciliation Statement? What two balances does a Bank Reconciliation Statement reconcile?"
+  },
+  {
+    "chunk_id": "d170371a-ef8b-42ff-873f-2dc43c077744",
+    "text": "Suppose on March 31, 2011, both the Cash Book and the Pass Book is showing a balance of Rs 12,000. On the same date, the account holder issued a cheque of Rs 2,000. This amount was immediately deducted from the Cash Book but not deducted from the Pass Book, as it was not presented for payment on the same date. Consequently, the balance as per the Cash Book falls short of the balance of the Pass Book. There may be numerous other reasons because of which the difference between the Cash Book and the Pass Book arises. In order to reconcile the balances of both the books, we need to prepare BRS. - **Need and Importance of Bank Reconciliation Statement** To determine the actual bank balances of the Cash Book and of the Pass Book. - To check the accuracy of entries. - To detect embezzlement of amount - To detect errors committed in the both the booksTo identify unrecorded or omitted entries both in the Cash Book and in the Pass Book",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Meaning**",
+    "section": null,
+    "subsection": "**Example:**",
+    "associated_elements": [],
+    "enriched_text": "This chunk explains the need and importance of preparing a Bank Reconciliation Statement (BRS) to reconcile differences between the Cash Book and Pass Book balances, highlighting its role in verifying accuracy, detecting errors and fraud, and identifying unrecorded entries. What is the primary purpose of preparing a Bank Reconciliation Statement? Besides verifying balances, what are some other reasons why a Bank Reconciliation Statement is important? How can a Bank Reconciliation Statement help in identifying errors or fraudulent activities?"
+  },
+  {
+    "chunk_id": "09e8690e-0117-4120-afdf-d97adf0a3829",
+    "text": "Besides *cheque issued but not presented for payment*, there are many other reasons that may lead to differences between the two books. - Cheques deposited but not yet cleared. - Amount directly received by the bank on behalf of the account holder (i.e. amount directly deposited by the costumer not recorded in the Cash Book, interest on investment received by the bank but not recorded in the Cash Book ) - Interest allowed by the bank (interest credited by the bank in the Pass Book but not debited in the Cash Book) - Bank charges not recorded in the Cash Book (i.e. bank charges debited in the Pass Book but not credited in the Cash Book) - Amount paid by the bank as per the instruction but no intimation made to the account holder (like, insurance premium/installment of loan paid by the bank but no intimation made to the account holder) - Bills of exchange dishonoured but not recorded (debited)in the Cash Book - Bills of exchange discounted with the bank but recorded without adjusting (debiting) discounting charges - Bills of exchange retired under rebate and the amount of rebate not recorded (credited) in the Cash Book - Errors like, cheques deposited debited in the Cash Book but credited in the Pass Book with wrong amount (like, cheque deposited for Rs 2,000 debited in the Cash Book (with Rs 2,000) but was wrongly credited in the Pass Book as Rs 200, etc.) While preparing Bank Reconciliation Statement the following important things must be considered- - Debit in the Cash Book means added in the Cash Book. For example, cheque/cash deposited is added (debited) in the Cash Book. - Credit in the Cash Book means deducted from the Cash Book. For example, cheques issued or cash withdrawn from bank is deducted or credited in the Cash Book. *NOTE*: As overdraft as per the Cash Book has credit balance, so in the Bank Reconciliation Statement, it is shown in the minus item column.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Reasons/Causes of differences**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "figure_536ba8e4",
+      "figure_2dcbeb44"
+    ],
+    "enriched_text": "This chunk details various reasons for discrepancies between a Cash Book and a Pass Book, including unpresented cheques, uncleared deposits, direct bank receipts, bank charges, and errors, and also explains how debits and credits are treated in the Cash Book for reconciliation purposes. What are some common reasons for differences between a Cash Book and a Pass Book, besides cheques issued but not presented? How are direct bank receipts and interest allowed by the bank treated in the context of reconciling a Cash Book and Pass Book? What is the significance of debits and credits in the Cash Book when preparing a Bank Reconciliation Statement, and how is an overdraft balance handled?"
+  },
+  {
+    "chunk_id": "e98830b4-f681-4ab5-bdff-b2894cc258cb",
+    "text": "- Credit in the Pass Book means added to the Pass Book. For example, cash/cheque deposited in the bank increases the balance of the Pass Book - Debit in the Pass Book means deducted from the Pass Book. For example, cash withdrawn or payment of cheque issued decreases the balance of the Pass Book *NOTE***:** As overdraft in the Pass Book has debit balance, so in the Bank Reconciliation Statement, it is shown in the minus item column. - **Performa of Bank Reconciliation Statement in the following situation:**Balance as per the Cash Book **(Favourable)** - Overdraft as per the Cash Book **(Unfavourable)** is given *Bank Reconciliation Statement of …….. as on …….* *NOTE* **:** The above Performa shows that irrespective of the fact that whether balance as per the Cash Book or overdraft as per the Cash Book is given in the question, the treatment for the differences will be the same in both the situations. Overdraft as per the Pass Book **(Unfavourable)** is given *Bank Reconciliation Statement of …….. as on …….* **Note :** The above Performa shows that either irrespective of the fact whether the balance as per the Pass Book or overdraft as per the Pass Book is given in the question, the treatment for the differences will remain the same in both the situations.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**General Instructions:**",
+    "section": null,
+    "subsection": "*Explanation of the figure*",
+    "associated_elements": [
+      "table_6a8fc12b",
+      "table_57898b4c",
+      "table_0bafbdf9",
+      "table_9500ea8c",
+      "table_740367d3",
+      "table_a41e91d3"
+    ],
+    "enriched_text": "This chunk explains the meaning of credit and debit in a Pass Book and how overdrafts are treated in a Bank Reconciliation Statement, along with providing performas for different scenarios. What does a credit in the Pass Book signify? How is an overdraft in the Pass Book treated in a Bank Reconciliation Statement? What is the treatment for differences in a Bank Reconciliation Statement when an overdraft as per the Cash Book is given?"
+  }
+]

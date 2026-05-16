@@ -1,0 +1,1078 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Emerging Modes of Business",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          200.8125,
+          74.203125
+        ],
+        [
+          410.2331848144531,
+          74.203125
+        ],
+        [
+          410.2331848144531,
+          90.16314697265625
+        ],
+        [
+          200.8125,
+          90.16314697265625
+        ]
+      ]
+    },
+    {
+      "title": "\u2756 e-Business",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          72.02399444580078,
+          123.4150390625
+        ],
+        [
+          144.59999084472656,
+          123.4150390625
+        ],
+        [
+          144.59999084472656,
+          135.7330322265625
+        ],
+        [
+          72.02399444580078,
+          135.7330322265625
+        ]
+      ]
+    },
+    {
+      "title": "\u2756 Traditional Business",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          72.02399444580078,
+          181.61505126953125
+        ],
+        [
+          199.75201416015625,
+          181.61505126953125
+        ],
+        [
+          199.75201416015625,
+          193.93304443359375
+        ],
+        [
+          72.02399444580078,
+          193.93304443359375
+        ]
+      ]
+    },
+    {
+      "title": "\u2756 e-Business vs Traditional Business",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          72.02399444580078,
+          239.765625
+        ],
+        [
+          276.1799621582031,
+          239.765625
+        ],
+        [
+          276.1799621582031,
+          252.16302490234375
+        ],
+        [
+          72.02399444580078,
+          252.16302490234375
+        ]
+      ]
+    },
+    {
+      "title": "\u2756 Concept of e-commerce",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          72.017578125,
+          689.1950073242188
+        ],
+        [
+          214.00399780273438,
+          689.1950073242188
+        ],
+        [
+          214.00399780273438,
+          701.5130462646484
+        ],
+        [
+          72.017578125,
+          701.5130462646484
+        ]
+      ]
+    },
+    {
+      "title": "e-Business versus e-Commerce",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          74.109375,
+          101.77301025390625
+        ],
+        [
+          245.07199096679688,
+          101.77301025390625
+        ],
+        [
+          245.07199096679688,
+          113.77301025390625
+        ],
+        [
+          74.109375,
+          113.77301025390625
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Resources Required to Set Up an e-Business",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          71.12109375,
+          359.26171875
+        ],
+        [
+          326.7860107421875,
+          359.26171875
+        ],
+        [
+          326.7860107421875,
+          372.30303955078125
+        ],
+        [
+          71.12109375,
+          372.30303955078125
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Scope and Constituents of e-business",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          72.02399444580078,
+          558.8549957275391
+        ],
+        [
+          288.7460021972656,
+          558.8549957275391
+        ],
+        [
+          288.7460021972656,
+          571.1730346679688
+        ],
+        [
+          72.02399444580078,
+          571.1730346679688
+        ]
+      ]
+    },
+    {
+      "title": "\u2022 B2B Commerce (Business-to-Business Transactions)",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          69.92578125,
+          359.82305908203125
+        ],
+        [
+          360.0459899902344,
+          359.82305908203125
+        ],
+        [
+          360.0459899902344,
+          372.0234375
+        ],
+        [
+          69.92578125,
+          372.0234375
+        ]
+      ]
+    },
+    {
+      "title": "\u2022 B2C Commerce (Business-to-Customers Transactions)",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          71.71875,
+          447.43359375
+        ],
+        [
+          369.166015625,
+          447.43359375
+        ],
+        [
+          369.166015625,
+          460.0230407714844
+        ],
+        [
+          71.71875,
+          460.0230407714844
+        ]
+      ]
+    },
+    {
+      "title": "\u2022 Intra-B Commerce",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          71.12109375,
+          538.1730346679688
+        ],
+        [
+          178.69921875,
+          538.1730346679688
+        ],
+        [
+          178.69921875,
+          550.1730346679688
+        ],
+        [
+          71.12109375,
+          550.1730346679688
+        ]
+      ]
+    },
+    {
+      "title": "\u2022 C2C Commerce",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          71.419921875,
+          614.2530364990234
+        ],
+        [
+          159.48001098632812,
+          614.2530364990234
+        ],
+        [
+          159.48001098632812,
+          626.2530364990234
+        ],
+        [
+          71.419921875,
+          626.2530364990234
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Applications of e-Business",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          71.71875,
+          705.3950042724609
+        ],
+        [
+          230.87600708007812,
+          705.3950042724609
+        ],
+        [
+          230.87600708007812,
+          717.7130432128906
+        ],
+        [
+          71.71875,
+          717.7130432128906
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Benefits of e-Business",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          71.419921875,
+          678.995002746582
+        ],
+        [
+          206.87599182128906,
+          678.995002746582
+        ],
+        [
+          206.87599182128906,
+          691.3130416870117
+        ],
+        [
+          71.419921875,
+          691.3130416870117
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Limitations of e-Business",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          71.419921875,
+          649.5950012207031
+        ],
+        [
+          224.7679901123047,
+          649.5950012207031
+        ],
+        [
+          224.7679901123047,
+          661.9130401611328
+        ],
+        [
+          71.419921875,
+          661.9130401611328
+        ]
+      ]
+    },
+    {
+      "title": "\u2756 Online Transactions",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          71.71875,
+          654.71484375
+        ],
+        [
+          196.79998779296875,
+          654.71484375
+        ],
+        [
+          196.79998779296875,
+          667.1930389404297
+        ],
+        [
+          71.71875,
+          667.1930389404297
+        ]
+      ]
+    },
+    {
+      "title": "\u2756 e-Business Risks",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          72.017578125,
+          328.0450134277344
+        ],
+        [
+          177.01199340820312,
+          328.0450134277344
+        ],
+        [
+          177.01199340820312,
+          340.363037109375
+        ],
+        [
+          72.017578125,
+          340.363037109375
+        ]
+      ]
+    },
+    {
+      "title": "\u2756 Safety Measures during Online Transactions",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          71.71875,
+          117.05499267578125
+        ],
+        [
+          328.3680114746094,
+          117.05499267578125
+        ],
+        [
+          328.3680114746094,
+          129.37298583984375
+        ],
+        [
+          71.71875,
+          129.37298583984375
+        ]
+      ]
+    },
+    {
+      "title": "\u2756 Outsourcing",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          71.12109375,
+          372.2250061035156
+        ],
+        [
+          153.09600830078125,
+          372.2250061035156
+        ],
+        [
+          153.09600830078125,
+          384.78515625
+        ],
+        [
+          71.12109375,
+          384.78515625
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Need/Benefits of Outsourcing",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          72.02399444580078,
+          120.7750244140625
+        ],
+        [
+          249.54002380371094,
+          120.7750244140625
+        ],
+        [
+          249.54002380371094,
+          133.093017578125
+        ],
+        [
+          72.02399444580078,
+          133.093017578125
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Concerns over Outsourcing",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          71.71875,
+          88.85504150390625
+        ],
+        [
+          235.53599548339844,
+          88.85504150390625
+        ],
+        [
+          235.53599548339844,
+          101.17303466796875
+        ],
+        [
+          71.71875,
+          101.17303466796875
+        ]
+      ]
+    },
+    {
+      "title": "\u2756 Concept of BPO",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          72.02399444580078,
+          259.64501953125
+        ],
+        [
+          169.3800048828125,
+          259.64501953125
+        ],
+        [
+          169.3800048828125,
+          271.9630126953125
+        ],
+        [
+          72.02399444580078,
+          271.9630126953125
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Scope of BPO",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          72.02399444580078,
+          331.885009765625
+        ],
+        [
+          157.18359375,
+          331.885009765625
+        ],
+        [
+          157.18359375,
+          344.2030334472656
+        ],
+        [
+          72.02399444580078,
+          344.2030334472656
+        ]
+      ]
+    },
+    {
+      "title": "\u2756 Concept of KPO",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          72.02399444580078,
+          389.8125
+        ],
+        [
+          169.74000549316406,
+          389.8125
+        ],
+        [
+          169.74000549316406,
+          402.4230651855469
+        ],
+        [
+          72.02399444580078,
+          402.4230651855469
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Scope of KPO",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          71.12109375,
+          434.14501953125
+        ],
+        [
+          158.21998596191406,
+          434.14501953125
+        ],
+        [
+          158.21998596191406,
+          446.4630432128906
+        ],
+        [
+          71.12109375,
+          446.4630432128906
+        ]
+      ]
+    },
+    {
+      "title": "\u2756 KPO vs BPO",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          71.12109375,
+          549.52734375
+        ],
+        [
+          149.83200073242188,
+          549.52734375
+        ],
+        [
+          149.83200073242188,
+          562.7730407714844
+        ],
+        [
+          71.12109375,
+          562.7730407714844
+        ]
+      ]
+    },
+    {
+      "title": "\u2756 Factors Responsible for the Growing Importance of e-Business and Outsourcing",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          72.02399444580078,
+          683.5550003051758
+        ],
+        [
+          521.7579956054688,
+          683.5550003051758
+        ],
+        [
+          521.7579956054688,
+          695.8730392456055
+        ],
+        [
+          72.02399444580078,
+          695.8730392456055
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          145
+        ],
+        [
+          "Line",
+          48
+        ],
+        [
+          "TableCell",
+          42
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          116
+        ],
+        [
+          "Line",
+          41
+        ],
+        [
+          "TableCell",
+          12
+        ],
+        [
+          "ListItem",
+          6
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          79
+        ],
+        [
+          "Line",
+          20
+        ],
+        [
+          "ListItem",
+          11
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          72
+        ],
+        [
+          "Line",
+          13
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          87
+        ],
+        [
+          "Line",
+          21
+        ],
+        [
+          "ListItem",
+          11
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          98
+        ],
+        [
+          "Line",
+          20
+        ],
+        [
+          "ListItem",
+          8
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          127
+        ],
+        [
+          "Line",
+          27
+        ],
+        [
+          "ListItem",
+          13
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          94
+        ],
+        [
+          "Line",
+          23
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          69
+        ],
+        [
+          "Line",
+          17
+        ],
+        [
+          "ListItem",
+          9
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Text",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 9,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          133
+        ],
+        [
+          "Line",
+          38
+        ],
+        [
+          "TableCell",
+          17
+        ],
+        [
+          "ListItem",
+          10
+        ],
+        [
+          "SectionHeader",
+          7
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 10,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          27
+        ],
+        [
+          "Line",
+          7
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/11th_commerce__business_studies__05_emerging_modes_of_business__5_emerging_modes_of_business"
+}

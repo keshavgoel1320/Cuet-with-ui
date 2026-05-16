@@ -1,0 +1,187 @@
+[
+  {
+    "chunk_id": "b9f72c11-a7d6-4e57-83d8-44ece32570e3",
+    "text": "- **Economics** is the study of mechanism that an economy or a society uses to make choices and to allocate the scarce resources to the areas with maximum possible and optimum returns. Economics is about how an individual or a particular society makes these decisions regarding their choices. - The need for economics stems from the basic problem of scarcity and choice. The basic concern of economics is to allocate the scarce resources to the best possible use in the face of unlimited wants.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**INTRODUCTION**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk defines economics as the study of how societies allocate scarce resources to satisfy unlimited wants, driven by the fundamental problems of scarcity and choice. What is economics? Why is there a need for economics? What is the basic concern of economics?"
+  },
+  {
+    "chunk_id": "ff8e9e45-377a-4e73-b390-7685b5e50fa6",
+    "text": "These are factual and objective statements, and describe what was, what is and what would be. These statements can be tested, proven or disproven and does not include personal value judgments.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**INTRODUCTION**",
+    "section": "**Positive statements**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk describes factual and objective statements that can be tested, proven, or disproven, excluding personal value judgments. What kind of statements are described in this chunk? Can the statements mentioned be tested or proven? Do the statements include personal value judgments?"
+  },
+  {
+    "chunk_id": "f3f07583-cb6e-482b-8102-5bafeb71b572",
+    "text": "These describe what should be or what ought to be. These statements cannot be tested. These involve personnel value judgments and are usually debatable in nature. These statements are subjective in nature.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**INTRODUCTION**",
+    "section": "**Normative Statements**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk describes normative statements, highlighting their subjective, value-laden, and untestable nature. What are normative statements? Why are normative statements considered untestable? What is the nature of normative statements?"
+  },
+  {
+    "chunk_id": "6db4ee90-6a1c-4ebe-8655-a3036de001ba",
+    "text": "*'Indian stock market has boomed in recent years'* is an example of positive statements. *'Indian government should make legal formalities for foreign investors less-stringent'* is an example of normative statements.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**INTRODUCTION**",
+    "section": "**Examples of positive and normative statements**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk provides examples of positive and normative statements in economics. What is an example of a positive statement? What is an example of a normative statement? How can one differentiate between positive and normative statements?"
+  },
+  {
+    "chunk_id": "73332280-222f-4c62-a0b8-e6693dbd420d",
+    "text": "The resources available to any economy are always limited and are never sufficient to meet the unlimited demands of everyone. Further, these scarce resources have alternative uses, and can be allocated in the production of different goods and services. The economy need to analyse the opportunity cost of the resources and choose as to which use of resources will benefit the economy the most. Thus, due to the scarce availability of resources with alternative uses and simultaneously unlimited wants, we confront the problem of choice. We can say that the choice is the consequence of the problem of scarcity of resources. For example, one cannot buy both TV and refrigerator with Rs 10000.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**INTRODUCTION**",
+    "section": "**Scarcity of Resources & Problem of Choice**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk explains that the problem of choice in an economy arises due to the scarcity of resources which have alternative uses and the simultaneous existence of unlimited wants. Why are resources always limited in an economy? What does it mean for resources to have alternative uses? How does the problem of choice arise in an economy?"
+  },
+  {
+    "chunk_id": "b0542bea-4629-4d54-8857-79c252841d6c",
+    "text": "Due to problem of allocating the scarce resources to their alternative uses and the problem of choice, every economy faces mainly three central problems. These are: - 1) What to produce? - 2) How to produce? - 3) For whom to produce?",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**INTRODUCTION**",
+    "section": "**Central Problems of an Economy**",
+    "subsection": null,
+    "associated_elements": [
+      "figure_74b2b771"
+    ],
+    "enriched_text": "This chunk outlines the three central problems faced by every economy due to resource scarcity and the problem of choice: what to produce, how to produce, and for whom to produce. What are the three central problems faced by every economy? Why do economies face the problem of choice? What does the central problem 'what to produce' refer to?"
+  },
+  {
+    "chunk_id": "1889578c-44d7-408c-8177-d2e4331d29cf",
+    "text": "The production process in which labour is used comparatively more than capital or machine is called labour intensive technique of production. Example for the same can be activities related to agriculture.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**INTRODUCTION**",
+    "section": "**Labour Intensive Technique**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk defines the labour-intensive technique of production, where labor is used more than capital, and provides agriculture as an example. What is the labour-intensive technique of production? In which production process is labour used comparatively more than capital or machine? What is an example of the labour-intensive technique of production?"
+  },
+  {
+    "chunk_id": "caa8a1b2-d5ca-4ec9-856b-d754070304b6",
+    "text": "The production process in which capital is used comparatively more than labour is called capital intensive technique of production. For instance, production of durables goods like T.V, refrigerator, vehicles, etc employs capital intensive production technique. It is a curve which shows combinations of two goods and services, that can be produced with full utilisation of a given amount of resources in their most efficient way and with the given production technology. It is also called production possibility frontier (or PPF).",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Capital Intensive Technique**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "figure_a73e872a"
+    ],
+    "enriched_text": "This chunk defines capital intensive production and introduces the production possibility frontier (PPF) as a curve showing combinations of two goods that can be produced with full resource utilization. What is a capital intensive technique of production? What are some examples of goods produced using capital intensive techniques? What is a production possibility frontier (PPF) and what does it represent?"
+  },
+  {
+    "chunk_id": "fb6fc61f-2e3b-4d22-904b-824f5c6f07bb",
+    "text": "If the economy decides to use resources in the production of one good (say consumer goods) then it needs to forego or sacrifice some amount of other goods (say capital goods) as the resources will be withdrawn from the production of capital goods and will be employed in the production of consumer goods. The cost of enjoying more of one good in terms of sacrificing the benefit of other goods is called opportunity cost of the additional unit of the first good. It is also known as economic cost.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Production Possibility Curve (PPC)**",
+    "section": "**Opportunity Cost (Economic Cost)**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk explains the concept of opportunity cost, defining it as the sacrifice of one good for the production of another, and also refers to it as economic cost. What happens when an economy decides to use resources for producing one type of good over another? What is opportunity cost? What is another name for opportunity cost?"
+  },
+  {
+    "chunk_id": "f2e58b4d-66a9-4d1a-9750-71f0e2f15813",
+    "text": "The schedule which depicts the various possibilities of production of consumer and capital goods is known as production possibility schedule.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Production Possibility Curve (PPC)**",
+    "section": "**Production Possibility Schedule**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk defines the production possibility schedule as a table showing different combinations of consumer and capital goods that can be produced. What is a production possibility schedule? What does a production possibility schedule illustrate? What types of goods are considered in a production possibility schedule?"
+  },
+  {
+    "chunk_id": "04eaf772-5a5a-43e5-b676-0fa936ba2e33",
+    "text": "PPC of any economy depends on two factors: - 1) Quantity and quality of productive resource endowment - 2) Level of technology #### *1) Change in Endowment of Resources* If resource availability in the economy increases (decreases) then the PPC will shift outwards (inwards) to the right (left). #### **2)** *Change in Technology* #### *a) Change in technology in production of capital goods***:-** If the technology employed in the production of capital goods appreciates (depreciates), then the production of capital goods will be more (less) with the same level of resources or inputs and PPC pivots outwards (inwards) with the same vertical intercept. #### *b) Change in technology in production of consumer goods* If the technology employed in the production of consumers good appreciates (depreciates), the PPC pivots outwards (inwards) along the same horizontal intercept. The economy has more (less) amount of consumer goods if the technology appreciates (depreciates) with the same level of productive resources. #### *c) Change in technology in production of both the goods* If the technology employed in the production of both the goods appreciates (depreciates) then the economy has more (less) of both the goods – consumer and capital goods. The PPC curve shifts outwards (inwards) to the right (left).",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Production Possibility Curve (PPC)**",
+    "section": "**Shifting and Rotation of PPC**",
+    "subsection": null,
+    "associated_elements": [
+      "figure_2deddfc3",
+      "figure_7784056c",
+      "figure_47d64b41",
+      "figure_65ac169b"
+    ],
+    "enriched_text": "This chunk explains how changes in resource endowment and technology affect the Production Possibility Curve (PPC), causing it to shift outwards, inwards, or pivot. What are the two main factors that determine the PPC of an economy? How does an increase in resource availability affect the PPC? What happens to the PPC if technology improves specifically for the production of capital goods?"
+  },
+  {
+    "chunk_id": "4bf086dd-2952-4a38-92d4-ea4be03edcbd",
+    "text": "An activity which involves the use of scarce resources for the production of goods and services for the fulfillment of the satisfaction of human wants is called an economic activity. For example, consumption, investment, etc.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Production Possibility Curve (PPC)**",
+    "section": "**Economic Activity**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk defines an economic activity as the use of scarce resources to produce goods and services to satisfy human wants, providing consumption and investment as examples. What is an economic activity? What are some examples of economic activities? What is the purpose of an economic activity?"
+  },
+  {
+    "chunk_id": "2b6badc5-4645-4314-a1f9-7719f87fb25e",
+    "text": "Based on the nature of economic activities economies can be classified as: 1) Market Economy - 2) Centrally Planned Economy - 3) Mixed Economy",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Production Possibility Curve (PPC)**",
+    "section": "**Classification of Economic Activity**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "Economies can be classified into three types based on their economic activities: Market Economy, Centrally Planned Economy, and Mixed Economy. What are the three main classifications of economies based on their economic activities? What is a Market Economy? What is a Centrally Planned Economy?"
+  },
+  {
+    "chunk_id": "8b04484d-8077-46f6-887e-44fafa9aad6f",
+    "text": "- 1) The capitalists or the private entrepreneurs, who own capital, organise and undertake production with the sole motive of profit making. - 2) They are guided by profit motive. - 3) The role of government is required only for defence and to maintain law and order. Besides this, the government does not interfere in the economic activities. - 4) This system is known as free market economy or *laissez-faire* system. - 5) Price mechanism plays an important role in determining what to produce, how to produce and for whom to produce. Price reflects the valuation and need of the society for a particular good or service. - 6) Price acts as a signal for the capitalists. - 7) For example, the economy of Britain during the industrial revolution period is classified as a market economy.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Production Possibility Curve (PPC)**",
+    "section": "**Market Economy/Capitalist Economy**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk describes the free market or laissez-faire economic system, highlighting the role of private entrepreneurs, profit motive, limited government intervention, and the importance of the price mechanism. What is the primary motive of private entrepreneurs in a free market economy? What is the role of the government in a free market economy? What mechanism plays a crucial role in determining production decisions in a free market economy?"
+  },
+  {
+    "chunk_id": "86345597-2209-4137-bb61-eba111199ba2",
+    "text": "- 1) Central authority or state plans and organises all important economic activities. - 2) The state controls, owns and manages the production units. It also decides and controls the distribution of goods and services among the population in the pattern that the state feels desirable. - 3) Central planning plays an important determining role. - 4) The private entrepreneur has no role to play and everything is determined by the state. - 5) The main focus is to enhance social welfare and service. - 6) For example, Soviet Union had centrally planned economy for a major part of the twentieth century.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Production Possibility Curve (PPC)**",
+    "section": "**Centrally Planned Economy**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk describes the characteristics of a centrally planned economy, where the state controls all economic activities, production, distribution, and focuses on social welfare, with no role for private enterprise, citing the Soviet Union as an example. What are the key features of a centrally planned economy? What is the role of the state in a centrally planned economy? What is the main objective of a centrally planned economy and what is an example of a country that had one?"
+  },
+  {
+    "chunk_id": "bca8ea29-e1bc-44dc-af2c-dc2acb3d86c6",
+    "text": "1) Both private and public sectors works side by side. - 2) The private sector is free to choose its production line but is simultaneously governed by the public sector. - 3) State (government) interferes in the private sector activities in order to safeguard the interests of workers and consumers and. It also ensures social justice along with accomplishing higher growth rate. - 4) While the state owns the core and base industries, the less important industries are owned by the private sector. - 5) The state also keeps a keen watch and tries to curtail the formation of monopolies and price rigging, manipulation and unfair trade practices. India is a mixed economy.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Mixed Economy**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk explains the characteristics of a mixed economy, highlighting the coexistence of private and public sectors, government regulation for worker and consumer protection, and the state's ownership of key industries. How do the private and public sectors function together in a mixed economy? What role does the state play in regulating the private sector? Which types of industries are typically owned by the state versus the private sector in a mixed economy?"
+  }
+]

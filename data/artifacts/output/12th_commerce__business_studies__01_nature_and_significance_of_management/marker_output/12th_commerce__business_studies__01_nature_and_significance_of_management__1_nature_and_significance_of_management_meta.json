@@ -1,0 +1,946 @@
+{
+  "table_of_contents": [
+    {
+      "title": "CHAPTER - 1",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          270.439453125,
+          78.719482421875
+        ],
+        [
+          358.5699768066406,
+          78.719482421875
+        ],
+        [
+          358.5699768066406,
+          92.75946044921875
+        ],
+        [
+          270.439453125,
+          92.75946044921875
+        ]
+      ]
+    },
+    {
+      "title": "Nature and Significance of Management",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          193.04296875,
+          102.83953857421875
+        ],
+        [
+          435.3604431152344,
+          102.83953857421875
+        ],
+        [
+          435.3604431152344,
+          116.8795166015625
+        ],
+        [
+          193.04296875,
+          116.8795166015625
+        ]
+      ]
+    },
+    {
+      "title": "Interrelationship between Effectiveness and Efficiency",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          90.02399444580078,
+          610.248291015625
+        ],
+        [
+          378.55999755859375,
+          610.248291015625
+        ],
+        [
+          378.55999755859375,
+          623.00390625
+        ],
+        [
+          90.02399444580078,
+          623.00390625
+        ]
+      ]
+    },
+    {
+      "title": "Nature and Significance of Management",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          71.12109375,
+          47.9794921875
+        ],
+        [
+          308.3172302246094,
+          47.9794921875
+        ],
+        [
+          308.3172302246094,
+          62.01947021484375
+        ],
+        [
+          71.12109375,
+          62.01947021484375
+        ]
+      ]
+    },
+    {
+      "title": "Features / Characteristics of Management",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          90.02400207519531,
+          414.1382751464844
+        ],
+        [
+          326.1320495605469,
+          414.1382751464844
+        ],
+        [
+          326.1320495605469,
+          426.25146484375
+        ],
+        [
+          90.02400207519531,
+          426.25146484375
+        ]
+      ]
+    },
+    {
+      "title": "Management - A Multi-Faceted Concept",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          90.02399444580078,
+          575.3282623291016
+        ],
+        [
+          315.2779846191406,
+          575.3282623291016
+        ],
+        [
+          315.2779846191406,
+          587.4414672851562
+        ],
+        [
+          90.02399444580078,
+          587.4414672851562
+        ]
+      ]
+    },
+    {
+      "title": "Nature and Significance of Management",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          71.71875,
+          47.9794921875
+        ],
+        [
+          308.390625,
+          47.9794921875
+        ],
+        [
+          308.390625,
+          62.01947021484375
+        ],
+        [
+          71.71875,
+          62.01947021484375
+        ]
+      ]
+    },
+    {
+      "title": "Objectives of Management",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          90.02400970458984,
+          412.2421875
+        ],
+        [
+          245.27603149414062,
+          412.2421875
+        ],
+        [
+          245.27603149414062,
+          424.4515380859375
+        ],
+        [
+          90.02400970458984,
+          424.4515380859375
+        ]
+      ]
+    },
+    {
+      "title": "Importance of Management",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          89.6484375,
+          78.4482421875
+        ],
+        [
+          251.26400756835938,
+          78.4482421875
+        ],
+        [
+          251.26400756835938,
+          90.56146240234375
+        ],
+        [
+          89.6484375,
+          90.56146240234375
+        ]
+      ]
+    },
+    {
+      "title": "Management as a Science",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          89.947265625,
+          512.8982849121094
+        ],
+        [
+          238.94000244140625,
+          512.8982849121094
+        ],
+        [
+          238.94000244140625,
+          525.011474609375
+        ],
+        [
+          89.947265625,
+          525.011474609375
+        ]
+      ]
+    },
+    {
+      "title": "Management as an Art",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          90.02399444580078,
+          78.4482421875
+        ],
+        [
+          225.5,
+          78.4482421875
+        ],
+        [
+          225.5,
+          90.56146240234375
+        ],
+        [
+          90.02399444580078,
+          90.56146240234375
+        ]
+      ]
+    },
+    {
+      "title": "Management as a Profession",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          90.02399444580078,
+          326.8782958984375
+        ],
+        [
+          254.28799438476562,
+          326.8782958984375
+        ],
+        [
+          254.28799438476562,
+          338.9914855957031
+        ],
+        [
+          90.02399444580078,
+          338.9914855957031
+        ]
+      ]
+    },
+    {
+      "title": "Levels of Management / Level of Hierarchy in Organisation",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          89.6484375,
+          78.4482421875
+        ],
+        [
+          413.26397705078125,
+          78.4482421875
+        ],
+        [
+          413.26397705078125,
+          90.56146240234375
+        ],
+        [
+          89.6484375,
+          90.56146240234375
+        ]
+      ]
+    },
+    {
+      "title": "Functions of Management",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          90.02399444580078,
+          78.4482421875
+        ],
+        [
+          241.90402221679688,
+          78.4482421875
+        ],
+        [
+          241.90402221679688,
+          90.56146240234375
+        ],
+        [
+          90.02399444580078,
+          90.56146240234375
+        ]
+      ]
+    },
+    {
+      "title": "Meaning of Coordination",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          89.349609375,
+          626.3282775878906
+        ],
+        [
+          237.9919891357422,
+          626.3282775878906
+        ],
+        [
+          237.9919891357422,
+          638.4414825439453
+        ],
+        [
+          89.349609375,
+          638.4414825439453
+        ]
+      ]
+    },
+    {
+      "title": "Nature and Significance of Management",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          71.12109375,
+          47.9794921875
+        ],
+        [
+          308.3172302246094,
+          47.9794921875
+        ],
+        [
+          308.3172302246094,
+          62.01947021484375
+        ],
+        [
+          71.12109375,
+          62.01947021484375
+        ]
+      ]
+    },
+    {
+      "title": "Elements of Coordination",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          89.947265625,
+          185.96826171875
+        ],
+        [
+          239.958984375,
+          185.96826171875
+        ],
+        [
+          239.958984375,
+          198.08148193359375
+        ],
+        [
+          89.947265625,
+          198.08148193359375
+        ]
+      ]
+    },
+    {
+      "title": "Features of Coordination",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          89.947265625,
+          372.3582763671875
+        ],
+        [
+          237.568359375,
+          372.3582763671875
+        ],
+        [
+          237.568359375,
+          384.4714660644531
+        ],
+        [
+          89.947265625,
+          384.4714660644531
+        ]
+      ]
+    },
+    {
+      "title": "Coordination as the Essence of Management",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          90.02399444580078,
+          78.4482421875
+        ],
+        [
+          335.47998046875,
+          78.4482421875
+        ],
+        [
+          335.47998046875,
+          91.65234375
+        ],
+        [
+          90.02399444580078,
+          91.65234375
+        ]
+      ]
+    },
+    {
+      "title": "OR",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          107.279296875,
+          99.0
+        ],
+        [
+          126.04399871826172,
+          99.0
+        ],
+        [
+          126.04399871826172,
+          111.32147216796875
+        ],
+        [
+          107.279296875,
+          111.32147216796875
+        ]
+      ]
+    },
+    {
+      "title": "Importance of Coordination",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          107.279296875,
+          119.96148681640625
+        ],
+        [
+          252.60800170898438,
+          119.96148681640625
+        ],
+        [
+          252.60800170898438,
+          131.96148681640625
+        ],
+        [
+          107.279296875,
+          131.96148681640625
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          60
+        ],
+        [
+          "Line",
+          21
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          49
+        ],
+        [
+          "Line",
+          12
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Figure",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          92
+        ],
+        [
+          "Line",
+          31
+        ],
+        [
+          "ListItem",
+          7
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          70
+        ],
+        [
+          "Line",
+          21
+        ],
+        [
+          "ListItem",
+          8
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          71
+        ],
+        [
+          "Line",
+          21
+        ],
+        [
+          "ListItem",
+          7
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          74
+        ],
+        [
+          "Line",
+          24
+        ],
+        [
+          "ListItem",
+          7
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          78
+        ],
+        [
+          "TableCell",
+          42
+        ],
+        [
+          "Line",
+          31
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          58
+        ],
+        [
+          "Line",
+          20
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          88
+        ],
+        [
+          "Line",
+          29
+        ],
+        [
+          "ListItem",
+          12
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 9,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          37
+        ],
+        [
+          "Line",
+          12
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "ListItem",
+          3
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/12th_commerce__business_studies__01_nature_and_significance_of_management__1_nature_and_significance_of_management"
+}

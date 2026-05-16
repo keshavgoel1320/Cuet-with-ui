@@ -1,0 +1,99 @@
+[
+  {
+    "chunk_id": "f8da6ad7-c629-482c-913d-1f98fb48c166",
+    "text": "#### **Conic sections** Conic sections or conics are the curves that are obtained by intersecting a plane with a double-napped right circular cone. Circles, ellipses, parabolas and hyperbolas are examples of conic sections. A double-napped cone can be obtained by rotating a line (let us say *m*) about a fixed vertical line (let us say *l*). Here, the fixed line *l* is called the axis of the cone and *m* is called the generator of the cone. The intersection (V) of *l* and *m* is called the vertex of the cone. Different conics formed by intersecting a plane and a double-napped cone: If *θ*1is the angle between the axis and the generator and *θ*2is the angle between the plane and the axis, then, for different conditions of *θ*1and *θ*2, we get different conics, which are described with the help of a table as shown below. #### **Degenerated conics** The conics obtained by cutting a plane with a double-napped cone at its vertex are known as degenerating conic sections. If *θ*<sup>1</sup> is the angle between the axis and the generator and *θ*<sup>2</sup> is the angle between the plane and the axis, then, for different conditions of *θ*<sup>1</sup> and *θ*2, we get different conics, which are described with the help of a table as shown below.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Conic Sections**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "figure_1a8688b6",
+      "table_fbac47e3",
+      "table_1eed8b23",
+      "table_c62b302f",
+      "table_e9691e61"
+    ],
+    "enriched_text": "This chunk defines conic sections as curves formed by intersecting a plane with a double-napped right circular cone, listing circles, ellipses, parabolas, and hyperbolas as examples, and also introduces degenerate conics formed when the intersection occurs at the cone's vertex. What are conic sections and what are some examples? How is a double-napped cone formed and what are its key components? What are degenerate conic sections?"
+  },
+  {
+    "chunk_id": "b5e52213-b9a9-4d92-b1bb-9b08f1aefaf4",
+    "text": "A circle is the set of all points in a plane that are equidistant from a fixed point in the plane. The fixed point is called the centre of the circle and the fixed distance from the centre is called the radius of the circle. #### **Equation of a circle** o The equation of a circle with centre (*h*, *k*) and radius *r* is given by o The equation of a circle whose centre is at origin and whose radius is *r* is given by **Example:** The equation of a circle with centre (–5, 3) and radius 6 is given by [(*x* – (–5)]<sup>2</sup> + (*y* – 3)<sup>2</sup> = (6)<sup>2</sup> ⇒ (*x* + 5)<sup>2</sup> + (*y* – 3)<sup>2</sup> = 36 #### **Parabola** A parabola is the set of all points in a plane that are equidistant from a fixed line and a fixed point (not on the line in the plane). - o The fixed line is called the directrix. - o The fixed point F is called the focus. - o The line through the focus and perpendicular to the directrix is called the axis of the parabola. - o The point of intersection of parabola with the axis is called the vertex of the parabola. - o The line segment that is perpendicular to the axis of the parabola through the focus and whose end points lie on the parabola is called the latus rectum of the parabola.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Conic Sections**",
+    "section": "**Circle**",
+    "subsection": null,
+    "associated_elements": [
+      "formula_134c437f",
+      "formula_ce073b90",
+      "formula_49878620"
+    ],
+    "enriched_text": "This chunk defines a circle and its properties, including its equation, and introduces the definition and key components of a parabola. What is the definition of a circle? What is the general equation of a circle with center (h, k) and radius r? What are the fixed line and fixed point called in the definition of a parabola?"
+  },
+  {
+    "chunk_id": "c463822a-b9e4-4205-a0c4-0c5b7c64cf52",
+    "text": "**Example:** Consider a parabola *x* <sup>2</sup> = –16*y*. Comparing the parabola with *x* <sup>2</sup> = –4*ay* Here, 4*a* = 16 ⇒ *a* = 4 - o Coordinates of vertex = (0, 0) - o Coordinates of focus = (0, –4) - o Equation of directrix is *y* = 4 - o Length of latus rectum = 4 × 4 = 16 - o Equation of axis is *x* = 0 If the fixed point lies on the fixed line, then the set of points in the plane that are equidistant from the fixed point and the fixed line is a straight line through the fixed point and perpendicular to the fixed line. We call this straight line the degenerate case of parabola. #### **Ellipse** An ellipse is the set of all points in a plane, the sum of whose distances from two fixed points in the plane is a constant. - o The two fixed points are called the foci. - o The constant, which is the sum of the distances of a point on the ellipse from the two fixed points, is always greater than the distance between the two fixed points. - o The mid-point of the line segment joining the foci is called the centre of the ellipse. - o The line segment through the foci of the ellipse is called the major axis and the line segment through the centre and perpendicular to the major axis is called the minor axis. - o The end points of the major axis are called the vertices of the ellipse. - o The eccentricity of the ellipse is the ratio of the distances from the centre of the ellipse to one of the foci and to one of the vertices of the ellipse. - o An ellipse is symmetric with respect to both the coordinate axes. - o The line segment that is perpendicular to the major axis of the ellipse through the focus and whose end points lie on the ellipse is called the latus rectum of the ellipse.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Conic Sections**",
+    "section": "**Standard equations of parabola**",
+    "subsection": null,
+    "associated_elements": [
+      "figure_69acdcff",
+      "figure_9621f0f9",
+      "figure_c3b19c9b",
+      "figure_35ff0635",
+      "figure_f4a185a6"
+    ],
+    "enriched_text": "This chunk defines an ellipse as the set of points equidistant from two fixed points (foci), and details its properties including center, major/minor axes, vertices, eccentricity, and latus rectum, while also briefly mentioning the degenerate case of a parabola. What is the definition of an ellipse in terms of distances from two fixed points? What are the foci of an ellipse, and what is the relationship between the sum of distances and the distance between the foci? What are the definitions of the center, major axis, minor axis, vertices, eccentricity, and latus rectum of an ellipse?"
+  },
+  {
+    "chunk_id": "1a4e2018-41e8-4b6f-aa1d-45c93b6685b6",
+    "text": "**Example:** Consider the ellipse 9*x* <sup>2</sup> + 4*y* <sup>2</sup> = 36. can be rewritten as $\\frac{x^2}{4} + \\frac{y^2}{9} = 1$ Comparing with standard form of ellipse . Here *a* = 3 and *b* = 2 $\\Rightarrow c^2 = (3)^2 - (2)^2 = 0$ • Eccentricity, - o Coordinates of the centre = (0, 0) - o Coordinates of the vertices = (0, ±*a*) = (0, ±3) - o Coordinates of the foci = (0, ± *c*) = - o Length of the major axis = 2*a* = 2 × 3 = 6 - o Length of the minor axis = 2*b* = 2 × 2 = 4 #### **Hyperbola** A hyperbola is the set of all points in a plane, the difference of whose distances from two fixed points in the plane is a constant. - o The two fixed points are called the foci. - o The constant, which is the difference of the distances of a point on the hyperbola from the two fixed points, is always less than the distance between the two fixed points. - o The mid-point of the line segment joining the foci is called the centre of the hyperbola. - o The line through the foci is called the transverse axis and the line through the centre and perpendicular to the transverse axis is called the conjugate axis. - o The points at which the hyperbola intersects the transverse axis are called the vertices of the hyperbola. - o The eccentricity of the hyperbola is the ratio of the distances from the centre of the hyperbola to one of the foci and to one of the vertices of the hyperbola. - o A hyperbola is symmetric with respect to both the coordinate axes. - o The line segment that is perpendicular to the transverse axis through the focus and whose end points lie on the hyperbola is called the latus rectum of the hyperbola. - **Standard equations of hyperbola:** **Example:** Consider the hyperbola 16*x* <sup>2</sup> – 9*y* <sup>2</sup> = 144. can be rewritten as $\\frac{x^2}{9} - \\frac{y^2}{16} = 1$ Comparing with standard form of hyperbola . Here, *a* = 3 and *b* = 4. Now, $\\therefore c = \\sqrt{(3)^2 + (4)^2} = \\sqrt{9 + 16} = \\sqrt{25} = 5$ - o Eccentricity - o Coordinates of the centre = (0, 0) - o Coordinates of the vertices = (±*a*, 0) = (±3, 0)",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Standard equations of ellipse:**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "table_d1c8701c",
+      "figure_21d737af",
+      "table_51ce8d69",
+      "formula_4d91f818",
+      "formula_cc7cc7e1",
+      "formula_cf5dc3ce",
+      "formula_14c2bb1c",
+      "formula_cf9f0d7b",
+      "figure_d305f07f",
+      "figure_6630f10a",
+      "formula_4a72f910",
+      "formula_1faa8ef7"
+    ],
+    "enriched_text": "This chunk defines a hyperbola, its key components like foci, center, axes, vertices, eccentricity, and latus rectum, and provides an example of calculating these for a given hyperbola equation. What is the definition of a hyperbola? What are the foci, center, transverse axis, and conjugate axis of a hyperbola? How are the vertices, eccentricity, and latus rectum of a hyperbola defined?"
+  },
+  {
+    "chunk_id": "948e334d-9820-4021-b871-cc9dd7ece62e",
+    "text": "of hyperbola . Here, *a* = 3 and *b* = 4. Now, $\\therefore c = \\sqrt{(3)^2 + (4)^2} = \\sqrt{9 + 16} = \\sqrt{25} = 5$ - o Eccentricity - o Coordinates of the centre = (0, 0) - o Coordinates of the vertices = (±*a*, 0) = (±3, 0) - o Coordinates of foci = (±*c*, 0) = (±5, 0) - o Length of transverse axis = 2*a* = 2 × 3 = 6 - o Length of conjugate axis = 2*b* = 2 × 4 = 8 - o Distance between foci = 2*c* = 2 × 5 = 10 - o Length of latus rectum A hyperbola having equal lengths of both the axes i.e., transverse and conjugate (*a* = *b*) is called an equilateral hyperbola.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Standard equations of ellipse:**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "table_d1c8701c",
+      "figure_21d737af",
+      "table_51ce8d69",
+      "formula_4d91f818",
+      "formula_cc7cc7e1",
+      "formula_cf5dc3ce",
+      "formula_14c2bb1c",
+      "formula_cf9f0d7b",
+      "figure_d305f07f",
+      "figure_6630f10a",
+      "formula_4a72f910",
+      "formula_1faa8ef7"
+    ],
+    "enriched_text": "This chunk details the calculation of various parameters of a hyperbola given its semi-major and semi-minor axes, including eccentricity, coordinates of the center, vertices, and foci, as well as the lengths of the transverse and conjugate axes, distance between foci, and the definition of an equilateral hyperbola. Given a hyperbola with a=3 and b=4, what is the value of c? For a hyperbola with a=3 and b=4, what are the coordinates of the vertices? What is an equilateral hyperbola?"
+  }
+]

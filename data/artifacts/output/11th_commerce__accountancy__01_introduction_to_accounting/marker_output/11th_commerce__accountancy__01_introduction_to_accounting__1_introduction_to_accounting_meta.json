@@ -1,0 +1,676 @@
+{
+  "table_of_contents": [
+    {
+      "title": "CHAPTER 1",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          249.982421875,
+          76.7471923828125
+        ],
+        [
+          326.1199951171875,
+          76.7471923828125
+        ],
+        [
+          326.1199951171875,
+          91.7471923828125
+        ],
+        [
+          249.982421875,
+          91.7471923828125
+        ]
+      ]
+    },
+    {
+      "title": "INTRODUCTION TO ACCOUNTING",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          173.57000732421875,
+          102.54718017578125
+        ],
+        [
+          403.49005126953125,
+          102.54718017578125
+        ],
+        [
+          403.49005126953125,
+          117.54718017578125
+        ],
+        [
+          173.57000732421875,
+          117.54718017578125
+        ]
+      ]
+    },
+    {
+      "title": "Functions of Accounting",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          76.58401489257812,
+          575.7383117675781
+        ],
+        [
+          220.15200805664062,
+          575.7383117675781
+        ],
+        [
+          220.15200805664062,
+          588.747802734375
+        ],
+        [
+          76.58401489257812,
+          588.747802734375
+        ]
+      ]
+    },
+    {
+      "title": "Branches of Accounting",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          71.880859375,
+          206.92828369140625
+        ],
+        [
+          212.2439727783203,
+          206.92828369140625
+        ],
+        [
+          212.2439727783203,
+          219.937744140625
+        ],
+        [
+          71.880859375,
+          219.937744140625
+        ]
+      ]
+    },
+    {
+      "title": "Accountancy",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          70.716796875,
+          503.4982604980469
+        ],
+        [
+          157.2119903564453,
+          503.4982604980469
+        ],
+        [
+          157.2119903564453,
+          516.5077514648438
+        ],
+        [
+          70.716796875,
+          516.5077514648438
+        ]
+      ]
+    },
+    {
+      "title": "Difference Between Book Keeping and Accounting",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          76.24609375,
+          76.46826171875
+        ],
+        [
+          354.45703125,
+          76.46826171875
+        ],
+        [
+          354.45703125,
+          89.47772216796875
+        ],
+        [
+          76.24609375,
+          89.47772216796875
+        ]
+      ]
+    },
+    {
+      "title": "Objectives of Accounting",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          76.58399200439453,
+          294.7982177734375
+        ],
+        [
+          223.64393615722656,
+          294.7982177734375
+        ],
+        [
+          223.64393615722656,
+          307.80767822265625
+        ],
+        [
+          76.58399200439453,
+          307.80767822265625
+        ]
+      ]
+    },
+    {
+      "title": "Advantages of Accounting",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          76.58399200439453,
+          474.0982971191406
+        ],
+        [
+          228.79193115234375,
+          474.0982971191406
+        ],
+        [
+          228.79193115234375,
+          487.1077880859375
+        ],
+        [
+          76.58399200439453,
+          487.1077880859375
+        ]
+      ]
+    },
+    {
+      "title": "Limitations of Accounting",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          76.58399200439453,
+          607.8082885742188
+        ],
+        [
+          228.15625,
+          607.8082885742188
+        ],
+        [
+          228.15625,
+          620.8177947998047
+        ],
+        [
+          76.58399200439453,
+          620.8177947998047
+        ]
+      ]
+    },
+    {
+      "title": "Accounting Information",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          75.6640625,
+          120.04827880859375
+        ],
+        [
+          219.3479766845703,
+          120.04827880859375
+        ],
+        [
+          219.3479766845703,
+          133.0577392578125
+        ],
+        [
+          75.6640625,
+          133.0577392578125
+        ]
+      ]
+    },
+    {
+      "title": "Qualitative Characteristics of Accounting Information",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          76.24609375,
+          203.4482421875
+        ],
+        [
+          370.1279602050781,
+          203.4482421875
+        ],
+        [
+          370.1279602050781,
+          216.45770263671875
+        ],
+        [
+          76.24609375,
+          216.45770263671875
+        ]
+      ]
+    },
+    {
+      "title": "Users of Accounting Information",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          76.24609375,
+          419.5982666015625
+        ],
+        [
+          262.86199951171875,
+          419.5982666015625
+        ],
+        [
+          262.86199951171875,
+          432.6077575683594
+        ],
+        [
+          76.24609375,
+          432.6077575683594
+        ]
+      ]
+    },
+    {
+      "title": "Basic Terms in Accounting",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          72.02399444580078,
+          76.46826171875
+        ],
+        [
+          225.72799682617188,
+          76.46826171875
+        ],
+        [
+          225.72799682617188,
+          89.47772216796875
+        ],
+        [
+          72.02399444580078,
+          89.47772216796875
+        ]
+      ]
+    },
+    {
+      "title": "Classification of Assets",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          103.6015625,
+          163.38287353515625
+        ],
+        [
+          240.9609375,
+          163.38287353515625
+        ],
+        [
+          240.9609375,
+          176.49774169921875
+        ],
+        [
+          103.6015625,
+          176.49774169921875
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          129.2109375,
+          414.421875
+        ],
+        [
+          545.9453125,
+          414.421875
+        ],
+        [
+          545.9453125,
+          493.359375
+        ],
+        [
+          129.2109375,
+          493.359375
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          85
+        ],
+        [
+          "Line",
+          26
+        ],
+        [
+          "ListItem",
+          10
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Text",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          69
+        ],
+        [
+          "Line",
+          25
+        ],
+        [
+          "ListItem",
+          6
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          69
+        ],
+        [
+          "Line",
+          25
+        ],
+        [
+          "ListItem",
+          14
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Text",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          83
+        ],
+        [
+          "Line",
+          28
+        ],
+        [
+          "TableCell",
+          12
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "ListItem",
+          4
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          103
+        ],
+        [
+          "TableCell",
+          87
+        ],
+        [
+          "Line",
+          39
+        ],
+        [
+          "Table",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          68
+        ],
+        [
+          "Line",
+          19
+        ],
+        [
+          "ListItem",
+          6
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          73
+        ],
+        [
+          "Line",
+          19
+        ],
+        [
+          "ListItem",
+          6
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          97
+        ],
+        [
+          "Line",
+          24
+        ],
+        [
+          "ListItem",
+          13
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/11th_commerce__accountancy__01_introduction_to_accounting__1_introduction_to_accounting"
+}

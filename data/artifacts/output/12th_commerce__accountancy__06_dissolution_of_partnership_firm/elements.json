@@ -1,0 +1,134 @@
+{
+  "table_fd19265b": {
+    "elem_id": "table_fd19265b",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Dissolution of Partnership Firm**",
+    "section": null,
+    "subsection": "**Difference Between Dissolution of Partnership and Dissolution of Partnership Firm**",
+    "raw_content": "| Basis of<br>Difference             | Dissolution of Partnership                                                                                                 | Dissolution of Partnership firm                                                                                  |\n|------------------------------------|----------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|\n| Meaning                            | It means change in the partnership deed<br>(or the agreement) among the partners.                                          | It means that the business is wound up<br>and the firm is dissolved.                                             |\n| Discontinuation                    | Business is not discontinued.                                                                                              | Business is discontinued, as the firm is<br>dissolved.                                                           |\n| Closure of<br>Books of<br>Accounts | Books of accounts are not closed<br>forever, as there is only change in the<br>existing agreement between the<br>partners. | Books of accounts are closed, as the<br>business is discontinued.                                                |\n| Assets and<br>Liabilities          | In this case, the assets and liabilities<br>are revalued.                                                                  | In this case, all the assets are sold off in<br>order to pay the liabilities of the business.                    |\n| Role of<br>Court                   | There is no intervention by the court.                                                                                     | Dissolution of a partnership firm may be<br>done with the consent of the court.                                  |\n| Nature                             | It is voluntary in nature.                                                                                                 | It may be voluntary (as per the discretion<br>of the partners) or compulsory (as per the<br>order of the court). |\n| Effect                             | It may or may not involve dissolution<br>of the firm.                                                                      | It necessarily involves dissolution of<br>both the partnership as well as of the<br>partnership firm.            |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_232dc7ca": {
+    "elem_id": "table_232dc7ca",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Dissolution of Partnership Firm**",
+    "section": null,
+    "subsection": "**Difference Between Realisation and Revaluation**",
+    "raw_content": "| Basis of<br>Difference | Realisation Account                                                                       | Revaluation Account                                                                                                                                        |\n|------------------------|-------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| Meaning                | It records the sale of various assets and<br>payment of various liabilities.              | It records the effect of revaluation of<br>assets and liabilities on the eve of<br>admission, retirement, death and change<br>in the profit sharing ratio. |\n| Time                   | Prepared at the time of dissolution of<br>firm.                                           | It is prepared when admission/<br>retirement/death or change in profit<br>sharing ratio takes place.                                                       |\n| Objective              | To ascertain<br>profit or loss on<br>realisation of assets and payment of<br>liabilities. | To find out profit or loss on revaluation<br>of assets and liabilities.                                                                                    |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_928db487": {
+    "elem_id": "table_928db487",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Dissolution of Partnership Firm**",
+    "section": null,
+    "subsection": "**Difference Between Realisation and Revaluation**",
+    "raw_content": "| Amount  | Assets and liabilities are shown at<br>their<br>book-value. | Increase or decrease in the value of<br>assets and liabilities are shown in this |\n|---------|-------------------------------------------------------------|----------------------------------------------------------------------------------|\n|         |                                                             | account.                                                                         |\n| Records | All assets and liabilities are recorded                     | Only those assets and liabilities are                                            |\n|         | here.                                                       | recorded here whose values have                                                  |\n|         |                                                             | changed over a period of time.                                                   |\n| Effect  | All accounts of assets and liabilities                      | No account is closed on revaluation of                                           |\n|         | are closed.                                                 | assets and liabilities.                                                          |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_d5ad691e": {
+    "elem_id": "table_d5ad691e",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Dissolution of Partnership Firm**",
+    "section": "**Realisation Account**",
+    "subsection": null,
+    "raw_content": "| Realisation of Liabilities              | Realisation of Assets                  |  |\n|-----------------------------------------|----------------------------------------|--|\n| Cash/ Bank (if liabilities paid-off in  | Cash/Bank (if assets sold-off for      |  |\n| cash/cheque)                           | cash/cheque)                           |  |\n| Partner's Capital A/c (if liabilities   | Partner's Capital A/c (if assets taken |  |\n| paid by partner)                        | over by partner)                       |  |\n| Cash/Bank/Partner's Capital A/c (if     | Cash/Bank/Partner's Capital A/c (if    |  |\n| unrecorded liabilities paid in          | unrecorded asset sold for cash/bank/   |  |\n| cash/bank/ paid by Partner)             | taken over by Partner)                 |  |\n| Partner's Capital A/c (If               |                                        |  |\n| Remuneration paid by firm to partner    |                                        |  |\n| to carry out Realisation work)          |                                        |  |\n| Cash/Bank A/c (if Realisation           |                                        |  |\n| expenses are borne and paid by<br>firm) |                                        |  |\n| Profit on Realisation **                | Loss on Realisation **                 |  |\n| A's Capital/Current A/c<br>–            | A's Capital/Current A/c<br>–           |  |\n| B's Capital/Current A/c<br>–            | B's Capital/Current A/c<br>–           |  |\n| C's Capital/Current A/c<br>–            | C's Capital/Current A/c<br>–           |  |\n|                                         |                                        |  |\n|                                         |                                        |  |\n|                                         |                                        |  |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_e92e8866": {
+    "elem_id": "figure_e92e8866",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Dissolution of Partnership Firm**",
+    "section": "**Realisation Account**",
+    "subsection": "**Treatment of Goodwill**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_e92e8866.png"
+  },
+  "figure_ca70c927": {
+    "elem_id": "figure_ca70c927",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Dissolution of Partnership Firm**",
+    "section": "**Realisation Account**",
+    "subsection": "**Treatment of Goodwill**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_ca70c927.png"
+  },
+  "table_fef0a65a": {
+    "elem_id": "table_fef0a65a",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Dissolution of Partnership Firm**",
+    "section": "**Realisation Account**",
+    "subsection": "**Treatment of Workmen Compensation Fund and Contingency Reserve**",
+    "raw_content": "| Dr.                                                              |              |                           | Cr.          |\n|------------------------------------------------------------------|--------------|---------------------------|--------------|\n| Particulars                                                      | Amount<br>Rs | Particulars               | Amount<br>Rs |\n| Liabilities Realised<br>Cash/Bank (Workmen<br>Compensation Fund) | 4,000        | Workmen Compensation Fund | 4,000        |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_431c3838": {
+    "elem_id": "table_431c3838",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Dissolution of Partnership Firm**",
+    "section": "**Realisation Account**",
+    "subsection": "**Treatment of Workmen Compensation Fund and Contingency Reserve**",
+    "raw_content": "| Dr.         |   |   |   |             |       |       | Cr.   |\n|-------------|---|---|---|-------------|-------|-------|-------|\n| Particulars | A | B | C | Particulars | A     | B     | C     |\n|             |   |   |   | WCF<br>*    | 2,000 | 2,000 | 2,000 |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_43a99e4c": {
+    "elem_id": "table_43a99e4c",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Partner's Loan Account**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Dr.         |              |             | Cr.          |\n|-------------|--------------|-------------|--------------|\n| Particulars | Amount<br>Rs | Particulars | Amount<br>Rs |\n|             |              | Balance b/d | -            |\n| Cash/Bank   | -            |             |              |\n|             | -            |             | -            |\n|             |              |             |              |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_91b9e8e9": {
+    "elem_id": "table_91b9e8e9",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Partner's Loan Account**",
+    "section": "**Partners' Capital A/c**",
+    "subsection": null,
+    "raw_content": "| Dr.                                                                                             |   |   |   |                                                                                            |   |   | Cr. |\n|-------------------------------------------------------------------------------------------------|---|---|---|--------------------------------------------------------------------------------------------|---|---|-----|\n| Particulars                                                                                     | A | B | C | Particulars                                                                                | A | B | C   |\n| Profit and Loss<br>(Debit Balance)                                                              | _ | _ | _ | Balance B/d                                                                                | _ | _ | _   |\n| Deferred Revenue<br>Expenditure                                                                 | _ | _ | _ | General Reserve/ Reserve<br>Fund                                                           | _ | _ | _   |\n| (Advertisement Expenditure)                                                                     |   |   |   | Profit and Loss (Credit<br>Balance)                                                        | _ | _ | _   |\n| Realisation Loss                                                                                | _ | _ | _ | Realisation<br>Profit                                                                      | _ | _ | _   |\n| Assets<br>(If taken over by Partners)                                                           | _ | _ | _ | Liabilities (If taken paid<br>off<br>by Partners)                                          | _ | _ | _   |\n| Cash/Bank-<br>Realisation<br>Expenses<br>(if expenses are paid by firm<br>and borne by partner) | _ | _ | _ | Realisation-<br>Remuneration<br>(paid by firm to partner to<br>carry out Realisation work) | _ | _ | _   |\n|                                                                                                 |   |   |   | Workmen's Compensation<br>Fund*                                                            | _ | _ | _   |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_1a0695d5": {
+    "elem_id": "table_1a0695d5",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Partner's Loan Account**",
+    "section": "**Partners' Capital A/c**",
+    "subsection": null,
+    "raw_content": "|                                                         |   |   |   | Investment Fluctuation<br>Fund*                                    | _ | _ | _ |\n|---------------------------------------------------------|---|---|---|--------------------------------------------------------------------|---|---|---|\n|                                                         |   |   |   | Contingency Reserve*                                               | _ | _ | _ |\n| Cash/Bank-<br>Final Payment<br>(If Cr. Side > Dr. side) | _ | _ | _ | Cash/Bank-<br>Deficiency in<br>Capital<br>(If Dr. side > Cr. Side) | _ | _ | _ |\n|                                                         |   |   |   |                                                                    |   |   |   |\n|                                                         |   |   |   |                                                                    |   |   |   |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_9328ab20": {
+    "elem_id": "table_9328ab20",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Partner's Loan Account**",
+    "section": "**Cash/Bank Account**",
+    "subsection": null,
+    "raw_content": "| Particulars                       | Amount<br>Rs | Particulars                  | Amount<br>Rs |\n|-----------------------------------|--------------|------------------------------|--------------|\n| Balance b/d                       |              | Realisation                  |              |\n| Realisation<br>A/c                |              | (Liabilities Paid-off)       |              |\n| (All Assets realised)             |              | Realisation (Expenses)       |              |\n|                                   |              | Partner's Capital            |              |\n| Cash A/c#<br>(for deposit of cash |              | A's Capital<br>-             |              |\n| into bank)                        |              |                              |              |\n|                                   |              | B's Capital<br>-             |              |\n|                                   |              | C's Capital<br>-             | -            |\n|                                   |              | Partner's Loan-<br>Repayment |              |\n|                                   |              |                              |              |\n|                                   |              |                              |              |\n|                                   |              |                              |              |\n|                                   | **           |                              | **           |\n|                                   |              |                              |              |",
+    "caption": null,
+    "file_path": null
+  }
+}

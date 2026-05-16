@@ -1,0 +1,78 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Adverbs",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          268.9453125,
+          72.703125
+        ],
+        [
+          341.9779968261719,
+          72.703125
+        ],
+        [
+          341.9779968261719,
+          91.9700927734375
+        ],
+        [
+          268.9453125,
+          91.9700927734375
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Figure",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Line",
+          1
+        ],
+        [
+          "Span",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/12th_commerce__english__05_adverbs__adverbs"
+}

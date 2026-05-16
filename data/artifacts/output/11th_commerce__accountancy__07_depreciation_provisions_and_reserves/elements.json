@@ -1,0 +1,123 @@
+{
+  "formula_ee3affe5": {
+    "elem_id": "formula_ee3affe5",
+    "type": "formula",
+    "page": 1,
+    "chapter": "**DEPRECIATION, PROVISIONS AND RESERVES**",
+    "section": "**Methods of providing/charging depreciation**",
+    "subsection": null,
+    "raw_content": "$$Depreciation (p.a.) = \\frac{Original cost - Scrap Value}{Estimate Life (in years)}$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_827ecc45": {
+    "elem_id": "formula_827ecc45",
+    "type": "formula",
+    "page": 1,
+    "chapter": "**DEPRECIATION, PROVISIONS AND RESERVES**",
+    "section": "**Methods of providing/charging depreciation**",
+    "subsection": null,
+    "raw_content": "$$\\left(\\text{Opening Balance / Book Value of Asset}\\right) \\times \\frac{\\text{Rate of Depreciation}}{100}$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_182c5122": {
+    "elem_id": "formula_182c5122",
+    "type": "formula",
+    "page": 1,
+    "chapter": "**DEPRECIATION, PROVISIONS AND RESERVES**",
+    "section": "**Methods of providing/charging depreciation**",
+    "subsection": null,
+    "raw_content": "$$\\left(1 - \\sqrt[n]{\\frac{S}{C}}\\right) \\times 100$$",
+    "caption": null,
+    "file_path": null
+  },
+  "table_4d574c01": {
+    "elem_id": "table_4d574c01",
+    "type": "table",
+    "page": 1,
+    "chapter": "**DEPRECIATION, PROVISIONS AND RESERVES**",
+    "section": "**Methods of recording depreciation/accounting treatment of depreciation**",
+    "subsection": null,
+    "raw_content": "| Without Maintaining Provision for               | Maintaining Provision for Depreciation |                                              |     |  |\n|-------------------------------------------------|----------------------------------------|----------------------------------------------|-----|--|\n| Depreciation Account                            |                                        | Account                                      |     |  |\n| Asset A/c                                       | Dr.                                    | Asset A/c                                    | Dr. |  |\n| To Cash/Bank/Creditors A/c                      |                                        | To Cash/Bank/Creditors A/c                   |     |  |\n| (Asset purchased)                               |                                        | (Asset purchased)                            |     |  |\n| Depreciation A/c                                | Dr.                                    | Depreciation A/c                             | Dr. |  |\n| To Asset A/c                                    |                                        | To Provision for Depreciation/               |     |  |\n| (Depreciation charged)                          |                                        | Accumulated depreciation A/c                 |     |  |\n|                                                 |                                        | (Depreciation charged)                       |     |  |\n| Profit and loss A/c                             | Dr.                                    | Profit and loss A/c                          | Dr. |  |\n| To Depreciation A/c                             |                                        | To Depreciation A/c                          |     |  |\n| (Depreciation transferred<br>to Profit and Loss |                                        | (Depreciation transferred to Profit and Loss |     |  |\n| Account)                                        |                                        | Account)                                     |     |  |\n|                                                 |                                        |                                              |     |  |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_422725f4": {
+    "elem_id": "table_422725f4",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Asset Account when depreciation is deducted from (credited to) Asset Account Asset Account**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "|      |                                   |      | Amount |      |                                 |      | Amount |\n|------|-----------------------------------|------|--------|------|---------------------------------|------|--------|\n| Date | Particulars                       | L.F. | Rs     | Date | Particulars                     | L.F. | Rs     |\n|      | Balance b/d                       |      |        |      | Depreciation A/c                |      |        |\n|      | (Opening balance/book value)      |      |        |      |                                 |      |        |\n|      | Cash/Bank/Debtors A/c             |      |        |      | Bank/Cash/Creditors A/c         |      |        |\n|      | (Purchase of Asset)               |      |        |      | (Sale of Asset)                 |      |        |\n|      | Profit and Loss A/c               |      |        |      | Profit and Loss A/c             |      |        |\n|      | (Profit on sale of asset, if any) |      |        |      | (Loss on sale of Asset, if any) |      |        |\n|      |                                   |      |        |      | Balance c/d                     |      |        |\n|      |                                   |      |        |      | (Closing balance)               |      |        |\n|      |                                   |      |        |      |                                 |      |        |\n|      |                                   |      |        |      |                                 |      |        |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_6e433076": {
+    "elem_id": "table_6e433076",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Asset Account when depreciation is** *not* **deducted from (credited to) Asset Account Asset Account**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "|      |                                                         |      | Amount |      |                                                                                                                                                             |      | Amount |\n|------|---------------------------------------------------------|------|--------|------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|------|--------|\n| Date | Particulars                                             | L.F. | Rs     | Date | Particulars                                                                                                                                                 | L.F. | Rs     |\n|      | Balance b/d                                             |      |        |      | *Accumulated Dep./                                                                                                                                          |      |        |\n|      | Bank/Cash/Debtors A/c                                   |      |        |      | Provision for Dep. A/c                                                                                                                                      |      |        |\n|      | (Purchase price plus<br>expense                         |      |        |      | (Depreciation of asset being                                                                                                                                |      |        |\n|      | on purchase of asset)                                   |      |        |      | sold, transferred from Asset                                                                                                                                |      |        |\n|      |                                                         |      |        |      | Disposal Account)                                                                                                                                           |      |        |\n|      |                                                         |      |        |      | Asset Disposal A/c<br>(Original cost of asset sold,<br>if it is sold through Asset<br>Disposal Account)<br>Or<br>Bank/Cash/Creditors A/c<br>(Sale of Asset) |      |        |\n|      | Profit and Loss A/c(Profit<br>on sale of asset, if any) |      |        |      | Profit and Loss A/c<br>(Loss on sale of asset, if any)                                                                                                      |      |        |\n|      |                                                         |      |        |      | Balance c/d<br>(Closing balance)                                                                                                                            |      |        |\n|      |                                                         |      |        |      |                                                                                                                                                             |      |        |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_ee06646d": {
+    "elem_id": "table_ee06646d",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Asset Account when depreciation is** *not* **deducted from (credited to) Asset Account Asset Account**",
+    "section": null,
+    "subsection": "**Provision for Depreciation or Accumulated Depreciation Account**",
+    "raw_content": "|      |                               |      | Amount |      |                              |      | Amount |\n|------|-------------------------------|------|--------|------|------------------------------|------|--------|\n| Date | Particulars                   | L.F. | Rs     | Date | Particulars                  | L.F. | Rs     |\n|      | *Asset A/c (Accumulated       |      |        |      | Balance b/d                  |      |        |\n|      | depreciation on the asset     |      |        |      |                              |      |        |\n|      | sold, if it is transferred to |      |        |      |                              |      |        |\n|      | the Asset Account)            |      |        |      |                              |      |        |\n|      | Or                            |      |        |      | Depreciation A/c             |      |        |\n|      | **Asset Disposal A/c          |      |        |      | (Depreciation charged on all |      |        |\n|      | (Accumulated depreciation     |      |        |      | assets during an accounting  |      |        |\n|      | on the asset sold, if it is   |      |        |      | period)                      |      |        |\n|      | transferred to Asset          |      |        |      |                              |      |        |\n|      | Disposal Account)             |      |        |      |                              |      |        |\n|      | Balance c/d                   |      |        |      |                              |      |        |\n|      | (Balancing figure)            |      |        |      |                              |      |        |\n|      |                               |      |        |      |                              |      |        |\n|      |                               |      |        |      |                              |      |        |\n|      |                               |      |        |      |                              |      |        |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_da7c6a2e": {
+    "elem_id": "table_da7c6a2e",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Asset Account when depreciation is** *not* **deducted from (credited to) Asset Account Asset Account**",
+    "section": null,
+    "subsection": "**Asset Disposal Account**",
+    "raw_content": "|      |                                                          |      | Amount |      |                                                                                                                      |      | Amount |\n|------|----------------------------------------------------------|------|--------|------|----------------------------------------------------------------------------------------------------------------------|------|--------|\n| Date | Particulars                                              | L.F. | Rs     | Date | Particulars                                                                                                          | L.F. | Rs     |\n|      | Machinery A/c                                            |      |        |      | **Provision for dep./                                                                                                |      |        |\n|      | (Purchase price plus<br>expense                          |      |        |      | Accumulated dep. A/c                                                                                                 |      |        |\n|      | incurred on purchase of                                  |      |        |      | (Accumulated depreciation                                                                                            |      |        |\n|      | asset)                                                   |      |        |      | of asset being sold)                                                                                                 |      |        |\n|      | Profit and Loss A/c (Profit<br>on sale of asset, if any) |      |        |      | Bank/Cash/Debtors A/c<br>(Sale price of Asset)<br>Profit and loss A/c (Loss<br>occurred on sale of Asset, if<br>any) |      |        |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_5920879b": {
+    "elem_id": "table_5920879b",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Asset Account when depreciation is** *not* **deducted from (credited to) Asset Account Asset Account**",
+    "section": null,
+    "subsection": "**Asset Disposal Account**",
+    "raw_content": "| Date | Particulars                  | L.F. | Amount | Date | Particulars                     | L.F. | Amount |\n|------|------------------------------|------|--------|------|---------------------------------|------|--------|\n|      |                              |      | Rs     |      |                                 |      | Rs     |\n|      | Machinery A/c                |      |        |      | Bank/Cash/Debtors A/c           |      |        |\n|      | (Book value of asset sold)   |      |        |      | (Sale of asset)                 |      |        |\n|      |                              |      |        |      |                                 |      |        |\n|      | Profit and loss A/c          |      |        |      | Profit and Loss A/c             |      |        |\n|      | (Profit on sale of asset, if |      |        |      | (Loss on sale of asset, if any) |      |        |\n|      | any)                         |      |        |      |                                 |      |        |\n|      |                              |      |        |      |                                 |      |        |\n|      |                              |      |        |      |                                 |      |        |\n|      |                              |      |        |      |                                 |      |        |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_9ac7c5a4": {
+    "elem_id": "table_9ac7c5a4",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Asset Account when depreciation is** *not* **deducted from (credited to) Asset Account Asset Account**",
+    "section": null,
+    "subsection": "**Asset Disposal Account**",
+    "raw_content": "| Provisions           |     | Reserves                       |     |\n|----------------------|-----|--------------------------------|-----|\n| Profit and Loss A/c  | Dr. | Profit and Loss Or Profit      |     |\n| To Provision forA/c  |     | and Loss Appropriation A/c     | Dr. |\n| (Provision made for) |     | To Reserve forA/c              |     |\n|                      |     | (Amount transferred toReserve) |     |\n|                      |     |                                |     |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_8ef46524": {
+    "elem_id": "table_8ef46524",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Asset Account when depreciation is** *not* **deducted from (credited to) Asset Account Asset Account**",
+    "section": null,
+    "subsection": "*Revenue Reserves*",
+    "raw_content": "| Point of Difference | Provision                              | Reserves                              |\n|---------------------|----------------------------------------|---------------------------------------|\n| Source              | It is made against profit              | It is made out of profit              |\n| Conditions          | It can be made even if the firm incurs | It is made only if the firm earns     |\n|                     | loss                                   | profit, after deducting all expenses  |\n|                     |                                        | and losses                            |\n| Purpose             | These are specific, i.e. can be used   | These can be both specific as well as |\n|                     | only for specific purpose.             | general                               |\n| Liabilities         | These are made to meet the known       | These are used for<br>meeting         |\n|                     | liabilities but the amount of these    | contingent liabilities.               |\n|                     | liabilities cannot be determined with  |                                       |\n|                     | certainty.                             |                                       |",
+    "caption": null,
+    "file_path": null
+  }
+}

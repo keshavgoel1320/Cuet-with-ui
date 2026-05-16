@@ -1,0 +1,57 @@
+{
+  "figure_d53c14e4": {
+    "elem_id": "figure_d53c14e4",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**CHAPTER – 4**",
+    "section": "*Importance of Planning*",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_d53c14e4.png"
+  },
+  "figure_343fd7b2": {
+    "elem_id": "figure_343fd7b2",
+    "type": "figure",
+    "page": 1,
+    "chapter": "*Limitations of Planning*",
+    "section": "*Planning Process*",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_343fd7b2.png"
+  },
+  "figure_d2899d9f": {
+    "elem_id": "figure_d2899d9f",
+    "type": "figure",
+    "page": 1,
+    "chapter": "*Types of Plans*",
+    "section": "*Planning*",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_d2899d9f.png"
+  },
+  "table_b4ed6a34": {
+    "elem_id": "table_b4ed6a34",
+    "type": "table",
+    "page": 1,
+    "chapter": "*Types of Plans*",
+    "section": "*Differences between the Different Types of Plans*",
+    "subsection": null,
+    "raw_content": "| Basis   | Policies               | Strategies           | Procedures          | Methods                |\n|---------|------------------------|----------------------|---------------------|------------------------|\n| Meaning | They are general       | They are             | They are routine    | They consider one      |\n|         | statements that        | comprehensive plans  | steps defined in a  | step of a procedure    |\n|         | channel the efforts of | that provide broad   | chronological order | and define the step    |\n|         | individuals in order   | contours of a        | that are to be      | to be taken for the    |\n|         | to achieve the         | business to          | followed for the    | completion<br>of the   |\n|         | defined objectives.    | accomplish the       | enforcement a       | given task.            |\n|         |                        | desired goals.       | policy.             |                        |\n| Nature  | Less flexible          | Flexible and         | Rigid               | Flexible               |\n|         |                        | temporary            |                     |                        |\n| Focus   | Carrying out the       | Defining the long    | Enforcing a policy  | Completing the         |\n|         | routine functions in a | term scope of        | to attain           | given task efficiently |\n|         | prescribed manner      | business and solving | organisational      |                        |\n|         |                        | challenging problems | objectives          |                        |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_42a3f8cf": {
+    "elem_id": "table_42a3f8cf",
+    "type": "table",
+    "page": 1,
+    "chapter": "*Types of Plans*",
+    "section": "*Planning*",
+    "subsection": null,
+    "raw_content": "| Basis   | Rule                                   | Objectives             | Programme             | Budget                |\n|---------|----------------------------------------|------------------------|-----------------------|-----------------------|\n| Meaning | They are specific                      | These are goals that a | They are detailed     | They are financial    |\n|         | statements that                        | management desires     | statements that       | statements that       |\n|         | define what all is to                  | to achieve.            | include the entire    | define the targets    |\n|         | be done.                               |                        | gamut of activities.  | and policies<br>to be |\n|         |                                        |                        |                       | achieved<br>within a  |\n|         |                                        |                        |                       | specified period.     |\n| Nature  | Rigid and permanent More or less rigid |                        | Less flexible         | Rigid                 |\n| Focus   | Specifying what is to                  | Spelling out general   | Giving the plan       | Quantifying future    |\n|         | be done and what not                   | and broad issues       | details to attain the | facts so as to        |\n|         |                                        |                        | objectives            | compare deviations    |",
+    "caption": null,
+    "file_path": null
+  }
+}

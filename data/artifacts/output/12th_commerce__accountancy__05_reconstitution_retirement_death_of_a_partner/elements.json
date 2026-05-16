@@ -1,0 +1,200 @@
+{
+  "formula_8994a3c3": {
+    "elem_id": "formula_8994a3c3",
+    "type": "formula",
+    "page": 1,
+    "chapter": "**RETIREMENT AND DEATH OF PARTNER**",
+    "section": "**Calculation of New Profit Sharing Ratio**",
+    "subsection": null,
+    "raw_content": "$$A = \\frac{2}{6} \\times \\frac{2}{3} = \\frac{4}{18}$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_dd0da643": {
+    "elem_id": "formula_dd0da643",
+    "type": "formula",
+    "page": 1,
+    "chapter": "**RETIREMENT AND DEATH OF PARTNER**",
+    "section": "**Calculation of New Profit Sharing Ratio**",
+    "subsection": null,
+    "raw_content": "$$A = \\frac{1}{6} \\times \\frac{1}{3} = \\frac{1}{18}$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_76c88c8a": {
+    "elem_id": "formula_76c88c8a",
+    "type": "formula",
+    "page": 1,
+    "chapter": "**RETIREMENT AND DEATH OF PARTNER**",
+    "section": "**Calculation of New Profit Sharing Ratio**",
+    "subsection": null,
+    "raw_content": "$$\\frac{1}{6} + \\frac{1}{18} = \\frac{1}{18}$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_447cf250": {
+    "elem_id": "formula_447cf250",
+    "type": "formula",
+    "page": 1,
+    "chapter": "**RETIREMENT AND DEATH OF PARTNER**",
+    "section": "**Calculation of New Profit Sharing Ratio**",
+    "subsection": null,
+    "raw_content": "$$C = \\frac{-x}{6} \\times \\frac{-3}{3} = \\frac{-18}{18}$$",
+    "caption": null,
+    "file_path": null
+  },
+  "table_1513b946": {
+    "elem_id": "table_1513b946",
+    "type": "table",
+    "page": 1,
+    "chapter": "**RETIREMENT AND DEATH OF PARTNER**",
+    "section": "**Difference between Sacrificing Ratio and Gaining Ratio**",
+    "subsection": null,
+    "raw_content": "| Basis of<br>Difference | Sacrificing Ratio                                                                                                               | Gaining Ratio                                                                                                                                 |\n|------------------------|---------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|\n| Meaning                | It is the ratio in which the old partners<br>agree to sacrifice their share of profit<br>in favour of new partner.              | It is the ratio in which the continuing<br>partners<br>acquire the share of profit<br>from outgoing partner.                                  |\n| Calculation            | Sacrificing Ratio = Old Ratio<br>–<br>New<br>Ratio                                                                              | Gaining Ratio = New Ratio –<br>Old<br>Ratio                                                                                                   |\n| Time                   | It is calculated at the time of<br>admission of new partner.                                                                    | It is calculated at the time of<br>retirement/death of old partner.                                                                           |\n| Objective              | It is calculated to ascertain the share<br>of profit and loss given up by the<br>existing partners in favour of new<br>partner. | It is calculated to ascertain the share<br>of profit and loss acquired by the<br>remaining partners from the retiring<br>or deceased partner. |\n| Effect                 | It reduces the profit share of the<br>existing partners.                                                                        | It increases the profit share of the<br>remaining partners.                                                                                   |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_21ea7b5a": {
+    "elem_id": "table_21ea7b5a",
+    "type": "table",
+    "page": 1,
+    "chapter": "*Situation 2***: If the surrender value of JLP is already appearing in the Old Balance Sheet.**",
+    "section": "**Revaluation A/c**",
+    "subsection": null,
+    "raw_content": "| Particulars                      | Amount<br>Rs | Particulars                                   | Amount<br>Rs |\n|----------------------------------|--------------|-----------------------------------------------|--------------|\n| Decrease in Value of Assets      |              | Increase in Value of Assets                   |              |\n| Increase in Value of Liabilities |              | Decrease in Value of<br>Liabilities           |              |\n| Unrecorded Liabilities           |              |                                               |              |\n| Outstanding Expenses (e.g.       |              | Unrecorded Assets                             |              |\n| Salaries)                        |              | Prepaid Expenses                              |              |\n| Income Received in Advance       |              | Income Earned but not yet<br>received         |              |\n| Revaluation Profit*              |              |                                               |              |\n| A<br>B                           |              | Revaluation Loss <br>A                       |              |\n| (Transferred to the Credit side  |              | B                                             |              |\n| of All Partners' Capital A/c in  |              | (Transferred to the Debit side                |              |\n| Old Ratio)                       |              | of All Partners' Capital A/c<br>in Old Ratio) |              |\n|                                  |              |                                               |              |\n|                                  |              |                                               |              |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_00c34e21": {
+    "elem_id": "table_00c34e21",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Partners' Capital Account- Continuing and Retiring (or Deceased) Partner's Capital Account**",
+    "section": "**Modes of Payment to the Retiring and Deceased Partner**",
+    "subsection": null,
+    "raw_content": "| Modes of Payment to Retiring or Deceased<br>Partner                               | Journal Entries                                                                                               |\n|-----------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------|\n| If the retired/deceased partner is paid in Cash                                   | Retiring/Deceased Partner's Capital A/c<br>Dr.<br>To Cash/Bank A/c                                            |\n| If the retired/deceased partner is paid through<br>Loan (in instalments)          | Retiring/Deceased Partner's Capital A/c<br>Dr.<br>To Retiring/Deceased Partner's Loan A/c                     |\n| If the retired/deceased partner is paid partly in<br>Cash and partly through Loan | Retiring/Deceased Partner's Capital A/c<br>Dr.<br>To Cash/Bank A/c<br>To Retiring/Deceased Partner's Loan A/c |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_8ec38fd1": {
+    "elem_id": "table_8ec38fd1",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Partners' Capital Account- Continuing and Retiring (or Deceased) Partner's Capital Account**",
+    "section": "**Retiring Partner's Loan Account** *or* **Deceased Partner's Executors' Loan Account**",
+    "subsection": null,
+    "raw_content": "| Dr.            |               |              |                                                    |                                                                             | Cr.          |\n|----------------|---------------|--------------|----------------------------------------------------|-----------------------------------------------------------------------------|--------------|\n| Date           | Particulars   | Amount<br>Rs | Date                                               | Particulars                                                                 | Amount<br>Rs |\n| End of<br>Year | Cash/Bank A/c | –            | Date of<br>Death/<br>Retirement<br>For the<br>Year | Retiring/Deceased<br>Partner's<br>Capital/Executor's<br>A/c<br>Interest A/c | –            |\n|                |               |              |                                                    |                                                                             |              |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_728be872": {
+    "elem_id": "table_728be872",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Retiring Partner's Loan Account** *or* **Deceased Partner's Executors' Loan Account**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Date            | Particulars                                     | Amount<br>Rs | Date         | Particulars               | Amount<br>Rs |\n|-----------------|-------------------------------------------------|--------------|--------------|---------------------------|--------------|\n| st<br>1         | Cash A/c (Interest + first                      | –            | Date of      | Retiring/Deceased         | –            |\n| Year            | year instalment)                                |              | Death/       | Partner's                 |              |\n|                 |                                                 |              | Retirement   | Capital/Executors'<br>A/c |              |\n|                 | Balance<br>c/d                                  |              |              | Interest A/c              | –            |\n|                 |                                                 |              |              |                           |              |\n| nd<br>2<br>Year | Cash A/c (Interest +<br>second year instalment) | –            | nd Year<br>2 | Balance<br>b/d            | –            |\n|                 | Balance<br>c/d                                  | –            |              | Interest A/c              | –            |\n|                 |                                                 |              |              |                           |              |\n| Last<br>Year    | Cash A/c (Interest + last<br>year instalment)   | –            | Last Year    | Balance<br>b/d            | –            |\n|                 |                                                 |              |              | Interest A/c              | –            |\n|                 |                                                 |              |              |                           |              |\n|                 |                                                 |              |              |                           |              |",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_81f706cd": {
+    "elem_id": "formula_81f706cd",
+    "type": "formula",
+    "page": 1,
+    "chapter": "**Retirement or Death** *during an Accounting Period* **(other than Jan. 01, Dec. 31, March 31 and April 01)**",
+    "section": "**Time Basis**",
+    "subsection": null,
+    "raw_content": "$$\\times \\frac{\\text{Number of Months Partner Remained}}{12}$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_81a68018": {
+    "elem_id": "formula_81a68018",
+    "type": "formula",
+    "page": 1,
+    "chapter": "**Retirement or Death** *during an Accounting Period* **(other than Jan. 01, Dec. 31, March 31 and April 01)**",
+    "section": "**Time Basis**",
+    "subsection": null,
+    "raw_content": "$$Average Profits = \\frac{Sum of Profits of Last Years - Loss (if any)}{Total Number of Years}$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_fd4aac6c": {
+    "elem_id": "formula_fd4aac6c",
+    "type": "formula",
+    "page": 1,
+    "chapter": "**Retirement or Death** *during an Accounting Period* **(other than Jan. 01, Dec. 31, March 31 and April 01)**",
+    "section": "**Sales or Turnover Basis**",
+    "subsection": null,
+    "raw_content": "$$\\frac{\\text{Previous Year's Profit}}{\\text{Previous Year's Sales}}$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_40eb24a6": {
+    "elem_id": "formula_40eb24a6",
+    "type": "formula",
+    "page": 1,
+    "chapter": "**Retirement or Death** *during an Accounting Period* **(other than Jan. 01, Dec. 31, March 31 and April 01)**",
+    "section": "**Sales or Turnover Basis**",
+    "subsection": null,
+    "raw_content": "$$\\times \\text{ Sales till the Date of Retirement or Death of Partner}$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_b4d1a1e1": {
+    "elem_id": "formula_b4d1a1e1",
+    "type": "formula",
+    "page": 1,
+    "chapter": "**Retirement or Death** *during an Accounting Period* **(other than Jan. 01, Dec. 31, March 31 and April 01)**",
+    "section": "**Sales or Turnover Basis**",
+    "subsection": null,
+    "raw_content": "$$\\times \\text{ Share of the Retiring (Deceased) Partner}$$",
+    "caption": null,
+    "file_path": null
+  },
+  "table_7b004479": {
+    "elem_id": "table_7b004479",
+    "type": "table",
+    "page": 1,
+    "chapter": "*(b) When amount due is transferred to Executors' Loan A/c* **Deceased Partner's Executors' Account**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "|         |                    |      | Amount |         |                    |      | Amount |\n|---------|--------------------|------|--------|---------|--------------------|------|--------|\n| Date    | Particulars        | J.F. | Rs     | Date    | Particulars        | J.F. | Rs     |\n| Year    |                    |      |        | Year    |                    |      |        |\n| Date of | Deceased           |      | –      | Date of | Deceased Partner's |      | –      |\n| Death   | Partner's          |      |        | Death   | Capital A/c        |      |        |\n|         | Executors'<br>Loan |      |        |         |                    |      |        |\n|         | A/c                |      |        |         |                    |      |        |\n|         |                    |      |        |         |                    |      |        |\n|         |                    |      | –      |         |                    |      | –      |\n|         |                    |      |        |         |                    |      |        |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_800d3d23": {
+    "elem_id": "table_800d3d23",
+    "type": "table",
+    "page": 1,
+    "chapter": "*(b) When amount due is transferred to Executors' Loan A/c* **Deceased Partner's Executors' Account**",
+    "section": "**Cash Account**",
+    "subsection": "**Cash Account**",
+    "raw_content": "| Date | Particulars       | J.F. | Amount<br>Rs | Date | Particulars          | J.F. | Amount<br>Rs |\n|------|-------------------|------|--------------|------|----------------------|------|--------------|\n|      | Balance b/d       |      | –            |      | Deceased Partner's   |      | –            |\n|      |                   |      |              |      | Executors' Account   |      |              |\n|      |                   |      |              |      | (payment to retiring |      |              |\n|      |                   |      |              |      | /deceased partner)   |      |              |\n|      | Partners' Capital |      | –            |      | Partners' Capital    |      |              |\n|      | Account (if       |      |              |      | Account (if surplus  |      |              |\n|      | deficiency any    |      |              |      | any paid to partner) |      |              |\n|      | brought in by     |      |              |      |                      |      |              |\n|      | partner)          |      |              |      |                      |      |              |\n|      |                   |      |              |      | Balance c/d          |      | –            |\n|      |                   |      |              |      | (to be shown on the  |      |              |\n|      |                   |      |              |      | Assets side of       |      |              |\n|      |                   |      |              |      | Balance Sheet)       |      |              |\n|      |                   |      |              |      |                      |      |              |\n|      |                   |      | –            |      |                      |      | –            |\n|      |                   |      |              |      |                      |      |              |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_705b0703": {
+    "elem_id": "table_705b0703",
+    "type": "table",
+    "page": 1,
+    "chapter": "*(b) When amount due is transferred to Executors' Loan A/c* **Deceased Partner's Executors' Account**",
+    "section": "**Balance Sheet**",
+    "subsection": "**Format of Balance Sheet**",
+    "raw_content": "| Liabilities                   | Amount<br>Rs | Assets                   | Amount<br>Rs |\n|-------------------------------|--------------|--------------------------|--------------|\n| Bank Overdraft                |              | Cash in Hand             |              |\n| Creditors                     |              | Cash at Bank             |              |\n| General Reserve               |              | Debtors                  |              |\n| Contingency Reserve           |              | Less: Provision          |              |\n| Depreciation Reserve          |              | Bills Receivable         |              |\n| Workmen's Compensation Fund   |              | Stock                    |              |\n| Investment Fluctuation Fund   |              | Land and Building        |              |\n| Machinery Replacement Reserve |              | Plant and Machinery      |              |\n| Employees'<br>Provident Fund  |              | JLP                      |              |\n| Provision for Tax             |              | Profit and Loss Suspense |              |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_063e503a": {
+    "elem_id": "table_063e503a",
+    "type": "table",
+    "page": 1,
+    "chapter": "*(b) When amount due is transferred to Executors' Loan A/c* **Deceased Partner's Executors' Account**",
+    "section": "*Retirement And Death of Partner*",
+    "subsection": null,
+    "raw_content": "| JLP Reserve                      |    | Account (up to date profit of |    |\n|----------------------------------|----|-------------------------------|----|\n| Bills Payable                    |    | retired/deceased partner)     |    |\n| Executors' Loan Account (or      |    | Capitals:                     |    |\n| Retiring Partner's Loan Account) |    | A:                            |    |\n| Capitals:                        |    | B:                            |    |\n| A:                               |    |                               |    |\n| B:                               |    |                               |    |\n|                                  | ** |                               | ○○ |\n|                                  |    |                               |    |",
+    "caption": null,
+    "file_path": null
+  }
+}

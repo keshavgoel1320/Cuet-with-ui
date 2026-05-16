@@ -1,0 +1,90 @@
+{
+  "figure_536ba8e4": {
+    "elem_id": "figure_536ba8e4",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**General Instructions:**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_536ba8e4.png"
+  },
+  "figure_2dcbeb44": {
+    "elem_id": "figure_2dcbeb44",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**General Instructions:**",
+    "section": null,
+    "subsection": "*Explanation of the figure*",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_2dcbeb44.png"
+  },
+  "table_6a8fc12b": {
+    "elem_id": "table_6a8fc12b",
+    "type": "table",
+    "page": 1,
+    "chapter": "**General Instructions:**",
+    "section": null,
+    "subsection": "*Explanation of the figure*",
+    "raw_content": "|                                                              | Favourable |           | Unfavourable |             |  |\n|--------------------------------------------------------------|------------|-----------|--------------|-------------|--|\n|                                                              |            | (Balance) |              | (Overdraft) |  |\n| Particulars                                                  | (+)        | (–)       | (+)          | (–)         |  |\n|                                                              | items      | items     | items        | items       |  |\n| Balance as per the Cash Book (Debit)                         |            |          |              |             |  |\n| Overdraft as per the Cash Book (Credit)                      |            |           |              |           |  |\n| Add:<br>Cheques issued/drawn but not yet presented for       |           |           |             |             |  |\n| payment                                                      |            |           |              |             |  |\n| Add:<br>Interest allowed/credited by the bank                |           |           |             |             |  |\n| Add:<br>Interest on investment directly received by the bank |           |           |             |             |  |\n| Add:<br>Rebate not recorded/credited in Cash Book            |           |           |             |             |  |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_57898b4c": {
+    "elem_id": "table_57898b4c",
+    "type": "table",
+    "page": 1,
+    "chapter": "**General Instructions:**",
+    "section": null,
+    "subsection": "*Explanation of the figure*",
+    "raw_content": "| Add:  | Amount directly received from costumer/debtors            |  |    |   |   |\n|-------|-----------------------------------------------------------|---|----|----|---|\n| Add:  | Amount omitted to be debited/recorded in the bank         |  |    |   |   |\n|       | column of the Cash Book but credited in the Pass          |   |    |    |   |\n|       | Book                                                      |   |    |    |   |\n| Less: | Cheques deposited/paid but not cleared or credited        |   |   |    |  |\n|       | Or<br>Cheques debited in the Cash Book but not cleared    |   |    |    |   |\n|       | or credited in the Cash Book                              |   |    |    |   |\n| Less: | Bank charges                                              |   |   |    |  |\n| Less: | Interest on overdraft or interest debited in the Pass     |   |   |    |  |\n|       | Book                                                      |   |    |    |   |\n| Less: | Bills or cheques dishonoured                              |   |   |    |  |\n| Less: | Discounting charges of bill not recorded in the Cash      |   |   |    |  |\n|       | Book                                                      |   |    |    |   |\n| Less: | Amount directly paid by the bank (insurance               |   |   |    |  |\n|       | premium, installment, etc.)                               |   |    |    |   |\n|       | Balance as per the Pass Book (Credit) (balancing figure)  |   |  |    |   |\n|       | Overdraft as per the Pass Book (Debit) (balancing figure) |   |    |  |   |\n|       |                                                           |   |    |    |   |\n|       |                                                           |   |    |    |   |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_0bafbdf9": {
+    "elem_id": "table_0bafbdf9",
+    "type": "table",
+    "page": 1,
+    "chapter": "**General Instructions:**",
+    "section": null,
+    "subsection": "*Explanation of the figure*",
+    "raw_content": "| Starting Point               | Balancing Figure             |                                |  |\n|------------------------------|------------------------------|--------------------------------|--|\n|                              | (+) items > (–) items        | (+) items < (–) items          |  |\n| Balance as per the Cash Book | Balance as per the Pass Book | Overdraft as per the Pass Book |  |\n| (Debit)                      | (Credit)                     | (Debit)                        |  |\n| Overdraft as per the Cash    | Balance as per the Pass Book | Overdraft as per the Pass Book |  |\n| Book (Credit)                | (Credit)                     | (Debit)                        |  |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_9500ea8c": {
+    "elem_id": "table_9500ea8c",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Performa of Bank Reconciliation Statement when:**Balance as per the Pass Book **(Favourable)**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "|             |                                                       | Favourable |       | Unfavourable |       |\n|-------------|-------------------------------------------------------|------------|-------|--------------|-------|\n| Particulars |                                                       | (Balance)  |       | (Overdraft)  |       |\n|             |                                                       | (+)        | (–)   | (+)          | (–)   |\n|             |                                                       | items      | items | items        | items |\n|             | Balance as per the Pass Book (Credit)                 |          |       |              |       |\n|             | Overdraft as per the Pass Book (Debit)                |            |       |              |     |\n| Add:        | Cheques deposited/paid but not yet cleared or         |           |       |             |       |\n|             | credited                                              |            |       |              |       |\n|             | Or                                                    |           |       |             |       |\n|             | Cheques debited in the Cash Book but not yet          |            |       |              |       |\n|             | credited or cleared                                   |            |       |              |       |\n| Add:        | Bank charges                                          |           |       |             |       |\n| Add:        | Interest on overdraft or interest charged or interest |           |       |             |       |\n|             | debited in the Pass Book                              |            |       |              |       |\n| Add:        | Bills or cheques dishonoured                          |           |       |             |       |\n| Add:        | Discounting charges of bill not recorded/credited in  |           |       |             |       |\n|             | the Cash Book                                         |            |       |              |       |\n| Add:        | Amount directly paid by the bank (i.e. insurance      |           |       |             |       |\n|             | premium, installment, etc.)                           |            |       |              |       |\n| Less:       | Cheques issued/drawn but not presented for            |            |      |              |      |\n|             | payment                                               |            |       |              |       |\n| Less:       | Interest allowed/credited by the bank                 |            |      |              |      |\n| Less:       | Interest on investment directly received by the bank  |            |      |              |      |\n| Less:       | Rebate not recorded/credited in the Cash Book         |            |      |              |      |\n| Less:       | Amount directly received from customers/debtors       |            |      |              |      |\n| Less:       | Amount omitted to be recorded/debited in the bank     |            |      |              |      |\n|             | column of the Cash Book but credited in the Pass      |            |       |              |       |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_740367d3": {
+    "elem_id": "table_740367d3",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Performa of Bank Reconciliation Statement when:**Balance as per the Pass Book **(Favourable)**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Book)                                                      |    |    |  |\n|------------------------------------------------------------|----|----|--|\n| Balance as per the Cash Book (Debit) (balancing figure)    |  |    |  |\n| Overdraft as per the Cash Book (Credit) (balancing figure) |    |  |  |\n|                                                            |    |    |  |\n|                                                            |    |    |  |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_a41e91d3": {
+    "elem_id": "table_a41e91d3",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Performa of Bank Reconciliation Statement when:**Balance as per the Pass Book **(Favourable)**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Starting Point                 |                              | Balancing Figure               |\n|--------------------------------|------------------------------|--------------------------------|\n|                                | (+) items > (–) items        | (+) items < (–) items          |\n| Balance as per the Pass Book   | Balance as per the Cash Book | Overdraft as per the Cash Book |\n| (Credit)                       | (Debit)                      | (Credit)                       |\n| Overdraft as per the Pass Book | Balance as per the Cash Book | Overdraft as per the Cash Book |\n| (Debit)                        | (Debit)                      | (Credit)                       |",
+    "caption": null,
+    "file_path": null
+  }
+}

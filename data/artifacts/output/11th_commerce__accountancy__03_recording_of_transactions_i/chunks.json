@@ -1,0 +1,81 @@
+[
+  {
+    "chunk_id": "9972d435-40e0-4e3c-85cb-6a119f6c63e2",
+    "text": "#### **Source Documents** These are those documents which authenticates the occurrence and details of the transactions. For example, Cash memos, Deposit receipts, bills, etc.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**RECORDING of TRANSACTIONS- I**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk defines source documents as authenticated records of transactions, providing examples like cash memos, deposit receipts, and bills. What are source documents in accounting? What is the purpose of source documents? Can you give examples of source documents?"
+  },
+  {
+    "chunk_id": "7e6b6041-6972-42dc-9c5f-5844f80ca43b",
+    "text": "#### **Source Vouchers** When the source documents are used as evidences to check the authenticity of the transactions, these are normally known as source vouchers. #### **Accounting Vouchers** These are prepared on the basis of source vouchers to analyse the transaction and its effect on different affected accounts. #### **Transfer Vouchers** Transfer vouchers are prepared for non-cash transactions like, credit sales, credit purchases, etc. These are prepared for cash transactions like, cash purchases, cash sales, etc. #### **Debit Vouchers** These are prepared for *payments in cash and through cheques* like, cash purchases, etc. #### **Credit Vouchers** These are prepared for *payments received in cash and through cheques* like, cash sales, etc. #### **Accounting Equation** It refers to the mathematical statement (or equation) that expresses the equality between assets and sum total of liabilities and capital of a business. Algebraically, it is expressed as: #### **Assets = Liabilities + Capital** As accounting equation shows the effect of transaction on the either side of the balance sheet, so it is also known as balance sheet equation.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**RECORDING of TRANSACTIONS- I**",
+    "section": "**Types of Vouchers**",
+    "subsection": null,
+    "associated_elements": [
+      "figure_49c60cfa"
+    ],
+    "enriched_text": "This chunk defines source vouchers, accounting vouchers, transfer vouchers, debit vouchers, credit vouchers, and the accounting equation (Assets = Liabilities + Capital), also known as the balance sheet equation. What are source vouchers? What is the purpose of an accounting voucher? How is the accounting equation expressed algebraically?"
+  },
+  {
+    "chunk_id": "a883347e-ecf4-42c7-b6c3-6706eb688228",
+    "text": "- Traditional Classification of Accounts (English System) - Modern Classification of Accounts (American System) #### **Traditional Classification of Accounts (English System)-** According to this approach, accounts are divided in two broad categories: - **Personal Account –** These accounts are named after the name of the persons or organisations like, Ram Account, Shyam Trader's Account, etc. - **Impersonal Account –** These accounts are not named after the name of persons or organisations. Impersonal accounts are classified as: - **Real Account –** These accounts are related to non-living things (tangible or intangible) like machinery, furniture, goodwill. - **Nominal Account –** These accounts are related to revenues, expenses, gains and losses like, Sales Account, Purchases Account, Salary Account, Commission Paid Account, etc. #### **Modern Classification of Accounts (American System)-** According to this approach, accounts are broadly divided into five categories. #### **Rules of Debit and Credit** Every transaction is recorded in the books of account with dual aspect, i.e. debit and credit. The rules of debit and credit depend on the classification of accounts. **Rules of Debit and Credit** #### **Books of Original entry** This refers to the books in which transactions are recorded in the chronological order of their occurrence with the help of source document. This book is also called Journal. The books of original entry forms the basis of all further accounting practices. **Journalising** refers to the process of recording transaction in Journal. #### **Format of Journal** - **Cash Discount –** It refers to the discount given at the time of receiving and making payment of cash. Generally, cash discount is allowed for quick payments. - If discount is allowed at the time of making cash or cheque payment, then it is known as discount received. - If discount is allowed at the time of receiving cash or cheque payment, then it is known as discount allowed. - **Trade Discount –** It is generally allowed by the wholeseller to the retailers on list price of goods and services at the time of sale. *NOTE***:** Trade Discount is not shown in the books, i.e. sales are recorded in the books after deducting Trade Discount. For example, sold goods list price of Rs 2,000 at 10% Trade Discount Cash A/c Dr. 1,800 To Sales A/c 1,800 (Goods sold list price Rs 2,000 at 10% Trade Discount)",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**RECORDING of TRANSACTIONS- I**",
+    "section": "**Types of Vouchers**",
+    "subsection": "**Classification of Accounts**",
+    "associated_elements": [
+      "figure_f329e255",
+      "figure_becf9925",
+      "figure_504873d0",
+      "table_03fb3aee",
+      "figure_f533b52e",
+      "table_4d915ba6"
+    ],
+    "enriched_text": "This chunk explains the traditional and modern classifications of accounts, the rules of debit and credit, the concept of books of original entry (Journal), and the difference between cash and trade discounts. What are the two main categories of accounts in the traditional classification system? What is the difference between real and nominal accounts in the traditional classification? What is a trade discount and how is it treated in the books of accounts?"
+  },
+  {
+    "chunk_id": "9589cf4d-111e-4f83-ad80-ed69f3994be0",
+    "text": "When both Trade Discount and Cash Discount is mentioned in the question, then first Trade Discount will be deducted from the list price of the goods and then Cash Discount will be provided on the amount of cash paid. For example: Sold goods list price of Rs 2,000 at 10% Trade Discount and 5% Cash Discount Sold goods to Ashok Rs 2,000 at 10% Trade Discount and 5% Cash Discount he paid half of the amount immediately Ashok A/c Dr. 1,800 To Sales A/c 1,800 (Goods sold to Ashok of list price Rs 2,000 at 10% Trade Discount) Cash A/c Dr. 855 Discount Allowed A/c Dr. 45 To Ashok A/c 900 (Cash received from Ashok 50% of the amount due from him and allowed him 5% Cash Discount) #### **Some Important Entries** **Bad Debt** Bad Debt A/c Dr. (When the whole amount is bad) To Debtors Cash/ Bank A/c Dr. Bad Debt A/c Dr. (When a part of debt is bad) To Debtors",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**RECORDING of TRANSACTIONS- I**",
+    "section": "**Trade Discount and Cash Discount**",
+    "subsection": null,
+    "associated_elements": [
+      "table_70ab3069"
+    ],
+    "enriched_text": "This section explains the order of deduction for trade and cash discounts and provides journal entries for bad debts. When both trade discount and cash discount are offered, which discount is deducted first? How is the journal entry recorded when goods are sold with both trade and cash discounts, and only a partial payment is made immediately? What are the journal entries for recording bad debts when the entire amount is irrecoverable and when only a part of the debt is bad?"
+  },
+  {
+    "chunk_id": "1bc97882-419c-452f-a878-22e64146a87d",
+    "text": "**a)** *Goods drawn by proprietor for personal use* Dr. To Purchases A/c **b)** *Goods given as charity* Charity A/c Dr. To Purchases A/c **c)** *Goods distributed as free sample* Advertisement A/c Dr. To Purchases A/c **d)** *Good lost by fire or theft* Goods lost by fire/ theft A/c Dr. To Purchases A/c Profit and Loss A/c Dr. (If goods are not insured) To Goods lost by fire/ theft A/c **Or,** Profit and Loss A/c Dr. Insurance Co. A/c Dr. (If goods are partly insured) To Goods lost by fire/ theft A/c **Or,** Insurance Co. A/c Dr. (If goods are fully insured) To Goods lost by fire/ theft A/c **e)** *Goods used to make an Asset* Asset A/c Dr. To Purchases A/c **f)** *Goods given to the employee in consideration of salaries or wages* Salaries/ Wages A/c Dr. To Purchases A/c **Entries related to Assets** **a)** *Purchases of Assets* Assets A/c Dr. (If it is purchased on cash) To Cash/ Bank **Or,** Asset A/c Dr. (If it is purchased on credit) To Creditors for Assets **b)** *Depreciation on Assets* Depreciation A/c Dr. (If accounts are maintained To Assets A/c without provision for depreciation) **Or,** Depreciation A/c Dr. (Provision for depreciation is To Provision for Depreciation/ maintained) Accumulated Depreciation A/c **c)** *Sale of Assets* To Assets A/c Cash/ Bank/ Debtors A/c Dr. (If Asset is sold without any loss) **Or,** Cash/ Bank/ Debtor A/c Dr. (If asset is sold at loss) Profit and Loss A/c Dr. To Assets A/c **d)** *Expenditure on Purchase or Installation of Assets* Assets A/c Dr. To Cash/ Bank/ Debtors **e)** *Expenses Paid in advance/ Prepaid Expenses/ Unexpired expenses* Prepaid expenses A/c Dr. To Expenses A/c **f)** *Accrued Income/ Income Outstanding/ Income due but not received* Accrued Income A/c Dr. To Income A/c **g)** *Unaccrued Income/ Advance Income/ Income received but not due* Income A/c Dr. To Unaccrued Income A/c **Or,** Cash/ Bank/ Debtors A/c Dr. (If Asset is sold at profit) To Assets A/c To Profit and Loss A/c *Income Tax* Drawings A/c Dr. (If Income tax is paid) To Cash/ Bank **Or,** Drawings A/c Dr. (If income tax is due) To Income Tax Payable",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Purchases**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk details journal entries for various business transactions including goods withdrawn, distributed, lost, used in asset creation, given as wages, and asset-related entries like purchases, depreciation, sales, and expenditures, as well as entries for prepaid expenses, accrued income, advance income, and income tax. What is the journal entry when goods are withdrawn by the proprietor for personal use? How is the loss of goods due to fire or theft recorded in the books of accounts? What is the journal entry for the purchase of an asset on credit?"
+  },
+  {
+    "chunk_id": "f98beea5-1cb0-49fb-8eb0-f66499f8bd8e",
+    "text": "Expenses A/c Dr. To Expenses Outstanding A/c #### *Value Added Tax* Purchase of goods with VAT Purchases A/c Dr. VAT Paid A/c Dr. To Cash/ Bank/ Creditors A/c Sale of goods and VAT collected Cash/ Bank/ Debtors A/c Dr. To Sales A/c To VAT Collected A/c Adjustment between VAT collected and paid VAT Collected A/c Dr. (adjustment) To VAT Paid A/c VAT paid VAT Collected A/c Dr. To Cash/ Bank A/c #### *Books of Final Entry* Ledger Accounts are known as Books of Final Entry as it is the final place of recording the financial transactions once they are recorded in the journal. - A Ledger is a collection of different accounts of assets, liabilities, capital, revenue and expenses. - Format of Ledger #### **Name of the Account** **Dr. Cr.** #### *Ledger Posting*",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Purchases**",
+    "section": "*Bad debt recovered*",
+    "subsection": "*Outstanding Expenses/ Expenses Payable/ Expenses due*",
+    "associated_elements": [
+      "table_e5e7c46d"
+    ],
+    "enriched_text": "This chunk explains the accounting treatment for Value Added Tax (VAT) on purchases and sales, and introduces the concept of Ledgers as Books of Final Entry, including their format and the process of ledger posting. What are the journal entries for the purchase of goods with VAT? How is the sale of goods with VAT recorded in the books of accounts? Why are Ledger Accounts referred to as Books of Final Entry?"
+  }
+]

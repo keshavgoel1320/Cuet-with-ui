@@ -1,0 +1,167 @@
+{
+  "figure_a4ea69dd": {
+    "elem_id": "figure_a4ea69dd",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**BILLS OF EXCHANGE**",
+    "section": "**Negotiable Instruments**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_a4ea69dd.png"
+  },
+  "figure_0b3f0c16": {
+    "elem_id": "figure_0b3f0c16",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**BILLS OF EXCHANGE**",
+    "section": "• *Parties involved in Bills of Exchange*",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_0b3f0c16.png"
+  },
+  "figure_69953dec": {
+    "elem_id": "figure_69953dec",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**BILLS OF EXCHANGE**",
+    "section": "• *Parties involved in Promissory Note*",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_69953dec.png"
+  },
+  "table_c2e57167": {
+    "elem_id": "table_c2e57167",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Accounting Treatment for Bills of Exchange and Promissory Note**",
+    "section": "• **Case I: When bill is retained by the drawer till maturity and** *honoured*",
+    "subsection": null,
+    "raw_content": "| In the books of the Drawer                                      |     | In the books of the Drawee                                                            |     |\n|-----------------------------------------------------------------|-----|---------------------------------------------------------------------------------------|-----|\n| Drawee (if given)<br>To Sales A/c<br>(Goods sold to the drawee) | Dr. | Purchases A/c (if given)<br>To Drawer<br>(Goods purchased from the drawer)            | Dr. |\n| B/R A/c<br>To Drawee<br>(Drawee's acceptance received)          | Dr. | Drawer<br>To B/P<br>(Drawee's acceptance accepted bill and<br>returned to the drawer) | Dr. |\n| Cash/Bank A/c<br>To B/R<br>(Amount for B/R received)            | Dr. | B/P A/c<br>To Cash/Bank A/c<br>(Bill paid on maturity)                                | Dr. |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_d9b13e94": {
+    "elem_id": "table_d9b13e94",
+    "type": "table",
+    "page": 1,
+    "chapter": "• **Case II: When bill is retained by the drawer till maturity and** *dishonoured*",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| In the books of the Drawer                                      |                                   | In the books of the Drawee                                                 |                                      |\n|-----------------------------------------------------------------|-----------------------------------|----------------------------------------------------------------------------|--------------------------------------|\n| Drawee (if given)<br>To Sales A/c<br>(Goods sold to the drawee) | Dr.                               | Purchases A/c (if given)<br>To Drawer<br>(Goods purchased from the drawer) | Dr.                                  |\n| B/R A/c<br>To Drawee                                            | Dr.                               | Drawer<br>To B/P A/c                                                       | Dr.                                  |\n| (Drawee's<br>acceptance received)                               |                                   | (Drawee's acceptance accepted bill and<br>returned to the drawer)          |                                      |\n| Drawee                                                          | Dr.                               | Noting Changes A/c (if given)                                              | Dr.                                  |\n| To B/R A/c                                                      |                                   | B/P A/c                                                                    | Dr.                                  |\n| To Cash A/c (if given)                                          |                                   | To Drawer                                                                  |                                      |\n|                                                                 | (Bill dishonoured and paid noting |                                                                            | (Bill dishonoured and noting charges |\n| charges in cash)                                                |                                   | due)                                                                       |                                      |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_c565acb6": {
+    "elem_id": "table_c565acb6",
+    "type": "table",
+    "page": 1,
+    "chapter": "• **Case II: When bill is retained by the drawer till maturity and** *dishonoured*",
+    "section": "• **Case I: When the bill is discounted and** *honoured*",
+    "subsection": null,
+    "raw_content": "| In the books of the Drawer                                                                | In the books of the Drawee |                                                                                                  |\n|-------------------------------------------------------------------------------------------|----------------------------|--------------------------------------------------------------------------------------------------|\n| Drawee (if given)<br>To Sales<br>(Goods sold to the drawee)                               | Dr.                        | Purchases A/c (if given)<br>Dr.<br>To Drawer<br>(Goods purchased from the drawer)                |\n| B/R A/c<br>To Drawee<br>(Drawee's acceptance received)                                    | Dr.                        | Drawer<br>Dr.<br>To B/P A/c<br>(Drawee's acceptance accepted bill and<br>returned to the drawer) |\n| Bank A/c<br>Dr.<br>Discounted A/c<br>Dr.<br>To B/R A/c<br>(Bill discounted with the bank) |                            | (No entry for discounting the bill)                                                              |\n| (No entry for at the time of honour<br>the bill)<br>(Amount of the bill paid to the bank) | of                         | B/P A/c<br>Dr.                                                                                   |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_491e40a0": {
+    "elem_id": "table_491e40a0",
+    "type": "table",
+    "page": 1,
+    "chapter": "• **Case II: When bill is retained by the drawer till maturity and** *dishonoured*",
+    "section": "• **Case II: When the bill is discounted and** *dishonoured*",
+    "subsection": null,
+    "raw_content": "| In the books of the Drawer                                                  |            | In the books of the Drawee                                                            |     |\n|-----------------------------------------------------------------------------|------------|---------------------------------------------------------------------------------------|-----|\n| Drawee<br>To Sales A/c<br>(Goods sold to the drawee)                        | Dr.        | Purchases A/c<br>To Drawer<br>(Goods purchased from the drawer)                       | Dr. |\n| B/R A/c<br>To Drawee<br>(Drawee's acceptance received)                      | Dr.        | Drawer<br>To B/P<br>(Drawee's acceptance accepted bill and<br>returned to the drawer) | Dr. |\n| Bank A/c<br>Discounted A/c<br>To B/R<br>(Bill discounted with the bank)     | Dr.<br>Dr. | (No entry)                                                                            |     |\n| Drawee<br>(amount with Noting charges)<br>To Bank A/c<br>(Bill dishonoured) | Dr.        | B/P A/c<br>Noting charges A/c<br>To Drawer<br>(Bill dishonoured)                      | Dr. |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_1df085ab": {
+    "elem_id": "table_1df085ab",
+    "type": "table",
+    "page": 1,
+    "chapter": "• **Case II: When bill is retained by the drawer till maturity and** *dishonoured*",
+    "section": "• **Case I: When the bill is endorsed and** *honoured*",
+    "subsection": null,
+    "raw_content": "| In the books of the Drawer                                       | In the books of the Drawee                                                      | In the books of the Endorsee |\n|------------------------------------------------------------------|---------------------------------------------------------------------------------|------------------------------|\n| Drawee<br>Dr.<br>To Sales A/c                                    | Purchases A/c<br>Dr.<br>To Drawer                                               |                              |\n| (Goods sold to the drawee)                                       | (Goods bought from the<br>drawer)                                               |                              |\n| B/R A/c<br>Dr.<br>To Drawee<br>(Drawee's acceptance<br>received) | Drawer<br>Dr.<br>To B/P A/c<br>(Bill accepted and returned<br>it to the drawer) |                              |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_80232536": {
+    "elem_id": "table_80232536",
+    "type": "table",
+    "page": 1,
+    "chapter": "• **Case II: When bill is retained by the drawer till maturity and** *dishonoured*",
+    "section": "• **Case I: When the bill is endorsed and** *honoured*",
+    "subsection": null,
+    "raw_content": "| Endorsee        | Dr. | (No entry)              |     | B/R A/c                     | Dr. |\n|-----------------|-----|-------------------------|-----|-----------------------------|-----|\n| To B/R A/c      |     |                         |     | To Drawer                   |     |\n| (Bill endorsed) |     |                         |     | (Bill received from the     |     |\n|                 |     |                         |     | drawer)                     |     |\n|                 |     |                         |     |                             |     |\n|                 |     | B/P A/c                 | Dr. | Cash A/c                    | Dr. |\n|                 |     | To Cash                 |     | To B/R A/c                  |     |\n|                 |     | (Bill paid on maturity) |     | (Amount of bill received on |     |\n|                 |     |                         |     | maturity)                   |     |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_c00c691c": {
+    "elem_id": "table_c00c691c",
+    "type": "table",
+    "page": 1,
+    "chapter": "• **Case II: When bill is retained by the drawer till maturity and** *dishonoured*",
+    "section": "• **Case II: When the bill is endorsed and** *dishonoured*",
+    "subsection": null,
+    "raw_content": "| In the books of the Drawer                                       | In the books of the                                                             | In the books of the Endorsee                                      |\n|------------------------------------------------------------------|---------------------------------------------------------------------------------|-------------------------------------------------------------------|\n|                                                                  | Drawee                                                                          |                                                                   |\n| Drawee<br>Dr.<br>To Sales A/c<br>(Goods sold to the drawee)      | Purchases A/c<br>Dr.<br>To Drawer<br>(Goods bought from the<br>drawer)          |                                                                   |\n| B/R A/c<br>Dr.<br>To Drawee<br>(Drawee's acceptance<br>received) | Drawer<br>Dr.<br>To B/P A/c<br>(Bill accepted and returned<br>it to the drawer) |                                                                   |\n| Endorsee<br>Dr.<br>To B/R A/c<br>(Bill endorsed)                 | (No entry)                                                                      | B/R A/c<br>Dr.<br>To Drawer<br>(Bill received from the<br>drawer) |\n| Drawee<br>Dr.<br>To Endorsee                                     | B/P A/c<br>Dr.<br>Noting charges A/c<br>Dr.<br>To Drawer                        | Drawer<br>Dr.<br>To B/R A/c<br>To Cash A/c                        |\n| (Bill dishonoured in the<br>hand of endorsee)                    | (Bill dishonoured)                                                              | (Bill dishonoured and paid<br>Noting charges)                     |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_75f059c0": {
+    "elem_id": "table_75f059c0",
+    "type": "table",
+    "page": 1,
+    "chapter": "• **Case II: When bill is retained by the drawer till maturity and** *dishonoured*",
+    "section": "• **Case I: When the bill is sent for collection and** *honoured*",
+    "subsection": null,
+    "raw_content": "| In the books of the Drawer                                                           |     | In the books of the Drawee                                                                          |\n|--------------------------------------------------------------------------------------|-----|-----------------------------------------------------------------------------------------------------|\n| Drawee<br>To Sales A/c<br>(Goods sold to the drawee)                                 | Dr. | Purchases A/c<br>Dr.<br>To Drawer<br>(Goods bought from the drawer)                                 |\n| B/R A/c<br>To Drawee<br>(Drawee's acceptance received)                               | Dr. | Drawer<br>Dr.<br>To B/P A/c<br>(Bill accepted returned to the drawer)                               |\n| Bill sent for collection A/c<br>To B/R A/c<br>(Bill sent to the bank for collection) | Dr. | (No entry)                                                                                          |\n| Bank A/c<br>To Bill sent for collection A/c<br>(Bill honoured on due date)           | Dr. | B/P A/c<br>Dr.<br>To Bank A/c<br>(Bill honoured and the amount of the bill<br>was paid to the bank) |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_59725103": {
+    "elem_id": "table_59725103",
+    "type": "table",
+    "page": 1,
+    "chapter": "• **Case II: When bill is retained by the drawer till maturity and** *dishonoured*",
+    "section": "• **Case II: When bill is sent for collection and is** *dishonoured*",
+    "subsection": null,
+    "raw_content": "| In the books of the Drawer                                                                                                |     | In the books of the Drawee                                            |     |\n|---------------------------------------------------------------------------------------------------------------------------|-----|-----------------------------------------------------------------------|-----|\n| Drawee<br>To Sales<br>(Goods sold to the drawee)                                                                          | Dr. | Purchases A/c<br>To Drawer<br>(Goods bought from the drawer)          | Dr. |\n| B/R A/c<br>To Drawee<br>(Drawee's acceptance received)                                                                    | Dr. | Drawer<br>To B/P A/c<br>(Bill accepted and returned to the<br>drawer) | Dr. |\n| Bill Sent for collection A/c<br>To B/R<br>(Bill sent to the bank for collection)                                          | Dr. |                                                                       |     |\n| Drawee<br>To Bill sent for collection A/c<br>To Bank A/c<br>(Bill dishonoured and the Noting<br>charges paid by the bank) | Dr. | B/P A/c<br>Noting charges A/c Dr<br>To Drawer<br>(Bill dishonoured)   | Dr. |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_d477b1ec": {
+    "elem_id": "table_d477b1ec",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Rebate – Payment of bill before maturity**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| In the books of the Drawer                             |     | In the books of the Drawee                                               |     |\n|--------------------------------------------------------|-----|--------------------------------------------------------------------------|-----|\n| Drawee                                                 | Dr. | Purchases A/c                                                            | Dr. |\n| To Seller A/c                                          |     | To Drawer                                                                |     |\n| (Goods sold to the drawee)                             |     | (Goods bought from the drawer)                                           |     |\n| B/R A/c<br>To Drawee<br>(Drawee's acceptance received) | Dr. | Drawer<br>To B/P A/c<br>(Bill accepted and returned it to the<br>drawer) | Dr. |\n| Before maturity                                        |     | Before<br>maturity                                                       |     |\n| Cash/Bank A/c                                          | Dr. | B/P A/c                                                                  | Dr. |\n| Rebate A/c                                             | Dr. | To Cash/Bank A/c                                                         |     |\n| To B/R A/c                                             |     | To Rebate A/c                                                            |     |\n| (Amount of bill received before maturity)              |     | (Bill discharged before maturity)                                        |     |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_18e779a3": {
+    "elem_id": "table_18e779a3",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Rebate – Payment of bill before maturity**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| In the books of the Drawer                                  |     | In the books of the Drawee                                                  |     |\n|-------------------------------------------------------------|-----|-----------------------------------------------------------------------------|-----|\n| Drawee<br>To Sales A/c<br>(Goods sold to the drawee)        | Dr. | Purchases A/c<br>To Drawer<br>(Goods bought from the drawer)                | Dr. |\n| B/R A/c<br>To Drawee<br>(Drawee's acceptance received)      | Dr. | Drawer<br>To B/P A/c<br>(Bill accepted and returned it to the<br>drawer)    | Dr. |\n| Drawee<br>To B/R A/c<br>(Bill cancelled)                    | Dr. | B/P A/c<br>To Drawer<br>(Bill cancelled)                                    | Dr. |\n| Drawee<br>To Interest A/c<br>(Interest due)                 | Dr. | Interest A/c<br>To Drawer<br>(Interest due)                                 | Dr. |\n| B/R A/c<br>To Drawee<br>(New bill received from the drawee) | Dr. | Drawer<br>To B/P<br>(New<br>bill accepted and returned it to the<br>drawer) | Dr. |\n| Cash A/c<br>To B/R A/c<br>(New bill honoured)               | Dr. | B/P A/c<br>To Cash A/c<br>(New bill honoured)                               | Dr. |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_8cecd52c": {
+    "elem_id": "figure_8cecd52c",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Types of Bills of Exchange**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_8cecd52c.png"
+  }
+}

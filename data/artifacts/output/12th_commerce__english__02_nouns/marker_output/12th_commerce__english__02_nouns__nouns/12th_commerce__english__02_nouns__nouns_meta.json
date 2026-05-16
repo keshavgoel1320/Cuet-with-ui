@@ -1,0 +1,60 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Nouns",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          282.04998779296875,
+          75.67999267578125
+        ],
+        [
+          330.1099853515625,
+          75.67999267578125
+        ],
+        [
+          330.1099853515625,
+          93.67999267578125
+        ],
+        [
+          282.04998779296875,
+          93.67999267578125
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Figure",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Line",
+          1
+        ],
+        [
+          "Span",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/12th_commerce__english__02_nouns__nouns"
+}

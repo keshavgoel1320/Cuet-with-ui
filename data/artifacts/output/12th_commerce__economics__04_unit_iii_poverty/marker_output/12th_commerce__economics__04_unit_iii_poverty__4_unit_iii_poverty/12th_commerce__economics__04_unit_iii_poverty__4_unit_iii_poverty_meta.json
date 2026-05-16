@@ -1,0 +1,328 @@
+{
+  "table_of_contents": [
+    {
+      "title": "CHAPTER 4",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          274.427734375,
+          76.0595703125
+        ],
+        [
+          355.1028747558594,
+          76.0595703125
+        ],
+        [
+          355.1028747558594,
+          90.67950439453125
+        ],
+        [
+          274.427734375,
+          90.67950439453125
+        ]
+      ]
+    },
+    {
+      "title": "POVERTY",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          281.69000244140625,
+          108.79949951171875
+        ],
+        [
+          350.673828125,
+          108.79949951171875
+        ],
+        [
+          350.673828125,
+          122.8394775390625
+        ],
+        [
+          281.69000244140625,
+          122.8394775390625
+        ]
+      ]
+    },
+    {
+      "title": "Categories of poverty",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          74.66399383544922,
+          414.3382873535156
+        ],
+        [
+          201.87600708007812,
+          414.3382873535156
+        ],
+        [
+          201.87600708007812,
+          426.45147705078125
+        ],
+        [
+          74.66399383544922,
+          426.45147705078125
+        ]
+      ]
+    },
+    {
+      "title": "Two Main Causes of Poverty",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          74.66399383544922,
+          637.8082580566406
+        ],
+        [
+          239.05999755859375,
+          637.8082580566406
+        ],
+        [
+          239.05999755859375,
+          649.9214630126953
+        ],
+        [
+          74.66399383544922,
+          649.9214630126953
+        ]
+      ]
+    },
+    {
+      "title": "Approaches to Combat Poverty",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          74.66399383544922,
+          76.24822998046875
+        ],
+        [
+          258.6960144042969,
+          76.24822998046875
+        ],
+        [
+          258.6960144042969,
+          88.3614501953125
+        ],
+        [
+          74.66399383544922,
+          88.3614501953125
+        ]
+      ]
+    },
+    {
+      "title": "Three Dimensional Attack on Poverty By the Government",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          74.5,
+          260.8382568359375
+        ],
+        [
+          388.796875,
+          260.8382568359375
+        ],
+        [
+          388.796875,
+          272.95147705078125
+        ],
+        [
+          74.5,
+          272.95147705078125
+        ]
+      ]
+    },
+    {
+      "title": "Poverty Alleviation Programmes",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          74.66399383544922,
+          373.8782958984375
+        ],
+        [
+          259.00390625,
+          373.8782958984375
+        ],
+        [
+          259.00390625,
+          385.9914855957031
+        ],
+        [
+          74.66399383544922,
+          385.9914855957031
+        ]
+      ]
+    },
+    {
+      "title": "Relationship between Poverty Alleviation Programmes and Employment Generation \nSchemes",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          73.3359375,
+          612.7282562255859
+        ],
+        [
+          526.9560546875,
+          612.7282562255859
+        ],
+        [
+          526.9560546875,
+          638.6414642333984
+        ],
+        [
+          73.3359375,
+          638.6414642333984
+        ]
+      ]
+    },
+    {
+      "title": "Failure of Poverty Alleviation Programmes",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          74.5,
+          131.1513671875
+        ],
+        [
+          312.04400634765625,
+          131.1513671875
+        ],
+        [
+          312.04400634765625,
+          143.56146240234375
+        ],
+        [
+          74.5,
+          143.56146240234375
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          140
+        ],
+        [
+          "Line",
+          39
+        ],
+        [
+          "ListItem",
+          17
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "ListGroup",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          148
+        ],
+        [
+          "Line",
+          45
+        ],
+        [
+          "ListItem",
+          21
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          61
+        ],
+        [
+          "Line",
+          16
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/12th_commerce__economics__04_unit_iii_poverty__4_unit_iii_poverty"
+}

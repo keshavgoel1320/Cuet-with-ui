@@ -1,0 +1,46 @@
+{
+  "table_c364eedb": {
+    "elem_id": "table_c364eedb",
+    "type": "table",
+    "page": 1,
+    "chapter": "**COMPARATIVE DEVELOPMENT EXPERIENCES OF INDIA AND ITS NEIGHBOURS**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Sectors               | Contribution to GDP (in %) (2003) |       |          |  |\n|-----------------------|-----------------------------------|-------|----------|--|\n|                       | India                             | China | Pakistan |  |\n| Primary (Agriculture) | 23                                | 15    | 23       |  |\n| Secondary (Industry)  | 26                                | 53    | 23       |  |\n| Tertiary (Service)    | 51                                | 32    | 54       |  |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_1dd60c48": {
+    "elem_id": "table_1dd60c48",
+    "type": "table",
+    "page": 1,
+    "chapter": "**COMPARATIVE DEVELOPMENT EXPERIENCES OF INDIA AND ITS NEIGHBOURS**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Sectors               | Distribution of Workforce (in %) |                 |                    |  |\n|-----------------------|----------------------------------|-----------------|--------------------|--|\n|                       | India<br>(2000)                  | China<br>(1997) | Pakistan<br>(2000) |  |\n| Primary (Agriculture) | 60                               | 54              | 49                 |  |\n| Secondary (Industry)  | 16                               | 27              | 18                 |  |\n| Tertiary (Service)    | 24                               | 19              | 37                 |  |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_c422d5b2": {
+    "elem_id": "table_c422d5b2",
+    "type": "table",
+    "page": 1,
+    "chapter": "**COMPARATIVE DEVELOPMENT EXPERIENCES OF INDIA AND ITS NEIGHBOURS**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Country  | Estimated<br>Population<br>(in millions) | Annual Growth<br>Rate of Population<br>(1990-2003) | Density<br>(per sq.<br>km) | Sex<br>Ratio | Fertility<br>Rate | Urbanisation |\n|----------|------------------------------------------|----------------------------------------------------|----------------------------|--------------|-------------------|--------------|\n| India    | 1103.6                                   | 1.7                                                | 358                        | 933          | 3.0               | 27.8         |\n| China    | 1303.7                                   | 1.0                                                | 138                        | 937 (*)      | 1.8               | 36.1         |\n| Pakistan | 162.4                                    | 2.5                                                | 193                        | 922          | 5.1               | 33.4         |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_c9baae4a": {
+    "elem_id": "table_c9baae4a",
+    "type": "table",
+    "page": 1,
+    "chapter": "**COMPARATIVE DEVELOPMENT EXPERIENCES OF INDIA AND ITS NEIGHBOURS**",
+    "section": null,
+    "subsection": "**Comparative Study of Human Development Indicators**",
+    "raw_content": "| Indicators                                         | India | China | Pakistan |\n|----------------------------------------------------|-------|-------|----------|\n| HDI (value)                                        | 0.602 | 0.755 | 0.527    |\n| Rank                                               | 127   | 85    | 135      |\n| Life Expectancy at Birth (years)                   | 63.3  | 71.6  | 63       |\n| Adult Literacy Rate (% aged 15 and above)          | 61    | 90.9  | 48.7     |\n| Per Capita GDP (PPP US\\$)                          | 2,892 | 5,003 | 2,097    |\n| Percentage of Population below Poverty Line (in %) | 34.7  | 16.6  | 13.4     |\n| Infant Mortality Rate (Per 1000 live births)       | 63    | 30    | 81       |",
+    "caption": null,
+    "file_path": null
+  }
+}

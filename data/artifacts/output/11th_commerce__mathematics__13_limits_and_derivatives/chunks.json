@@ -1,0 +1,49 @@
+[
+  {
+    "chunk_id": "c47faaae-3653-4240-a3b9-681ad1fbe7e9",
+    "text": "o Suppose *f* is a real-valued function and *a* is a point in its domain of definition. The derivative of *f* at *a* [denoted by *f* ′(*a*)] is defined as , provided the limit exists. Derivative of *f*(*x*) at *a* is denoted by *f* ′(*a*). o Suppose *f* is a real-valued function. The derivative of denoted by $f'(x)$ or $\\frac{d}{dx}[f(x)]$ is defined as This definition of derivative is called the first principle of derivative. **Example:** Find the derivative of *f*(*x*) = *x* <sup>2</sup> + 2*x* using first principle of derivative. **Solution:** We know that *f*′(*x*) = = 0 + 2x + 2 = 2x + 2",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": null,
+    "section": "**Derivatives**",
+    "subsection": null,
+    "associated_elements": [
+      "formula_b42a1bd8",
+      "formula_93f2fb31",
+      "formula_49bae607",
+      "formula_50092585",
+      "formula_f022b7fd",
+      "formula_9c0a060d",
+      "formula_870123f9",
+      "formula_d0c06dac",
+      "formula_117b4e38"
+    ],
+    "enriched_text": "This chunk defines the derivative of a real-valued function at a point and introduces the first principle of derivative, illustrating with an example. What is the definition of the derivative of a real-valued function f at a point a? What is the first principle of derivative? How can the derivative of f(x) = x^2 + 2x be found using the first principle of derivative?"
+  },
+  {
+    "chunk_id": "59677d5c-6bb5-4877-95af-68ceca5c3898",
+    "text": "For the functions *u* and *v* (provided *u´* and *v´* are defined in a common domain), **Derivatives of Trigonometric Functions** for any positive integer $n$ **Example:** Find the derivative of the function **Solution:** We have**,** f(x)=(3x2+4x+1).tan xDifferentiating both sides with respect to x, f'(x)=(3x2+4x+1).ddx(ta n x)+tan x .ddx(3x2+4x+1)f'(x)=(3x2+4x+1).(sec2x)+tan x(6x+4)f'(x)=(3x2+4x+1).(sec2x)+ (6x+4)tan x",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": null,
+    "section": "**Derivatives of Polynomial Functions**",
+    "subsection": null,
+    "associated_elements": [
+      "formula_15035ac2",
+      "formula_abf2d659",
+      "formula_b4e95fdc",
+      "formula_7605684a",
+      "formula_63b0597a",
+      "formula_3f33f4bc",
+      "formula_04b647f7",
+      "formula_57eb95d8",
+      "formula_9ab51a66",
+      "formula_7680f04e",
+      "formula_8d35e426",
+      "formula_9eff2833",
+      "formula_022be1f7",
+      "formula_e8fa0a18"
+    ],
+    "enriched_text": "This chunk demonstrates the application of the product rule for differentiation to a function involving a polynomial and a trigonometric function, specifically finding the derivative of f(x) = (3x^2 + 4x + 1) * tan(x). What is the derivative of the function f(x) = (3x^2 + 4x + 1) * tan(x)? How is the product rule applied when differentiating a function that is a product of a polynomial and a trigonometric function? What is the derivative of tan(x) and the derivative of (3x^2 + 4x + 1) used in the example?"
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "chunk_id": "ffe21d25-15d2-435e-b491-0aac252a7ac5",
+    "text": "Trial Balance is a statement that shows different accounts corresponding to their balances. It also depicts the total of debit and credit balances of different accounts. - To verify the arithmetical accuracy of recorded transactions - To locate and rectify the various errors committed It helps in the preparation of financial statements - It helps to present all the accounts in a summarised manner.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**TRIAL BALANCE AND RECTIFICATION OF ERRORS**",
+    "section": null,
+    "subsection": "**Meaning**",
+    "associated_elements": [],
+    "enriched_text": "This chunk explains that a Trial Balance is a statement listing accounts and their balances to verify arithmetical accuracy, locate errors, and aid in preparing financial statements. What is a Trial Balance? What are the main purposes of preparing a Trial Balance? How does a Trial Balance help in the accounting process?"
+  },
+  {
+    "chunk_id": "7e6c5d1c-bc3f-4513-8a8e-3361a1d8eabc",
+    "text": "According to this method, the total of debit and credit side of an account is shown in the debit and credit columns of the Trial Balance. If the total of the debit column and the total of credit column of Trial Balance are equal then the Trial Balance is said to agree, otherwise not. #### *Example:* **Trial Balance (Totals Method)** According to the Balances Method, the balance of ledger accounts is shown in the debit and credit column of the Trial Balance. The balance of ledger may be either debit balance or credit balance. If the sum of the balances in the debit column equals the sum of the balances in the credit column of the Trial Balance, then the arithmetical accuracy is ensured. *Example:* **Trial Balance (Balances Method)** It is a combination of both the methods, i.e., totals method and balances method. Arithmetical accuracy is ensured if the sum of the *Debit Totals* is equal to the sum of the *Credit Totals* and the sum of the *Debit Balances* is equal to the sum of the *Credit Balances*. *Example:* **Trial Balance (Totals cum Balances Method)** If the Trial Balance agrees, then it should not be taken for granted that there is absolutely no errors. In fact, there do exist some errors that are **not** revealed by a Trial Balance like, wrong recording, transaction omitted to be recorded in the books of journal and complete omission of posting of a transaction from journal to ledger. However, errors like, incomplete posting of journal into ledger, posting of wrong amount in an account from journal to ledger, wrong balancing of ledgers etc. *can be detected* with help of a Trial Balance, as in the presence of these errors the Trial Balance will not agree. - Keeping the books of accounts free from errors - Ascertaining true profit and loss - Ascertaining true financial position of the business - Making authenticity and reliability of the accounting information These errors occur on account of violation of accounting principles. These happen due to ignorance or lack of proper knowledge of accounting principles. These are not disclosed by the Trial Balance. The following circumstances give rise to such errors. - When revenue expenditures are considered as capital expenditures or vice versa. - When revenue receipts are considered as capital receipts or vice versa - When household expenses are considered as business expenses or vice versa -",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**TRIAL BALANCE AND RECTIFICATION OF ERRORS**",
+    "section": "**Methods of Preparing Trial Balance**",
+    "subsection": "**Totals Method**",
+    "associated_elements": [
+      "table_0b7e1ead",
+      "table_254148bd",
+      "table_12fa1957",
+      "table_8740e428",
+      "table_1d41be1e",
+      "table_b190ed7a",
+      "figure_400bf981"
+    ],
+    "enriched_text": "This chunk explains the Totals Method, Balances Method, and Totals cum Balances Method for preparing a Trial Balance, along with the limitations of a Trial Balance in detecting certain types of errors and the objectives of keeping books of accounts error-free. What is the Totals Method of preparing a Trial Balance? What types of errors can be detected by a Trial Balance? What are the objectives of keeping the books of accounts free from errors?"
+  },
+  {
+    "chunk_id": "e6a42681-679e-4b48-ab4e-06580646ef03",
+    "text": "disclosed by the Trial Balance. The following circumstances give rise to such errors. - When revenue expenditures are considered as capital expenditures or vice versa. - When revenue receipts are considered as capital receipts or vice versa - When household expenses are considered as business expenses or vice versa - When expenses paid for the subsequent accounting period or for the preceding accounting period are considered as an expense of the current period, etc. #### *Examples:* - Purchase of machinery was recorded as purchases of goods. - Purchases of house hold items were considered business expenses. These errors are committed when: - a transaction is completely omitted to be recorded in the books of original entry (i.e. Journal Book) and/or - a transaction is recorded in the books of original entry but omitted to be posted in its respective accounts. #### *Examples :* - Sold goods for Rs 2,000 to Prakash were not recorded in the Sales Book. - Rs 500 paid as salary was not recorded anywhere. - Cash Rs 250 was deposited in the bank but omitted to be posted. These errors are committed when: a transaction is partially posted and/or total of subsidiary books or balances of accounts are omitted to be forwarded from one page/place to the other page/place. #### *Examples* Sold goods for Rs 5,000 to Anshu were only posted in the Sales Account but omitted to be posted in Anshu's account. - Total of the Purchases Book is Rs 550 in page no. 12 but omitted to be forwarded to page no. 13. - Balance of Depreciation Account of Rs 1,500 at the end of May omitted to be forwarded to the next month. These are manual errors unconsciously committed by the clerks and the accountants. These are committed while: - journalising with wrong amount - posting with wrong amount but in correct account posting in wrong account - totaling (wrong casting) of Subsidiary books - forwarding wrong total of Subsidiary books from one page to another - balancing (errors in balancing) of the ledgers When effects of one error are cancelled by the effects of another error of an equal amount, then compensating errors are committed. For example, Mr. A's Account was credited by Rs 2,000 instead of 200 and Mr. B's Account was credited by Rs 200 instead of 2,000. In this case, the error in Mr. A's Account will be compensated",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**TRIAL BALANCE AND RECTIFICATION OF ERRORS**",
+    "section": "**Methods of Preparing Trial Balance**",
+    "subsection": "**Totals Method**",
+    "associated_elements": [
+      "table_0b7e1ead",
+      "table_254148bd",
+      "table_12fa1957",
+      "table_8740e428",
+      "table_1d41be1e",
+      "table_b190ed7a",
+      "figure_400bf981"
+    ],
+    "enriched_text": "This chunk explains various types of accounting errors, including errors of principle, errors of omission, errors of commission, and compensating errors, with examples for each. What are errors of principle in accounting? What is the difference between errors of omission and errors of commission? How do compensating errors occur in accounting?"
+  },
+  {
+    "chunk_id": "374e9c66-eb60-4491-8dbb-8ef8b57a7bfd",
+    "text": "effects of another error of an equal amount, then compensating errors are committed. For example, Mr. A's Account was credited by Rs 2,000 instead of 200 and Mr. B's Account was credited by Rs 200 instead of 2,000. In this case, the error in Mr. A's Account will be compensated by the error in Mr. B's Account. The different stages in which errors can be detected and rectified are: - Before preparation of Trial Balance - After preparation of Trial Balance but before Financial Statements are prepared - After preparation of Financial Statements These errors affect only one account. These errors can be rectified either by passing necessary journal entries or by making necessary adjustments in the accounts by giving explanatory notes. These errors affect more than one account simultaneously. These errors are generally rectified by passing necessary Journal entries, as it is easier than rectifying by giving explanatory notes. If Trial Balance does not agree, then the difference between the debit and credit side is shown by opening Suspense Account. Suspense Account is shown unless the errors are rectified. These errors are rectified by passing necessary rectifying Journal entries without opening Suspense Account When the Trial Balance does **not** agree, i.e., when the total of the debit column does **not** match with that of the credit column, then this difference is transferred to a temporary account in order to avoid delay in preparation of the Financial Statements. This temporary account is termed as Suspense Account. - If the debit column falls short of the credit column, then the Suspense Account is debited. - If the credit column falls short of the debit column then the Suspense Account is credited. In this case, the Suspense Account is transferred to the next accounting period. When these errors are rectified (in the next accounting period), the effect of rectification is shown by debiting or crediting Profit and Losses Adjustment Account. . In case of one sided errors, when the Trial Balance does not agree, then following flow chart helps in locating the errors.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**TRIAL BALANCE AND RECTIFICATION OF ERRORS**",
+    "section": "**Methods of Preparing Trial Balance**",
+    "subsection": "**Totals Method**",
+    "associated_elements": [
+      "table_0b7e1ead",
+      "table_254148bd",
+      "table_12fa1957",
+      "table_8740e428",
+      "table_1d41be1e",
+      "table_b190ed7a",
+      "figure_400bf981"
+    ],
+    "enriched_text": "This chunk explains compensating errors, the stages of error detection and rectification, and the use of a Suspense Account when the Trial Balance does not agree. What are compensating errors and how do they occur? What are the different stages in which accounting errors can be detected and rectified? When and why is a Suspense Account opened, and how is it debited or credited?"
+  }
+]

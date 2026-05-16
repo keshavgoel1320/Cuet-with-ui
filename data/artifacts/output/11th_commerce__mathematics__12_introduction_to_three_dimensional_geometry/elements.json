@@ -1,0 +1,101 @@
+{
+  "figure_642067c2": {
+    "elem_id": "figure_642067c2",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": "**Three-dimensions coordinate planes**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_642067c2.png"
+  },
+  "table_74a3a322": {
+    "elem_id": "table_74a3a322",
+    "type": "table",
+    "page": 1,
+    "chapter": null,
+    "section": "**Three-dimensions coordinate planes**",
+    "subsection": null,
+    "raw_content": "|   | I | II | III | IV | V | VI | VII | VIII |\n|---|---|----|-----|----|---|----|-----|------|\n| x | + | –  | –   | +  | + | –  | –   | +    |\n| y | + | +  | –   | –  | + | +  | –   | –    |\n| z | + | +  | +   | +  | – | –  | –   | –    |",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_792257f1": {
+    "elem_id": "formula_792257f1",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Three-dimensions coordinate planes**",
+    "subsection": null,
+    "raw_content": "$$PQ = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_ee8deb6d": {
+    "elem_id": "formula_ee8deb6d",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Three-dimensions coordinate planes**",
+    "subsection": null,
+    "raw_content": "$$\\sqrt{(2-0)^2 + (-1-0)^2 + (3-z)^2} = 3$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_da7fa828": {
+    "elem_id": "formula_da7fa828",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Three-dimensions coordinate planes**",
+    "subsection": null,
+    "raw_content": "$$4 + 1 + 9 + z^2 - 6z = 9$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_d1fee9d3": {
+    "elem_id": "formula_d1fee9d3",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Three-dimensions coordinate planes**",
+    "subsection": null,
+    "raw_content": "$$\\Rightarrow z^2 - 6z + 5 = 0$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_d8836c71": {
+    "elem_id": "formula_d8836c71",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Three-dimensions coordinate planes**",
+    "subsection": null,
+    "raw_content": "$$\\Rightarrow z^2 - 5z - z + 5 = 0$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_3db06366": {
+    "elem_id": "formula_3db06366",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Three-dimensions coordinate planes**",
+    "subsection": null,
+    "raw_content": "$$\\Rightarrow z(z-5)-1(z-5)=0$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_c9a258c3": {
+    "elem_id": "formula_c9a258c3",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Three-dimensions coordinate planes**",
+    "subsection": null,
+    "raw_content": "$$\\Rightarrow z = 1, 5$$",
+    "caption": null,
+    "file_path": null
+  }
+}

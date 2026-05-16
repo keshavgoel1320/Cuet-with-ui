@@ -1,0 +1,57 @@
+{
+  "formula_5ca034da": {
+    "elem_id": "formula_5ca034da",
+    "type": "formula",
+    "page": 1,
+    "chapter": "**Mathematical Reasoning**",
+    "section": "**Compound Statement**",
+    "subsection": "**Connectives in Compound Statements**",
+    "raw_content": "$$\\sqrt[3]{r}$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_efe208f6": {
+    "elem_id": "formula_efe208f6",
+    "type": "formula",
+    "page": 1,
+    "chapter": "**Mathematical Reasoning**",
+    "section": "**Compound Statement**",
+    "subsection": "**Connectives in Compound Statements**",
+    "raw_content": "$$\\Rightarrow \\sqrt[3]{r} = \\frac{a}{b}, \\text{ for some integers } a \\text{ and } b, \\text{ and } b \\neq 0$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_f44b31a1": {
+    "elem_id": "formula_f44b31a1",
+    "type": "formula",
+    "page": 1,
+    "chapter": "**Mathematical Reasoning**",
+    "section": "**Compound Statement**",
+    "subsection": "**Connectives in Compound Statements**",
+    "raw_content": "$$\\Rightarrow r = \\frac{a^3}{b^3}$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_eb9dbf0e": {
+    "elem_id": "formula_eb9dbf0e",
+    "type": "formula",
+    "page": 1,
+    "chapter": "**Validity of \"If-then\" and \"If and only if\" statements**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "$$\\Rightarrow \\sqrt[3]{r} = \\frac{a}{b}, \\text{ for some integers } a \\text{ and } b, \\text{ and } b \\neq 0$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_49dfde31": {
+    "elem_id": "formula_49dfde31",
+    "type": "formula",
+    "page": 1,
+    "chapter": "**Validity of \"If-then\" and \"If and only if\" statements**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "$$\\Rightarrow r = \\frac{a^3}{b^3}$$",
+    "caption": null,
+    "file_path": null
+  }
+}

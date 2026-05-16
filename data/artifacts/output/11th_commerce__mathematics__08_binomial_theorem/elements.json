@@ -1,0 +1,57 @@
+{
+  "table_22a1c5b0": {
+    "elem_id": "table_22a1c5b0",
+    "type": "table",
+    "page": 1,
+    "chapter": null,
+    "section": "**Binomial Theorem**",
+    "subsection": null,
+    "raw_content": "| Index | Coefficient(s) |\n|-------|----------------|\n| 0     |                |\n|       |                |\n| 1     |                |\n|       |                |\n| 2     |                |\n|       |                |\n| 3     |                |\n|       |                |\n| 4     |                |\n|       |                |\n| 5     |                |",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_530fb8ca": {
+    "elem_id": "formula_530fb8ca",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Binomial Theorem**",
+    "subsection": null,
+    "raw_content": "$$T_{r+1} = {}^{9}C_{r} (5x)^{9-r} (-7y)^{r} = (-1)^{r} {}^{9}C_{r} (5x)^{9-r} (7y)^{r}$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_636ba4d7": {
+    "elem_id": "formula_636ba4d7",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Binomial Theorem**",
+    "subsection": null,
+    "raw_content": "$$T_3 = T_{2+1} = {}^{4}C_2 \\left(\\frac{x^3}{4}\\right)^2 \\left(\\frac{-12}{x}\\right)^2$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_655ce07b": {
+    "elem_id": "formula_655ce07b",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Binomial Theorem**",
+    "subsection": null,
+    "raw_content": "$$= 6 \\times \\frac{x^6}{16} \\times \\frac{144}{x^2}$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_16b8274e": {
+    "elem_id": "formula_16b8274e",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Binomial Theorem**",
+    "subsection": null,
+    "raw_content": "$$= 54x^4$$",
+    "caption": null,
+    "file_path": null
+  }
+}

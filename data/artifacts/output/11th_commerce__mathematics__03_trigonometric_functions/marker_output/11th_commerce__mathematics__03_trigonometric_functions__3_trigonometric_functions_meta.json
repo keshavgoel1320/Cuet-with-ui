@@ -1,0 +1,338 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Trigonometric Functions",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          211.5703125,
+          73.86328125
+        ],
+        [
+          397.54296875,
+          73.86328125
+        ],
+        [
+          397.54296875,
+          90.10546875
+        ],
+        [
+          211.5703125,
+          90.10546875
+        ]
+      ]
+    },
+    {
+      "title": "Signs of trigonometric functions in different quadrants:",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          52.59375,
+          292.2430419921875
+        ],
+        [
+          376.40399169921875,
+          292.2430419921875
+        ],
+        [
+          376.40399169921875,
+          304.34765625
+        ],
+        [
+          52.59375,
+          304.34765625
+        ]
+      ]
+    },
+    {
+      "title": "Solution:",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          70.822265625,
+          447.43359375
+        ],
+        [
+          121.46399688720703,
+          447.43359375
+        ],
+        [
+          121.46399688720703,
+          460.0230407714844
+        ],
+        [
+          70.822265625,
+          460.0230407714844
+        ]
+      ]
+    },
+    {
+      "title": "Domain and Range of trigonometric functions:",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          52.59375,
+          101.65301513671875
+        ],
+        [
+          326.56805419921875,
+          101.65301513671875
+        ],
+        [
+          326.56805419921875,
+          114.46875
+        ],
+        [
+          52.59375,
+          114.46875
+        ]
+      ]
+    },
+    {
+      "title": "Trigonometric identities and formulas:",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          51.99609375,
+          320.203125
+        ],
+        [
+          287.1839599609375,
+          320.203125
+        ],
+        [
+          287.1839599609375,
+          332.68304443359375
+        ],
+        [
+          51.99609375,
+          332.68304443359375
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          270
+        ],
+        [
+          "Line",
+          81
+        ],
+        [
+          "TableCell",
+          35
+        ],
+        [
+          "ListItem",
+          4
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "Equation",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Equation",
+          16
+        ],
+        [
+          "Span",
+          15
+        ],
+        [
+          "Line",
+          2
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          144
+        ],
+        [
+          "TableCell",
+          21
+        ],
+        [
+          "Line",
+          15
+        ],
+        [
+          "Equation",
+          12
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          164
+        ],
+        [
+          "Equation",
+          17
+        ],
+        [
+          "Line",
+          13
+        ],
+        [
+          "Text",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          163
+        ],
+        [
+          "Line",
+          14
+        ],
+        [
+          "Equation",
+          9
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "ListItem",
+          6
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Equation",
+          14
+        ],
+        [
+          "Span",
+          12
+        ],
+        [
+          "Line",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/11th_commerce__mathematics__03_trigonometric_functions__3_trigonometric_functions"
+}

@@ -1,0 +1,1720 @@
+{
+  "table_of_contents": [
+    {
+      "title": "CHAPTER 3",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          266.853515625,
+          76.18719482421875
+        ],
+        [
+          343.5400085449219,
+          76.18719482421875
+        ],
+        [
+          343.5400085449219,
+          91.18719482421875
+        ],
+        [
+          266.853515625,
+          91.18719482421875
+        ]
+      ]
+    },
+    {
+      "title": "PRODUCTION AND COSTS",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          218.92999267578125,
+          101.9871826171875
+        ],
+        [
+          392.9449768066406,
+          101.9871826171875
+        ],
+        [
+          392.9449768066406,
+          116.9871826171875
+        ],
+        [
+          218.92999267578125,
+          116.9871826171875
+        ]
+      ]
+    },
+    {
+      "title": "Production Function",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          108.0199966430664,
+          150.0264892578125
+        ],
+        [
+          241.4547119140625,
+          150.0264892578125
+        ],
+        [
+          241.4547119140625,
+          164.07672119140625
+        ],
+        [
+          108.0199966430664,
+          164.07672119140625
+        ]
+      ]
+    },
+    {
+      "title": "Types of factors of Production",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          107.578125,
+          352.25653076171875
+        ],
+        [
+          292.5171203613281,
+          352.25653076171875
+        ],
+        [
+          292.5171203613281,
+          366.3067626953125
+        ],
+        [
+          107.578125,
+          366.3067626953125
+        ]
+      ]
+    },
+    {
+      "title": "1) Variable factors of production",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          126.0199966430664,
+          398.1067810058594
+        ],
+        [
+          310.7503967285156,
+          398.1067810058594
+        ],
+        [
+          310.7503967285156,
+          411.46875
+        ],
+        [
+          126.0199966430664,
+          411.46875
+        ]
+      ]
+    },
+    {
+      "title": "2) Fixed factors of production",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          126.0199966430664,
+          487.5267639160156
+        ],
+        [
+          295.53533935546875,
+          487.5267639160156
+        ],
+        [
+          295.53533935546875,
+          500.48675537109375
+        ],
+        [
+          126.0199966430664,
+          500.48675537109375
+        ]
+      ]
+    },
+    {
+      "title": "SHORT RUN AND LONG RUN",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          108.0199966430664,
+          554.3565216064453
+        ],
+        [
+          291.8302001953125,
+          554.3565216064453
+        ],
+        [
+          291.8302001953125,
+          568.4067840576172
+        ],
+        [
+          108.0199966430664,
+          568.4067840576172
+        ]
+      ]
+    },
+    {
+      "title": "Isoquant/Iso-product curve",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          108.0199966430664,
+          143.1865234375
+        ],
+        [
+          282.5640869140625,
+          143.1865234375
+        ],
+        [
+          282.5640869140625,
+          157.23675537109375
+        ],
+        [
+          108.0199966430664,
+          157.23675537109375
+        ]
+      ]
+    },
+    {
+      "title": "Properties of Isoquant curve",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          108.0199966430664,
+          412.75653076171875
+        ],
+        [
+          283.36737060546875,
+          412.75653076171875
+        ],
+        [
+          283.36737060546875,
+          428.09765625
+        ],
+        [
+          108.0199966430664,
+          428.09765625
+        ]
+      ]
+    },
+    {
+      "title": "Total Product",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          127.599609375,
+          525.6867980957031
+        ],
+        [
+          205.0529327392578,
+          525.6867980957031
+        ],
+        [
+          205.0529327392578,
+          538.6468048095703
+        ],
+        [
+          127.599609375,
+          538.6468048095703
+        ]
+      ]
+    },
+    {
+      "title": "Average Product",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          108.0199966430664,
+          640.3065185546875
+        ],
+        [
+          218.748779296875,
+          640.3065185546875
+        ],
+        [
+          218.748779296875,
+          657.03515625
+        ],
+        [
+          108.0199966430664,
+          657.03515625
+        ]
+      ]
+    },
+    {
+      "title": "Marginal Product",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          108.0199966430664,
+          114.38653564453125
+        ],
+        [
+          224.0235137939453,
+          114.38653564453125
+        ],
+        [
+          224.0235137939453,
+          128.436767578125
+        ],
+        [
+          108.0199966430664,
+          128.436767578125
+        ]
+      ]
+    },
+    {
+      "title": "Relationship between TP, AP and MP curves.",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          108.0199966430664,
+          245.21649169921875
+        ],
+        [
+          373.1802062988281,
+          245.21649169921875
+        ],
+        [
+          373.1802062988281,
+          259.2667236328125
+        ],
+        [
+          108.0199966430664,
+          259.2667236328125
+        ]
+      ]
+    },
+    {
+      "title": "Law of Variable Proportions\u2013 Returns to a Factor",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          107.578125,
+          318.41656494140625
+        ],
+        [
+          395.3259582519531,
+          318.41656494140625
+        ],
+        [
+          395.3259582519531,
+          332.466796875
+        ],
+        [
+          107.578125,
+          332.466796875
+        ]
+      ]
+    },
+    {
+      "title": "Law of Diminishing Marginal Product",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          108.02001190185547,
+          431.1165771484375
+        ],
+        [
+          334.5723571777344,
+          431.1165771484375
+        ],
+        [
+          334.5723571777344,
+          445.16680908203125
+        ],
+        [
+          108.02001190185547,
+          445.16680908203125
+        ]
+      ]
+    },
+    {
+      "title": "Assumptions of Law of Variable Proportions",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          107.578125,
+          565.76953125
+        ],
+        [
+          368.4757385253906,
+          565.76953125
+        ],
+        [
+          368.4757385253906,
+          580.2868194580078
+        ],
+        [
+          107.578125,
+          580.2868194580078
+        ]
+      ]
+    },
+    {
+      "title": "Stages of Production",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          108.02001190185547,
+          679.1865539550781
+        ],
+        [
+          239.67919921875,
+          679.1865539550781
+        ],
+        [
+          239.67919921875,
+          693.2368087768555
+        ],
+        [
+          108.02001190185547,
+          693.2368087768555
+        ]
+      ]
+    },
+    {
+      "title": "Reasons for Increasing Returns to a Factor",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          106.98046875,
+          392.8164978027344
+        ],
+        [
+          358.4446716308594,
+          392.8164978027344
+        ],
+        [
+          358.4446716308594,
+          406.8667297363281
+        ],
+        [
+          106.98046875,
+          406.8667297363281
+        ]
+      ]
+    },
+    {
+      "title": "Reasons for Decreasing Returns to a Factor",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          108.02001190185547,
+          481.46484375
+        ],
+        [
+          362.1796875,
+          481.46484375
+        ],
+        [
+          362.1796875,
+          497.3667297363281
+        ],
+        [
+          108.02001190185547,
+          497.3667297363281
+        ]
+      ]
+    },
+    {
+      "title": "Exception to the Law of Variable Proportion",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          108.02001190185547,
+          596.1464691162109
+        ],
+        [
+          370.2512512207031,
+          596.1464691162109
+        ],
+        [
+          370.2512512207031,
+          610.2421875
+        ],
+        [
+          108.02001190185547,
+          610.2421875
+        ]
+      ]
+    },
+    {
+      "title": "Viable and Feasible Stage of Production",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          108.02001190185547,
+          663.99609375
+        ],
+        [
+          342.9833984375,
+          663.99609375
+        ],
+        [
+          342.9833984375,
+          678.69140625
+        ],
+        [
+          108.02001190185547,
+          678.69140625
+        ]
+      ]
+    },
+    {
+      "title": "Return to Scale",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          108.0199966430664,
+          254.9365234375
+        ],
+        [
+          210.1433563232422,
+          254.9365234375
+        ],
+        [
+          210.1433563232422,
+          268.98675537109375
+        ],
+        [
+          108.0199966430664,
+          268.98675537109375
+        ]
+      ]
+    },
+    {
+      "title": "Causes for Increasing Returns to Scale",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          108.0199966430664,
+          613.5465240478516
+        ],
+        [
+          334.818603515625,
+          613.5465240478516
+        ],
+        [
+          334.818603515625,
+          627.5967864990234
+        ],
+        [
+          108.0199966430664,
+          627.5967864990234
+        ]
+      ]
+    },
+    {
+      "title": "1) Internal Economies",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          126.0199966430664,
+          704.0327758789062
+        ],
+        [
+          251.26040649414062,
+          704.0327758789062
+        ],
+        [
+          251.26040649414062,
+          716.9927749633789
+        ],
+        [
+          126.0199966430664,
+          716.9927749633789
+        ]
+      ]
+    },
+    {
+      "title": "Types of Internal Economies",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          142.2421875,
+          143.0859375
+        ],
+        [
+          300.36041259765625,
+          143.0859375
+        ],
+        [
+          300.36041259765625,
+          156.2767333984375
+        ],
+        [
+          142.2421875,
+          156.2767333984375
+        ]
+      ]
+    },
+    {
+      "title": "2) External Economies",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          125.5078125,
+          277.38677978515625
+        ],
+        [
+          252.94039916992188,
+          277.38677978515625
+        ],
+        [
+          252.94039916992188,
+          290.3467712402344
+        ],
+        [
+          125.5078125,
+          290.3467712402344
+        ]
+      ]
+    },
+    {
+      "title": "Types of External Economies",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          144.02000427246094,
+          388.265625
+        ],
+        [
+          302.160400390625,
+          388.265625
+        ],
+        [
+          302.160400390625,
+          402.0667724609375
+        ],
+        [
+          144.02000427246094,
+          402.0667724609375
+        ]
+      ]
+    },
+    {
+      "title": "Causes for Decreasing Returns to Scale",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          107.578125,
+          478.39654541015625
+        ],
+        [
+          338.3994445800781,
+          478.39654541015625
+        ],
+        [
+          338.3994445800781,
+          492.44677734375
+        ],
+        [
+          107.578125,
+          492.44677734375
+        ]
+      ]
+    },
+    {
+      "title": "Difference between Returns to Factor and Returns to Scale",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          108.0199966430664,
+          635.8665161132812
+        ],
+        [
+          448.69805908203125,
+          635.8665161132812
+        ],
+        [
+          448.69805908203125,
+          649.9167785644531
+        ],
+        [
+          108.0199966430664,
+          649.9167785644531
+        ]
+      ]
+    },
+    {
+      "title": "Cost function",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          106.681640625,
+          509.1165466308594
+        ],
+        [
+          200.57887268066406,
+          509.1165466308594
+        ],
+        [
+          200.57887268066406,
+          523.1667785644531
+        ],
+        [
+          106.681640625,
+          523.1667785644531
+        ]
+      ]
+    },
+    {
+      "title": "Cost Curve in Different Time Horizons",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          108.0199966430664,
+          666.5865173339844
+        ],
+        [
+          338.3695983886719,
+          666.5865173339844
+        ],
+        [
+          338.3695983886719,
+          680.6367721557617
+        ],
+        [
+          108.0199966430664,
+          680.6367721557617
+        ]
+      ]
+    },
+    {
+      "title": "1) Short-run costs",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          126.0199966430664,
+          120.26953125
+        ],
+        [
+          228.67782592773438,
+          120.26953125
+        ],
+        [
+          228.67782592773438,
+          133.956787109375
+        ],
+        [
+          126.0199966430664,
+          133.956787109375
+        ]
+      ]
+    },
+    {
+      "title": "d) Average Cost",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          144.02001953125,
+          555.8067321777344
+        ],
+        [
+          234.33682250976562,
+          555.8067321777344
+        ],
+        [
+          234.33682250976562,
+          568.7667388916016
+        ],
+        [
+          144.02001953125,
+          568.7667388916016
+        ]
+      ]
+    },
+    {
+      "title": "e) Average Fixed Cost",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          143.138671875,
+          685.65234375
+        ],
+        [
+          268.048828125,
+          685.65234375
+        ],
+        [
+          268.048828125,
+          700.34765625
+        ],
+        [
+          143.138671875,
+          700.34765625
+        ]
+      ]
+    },
+    {
+      "title": "f) Average Variable Cost",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          144.02000427246094,
+          139.11676025390625
+        ],
+        [
+          283.2890625,
+          139.11676025390625
+        ],
+        [
+          283.2890625,
+          152.07672119140625
+        ],
+        [
+          144.02000427246094,
+          152.07672119140625
+        ]
+      ]
+    },
+    {
+      "title": "g) Average Cost",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          143.736328125,
+          224.19683837890625
+        ],
+        [
+          234.33680725097656,
+          224.19683837890625
+        ],
+        [
+          234.33680725097656,
+          237.15679931640625
+        ],
+        [
+          143.736328125,
+          237.15679931640625
+        ]
+      ]
+    },
+    {
+      "title": "U-Shaped Short Run Average Cost Curve",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          107.578125,
+          492.7965393066406
+        ],
+        [
+          350.64300537109375,
+          492.7965393066406
+        ],
+        [
+          350.64300537109375,
+          506.98828125
+        ],
+        [
+          107.578125,
+          506.98828125
+        ]
+      ]
+    },
+    {
+      "title": "Marginal Cost",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          108.02001190185547,
+          650.2665100097656
+        ],
+        [
+          203.80078125,
+          650.2665100097656
+        ],
+        [
+          203.80078125,
+          664.3167724609375
+        ],
+        [
+          108.02001190185547,
+          664.3167724609375
+        ]
+      ]
+    },
+    {
+      "title": "Relationship between AFC, AVC, AC and MC curves",
+      "heading_level": null,
+      "page_id": 11,
+      "polygon": [
+        [
+          107.578125,
+          541.9964599609375
+        ],
+        [
+          411.3128662109375,
+          541.9964599609375
+        ],
+        [
+          411.3128662109375,
+          558.03515625
+        ],
+        [
+          107.578125,
+          558.03515625
+        ]
+      ]
+    },
+    {
+      "title": "Relationship between AC and MC",
+      "heading_level": null,
+      "page_id": 12,
+      "polygon": [
+        [
+          107.578125,
+          262.37652587890625
+        ],
+        [
+          312.1904296875,
+          262.37652587890625
+        ],
+        [
+          312.1904296875,
+          276.4267578125
+        ],
+        [
+          107.578125,
+          276.4267578125
+        ]
+      ]
+    },
+    {
+      "title": "Relationship between AVC and MC curves",
+      "heading_level": null,
+      "page_id": 12,
+      "polygon": [
+        [
+          107.578125,
+          482.5965576171875
+        ],
+        [
+          361.9309387207031,
+          482.5965576171875
+        ],
+        [
+          361.9309387207031,
+          498.09375
+        ],
+        [
+          107.578125,
+          498.09375
+        ]
+      ]
+    },
+    {
+      "title": "Relationship between TC and MC curve",
+      "heading_level": null,
+      "page_id": 13,
+      "polygon": [
+        [
+          108.0199966430664,
+          76.1065673828125
+        ],
+        [
+          344.9662780761719,
+          76.1065673828125
+        ],
+        [
+          344.9662780761719,
+          90.15679931640625
+        ],
+        [
+          108.0199966430664,
+          90.15679931640625
+        ]
+      ]
+    },
+    {
+      "title": "Long Run Costs",
+      "heading_level": null,
+      "page_id": 13,
+      "polygon": [
+        [
+          108.0199966430664,
+          318.7765197753906
+        ],
+        [
+          211.66064453125,
+          318.7765197753906
+        ],
+        [
+          211.66064453125,
+          332.8267517089844
+        ],
+        [
+          108.0199966430664,
+          332.8267517089844
+        ]
+      ]
+    },
+    {
+      "title": "Long-Run Average Cost",
+      "heading_level": null,
+      "page_id": 13,
+      "polygon": [
+        [
+          108.0199966430664,
+          689.51953125
+        ],
+        [
+          256.7441711425781,
+          689.51953125
+        ],
+        [
+          256.7441711425781,
+          704.2727966308594
+        ],
+        [
+          108.0199966430664,
+          704.2727966308594
+        ]
+      ]
+    },
+    {
+      "title": "U-Shaped LAC",
+      "heading_level": null,
+      "page_id": 14,
+      "polygon": [
+        [
+          107.876953125,
+          120.86651611328125
+        ],
+        [
+          206.4411163330078,
+          120.86651611328125
+        ],
+        [
+          206.4411163330078,
+          134.916748046875
+        ],
+        [
+          107.876953125,
+          134.916748046875
+        ]
+      ]
+    },
+    {
+      "title": "Long-run Marginal Cost",
+      "heading_level": null,
+      "page_id": 14,
+      "polygon": [
+        [
+          108.01998901367188,
+          362.9365234375
+        ],
+        [
+          259.3828125,
+          362.9365234375
+        ],
+        [
+          259.3828125,
+          376.98675537109375
+        ],
+        [
+          108.01998901367188,
+          376.98675537109375
+        ]
+      ]
+    },
+    {
+      "title": "Relationship between LMC and LAC",
+      "heading_level": null,
+      "page_id": 14,
+      "polygon": [
+        [
+          108.01998901367188,
+          453.4365234375
+        ],
+        [
+          325.3836669921875,
+          453.4365234375
+        ],
+        [
+          325.3836669921875,
+          467.54296875
+        ],
+        [
+          108.01998901367188,
+          467.54296875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          125
+        ],
+        [
+          "Line",
+          28
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "SectionHeader",
+          7
+        ],
+        [
+          "Equation",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          107
+        ],
+        [
+          "Line",
+          31
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "ListItem",
+          3
+        ],
+        [
+          "Equation",
+          2
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          124
+        ],
+        [
+          "Line",
+          28
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "Equation",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          75
+        ],
+        [
+          "Line",
+          17
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "ListItem",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          111
+        ],
+        [
+          "Line",
+          48
+        ],
+        [
+          "TableCell",
+          30
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          52
+        ],
+        [
+          "Line",
+          13
+        ],
+        [
+          "ListItem",
+          6
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          181
+        ],
+        [
+          "Line",
+          29
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "ListItem",
+          3
+        ],
+        [
+          "Equation",
+          2
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          98
+        ],
+        [
+          "Line",
+          27
+        ],
+        [
+          "ListItem",
+          10
+        ],
+        [
+          "TableCell",
+          6
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          137
+        ],
+        [
+          "TableCell",
+          48
+        ],
+        [
+          "Line",
+          44
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "Equation",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 9,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          90
+        ],
+        [
+          "Line",
+          21
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "ListItem",
+          3
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Equation",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 10,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          73
+        ],
+        [
+          "Line",
+          24
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "Equation",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 11,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          98
+        ],
+        [
+          "Line",
+          26
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "Equation",
+          3
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 12,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          124
+        ],
+        [
+          "Line",
+          33
+        ],
+        [
+          "ListItem",
+          13
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Equation",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 13,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          98
+        ],
+        [
+          "Line",
+          25
+        ],
+        [
+          "ListItem",
+          9
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Equation",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 14,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          51
+        ],
+        [
+          "Line",
+          14
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Figure",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 15,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          15
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "ListItem",
+          3
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/11th_commerce__economics__03_production_and_costs__3_production_and_costs"
+}

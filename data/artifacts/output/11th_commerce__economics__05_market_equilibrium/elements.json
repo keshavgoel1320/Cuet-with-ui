@@ -1,0 +1,222 @@
+{
+  "figure_1716465a": {
+    "elem_id": "figure_1716465a",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**MARKET EQUILIBRIUM**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_1716465a.png"
+  },
+  "formula_b8d14185": {
+    "elem_id": "formula_b8d14185",
+    "type": "formula",
+    "page": 1,
+    "chapter": "**MARKET EQUILIBRIUM**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "$$Q_{S}(P^{e}) = Q_{D}(P^{e})$$",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_49a5e051": {
+    "elem_id": "figure_49a5e051",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**MARKET EQUILIBRIUM**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_49a5e051.png"
+  },
+  "table_a90d7d01": {
+    "elem_id": "table_a90d7d01",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Shift in Demand and Supply**",
+    "section": "1) **Changes in market demand**",
+    "subsection": null,
+    "raw_content": "| Effects<br>of Change in Demand with Supply Unchanged on Equilibrium<br>Price<br>and Output |          |             |             |        |\n|--------------------------------------------------------------------------------------------|----------|-------------|-------------|--------|\n| Change in                                                                                  | Shift in | Equilibrium | Equilibrium | Figure |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_d12daa83": {
+    "elem_id": "table_d12daa83",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Shift in Demand and Supply**",
+    "section": "1) **Changes in market demand**",
+    "subsection": null,
+    "raw_content": "| Demand                   | Demand     | Output | Price |  |\n|--------------------------|------------|--------|-------|--|\n|                          | Curve      |        |       |  |\n| a) Increase<br>in Demand | Rightwards | Rise   | Rise  |  |\n| b) Decrease<br>in Demand | Leftwards  | Fall   | Fall  |  |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_2af4426c": {
+    "elem_id": "table_2af4426c",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Shift in Demand and Supply**",
+    "section": "**2) Change in Market Supply**",
+    "subsection": null,
+    "raw_content": "| Effects<br>of Change in Supply with Demand Unchanged on Equilibrium Price and Output |                             |                       |                      |        |\n|--------------------------------------------------------------------------------------|-----------------------------|-----------------------|----------------------|--------|\n| Change in<br>Demand                                                                  | Shift in<br>Demand<br>Curve | Equilibrium<br>Output | Equilibrium<br>Price | Figure |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_18c7336c": {
+    "elem_id": "table_18c7336c",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Shift in Demand and Supply**",
+    "section": "**2) Change in Market Supply**",
+    "subsection": null,
+    "raw_content": "| a) Increase<br>in Supply | Rightwards | Fall | Rise |  |\n|--------------------------|------------|------|------|--|\n| b)Decrease<br>in Supply  | Leftwards  | Rise | Fall |  |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_38b2b3e1": {
+    "elem_id": "table_38b2b3e1",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Shift in Demand and Supply**",
+    "section": "**3) Simultaneous change in market demand and market supply.**",
+    "subsection": null,
+    "raw_content": "| Effects<br>of Simultaneous Change in Demand and Supply on Equilibrium Price and Output |                      |                         |        |  |\n|----------------------------------------------------------------------------------------|----------------------|-------------------------|--------|--|\n| Cases                                                                                  | Equilibrium<br>Price | Equilibrium<br>Quantity | Figure |  |\n| Both demand and supply changes simultaneously in the same direction                    |                      |                         |        |  |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_6e3c7cd0": {
+    "elem_id": "table_6e3c7cd0",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Shift in Demand and Supply**",
+    "section": "**3) Simultaneous change in market demand and market supply.**",
+    "subsection": null,
+    "raw_content": "| a) Increase in<br>Demand<br>=<br>Increase in Supply    | Unchanged | Increases |  |\n|--------------------------------------------------------|-----------|-----------|--|\n| b) Increase in<br>Demand<br>><br>Increase in Supply    | Increases | Increases |  |\n| c) Increase in<br>Demand<br><<br>Increase in<br>Supply | Falls     | Increases |  |\n| d) Decrease in<br>Demand<br>=<br>Decrease in Supply    | Unchanged | Falls     |  |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_6d3b6124": {
+    "elem_id": "table_6d3b6124",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Shift in Demand and Supply**",
+    "section": "**3) Simultaneous change in market demand and market supply.**",
+    "subsection": null,
+    "raw_content": "| f) Decrease in<br>Demand<br><<br>Increases<br>Falls<br>Decrease in Supply<br>g) Increase in<br>Demand<br>=<br>Increases<br>Unchanged<br>Decrease in Supply<br>h) Decrease in<br>Demand<br>=<br>Falls<br>Unchanged<br>Increase in Supply | e) Decrease in<br>Demand<br>><br>Decrease in Supply | Falls | Falls         |  |\n|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------|-------|---------------|--|\n|                                                                                                                                                                                                                                         |                                                     |       |               |  |\n|                                                                                                                                                                                                                                         |                                                     |       |               |  |\n|                                                                                                                                                                                                                                         |                                                     |       |               |  |\n|                                                                                                                                                                                                                                         |                                                     |       | Extreme cases |  |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_80a5ef00": {
+    "elem_id": "table_80a5ef00",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Shift in Demand and Supply**",
+    "section": "**3) Simultaneous change in market demand and market supply.**",
+    "subsection": null,
+    "raw_content": "|                          | 1) Demand Perfectly Elastic with |                                    |  |  |  |\n|--------------------------|----------------------------------|------------------------------------|--|--|--|\n| a) Increase in<br>Supply | Unchanged                        | Increases                          |  |  |  |\n| b) Decrease in<br>Supply | Unchanged                        | Falls                              |  |  |  |\n|                          |                                  | 2) Demand Perfectly Inelastic with |  |  |  |\n| a) Increase in<br>Supply | Falls                            | Unchanged                          |  |  |  |\n| b) Decrease in<br>Supply | Increases                        | Unchanged                          |  |  |  |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_ba07e148": {
+    "elem_id": "table_ba07e148",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Shift in Demand and Supply**",
+    "section": "**3) Simultaneous change in market demand and market supply.**",
+    "subsection": null,
+    "raw_content": "|                          | 3) Perfectly Elastic Supply with |                                    |  |  |  |\n|--------------------------|----------------------------------|------------------------------------|--|--|--|\n| a) Increase in<br>Demand | Unchanged                        | Increases                          |  |  |  |\n| b) Decrease in<br>Demand | Unchanged                        | Falls                              |  |  |  |\n|                          |                                  | 4) Perfectly Inelastic Supply with |  |  |  |\n| a) Increase in<br>Demand | Increases                        | Unchanged                          |  |  |  |\n| b) Decrease in<br>Demand | Falls                            | Unchanged                          |  |  |  |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_89bb36ed": {
+    "elem_id": "table_89bb36ed",
+    "type": "table",
+    "page": 1,
+    "chapter": "**When both demand and supply changes simultaneously but in opposite direction**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Cases                                                     | Equilibrium | Equilibrium | Figure |\n|-----------------------------------------------------------|-------------|-------------|--------|\n|                                                           | Price       | Quantity    |        |\n| a)<br>Increase in<br>Demand<br>=<br>Decrease in<br>Supply | Increases   | Unchanged   |        |\n| b)<br>Decrease in<br>Demand<br>=<br>Increase in Supply    | Unchanged   | Increases   |        |\n| c)<br>Decrease in<br>Demand<br><<br>Increase in Supply    | Decreases   | Increases   |        |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_a27ff22f": {
+    "elem_id": "table_a27ff22f",
+    "type": "table",
+    "page": 1,
+    "chapter": "**When both demand and supply changes simultaneously but in opposite direction**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| d)<br>Decrease in<br>Demand<br>><br>Increase in Supply    | Decreases | Decreases |  |\n|-----------------------------------------------------------|-----------|-----------|--|\n| e)<br>Increase in<br>Demand<br><<br>Decrease in<br>Supply | Increases | Decreases |  |\n| f)<br>Increase in<br>Demand<br>><br>Decrease in<br>Supply | Increases | Increases |  |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_cfc1230a": {
+    "elem_id": "figure_cfc1230a",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**When both demand and supply changes simultaneously but in opposite direction**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_cfc1230a.png"
+  },
+  "formula_189dc706": {
+    "elem_id": "formula_189dc706",
+    "type": "formula",
+    "page": 1,
+    "chapter": "**When both demand and supply changes simultaneously but in opposite direction**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "$$n = \\frac{q_1}{q_{1f}}$$",
+    "caption": null,
+    "file_path": null
+  },
+  "table_d207bb96": {
+    "elem_id": "table_d207bb96",
+    "type": "table",
+    "page": 1,
+    "chapter": "**When both demand and supply changes simultaneously but in opposite direction**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Equilibrium | Price              | Output | No. of firms of<br>Equilibrium | Figure |\n|-------------|--------------------|--------|--------------------------------|--------|\n| At E1       | P1<br>= min<br>LAC | q1     | n1                             |        |\n| At E2       | P1<br>= min<br>LAC | q2     | n2                             |        |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_e92de292": {
+    "elem_id": "table_e92de292",
+    "type": "table",
+    "page": 1,
+    "chapter": "**When both demand and supply changes simultaneously but in opposite direction**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Equilibrium | Price              | Output | No. of firms at<br>Equilibrium | Figure |\n|-------------|--------------------|--------|--------------------------------|--------|\n| At E1       | P1<br>= min<br>LAC | q1     | n1                             |        |\n| At E2       | P1<br>= min<br>LAC | q2     | n2                             |        |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_e3eeaa54": {
+    "elem_id": "figure_e3eeaa54",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**When both demand and supply changes simultaneously but in opposite direction**",
+    "section": "**1) Price Ceiling**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_e3eeaa54.png"
+  },
+  "figure_f23aa107": {
+    "elem_id": "figure_f23aa107",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**When both demand and supply changes simultaneously but in opposite direction**",
+    "section": "**1) Price Ceiling**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_f23aa107.png"
+  }
+}

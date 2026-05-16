@@ -1,0 +1,979 @@
+{
+  "table_of_contents": [
+    {
+      "title": "CHAPTER 7",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          275.21002197265625,
+          63.03515625
+        ],
+        [
+          350.525390625,
+          63.03515625
+        ],
+        [
+          350.525390625,
+          78.087158203125
+        ],
+        [
+          275.21002197265625,
+          78.087158203125
+        ]
+      ]
+    },
+    {
+      "title": "DEPRECIATION, PROVISIONS AND RESERVES",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          164.05999755859375,
+          88.9072265625
+        ],
+        [
+          461.4200134277344,
+          88.9072265625
+        ],
+        [
+          461.4200134277344,
+          103.9072265625
+        ],
+        [
+          164.05999755859375,
+          103.9072265625
+        ]
+      ]
+    },
+    {
+      "title": "Meaning",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          76.34400177001953,
+          114.4482421875
+        ],
+        [
+          139.45199584960938,
+          114.4482421875
+        ],
+        [
+          139.45199584960938,
+          127.45770263671875
+        ],
+        [
+          76.34400177001953,
+          127.45770263671875
+        ]
+      ]
+    },
+    {
+      "title": "Concept of Depreciation",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          76.34400177001953,
+          220.76824951171875
+        ],
+        [
+          220.0800018310547,
+          220.76824951171875
+        ],
+        [
+          220.0800018310547,
+          233.7777099609375
+        ],
+        [
+          76.34400177001953,
+          233.7777099609375
+        ]
+      ]
+    },
+    {
+      "title": "Depletion",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          76.34400177001953,
+          386.7582702636719
+        ],
+        [
+          148.04400634765625,
+          386.7582702636719
+        ],
+        [
+          148.04400634765625,
+          399.76776123046875
+        ],
+        [
+          76.34400177001953,
+          399.76776123046875
+        ]
+      ]
+    },
+    {
+      "title": "Amortization",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          76.34400177001953,
+          470.17828369140625
+        ],
+        [
+          162.77999877929688,
+          470.17828369140625
+        ],
+        [
+          162.77999877929688,
+          483.1877746582031
+        ],
+        [
+          76.34400177001953,
+          483.1877746582031
+        ]
+      ]
+    },
+    {
+      "title": "Obsolescence",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          75.90234375,
+          533.0582580566406
+        ],
+        [
+          166.00799560546875,
+          533.0582580566406
+        ],
+        [
+          166.00799560546875,
+          546.0677490234375
+        ],
+        [
+          75.90234375,
+          546.0677490234375
+        ]
+      ]
+    },
+    {
+      "title": "Causes of Depreciation",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          76.34400177001953,
+          616.4882659912109
+        ],
+        [
+          211.25599670410156,
+          616.4882659912109
+        ],
+        [
+          211.25599670410156,
+          629.4977722167969
+        ],
+        [
+          76.34400177001953,
+          629.4977722167969
+        ]
+      ]
+    },
+    {
+      "title": "Objectives for Charging depreciation",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          75.3046875,
+          62.6484375
+        ],
+        [
+          283.5240173339844,
+          62.6484375
+        ],
+        [
+          283.5240173339844,
+          75.83770751953125
+        ],
+        [
+          75.3046875,
+          75.83770751953125
+        ]
+      ]
+    },
+    {
+      "title": "Factors/Basis for determining amount of depreciation:",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          76.34400177001953,
+          130.16827392578125
+        ],
+        [
+          372.60198974609375,
+          130.16827392578125
+        ],
+        [
+          372.60198974609375,
+          143.177734375
+        ],
+        [
+          76.34400177001953,
+          143.177734375
+        ]
+      ]
+    },
+    {
+      "title": "Methods of providing/charging depreciation",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          76.34400177001953,
+          196.83984375
+        ],
+        [
+          325.75201416015625,
+          196.83984375
+        ],
+        [
+          325.75201416015625,
+          210.37774658203125
+        ],
+        [
+          76.34400177001953,
+          210.37774658203125
+        ]
+      ]
+    },
+    {
+      "title": "Formulas for calculating depreciation",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          76.34400177001953,
+          285.3582763671875
+        ],
+        [
+          286.3080139160156,
+          285.3582763671875
+        ],
+        [
+          286.3080139160156,
+          298.3677673339844
+        ],
+        [
+          76.34400177001953,
+          298.3677673339844
+        ]
+      ]
+    },
+    {
+      "title": "Methods of recording depreciation/accounting treatment of depreciation",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          76.5,
+          124.13671875
+        ],
+        [
+          471.7200012207031,
+          124.13671875
+        ],
+        [
+          471.7200012207031,
+          137.7777099609375
+        ],
+        [
+          76.5,
+          137.7777099609375
+        ]
+      ]
+    },
+    {
+      "title": "Journal Entries",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          290.759765625,
+          253.96771240234375
+        ],
+        [
+          369.052734375,
+          253.96771240234375
+        ],
+        [
+          369.052734375,
+          265.96771240234375
+        ],
+        [
+          290.759765625,
+          265.96771240234375
+        ]
+      ]
+    },
+    {
+      "title": "Asset Account when depreciation is deducted from (credited to) Asset Account\nAsset Account",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          104.41999816894531,
+          511.11285400390625
+        ],
+        [
+          530.71875,
+          511.11285400390625
+        ],
+        [
+          530.71875,
+          544.7477722167969
+        ],
+        [
+          104.41999816894531,
+          544.7477722167969
+        ]
+      ]
+    },
+    {
+      "title": "Asset Account when depreciation is not deducted from (credited to) Asset Account\nAsset Account",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          103.9921875,
+          64.0428466796875
+        ],
+        [
+          547.9100341796875,
+          64.0428466796875
+        ],
+        [
+          547.9100341796875,
+          97.69775390625
+        ],
+        [
+          103.9921875,
+          97.69775390625
+        ]
+      ]
+    },
+    {
+      "title": "Provision for Depreciation or Accumulated Depreciation Account",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          163.7578125,
+          488.8125
+        ],
+        [
+          501.40399169921875,
+          488.8125
+        ],
+        [
+          501.40399169921875,
+          501.90777587890625
+        ],
+        [
+          163.7578125,
+          501.90777587890625
+        ]
+      ]
+    },
+    {
+      "title": "Asset Disposal Account",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          103.095703125,
+          125.98291015625
+        ],
+        [
+          244.5800018310547,
+          125.98291015625
+        ],
+        [
+          244.5800018310547,
+          139.0977783203125
+        ],
+        [
+          103.095703125,
+          139.0977783203125
+        ]
+      ]
+    },
+    {
+      "title": "Asset Disposal Account",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          273.77001953125,
+          251.687744140625
+        ],
+        [
+          394.154296875,
+          251.687744140625
+        ],
+        [
+          394.154296875,
+          263.687744140625
+        ],
+        [
+          273.77001953125,
+          263.687744140625
+        ]
+      ]
+    },
+    {
+      "title": "Asset Disposal Account\nDr. Cr.",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          101.6015625,
+          543.7877655029297
+        ],
+        [
+          562.7559814453125,
+          543.7877655029297
+        ],
+        [
+          562.7559814453125,
+          569.4677581787109
+        ],
+        [
+          101.6015625,
+          569.4677581787109
+        ]
+      ]
+    },
+    {
+      "title": "Provisions",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          76.34400177001953,
+          62.8282470703125
+        ],
+        [
+          147.1920166015625,
+          62.8282470703125
+        ],
+        [
+          147.1920166015625,
+          75.83770751953125
+        ],
+        [
+          76.34400177001953,
+          75.83770751953125
+        ]
+      ]
+    },
+    {
+      "title": "Examples of Provisions:",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          93.533203125,
+          125.65771484375
+        ],
+        [
+          204.48001098632812,
+          125.65771484375
+        ],
+        [
+          204.48001098632812,
+          137.65771484375
+        ],
+        [
+          93.533203125,
+          137.65771484375
+        ]
+      ]
+    },
+    {
+      "title": "Reserves",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          76.201171875,
+          228.8082275390625
+        ],
+        [
+          138.955078125,
+          228.8082275390625
+        ],
+        [
+          138.955078125,
+          241.81768798828125
+        ],
+        [
+          76.201171875,
+          241.81768798828125
+        ]
+      ]
+    },
+    {
+      "title": "Accounting Treatment",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          76.34400177001953,
+          332.8782958984375
+        ],
+        [
+          212.4359893798828,
+          332.8782958984375
+        ],
+        [
+          212.4359893798828,
+          345.8877868652344
+        ],
+        [
+          76.34400177001953,
+          345.8877868652344
+        ]
+      ]
+    },
+    {
+      "title": "Types of Reserves:",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          76.34400177001953,
+          500.41827392578125
+        ],
+        [
+          187.25999450683594,
+          500.41827392578125
+        ],
+        [
+          187.25999450683594,
+          513.4277648925781
+        ],
+        [
+          76.34400177001953,
+          513.4277648925781
+        ]
+      ]
+    },
+    {
+      "title": "Capital Reserves",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          92.935546875,
+          523.2328796386719
+        ],
+        [
+          199.44801330566406,
+          523.2328796386719
+        ],
+        [
+          199.44801330566406,
+          536.37890625
+        ],
+        [
+          92.935546875,
+          536.37890625
+        ]
+      ]
+    },
+    {
+      "title": "Revenue Reserves",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          93.234375,
+          587.3128509521484
+        ],
+        [
+          203.864013671875,
+          587.3128509521484
+        ],
+        [
+          203.864013671875,
+          600.4277648925781
+        ],
+        [
+          93.234375,
+          600.4277648925781
+        ]
+      ]
+    },
+    {
+      "title": "o General Reserves",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          124.91015625,
+          629.96484375
+        ],
+        [
+          207.5240020751953,
+          629.96484375
+        ],
+        [
+          207.5240020751953,
+          642.5777587890625
+        ],
+        [
+          124.91015625,
+          642.5777587890625
+        ]
+      ]
+    },
+    {
+      "title": "o Specific Reserves",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          124.3125,
+          672.2373657226562
+        ],
+        [
+          218.4080047607422,
+          672.2373657226562
+        ],
+        [
+          218.4080047607422,
+          684.817756652832
+        ],
+        [
+          124.3125,
+          684.817756652832
+        ]
+      ]
+    },
+    {
+      "title": "Difference between Provision and Reserves",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          76.34400177001953,
+          62.8282470703125
+        ],
+        [
+          314.4840087890625,
+          62.8282470703125
+        ],
+        [
+          314.4840087890625,
+          75.83770751953125
+        ],
+        [
+          76.34400177001953,
+          75.83770751953125
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          76
+        ],
+        [
+          "Line",
+          31
+        ],
+        [
+          "SectionHeader",
+          8
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "ListItem",
+          4
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          120
+        ],
+        [
+          "Line",
+          44
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "ListItem",
+          6
+        ],
+        [
+          "Equation",
+          5
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "ListGroup",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "TableCell",
+          149
+        ],
+        [
+          "Span",
+          138
+        ],
+        [
+          "Line",
+          46
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "TableCell",
+          224
+        ],
+        [
+          "Span",
+          152
+        ],
+        [
+          "Line",
+          54
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "Footnote",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "TableCell",
+          144
+        ],
+        [
+          "Span",
+          134
+        ],
+        [
+          "Line",
+          43
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Table",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          81
+        ],
+        [
+          "Line",
+          32
+        ],
+        [
+          "TableCell",
+          24
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "SectionHeader",
+          9
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          46
+        ],
+        [
+          "TableCell",
+          33
+        ],
+        [
+          "Line",
+          18
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/11th_commerce__accountancy__07_depreciation_provisions_and_reserves__7_depreciation_provisions_and_reserves"
+}

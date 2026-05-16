@@ -1,0 +1,112 @@
+{
+  "table_bf760edf": {
+    "elem_id": "table_bf760edf",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Emerging Modes of Business**",
+    "section": null,
+    "subsection": "❖ **e-Business vs Traditional Business**",
+    "raw_content": "| Basis of Difference                      | Traditional Business                                                              | e-Business                                                                            |\n|------------------------------------------|-----------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|\n| Ease of formation                        | Formation is relatively<br>difficult, as it requires a<br>proper physical set up. | Formation is<br>relatively easier.                                                    |\n| Internal communication                   | Follows a hierarchical<br>communication structure<br>(from top to bottom)         | Follows a non<br>hierarchical<br>communication<br>structure (no<br>defined structure) |\n| Start-up cost                            | Heavy                                                                             | Relatively low (as<br>physical facilities<br>are not required)                        |\n| Market access                            | Restricted to the physical<br>domain                                              | Comparatively<br>wide with no<br>defined domain                                       |\n| Operating cost                           | High                                                                              | Low                                                                                   |\n| Contact                                  | Indirect                                                                          | Direct                                                                                |\n| Response time to customer<br>requirement | Long                                                                              | Negligible                                                                            |\n| Personal touch with<br>customers         | High                                                                              | Less                                                                                  |\n| Global access                            | Less                                                                              | Comparatively<br>more                                                                 |\n| Workforce                                | Professionally qualified                                                          | Skilled or semi<br>skilled                                                            |\n| Transaction risks                        | Low                                                                               | High                                                                                  |\n| Government support                       | Declining                                                                         | Increasing                                                                            |\n| Organisational structure                 | Vertical                                                                          | Horizontal                                                                            |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_0fe154ed": {
+    "elem_id": "table_0fe154ed",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Emerging Modes of Business**",
+    "section": null,
+    "subsection": "❖ **e-Business vs Traditional Business**",
+    "raw_content": "| Basis of Difference | e-Commerce                                                                                                             | e-Business                                                                                                                                                                                     |\n|---------------------|------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| Meaning             | Refers to the use of internet<br>specifically for trading of<br>goods and services between<br>customers and suppliers. | Refers to the use of<br>internet for various<br>business activities<br>including trading of goods<br>and services                                                                              |\n| Scope               | Limited                                                                                                                | Vast                                                                                                                                                                                           |\n| Activities included | Includes only the interaction<br>of buyers and sellers (online<br>vendors) over the Internet                           | Includes e-commerce<br>along with other business<br>functions that are<br>conducted electronically<br>such as production and<br>inventory management,<br>product development and<br>accounting |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_6fe733ed": {
+    "elem_id": "figure_6fe733ed",
+    "type": "figure",
+    "page": 1,
+    "chapter": "➢ **Resources Required to Set Up an e-Business**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_6fe733ed.png"
+  },
+  "figure_0eed6954": {
+    "elem_id": "figure_0eed6954",
+    "type": "figure",
+    "page": 1,
+    "chapter": "• *B2C Commerce* **(***Business-to-Customers Transactions***)**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_0eed6954.png"
+  },
+  "figure_6902c705": {
+    "elem_id": "figure_6902c705",
+    "type": "figure",
+    "page": 1,
+    "chapter": "• *B2C Commerce* **(***Business-to-Customers Transactions***)**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_6902c705.png"
+  },
+  "figure_4a2a5107": {
+    "elem_id": "figure_4a2a5107",
+    "type": "figure",
+    "page": 1,
+    "chapter": "• *B2C Commerce* **(***Business-to-Customers Transactions***)**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_4a2a5107.png"
+  },
+  "figure_d19b2a1d": {
+    "elem_id": "figure_d19b2a1d",
+    "type": "figure",
+    "page": 1,
+    "chapter": "• *B2C Commerce* **(***Business-to-Customers Transactions***)**",
+    "section": "❖ **Online Transactions**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_d19b2a1d.png"
+  },
+  "figure_c1d48f3c": {
+    "elem_id": "figure_c1d48f3c",
+    "type": "figure",
+    "page": 1,
+    "chapter": "❖ **Outsourcing**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_c1d48f3c.png"
+  },
+  "figure_958af647": {
+    "elem_id": "figure_958af647",
+    "type": "figure",
+    "page": 1,
+    "chapter": "❖ **Outsourcing**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_958af647.png"
+  },
+  "table_ba180b4d": {
+    "elem_id": "table_ba180b4d",
+    "type": "table",
+    "page": 1,
+    "chapter": "❖ **KPO vs BPO**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Basis of Difference  | KPO                                   | BPO               |\n|----------------------|---------------------------------------|-------------------|\n| Domain of activities | Knowledge and information<br>oriented | Process oriented  |\n| Personnel required   | Highly qualified and skilled          | Semi-skilled      |\n| Expertise            | Analytical thinking and               | Standardised      |\n|                      | technical skills                      | processes         |\n| Salaries drawn       | Higher than those in BPOs             | Comparatively low |",
+    "caption": null,
+    "file_path": null
+  }
+}

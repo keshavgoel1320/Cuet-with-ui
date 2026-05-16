@@ -1,0 +1,920 @@
+{
+  "table_of_contents": [
+    {
+      "title": "CHAPTER 5",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          267.451171875,
+          76.067138671875
+        ],
+        [
+          343.5400085449219,
+          76.067138671875
+        ],
+        [
+          343.5400085449219,
+          91.067138671875
+        ],
+        [
+          267.451171875,
+          91.067138671875
+        ]
+      ]
+    },
+    {
+      "title": "MARKET EQUILIBRIUM",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          224.12109375,
+          100.93359375
+        ],
+        [
+          385.6999816894531,
+          100.93359375
+        ],
+        [
+          385.6999816894531,
+          116.8671875
+        ],
+        [
+          224.12109375,
+          116.8671875
+        ]
+      ]
+    },
+    {
+      "title": "Market Equilibrium under Fixed Number of Firms",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          106.98046875,
+          434.671875
+        ],
+        [
+          402.22265625,
+          434.671875
+        ],
+        [
+          402.22265625,
+          450.140625
+        ],
+        [
+          106.98046875,
+          450.140625
+        ]
+      ]
+    },
+    {
+      "title": "Shift in Demand and Supply",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          126.02000427246094,
+          458.9667663574219
+        ],
+        [
+          280.30078125,
+          458.9667663574219
+        ],
+        [
+          280.30078125,
+          474.890625
+        ],
+        [
+          126.02000427246094,
+          474.890625
+        ]
+      ]
+    },
+    {
+      "title": "1) Changes in market demand",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          126.02000427246094,
+          592.83984375
+        ],
+        [
+          294.046875,
+          592.83984375
+        ],
+        [
+          294.046875,
+          607.53515625
+        ],
+        [
+          126.02000427246094,
+          607.53515625
+        ]
+      ]
+    },
+    {
+      "title": "2) Change in Market Supply",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          125.5078125,
+          512.40234375
+        ],
+        [
+          284.5452880859375,
+          512.40234375
+        ],
+        [
+          284.5452880859375,
+          527.09765625
+        ],
+        [
+          125.5078125,
+          527.09765625
+        ]
+      ]
+    },
+    {
+      "title": "3) Simultaneous change in market demand and market supply.",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          126.0199966430664,
+          466.3828125
+        ],
+        [
+          474.3188781738281,
+          466.3828125
+        ],
+        [
+          474.3188781738281,
+          481.0467834472656
+        ],
+        [
+          126.0199966430664,
+          481.0467834472656
+        ]
+      ]
+    },
+    {
+      "title": "When both demand and supply changes simultaneously but in opposite \ndirection",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          88.453125,
+          75.41015625
+        ],
+        [
+          486.1237487792969,
+          75.41015625
+        ],
+        [
+          486.1237487792969,
+          111.39678955078125
+        ],
+        [
+          88.453125,
+          111.39678955078125
+        ]
+      ]
+    },
+    {
+      "title": "Market Equilibrium with free Entry and Exit",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          108.0199966430664,
+          586.1865234375
+        ],
+        [
+          371.7421875,
+          586.1865234375
+        ],
+        [
+          371.7421875,
+          600.2367858886719
+        ],
+        [
+          108.0199966430664,
+          600.2367858886719
+        ]
+      ]
+    },
+    {
+      "title": "Number of Firms",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          106.3828125,
+          226.10650634765625
+        ],
+        [
+          218.39459228515625,
+          226.10650634765625
+        ],
+        [
+          218.39459228515625,
+          240.15673828125
+        ],
+        [
+          106.3828125,
+          240.15673828125
+        ]
+      ]
+    },
+    {
+      "title": "Shifts in Demand with Free entry and Exit",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          108.02001190185547,
+          403.9764709472656
+        ],
+        [
+          355.9693603515625,
+          403.9764709472656
+        ],
+        [
+          355.9693603515625,
+          418.04296875
+        ],
+        [
+          108.02001190185547,
+          418.04296875
+        ]
+      ]
+    },
+    {
+      "title": "1) Increase in Demand",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          125.5078125,
+          427.32421875
+        ],
+        [
+          253.77755737304688,
+          427.32421875
+        ],
+        [
+          253.77755737304688,
+          440.4866943359375
+        ],
+        [
+          125.5078125,
+          440.4866943359375
+        ]
+      ]
+    },
+    {
+      "title": "2) Decrease in Demand",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          125.208984375,
+          702.3527755737305
+        ],
+        [
+          260.2118835449219,
+          702.3527755737305
+        ],
+        [
+          260.2118835449219,
+          715.3127746582031
+        ],
+        [
+          125.208984375,
+          715.3127746582031
+        ]
+      ]
+    },
+    {
+      "title": "Price Ceiling",
+      "heading_level": null,
+      "page_id": 11,
+      "polygon": [
+        [
+          126.0199966430664,
+          351.7867736816406
+        ],
+        [
+          196.67791748046875,
+          351.7867736816406
+        ],
+        [
+          196.67791748046875,
+          365.0625
+        ],
+        [
+          126.0199966430664,
+          365.0625
+        ]
+      ]
+    },
+    {
+      "title": "Price Floor or Minimum Support Price",
+      "heading_level": null,
+      "page_id": 11,
+      "polygon": [
+        [
+          125.5078125,
+          373.95703125
+        ],
+        [
+          338.525146484375,
+          373.95703125
+        ],
+        [
+          338.525146484375,
+          387.10546875
+        ],
+        [
+          125.5078125,
+          387.10546875
+        ]
+      ]
+    },
+    {
+      "title": "1) Price Ceiling",
+      "heading_level": null,
+      "page_id": 11,
+      "polygon": [
+        [
+          124.611328125,
+          416.8828125
+        ],
+        [
+          214.857421875,
+          416.8828125
+        ],
+        [
+          214.857421875,
+          431.72674560546875
+        ],
+        [
+          124.611328125,
+          431.72674560546875
+        ]
+      ]
+    },
+    {
+      "title": "2) Price Floor or Minimum Support Price",
+      "heading_level": null,
+      "page_id": 12,
+      "polygon": [
+        [
+          123.71484375,
+          98.2265625
+        ],
+        [
+          356.755615234375,
+          98.2265625
+        ],
+        [
+          356.755615234375,
+          111.39678955078125
+        ],
+        [
+          123.71484375,
+          111.39678955078125
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          79
+        ],
+        [
+          "Line",
+          23
+        ],
+        [
+          "ListItem",
+          4
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Equation",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          67
+        ],
+        [
+          "Line",
+          17
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "TableCell",
+          6
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          67
+        ],
+        [
+          "TableCell",
+          26
+        ],
+        [
+          "Line",
+          24
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          55
+        ],
+        [
+          "Line",
+          18
+        ],
+        [
+          "TableCell",
+          16
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Text",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          49
+        ],
+        [
+          "Line",
+          16
+        ],
+        [
+          "TableCell",
+          16
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          49
+        ],
+        [
+          "TableCell",
+          25
+        ],
+        [
+          "Line",
+          17
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          35
+        ],
+        [
+          "TableCell",
+          22
+        ],
+        [
+          "Line",
+          14
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          35
+        ],
+        [
+          "TableCell",
+          22
+        ],
+        [
+          "Line",
+          14
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          59
+        ],
+        [
+          "Line",
+          20
+        ],
+        [
+          "TableCell",
+          20
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 9,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          76
+        ],
+        [
+          "Line",
+          21
+        ],
+        [
+          "TableCell",
+          12
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 10,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          107
+        ],
+        [
+          "Line",
+          28
+        ],
+        [
+          "TableCell",
+          15
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "Caption",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Equation",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 11,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          96
+        ],
+        [
+          "Line",
+          26
+        ],
+        [
+          "TableCell",
+          15
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "ListItem",
+          3
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 12,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          41
+        ],
+        [
+          "Line",
+          11
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/11th_commerce__economics__05_market_equilibrium__5_market_equilibrium"
+}

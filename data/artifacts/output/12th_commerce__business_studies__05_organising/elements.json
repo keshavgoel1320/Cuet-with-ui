@@ -1,0 +1,112 @@
+{
+  "figure_0bf5dab8": {
+    "elem_id": "figure_0bf5dab8",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_0bf5dab8.png"
+  },
+  "figure_b25a8e94": {
+    "elem_id": "figure_b25a8e94",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Importance of Organising**",
+    "section": "**Organising**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_b25a8e94.png"
+  },
+  "figure_17eeba82": {
+    "elem_id": "figure_17eeba82",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Importance of Organising**",
+    "section": "**Organising**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_17eeba82.png"
+  },
+  "figure_8a4b0d0c": {
+    "elem_id": "figure_8a4b0d0c",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Importance of Organising**",
+    "section": "**Organising**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_8a4b0d0c.png"
+  },
+  "table_dc2d6c0f": {
+    "elem_id": "table_dc2d6c0f",
+    "type": "table",
+    "page": 1,
+    "chapter": "*Suitability of a Divisional Structure*",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Basis of difference | Functional structure                                                                                               | Divisional structure                                                                                                                    |\n|---------------------|--------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|\n| Creation            | Created on the basis of varying<br>functions                                                                       | Created on the basis of varying<br>product lines along with<br>functions                                                                |\n| Costs               | Less costly/economical as<br>duplication of work is minimised                                                      | Costly,<br>as there is a higher rate<br>of duplication of work and use of<br>resources for the same functions<br>in various departments |\n| Decision making     | Centralised decision making, as<br>decisions are taken by a single<br>coordinating head for various<br>departments | Decentralised decision making,<br>as each division has its own<br>decision-making authority                                             |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_61f9fd32": {
+    "elem_id": "table_61f9fd32",
+    "type": "table",
+    "page": 1,
+    "chapter": "*Suitability of a Divisional Structure*",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Basis of difference  | Functional structure                                                             | Divisional structure                                                                        |\n|----------------------|----------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|\n| Duplication of work  | Minimum overlapping and<br>duplication of work                                   | High degree of overlapping of<br>work,<br>as each division has the<br>same set of functions |\n| Suitability          | More suitable for organisations<br>that focus on 'operational<br>specialisation' | More suitable for organisations<br>that focus on 'multiple products'                        |\n| Functional hierarchy | Horizontal functional hierarchy                                                  | Vertical functional hierarchy                                                               |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_0ad07be1": {
+    "elem_id": "table_0ad07be1",
+    "type": "table",
+    "page": 1,
+    "chapter": "*Disadvantages of a Formal Organisation*",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Basis of difference | Formal organisation                                                                                               | Informal organisation                                                                                    |\n|---------------------|-------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|\n| Origin              | Arises<br>from formal rules and<br>policies of the organisation                                                   | Arises<br>from social interactions<br>among the employees beyond the<br>official boundaries of authority |\n| Communication flow  | Communication flows through<br>the scalar chain,<br>i.e.,<br>formal<br>channels of communication are<br>followed. | Communication does not follow<br>any fixed path and flows freely.                                        |\n| Purpose             | The purpose is to achieve<br>systematic working.                                                                  | The purpose is to derive<br>psychological satisfaction.                                                  |\n| Stability           | More stable, as it is based on a<br>predefined structure of<br>relationships                                      | Less stable, as it is based on the<br>personal preferences of the<br>employees,<br>which may change      |\n| Interdependence     | It is independent of the existence<br>of the informal organisation.                                               | It arises out of the formal<br>organisation, so is dependent on<br>it.                                   |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_0511fed0": {
+    "elem_id": "table_0511fed0",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Delegation**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Basis of   | Accountability                                                       | Responsibility                                                                        | Authority                                                                                 |\n|------------|----------------------------------------------------------------------|---------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|\n| difference |                                                                      |                                                                                       |                                                                                           |\n| Emergence  | Responsibility gives<br>rise to accountability.                      | The superior-subordinate<br>relationship gives rise to<br>responsibility.             | Formal relations in an<br>organisation give rise to<br>authority.                         |\n| Delegation | Cannot be delegated                                                  | Can be delegated but only to<br>some extent                                           | Can be delegated.                                                                         |\n| Flow       | Runs upward,<br>i.e.,<br>from<br>the subordinate to the<br>superior. | Runs upward,<br>i.e.,<br>the<br>subordinate is responsible to<br>his or her superior. | Flows downwards,<br>i.e.,<br>the superior commands<br>authority over the<br>subordinates. |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_9e05db8f": {
+    "elem_id": "table_9e05db8f",
+    "type": "table",
+    "page": 1,
+    "chapter": "*Importance of Delegation*",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Basis of differences        | Delegation                                                           | Decentralisation                                                 |\n|-----------------------------|----------------------------------------------------------------------|------------------------------------------------------------------|\n| Compulsory v/s optional     | Delegation is compulsory because<br>no individual can handle all the | Decentralisation is optional; the<br>top-level management may or |\n|                             | tasks by himself<br>or herself.                                      | may not opt for this policy<br>decision.                         |\n|                             | Power is transferred within one                                      | Power can be transferred to                                      |\n| Levels of transfer of power | level of hierarchy, i.e.,<br>from a                                  | multiple levels,<br>i.e.,<br>from the                            |\n|                             | superior to his or her immediate                                     | top-level to middle-level to                                     |\n|                             | subordinate.                                                         | lower level management.                                          |\n|                             | The main objective is to reduce                                      | The main objective is to                                         |\n| Aim                         | the burden of the superior.                                          | empower all the levels of                                        |\n|                             |                                                                      | management by giving them                                        |\n|                             |                                                                      | greater autonomy.                                                |\n|                             | Delegation is a routine function to                                  | Decentralisation is a policy                                     |\n| Policy matter v/s routine   | delegate the work and the                                            | matter of the organisation;<br>it can                            |\n| function                    | authority by the managers to the                                     | decide whether to opt for                                        |\n|                             | subordinates.                                                        | decentralisation or not.                                         |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_8569b1c6": {
+    "elem_id": "table_8569b1c6",
+    "type": "table",
+    "page": 1,
+    "chapter": "*Decentralisation v/s Centralisation*",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Basis of difference    | Centralisation                         | Decentralisation                    |\n|------------------------|----------------------------------------|-------------------------------------|\n| Authority              | Authority remains concentrated only    | Authority is delegated to lower     |\n|                        | in the higher level of management.     | levels of management.               |\n| Creativity             | Restricts creativity of middle-level   | Promotes creativity and             |\n|                        | and lower level managers               | innovation at all the levels        |\n| Workload               | Higher workload on the top-level       | Less workload,<br>as authority and  |\n|                        | managers                               | responsibility are shared           |\n|                        | Scope of delegation is limited as      | Wider scope of delegation as        |\n| Scope of delegation    | power is concentrated in a few         | authority can be transferred.       |\n|                        | hands.                                 |                                     |\n|                        | Limits the scope of initiatives by     | Encourages the subordinates to      |\n| Subordinate Initiative | subordinates as the workers have to    | come<br>forward and take initiative |\n|                        | work as per the pre-decided path       | as they are given the freedom       |\n|                        |                                        | required for functioning            |\n|                        | Decision making is slowed down as      | Decision making is quick as the     |\n| Decision making        | power lies only with the top-level     | authority to take action lies with  |\n|                        | management. A problem has to pass      | the official who actually takes     |\n|                        | through different levels before action | the action required.                |\n|                        | is taken.                              |                                     |",
+    "caption": null,
+    "file_path": null
+  }
+}

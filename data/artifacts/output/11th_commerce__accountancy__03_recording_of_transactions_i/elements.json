@@ -1,0 +1,112 @@
+{
+  "figure_49c60cfa": {
+    "elem_id": "figure_49c60cfa",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**RECORDING of TRANSACTIONS- I**",
+    "section": "**Types of Vouchers**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_49c60cfa.png"
+  },
+  "figure_f329e255": {
+    "elem_id": "figure_f329e255",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**RECORDING of TRANSACTIONS- I**",
+    "section": "**Types of Vouchers**",
+    "subsection": "**Classification of Accounts**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_f329e255.png"
+  },
+  "figure_becf9925": {
+    "elem_id": "figure_becf9925",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**RECORDING of TRANSACTIONS- I**",
+    "section": "**Types of Vouchers**",
+    "subsection": "**Classification of Accounts**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_becf9925.png"
+  },
+  "figure_504873d0": {
+    "elem_id": "figure_504873d0",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**RECORDING of TRANSACTIONS- I**",
+    "section": "**Types of Vouchers**",
+    "subsection": "**Classification of Accounts**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_504873d0.png"
+  },
+  "table_03fb3aee": {
+    "elem_id": "table_03fb3aee",
+    "type": "table",
+    "page": 1,
+    "chapter": "**RECORDING of TRANSACTIONS- I**",
+    "section": "**Types of Vouchers**",
+    "subsection": "**Classification of Accounts**",
+    "raw_content": "| On the basis of                           | On the basis of                      |  |  |  |\n|-------------------------------------------|--------------------------------------|--|--|--|\n| Traditional Classification<br>of Accounts | Modern Classification<br>of Accounts |  |  |  |\n| (English System)                          | (American System)                    |  |  |  |\n| Rules for Personal Accounts               | Rules for Assets Accounts            |  |  |  |\n| <br>Debit-<br>The Receiver               | <br>Debit, if assets increase       |  |  |  |\n| <br>Credit-<br>The Giver                 | <br>Credit, if assets decrease      |  |  |  |\n| Rules for Real Accounts                   | Rules for Liabilities Accounts       |  |  |  |\n| <br>Debit-<br>What Comes In              | <br>Debit, if liabilities decrease  |  |  |  |\n| <br>Credit-What Goes Out                 | <br>Credit, if liabilities increase |  |  |  |\n| Rules for Nominal Account                 | Rules for Capital Accounts           |  |  |  |\n| <br>Debit-<br>All Expenses and Losses    | <br>Debit, if capital decreases     |  |  |  |\n| <br>Credit-<br>All Incomes and Gains     | <br>Credit, if capital increases    |  |  |  |\n|                                           | Rules for Expenses Account           |  |  |  |\n|                                           | <br>Debit, if expenses increase     |  |  |  |\n|                                           | <br>Credit, if expenses decrease    |  |  |  |\n|                                           | Rules for Revenue Account            |  |  |  |\n|                                           | <br>Debit, if revenue decreases     |  |  |  |\n|                                           | <br>Credit, if revenue increases    |  |  |  |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_f533b52e": {
+    "elem_id": "figure_f533b52e",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**RECORDING of TRANSACTIONS- I**",
+    "section": "**Types of Vouchers**",
+    "subsection": "**Classification of Accounts**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_f533b52e.png"
+  },
+  "table_4d915ba6": {
+    "elem_id": "table_4d915ba6",
+    "type": "table",
+    "page": 1,
+    "chapter": "**RECORDING of TRANSACTIONS- I**",
+    "section": "**Types of Vouchers**",
+    "subsection": "**Classification of Accounts**",
+    "raw_content": "| Date | Particulars | L.F. | Debit<br>Amount<br>Rs | Credit<br>Amount<br>Rs |\n|------|-------------|------|-----------------------|------------------------|\n|      |             |      |                       |                        |\n|      |             |      |                       |                        |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_70ab3069": {
+    "elem_id": "table_70ab3069",
+    "type": "table",
+    "page": 1,
+    "chapter": "**RECORDING of TRANSACTIONS- I**",
+    "section": "**Trade Discount and Cash Discount**",
+    "subsection": null,
+    "raw_content": "| Cash A/c             | Dr. | 1,710 |      |\n|----------------------|-----|-------|------|\n| Discount Allowed A/c | Dr. | 90    |      |\n| To Sales A/c         |     |       | 1800 |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_e5e7c46d": {
+    "elem_id": "table_e5e7c46d",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Purchases**",
+    "section": "*Bad debt recovered*",
+    "subsection": "*Outstanding Expenses/ Expenses Payable/ Expenses due*",
+    "raw_content": "| Date | Particulars | J.F. | Amount<br>(Rs) | Date | Particulars | J.F. | Amount<br>(Rs) |\n|------|-------------|------|----------------|------|-------------|------|----------------|\n|      |             |      |                |      |             |      |                |\n|      |             |      |                |      |             |      |                |\n|      |             |      |                |      |             |      |                |\n|      |             |      |                |      |             |      |                |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_28c8864d": {
+    "elem_id": "figure_28c8864d",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Purchases**",
+    "section": "*Bad debt recovered*",
+    "subsection": "*Closing and Balancing of Ledger Accounts*",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_28c8864d.png"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "figure_3c54445c": {
+    "elem_id": "figure_3c54445c",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**EMPLOYMENT: GROWTH, INFORMALISATION AND OTHER ISSUES**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_3c54445c.png"
+  },
+  "formula_30e532fe": {
+    "elem_id": "formula_30e532fe",
+    "type": "formula",
+    "page": 1,
+    "chapter": "**EMPLOYMENT: GROWTH, INFORMALISATION AND OTHER ISSUES**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "$$\\frac{\\text{Total Workforce}}{\\text{Total Population}} \\times 100$$",
+    "caption": null,
+    "file_path": null
+  }
+}

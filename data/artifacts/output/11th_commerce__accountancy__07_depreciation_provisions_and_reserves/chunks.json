@@ -1,0 +1,71 @@
+[
+  {
+    "chunk_id": "9c73f023-a63c-42f7-9809-79029ea7d20d",
+    "text": "#### **Meaning** Depreciation means reduction in the value of fixed asset due to: normal wear and tear associated with continuous use of the asset passage of time (even though the asset is not put to use due to weather, rains, etc.) technological obsolescence #### **Concept of Depreciation** Purchase of fixed asset is considered as a capital expenditure and not an expense as its benefits can be availed over a period of time. Consequently, the cost of the asset is spread over the period of its useful life and due to continuous use of the fixed asset or with the passage of time, the value of the asset decreases. This reduction in the cost of the fixed asset is termed as depreciation. According to the Matching Concept, depreciation is considered as an expense only to the extent of the decrease in the value of the asset during an accounting period. In other words, it refers to value of fixed asset consumed in the production process during an accounting period. #### **Depletion** It refers to reduction in availability of natural resources due to extraction, mining and quarrying. It helps to ascertain reduction in product reserves of natural resources. In other words, it refers to the amount of natural resources used up during an accounting period. #### **Amortization** It refers to writing-off the value of intangible assets like, copyright, patents, etc. over its useful life. It measures the amount of intangible assets used up during an accounting period. #### **Obsolescence** It refers to the loss in the capital value of the existing fixed assets that is not physically worn out, due to advancement and appreciation of technology, scientific innovations and inventions, change in fashion, adoption of cost efficient production techniques. #### **Causes of Depreciation** - Physical wear and tear - Passage of time - Expiration of legal rights - Possibility of obsolescence - Determining exact profit or loss - Presenting true or fair view of the financial statements #### **Factors/Basis for determining amount of depreciation:** - Original Cost of the Asset Estimated Scrap Value - Estimated Life of the Asset",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**DEPRECIATION, PROVISIONS AND RESERVES**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk explains depreciation, depletion, amortization, and obsolescence, detailing their meanings, concepts, causes, and the factors used to determine the amount of depreciation. What is depreciation and what causes it? What is the difference between depletion and amortization? What factors are used to determine the amount of depreciation?"
+  },
+  {
+    "chunk_id": "693d55be-8793-4b45-879c-a2f360324f1d",
+    "text": "There are several methods of charging depreciation but the popular methods are: - Fixed Installment Method - Diminishing Balance Method #### **Formulas for calculating depreciation** *Fixed Installment Method/ Straight Line Method/ Original Cost Method Formula***:** Formula: Or, Rate of Depreciation Depreciation (p.a.) OriginalCost Scrap Value 100 Original Cost of the Asset Purchase Pric e of the Asset + Expenses Incurred Before installation of the Asset freight and installation charges *Suitability***:** This method of charging depreciation is most suitable for those assets which have minimum repairs and renewals costs and comparatively short life, for example lease, copyrights, patents, etc. *Diminishing Balance Method/ Reducing Balance Method/Book Value Method Formula***:** Formula: Depreciation (p.a.) = Rate of Depreciation (p.a.) = $\\left(1 - \\sqrt[n]{\\frac{S}{C}}\\right) \\times 100$ Depreciation (p.a.) = (Opening Balance / Book Value Rate of Depreciation (p.a.) = *S* represents scrap value of the asset *C* represents cost of the asset *n* represents the estimated life of asset in years *Suitability***:** This method of charging depreciation is suitable for those assets which have comparatively long life and need higher repairs cost in the later period of its life. The value of these assets does not reduce to zero or nil.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**DEPRECIATION, PROVISIONS AND RESERVES**",
+    "section": "**Methods of providing/charging depreciation**",
+    "subsection": null,
+    "associated_elements": [
+      "formula_ee3affe5",
+      "formula_827ecc45",
+      "formula_182c5122"
+    ],
+    "enriched_text": "This chunk explains two popular methods of calculating depreciation: the Fixed Installment Method and the Diminishing Balance Method, including their formulas and suitability. What are the two popular methods of charging depreciation mentioned? What is the formula for calculating depreciation using the Fixed Installment Method? Under what circumstances is the Diminishing Balance Method of depreciation considered suitable?"
+  },
+  {
+    "chunk_id": "14a42c8d-aae6-4d3b-948f-b3922835f83d",
+    "text": "There are two ways of recoding depreciation in the books of accounts. - Depreciation is deducted from (credited to) the Asset Account/*without maintaining Provision for Depreciation Account.* - Depreciation is not deducted from (credited to) Asset Account/ *maintaining Provision for Depreciation Account.* #### **Journal Entries**",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**DEPRECIATION, PROVISIONS AND RESERVES**",
+    "section": "**Methods of recording depreciation/accounting treatment of depreciation**",
+    "subsection": null,
+    "associated_elements": [
+      "table_4d574c01"
+    ],
+    "enriched_text": "This chunk introduces the two methods of recording depreciation in accounting: directly reducing the asset account or using a provision for depreciation account. What are the two primary methods for recording depreciation in accounting? What happens to the Asset Account when depreciation is recorded without a Provision for Depreciation Account? What is the alternative to directly deducting depreciation from the Asset Account when recording it?"
+  },
+  {
+    "chunk_id": "d1c691f2-7793-4891-9dd8-38d4851d56ea",
+    "text": "**Dr. Cr.** **<sup>\\*</sup>***NOTE*: The amount of accumulated depreciation on the asset that is sold will be *credited to the Asset Account* only in the case, *if Asset Disposal Account is not prepared*. **Dr. Cr.** **\\*\\****NOTE*: The amount of accumulated depreciation on the asset that is sold will not be credited to the Asset Account, in fact will be *debited to the Asset Disposal Account*, *if Asset Disposal Account is prepared*.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Asset Account when depreciation is** *not* **deducted from (credited to) Asset Account Asset Account**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "table_6e433076",
+      "table_ee06646d"
+    ],
+    "enriched_text": "This chunk explains how accumulated depreciation is handled when an asset is sold, depending on whether an Asset Disposal Account is prepared. Under what condition is the accumulated depreciation on a sold asset credited to the Asset Account? What happens to the accumulated depreciation on a sold asset if an Asset Disposal Account is prepared? Where is the accumulated depreciation debited if an Asset Disposal Account is prepared for a sold asset?"
+  },
+  {
+    "chunk_id": "a04cee0d-fabf-473f-8054-24c4492ac6c5",
+    "text": "*Asset Disposal Account can be prepared in both of the above methods, however it is not compulsory.* It can be opened when asset is sold. The purpose of preparing Asset Disposal Account is to provide complete and clear view of all the transactions relating to the sale of the asset. o *Asset Disposal Account when Provision for Depreciation Account is maintained.* #### **Asset Disposal Account** **Dr. Cr.** o *Asset Disposal Account when depreciation is deducted from (credited to) the Asset Account* #### **Asset Disposal Account Dr. Cr.** #### **Provisions** Provisions are the amounts which are set off against profit or surplus to meet the known liabilities but the amount of these liabilities cannot be determined with certainty. #### *Examples of Provisions:* Provision for taxation Provision for depreciation Provision for doubtful debts Provision for discount on debtors, etc. #### **Reserves** Reserves are the amounts shown in the liabilities side of the Balance Sheet that are set off out of the profit or surplus. These reserves can be used for distribution of dividend, meeting contingent liabilities, investment outside the business and investment within the business to expand and strengthen the business. #### **Accounting Treatment** #### **Types of Reserves:** These reserves are made out of capital profit, for example, profit on sale of machinery transferred to capital reserve account. These reserves are made out of revenue profit. There are two types of reserves, namely: #### o *General Reserves* These reserves are made out of revenue profit for general purpose. #### o Specific Reserves These reserves are made out of revenue profit for specific purpose, for example, Dividend Equilisation Reserve, Debenture Redemption Reserve, Capital Redemption Reserve, etc. #### **Difference between Provision and Reserves**",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Asset Account when depreciation is** *not* **deducted from (credited to) Asset Account Asset Account**",
+    "section": null,
+    "subsection": "**Asset Disposal Account**",
+    "associated_elements": [
+      "table_da7c6a2e",
+      "table_5920879b",
+      "table_9ac7c5a4",
+      "table_8ef46524"
+    ],
+    "enriched_text": "This chunk explains the Asset Disposal Account, its purpose, and the two methods of its preparation, along with defining and differentiating between provisions and reserves, including their types and accounting treatment. What is the purpose of preparing an Asset Disposal Account? What are provisions and what are some examples? What are the two main types of reserves and how do they differ?"
+  }
+]

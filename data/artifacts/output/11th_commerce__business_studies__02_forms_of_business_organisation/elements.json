@@ -1,0 +1,233 @@
+{
+  "figure_e0d4d0ac": {
+    "elem_id": "figure_e0d4d0ac",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Forms of Business Organisation**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_e0d4d0ac.png"
+  },
+  "figure_31f69f90": {
+    "elem_id": "figure_31f69f90",
+    "type": "figure",
+    "page": 1,
+    "chapter": "❖ **Sole Proprietorship**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_31f69f90.png"
+  },
+  "figure_d8fcd812": {
+    "elem_id": "figure_d8fcd812",
+    "type": "figure",
+    "page": 1,
+    "chapter": "➢ **Features of a joint Hindu family business**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_d8fcd812.png"
+  },
+  "figure_50781a43": {
+    "elem_id": "figure_50781a43",
+    "type": "figure",
+    "page": 1,
+    "chapter": "❖ **Partnership**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_50781a43.png"
+  },
+  "figure_816a9c08": {
+    "elem_id": "figure_816a9c08",
+    "type": "figure",
+    "page": 1,
+    "chapter": "➢ **Types of partners**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_816a9c08.png"
+  },
+  "table_c624c87a": {
+    "elem_id": "table_c624c87a",
+    "type": "table",
+    "page": 1,
+    "chapter": "➢ **Types of partners**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Partners               | Capital<br>contribution | Participation in<br>management | Profit and loss sharing |\n|------------------------|-------------------------|--------------------------------|-------------------------|\n| Active partner         | ✓                       | 100% ✓                         | ✓                       |\n| Sleeping partner       | ✓                       | ✘                              | ✓                       |\n| Secret partner         | ✓                       | Secretly ✓                     | ✓                       |\n| Nominal partner        | ✘                       | ✘                              | ✘                       |\n| Partner by estoppels   | ✘                       | ✘                              | ✘                       |\n| Partner by holding out | ✘                       | ✘                              | ✘                       |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_20b569e2": {
+    "elem_id": "figure_20b569e2",
+    "type": "figure",
+    "page": 1,
+    "chapter": "➢ **Types of partnerships**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_20b569e2.png"
+  },
+  "table_aeb6a831": {
+    "elem_id": "table_aeb6a831",
+    "type": "table",
+    "page": 1,
+    "chapter": "➢ **Types of partnerships**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Types of partnership                                                                                                                                                                                               |                                                                                                                                                                                               |  |  |\n|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--|--|\n| On the basis of duration                                                                                                                                                                                           | On the basis of liability                                                                                                                                                                     |  |  |\n| 1.<br>Partnership at will:<br>Exists as long as the<br>partners wish to carry on the partnership, and<br>ends when a partner gives notice to the firm of<br>withdrawal of his/her partnership from the<br>business | 1.<br>General partnership:<br>Partners have<br>unlimited liability<br>• Registration is optional<br>• Is affected by the death, lunacy,<br>insolvency or retirement of any of the<br>partners |  |  |\n| 2.<br>Particular partnership: Formed for the                                                                                                                                                                       | 2.<br>Limited partnership: Liability of the                                                                                                                                                   |  |  |\n| accomplishment of a particular project and                                                                                                                                                                         | partners is limited to the share agreed by                                                                                                                                                    |  |  |\n| ends as soon as the project is completed or at                                                                                                                                                                     | them in the partnership agreement                                                                                                                                                             |  |  |\n| the maturity of the time duration for which the                                                                                                                                                                    | • Must be compulsorily registered with the                                                                                                                                                    |  |  |\n| partnership was formed                                                                                                                                                                                             | Registrar of Firms                                                                                                                                                                            |  |  |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_7e5f5ec6": {
+    "elem_id": "figure_7e5f5ec6",
+    "type": "figure",
+    "page": 1,
+    "chapter": "➢ **Features of a cooperative society**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_7e5f5ec6.png"
+  },
+  "figure_a8f0372d": {
+    "elem_id": "figure_a8f0372d",
+    "type": "figure",
+    "page": 1,
+    "chapter": "➢ **Types of cooperative societies**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_a8f0372d.png"
+  },
+  "table_5c5a6e3a": {
+    "elem_id": "table_5c5a6e3a",
+    "type": "table",
+    "page": 1,
+    "chapter": "➢ **Types of cooperative societies**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Type of cooperative societies   | Objective                                   |\n|---------------------------------|---------------------------------------------|\n|                                 | To provide goods at reasonable prices to    |\n| Consumer cooperative societies  | the member consumers                        |\n|                                 | To procure raw materials and other          |\n| Producer cooperative societies  | inputs at low costs and supply them to      |\n|                                 | small producers                             |\n|                                 | To pool the output of each member and       |\n|                                 | perform certain marketing functions for     |\n| Marketing cooperative societies | them, such as transportation, labelling,    |\n|                                 | packaging and warehousing                   |\n|                                 | To pool the resources of small farmers      |\n|                                 | so as to enable them to reap the benefits   |\n| Farmers' cooperative societies  | of large-scale operations and ensure the    |\n|                                 | availability of better and advanced         |\n|                                 | inputs at low rates to them                 |\n|                                 | To ensure the availability of credit to the |\n| Credit cooperative societies    | members at reasonable interest rates and    |\n|                                 | on reasonable terms                         |\n|                                 | To ensure the provision of residential      |\n| Cooperative housing societies   | accommodation to the members<br>at          |\n|                                 | reasonable rates                            |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_66e886c7": {
+    "elem_id": "figure_66e886c7",
+    "type": "figure",
+    "page": 1,
+    "chapter": "➢ **Features of a joint stock company**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_66e886c7.png"
+  },
+  "figure_ece0873e": {
+    "elem_id": "figure_ece0873e",
+    "type": "figure",
+    "page": 1,
+    "chapter": "➢ **Limitations of a joint stock company**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_ece0873e.png"
+  },
+  "table_365d0e67": {
+    "elem_id": "table_365d0e67",
+    "type": "table",
+    "page": 1,
+    "chapter": "➢ **Limitations of a joint stock company**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Basis of<br>difference  | Sole<br>proprietorship | Partnership                                                               | Joint Hindu<br>family<br>business        | Cooperative<br>societies                                | Company                                                                                               |\n|-------------------------|------------------------|---------------------------------------------------------------------------|------------------------------------------|---------------------------------------------------------|-------------------------------------------------------------------------------------------------------|\n| Formation               | Easy formation         | Easy formation                                                            | Easy<br>formation                        | Lengthy and<br>difficult                                | Lengthy<br>and difficult                                                                              |\n| Members                 | 1 -<br>Owner           | Minimum -<br>2;<br>maximum<br>-<br>0<br>for banks, 20<br>for others       | Minimum -<br>2; maximum<br>-<br>no limit | Minimum<br>-10;<br>maximum -<br>no<br>limit             | Minimum,<br>private -<br>2, public -<br>7;<br>maximum,<br>private -<br>50,<br>public -<br>no<br>limit |\n| Capital<br>contribution | Limited                | Limited, but<br>comparatively<br>higher than in<br>sole<br>proprietorship | Ancestral<br>property                    | Limited to the<br>capital<br>contribution of<br>members | Large                                                                                                 |\n| Regulating<br>Act       | No such act            | Hindu Law and<br>Hindu<br>Succession<br>Act, 1956                         | Indian<br>Partnership<br>Act, 1932       | Companies Act,<br>1956                                  | Cooperative<br>Societies<br>Act, 1912,<br>or State<br>Cooperative<br>Act                              |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_9fc397c5": {
+    "elem_id": "table_9fc397c5",
+    "type": "table",
+    "page": 1,
+    "chapter": "➢ **Limitations of a joint stock company**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Liability                  | Unlimited                            | Unlimited but<br>joint  | Unlimited<br>for<br>karta,<br>limited for<br>others | Limited                                  | Limited                             |\n|----------------------------|--------------------------------------|-------------------------|-----------------------------------------------------|------------------------------------------|-------------------------------------|\n| Separate<br>legal identity | No, owner and<br>business are<br>one | No                      | No                                                  | Yes                                      | Yes                                 |\n| Control                    | Managed by<br>owner                  | Managed by<br>partners  | Managed<br>by<br>karta                              | Managed by<br>elected<br>representatives | Managed<br>by board of<br>directors |\n| Continuity                 | Unstable                             | Comparatively<br>stable | Stable                                              | Stable                                   | Stable                              |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_a24a4556": {
+    "elem_id": "figure_a24a4556",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**3.** *Degree and specialisation of managerial abilities***:**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_a24a4556.png"
+  },
+  "figure_a9d306a5": {
+    "elem_id": "figure_a9d306a5",
+    "type": "figure",
+    "page": 1,
+    "chapter": "➢ **Who is a promoter**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_a9d306a5.png"
+  },
+  "figure_aaeded55": {
+    "elem_id": "figure_aaeded55",
+    "type": "figure",
+    "page": 1,
+    "chapter": "❖ **Memorandum of Association (MoU)**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_aaeded55.png"
+  },
+  "table_2a2635b1": {
+    "elem_id": "table_2a2635b1",
+    "type": "table",
+    "page": 1,
+    "chapter": "❖ **Distinguish between 'memorandum of association' and 'articles of association'.**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Basis of difference | Memorandum of association<br>(MoA)                                    | Articles of<br>association<br>(AoA)                                                             |\n|---------------------|-----------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|\n| Objective           | Defines the character of a company and<br>the scope of its activities | Defines the<br>rules and<br>regulation of the<br>company                                        |\n| Position            | The main document, which is subordinate<br>to the Companies Act       | A subsidiary<br>document,<br>which is<br>subordinate to<br>both MoA and<br>the Companies<br>Act |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_37c198c9": {
+    "elem_id": "table_37c198c9",
+    "type": "table",
+    "page": 1,
+    "chapter": "❖ **Distinguish between 'memorandum of association' and 'articles of association'.**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Relationship |                                             | Defines the       |\n|--------------|---------------------------------------------|-------------------|\n|              | Establishes the relation between the        | relation of the   |\n|              | company and outsiders                       | company<br>to its |\n|              |                                             | members           |\n|              |                                             | The AOA can       |\n|              |                                             | be easily         |\n| Alteration   | Altering the MoA requires the approval of a | altered by        |\n|              | statutory authority                         | passing a         |\n|              |                                             | resolution        |\n|              |                                             | Acts beyond the   |\n|              |                                             | AoA<br>can be     |\n|              |                                             | ratified by the   |\n| Ratification | Acts beyond MoA cannot be ratified          | members if        |\n|              |                                             | these acts do     |\n|              |                                             | not violate the   |\n|              |                                             | MoA               |\n|              |                                             | Is a secondary    |\n| Necessity    | Is a necessary document                     | document          |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_93d2d41a": {
+    "elem_id": "figure_93d2d41a",
+    "type": "figure",
+    "page": 1,
+    "chapter": "➢ **Steps under capital subscription**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_93d2d41a.png"
+  }
+}

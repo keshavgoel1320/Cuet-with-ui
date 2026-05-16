@@ -1,0 +1,140 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Limits and Derivatives",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          220.53515625,
+          74.08306884765625
+        ],
+        [
+          388.7552185058594,
+          74.08306884765625
+        ],
+        [
+          388.7552185058594,
+          90.0430908203125
+        ],
+        [
+          220.53515625,
+          90.0430908203125
+        ]
+      ]
+    },
+    {
+      "title": "Derivatives",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          52.294921875,
+          140.765625
+        ],
+        [
+          135.2519989013672,
+          140.765625
+        ],
+        [
+          135.2519989013672,
+          153.01300048828125
+        ],
+        [
+          52.294921875,
+          153.01300048828125
+        ]
+      ]
+    },
+    {
+      "title": "Derivatives of Polynomial Functions",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          51.3984375,
+          583.55859375
+        ],
+        [
+          271.3359375,
+          583.55859375
+        ],
+        [
+          271.3359375,
+          598.25390625
+        ],
+        [
+          51.3984375,
+          598.25390625
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          148
+        ],
+        [
+          "Line",
+          21
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "Equation",
+          7
+        ],
+        [
+          "SectionHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          56
+        ],
+        [
+          "Line",
+          10
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "Equation",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/11th_commerce__mathematics__13_limits_and_derivatives__13_limits_and_derivatives"
+}

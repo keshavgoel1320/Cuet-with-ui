@@ -1,0 +1,64 @@
+[
+  {
+    "chunk_id": "0e2ae223-8dd2-4cf5-8407-73f6f79bb862",
+    "text": "It implies winding-up of a partnership firm and the business of the partnership firm is discontinued. It is carried by selling off assets of the business and paying off all the liabilities. It implicitly implies dissolution of partnership (deed) as well as dissolution of the partnership firm. partner Capital A/c, Deferred Revenue Expenditure A/c, Current A/c, Loan to Partner)",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Dissolution of Partnership Firm**",
+    "section": null,
+    "subsection": "**Meaning of Dissolution of Partnership Firm**",
+    "associated_elements": [],
+    "enriched_text": "This chunk explains the process of winding up a partnership firm, which involves discontinuing the business, selling assets, and settling liabilities, leading to the dissolution of both the partnership deed and the firm itself. What is implied when a partnership firm is wound up? What are the key steps involved in the winding-up of a partnership business? What does the winding-up of a partnership firm implicitly lead to?"
+  },
+  {
+    "chunk_id": "fdcb555a-6f87-4f95-86bf-149eb073349a",
+    "text": "**Dr. Cr. Particulars Amount Rs Particulars Amount Rs** *Individual Assets* (Excluding Cash/Bank, fictitious assets, Debit balance of P & L A/c, *Individual Liabilities* (Excluding Partner Capital Account, Reserves, P & L A/c, Current A/c, Land and Building Machinery Replacement Reserve Furniture Provisions for Bad Debts Plant and Machinery\\* Provisions for Depreciation Debtors/Book Debts\\* Notes Payable Freehold Property Partner's Wife's or Husband's Loan Bills Receivables Joint Life Policy Fund# Joint Life Policy Creditors Goodwill Bills Payable Equipments Long-term Loans Marketable Securities Investment Fluctuation Fund# Investments Mortgaged Loans Stock Loans and Advances from External Parties Prepaid Expenses Income earned in advance Outstanding Incomes Outstanding Expenses Provision for Discount on Creditors Provision for taxation/ Taxation Reserve Employee Provident Fund Partner's Loan, Bank Overdraft) Provisions for Doubtful Debts Depreciation Reserve **<sup>\\*</sup>** At its Gross Value (given in the inner column of the Balance Sheet of the question) The external liabilities such as, Creditors, Outsider's Loan, Bills Payables, Long-term Loans, etc., should be paid-off either in cash or through cheque, even if the question is silent about their repayment. \\*\\* If credit side > debit side, then Realisation Profit is credited to the Partner's Capital A/c in Old Ratio. \\*\\* If credit side < debit side, then Realisation Loss is debited to the Partner's Capital A/c in Old Ratio. **NOTE:** *The items such as IFF, JLF, Machinery Replacement Reserve, Provisions for Doubtful Debts, Provisions for Bad Debts, Provisions for Depreciation, Provision for taxation/ Taxation Reserve, Employee Provident Fund, Depreciation Reserve, Outstanding Incomes, Income Earned in advance, etc. will not be repaid as other liabilities because these are not actual liabilities.* <sup>#</sup> Investment Fluctuation Fund (IFF), Joint Life Fund (JLF) is transferred to the credit side of the Realisation Account, if and only if, Investments and Joint Life Policy appear on the Assets side of the Balance Sheet. Else, the funds (IFF and JLF) are transferred to the credit side of the Partner's Capital Account.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Dissolution of Partnership Firm**",
+    "section": "**Realisation Account**",
+    "subsection": null,
+    "associated_elements": [
+      "table_d5ad691e"
+    ],
+    "enriched_text": "This chunk details the treatment of various assets and liabilities during the dissolution of a partnership, including specific notes on how certain reserves and provisions are handled and transferred. Which individual assets are excluded from the realization account during partnership dissolution? How are external liabilities like creditors and loans treated during dissolution, even if the question is silent? Under what conditions are Investment Fluctuation Fund (IFF) and Joint Life Fund (JLF) transferred to the credit side of the Realisation Account versus the Partner's Capital Account?"
+  },
+  {
+    "chunk_id": "eb4ac23d-3161-4e88-9598-69caccd495e0",
+    "text": "*Case 1***:** If Workmen Compensation Fund (WCF) appears in the Old Balance Sheet and *no related adjustment is given*, then WCF will be credited with the whole amount to the Partner's Capital Account in their profit sharing ratio. *It will not be transferred to the credit side of the Realisation Account.* *Case 2***:** If WCF appears in the Old Balance Sheet and *related adjustment is given*, then WCF will be closed by transferring it to the credit side of the Realisation A/c with the amount with which the claim arose. Further, it will also be transferred to the debit side of the Realisation Account with the same amount of the claim arose. The excess amount will be credited to the Partner's Capital A/c in their old profit sharing ratio. **For example:** If WCF appears in the Balance Sheet with Rs 10,000 and the related adjustment of Rs 4,000 is given, then #### **Realisation Account** #### **Partners' Capital Account** <sup>\\*</sup> The excess amount of Rs 6,000 (Rs 10,000 – Rs 4,000) is distributed among the partners in their profit sharing ratio of 1:1:1.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Dissolution of Partnership Firm**",
+    "section": "**Realisation Account**",
+    "subsection": "**Treatment of Workmen Compensation Fund and Contingency Reserve**",
+    "associated_elements": [
+      "table_fef0a65a",
+      "table_431c3838"
+    ],
+    "enriched_text": "This section explains how to handle Workmen Compensation Fund (WCF) during dissolution of a partnership, differentiating between scenarios with and without related adjustments. How is Workmen Compensation Fund (WCF) treated in the dissolution of a partnership if it appears in the old balance sheet with no related adjustment given? What happens to the Workmen Compensation Fund (WCF) when it appears in the old balance sheet and a related adjustment is provided? In the case where WCF in the old balance sheet exceeds the claim amount, how is the excess amount distributed among partners?"
+  },
+  {
+    "chunk_id": "02c14033-f6c4-478d-b871-f73bbdddbe3d",
+    "text": "#### **The following are the different situations for the Realisation Expenses** *Case 1*: If paid by *Firm* and borne by *Firm* Realisation A/c Dr. To Cash/Bank A/c *Case 2*: If paid by *Firm* and borne by *Partner* Partner's Capital A/c Dr. To Cash/Bank A/c *Case 3*: If paid by *Partner* and borne by *Firm* Realisation A/c Dr. To Partner's Capital A/c *Case 4*: If paid by *Partner* and borne by *Partner* **No Entry** *Case 5*: If a partner (say Mohan) *agrees to bear* realisation expenses (say actual expenses Rs 15,000) for a certain amount of remuneration (say Rs 2,000), then the Journal entry will be same as of the Case 3, but the amount in the Journal entry will be of the remuneration amount given to the partner (i.e. of Rs 2,000) and not of the actual expenses. Realisation A/c Dr. 2,000 To Mohan's Capital A/c 2,000 *Case 6*: If realisation expenses (say Rs 20,000) is to be bear by both firm (say Rs 6,000) as well as by the partner (say Rs 14,000), but the expenses are to be paid by the partner, then the Journal entry of only Rs 6,000 will be passed as the remaining amount of Rs 14,000 is borne and paid by the partner. Realisation A/c Dr. 6,000 To Partner's Capital A/c 6,000 *Case 7*: If a partner (say Rohit) *agrees to carry out all* realisation work for an agreed certain remuneration (say Rs 15,000) and *realisation expenses* (of Rs 10,000) is *to be borne by the firm*, then the following Journal entries are passed. Realisation A/c Dr. 15,000 To Rohit's Capital A/c 15,000 (Remuneration to Rohit for carrying out realisation work ) Realisation A/c Dr. 10,000 To Cash/Bank A/c 10,000 (Realisation expenses of Rs 10,000 paid and borne by firm) **NOTE:** If nothing is mentioned about *who is paying and who is bearing* the realisation expenses, for example, 'Realisation expenses amounted to Rs 6,000', then it is assumed that the realisation expenses are paid and borne by firm itself, i.e. **Case 1**. Partner's Loan Account is not closed by transferring its balance to the credit side of the Realisation Account. In fact a separate account is prepared namely, Partner's Loan Account. This account is closed by paying cash/bank to the partner.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Dissolution of Partnership Firm**",
+    "section": "**Realisation Account**",
+    "subsection": "**Realisation Expenses**",
+    "associated_elements": [],
+    "enriched_text": "This chunk details various accounting entries for realization expenses based on who pays and who bears the cost, including scenarios with partner remuneration and shared responsibilities. What is the journal entry if realization expenses are paid by the firm and borne by the firm? What is the journal entry when realization expenses are paid by a partner and borne by the firm? How are realization expenses treated if a partner agrees to bear them for a fixed remuneration, and what is the journal entry?"
+  },
+  {
+    "chunk_id": "dc5aaacf-054d-4f83-8752-109e81d64ae2",
+    "text": "**Dr. Cr.** **<sup>\\*\\*</sup>** *Equality ensures arithmetical accuracy of the solution.* **<sup>#</sup>** *If both Cash as well as Bank balances are given in the question, then either of the two can be prepared. In such case, an additional entry is passed for deposit of cash into bank, if Bank Account is prepared, i.e. debited to the Bank Account (or an additional entry is passed for withdrawal of cash from bank, if Cash Account is prepared, i.e. debited to the Cash Account).*",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Partner's Loan Account**",
+    "section": "**Cash/Bank Account**",
+    "subsection": null,
+    "associated_elements": [
+      "table_9328ab20"
+    ],
+    "enriched_text": "This section explains the importance of equality in ensuring accurate solutions and outlines the procedure when both cash and bank balances are provided in a problem. Why is equality important in solving problems? What is the procedure when both cash and bank balances are given in a question? What additional entry is passed if a Bank Account is prepared and cash is deposited into the bank?"
+  }
+]

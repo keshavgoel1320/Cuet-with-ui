@@ -1,0 +1,275 @@
+[
+  {
+    "chunk_id": "41821655-6f05-4d25-8395-190b27483132",
+    "text": "- Retirement and death of a partner leads to discontinuation of old partnership and a change in the existing partnership deed. - The following are the different ways in which a partner can retire from a partnership firm. - With the consent of all other partners - With an express agreement by all the partners - By giving a written notice - The following are the various items that need adjustments at the time of retirement and death of partner. - New ratio of the remaining partners. - Gaining ratio of the remaining partners. - Calculation of goodwill of the new firm and its accounting treatment. - Revaluation of assets and liabilities of the new firm. - Distribution of accumulated profits and losses and reserves among all the partners (including the retiring partner). - Treatment of Joint Life Policy - Settlement of the amount due to the retiring partner - Adjustment of capital accounts of the remaining partners in their new profit sharing ratio.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**RETIREMENT AND DEATH OF PARTNER**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk outlines the reasons for partnership discontinuation, methods of partner retirement, and the necessary adjustments at the time of a partner's retirement or death, including new ratios, goodwill, revaluation, profit/loss distribution, and settlement of dues. What are the different ways a partner can retire from a partnership firm? What are the key adjustments that need to be made when a partner retires or dies? What happens to the accumulated profits, losses, and reserves when a partner retires or dies?"
+  },
+  {
+    "chunk_id": "0c67cce0-5bde-45ea-bf8e-68996aec087e",
+    "text": "In the case of retirement or death of a partner, generally, there exist the following two cases for calculation of new profit sharing ratio. *Case-1*: When new profit sharing ratio of the remaining partners is *not mentioned* in the question. *Example*: If A, B and C are partners sharing profits and losses in the ratio 3:2:1. If B retires, then the new profit sharing ratio between A and C becomes 3:1. *Case-2*: When the share of the retiring or deceased partner *is purchased in a particular ratio* by the remaining partners. *Example*: If A, B and C are partners sharing profits and losses in the ratio 3:2:1. B retires and his share is purchased by A and C in the ratio 2:1. B's share taken by B's snare taken by New share of $A = \\frac{3}{6} + \\frac{4}{18} = \\frac{13}{18}$ New snare of A = B's share taken by C = $\\frac{2}{6} \\times \\frac{1}{3} = \\frac{2}{18}$ B's share taken by New share of $C = \\frac{1}{6} + \\frac{2}{18} = \\frac{5}{18}$ Thus, the New Profit Share of A and C is 13:5",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**RETIREMENT AND DEATH OF PARTNER**",
+    "section": "**Calculation of New Profit Sharing Ratio**",
+    "subsection": null,
+    "associated_elements": [
+      "formula_8994a3c3",
+      "formula_dd0da643",
+      "formula_76c88c8a",
+      "formula_447cf250"
+    ],
+    "enriched_text": "This chunk explains two cases for calculating the new profit-sharing ratio when a partner retires or dies: when the new ratio is not mentioned and when the retiring partner's share is purchased in a specific ratio by the remaining partners. What are the two main cases for calculating the new profit-sharing ratio upon a partner's retirement or death? In Case-1, if A, B, and C share profits in a 3:2:1 ratio and B retires, what is the new profit-sharing ratio between A and C? In Case-2, if A, B, and C share profits in a 3:2:1 ratio, B retires, and A and C purchase B's share in a 2:1 ratio, what is the new profit-sharing ratio between A and C?"
+  },
+  {
+    "chunk_id": "6f0bbe73-f76a-4051-8d82-465a4a8514cc",
+    "text": "It is the ratio in which the remaining (or continuing) partners acquire the share of profit of the outgoing partner. Algebraically, Gaining Ratio New Ratio Old Ratio –",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**RETIREMENT AND DEATH OF PARTNER**",
+    "section": "**Gaining Ratio**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk defines the gaining ratio in partnership accounting as the ratio in which continuing partners acquire the share of a departing partner, and provides the formula for calculating it. What is the gaining ratio in the context of partnership accounting? How is the gaining ratio defined in relation to an outgoing partner's share? What is the algebraic formula for calculating the gaining ratio?"
+  },
+  {
+    "chunk_id": "c8e714ec-79f7-4c8f-972b-9cc52091784c",
+    "text": "At the time of retirement or at the event of death of a partner, the goodwill is adjusted among the remaining partners in the gaining ratio with the share of goodwill of the retiring or the deceased partner. The following are the two probable cases on which the treatment of goodwill rests.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**RETIREMENT AND DEATH OF PARTNER**",
+    "section": "**Treatment of Goodwill**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk explains how goodwill is adjusted among remaining partners when a partner retires or dies, and mentions two probable cases for goodwill treatment. How is goodwill adjusted when a partner retires or dies? Among whom is the goodwill adjusted at the time of a partner's retirement or death? What are the two probable cases regarding the treatment of goodwill mentioned in this chunk?"
+  },
+  {
+    "chunk_id": "4ce2355f-58e4-4f00-9d49-81c1df8230a5",
+    "text": "First of all, we need to write-off the existing goodwill among all the partners of the firm (including the retiring or the deceased partner) in their old profit sharing ratio. The following Journal entry is passed to write-off the existing goodwill. All Partners' Capital A/c Dr. To Goodwill A/c (Goodwill written of among all the partners in their old ratio)",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Situation 1: If goodwill** *already appears* **in the books of the firm at the time of retirement/death of partner**",
+    "section": null,
+    "subsection": "*Step 1: Write-off the existing goodwill*",
+    "associated_elements": [],
+    "enriched_text": "This section explains the journal entry required to write off existing goodwill among all partners in their old profit-sharing ratio. What is the first step when dealing with existing goodwill in a partnership upon retirement or death of a partner? In which ratio should existing goodwill be written off? What is the journal entry to write off existing goodwill among all partners?"
+  },
+  {
+    "chunk_id": "bab0bba2-b6e7-4da8-ba51-fc7599a60351",
+    "text": "After writing-off the existing goodwill, we need to adjust the goodwill through the Remaining Partners' Capital Account with the share of the Retiring or the Deceased Partner's goodwill. Remaining Partners' Capital A/c Dr. To Retiring/Deceased Partner's Capital A/c (Gaining Partner's Capital A/c is debited in their gaining share and retiring/deceased Partner's Capital Account is credited with his share of goodwill) **Situation 2: If no goodwill** *appears* **in the books of the firm at the time of retirement/death of partner.** As no goodwill appears in the books of the firm, so the goodwill is adjusted through the Remaining Partners' Capital Account with the share of the goodwill of the Retiring or the Deceased Partner. Remaining Partners' Capital A/c Dr. To Retiring/Deceased Partner's Capital A/c (Gaining Partner's Capital A/c is debited in their gaining share and retiring/deceased Partner's Capital Account is credited with his share of goodwill) **Note: In both the above cases, if any of the remaining (or continuing) partner/s is/are sacrificing instead of gaining, then the Journal entry for adjusting the goodwill becomes.** Remaining Partner's Capital A/c Dr. (*Gaining Partner*) To Retiring/Deceased Partner's Capital A/c (Retiring or Deceased Partner) To Remaining Partner's Capital A/c (*Sacrificing Partner*) **Treatment of JLP (in case of Retirement)** The treatment of JLP depends on the following two situations. *Situation 1***: If no JLP appears in the Old Balance Sheet, but the continuing partners decided to show JLP in the New Balance Sheet** In this case, the surrender value of JLP will be distributed among all the partners (including the retiring partner) in their *old profit sharing ratio*. Also, JLP will be shown at its surrender value on the Assets side of the Balance Sheet of the new firm. JLP A/c Dr. (With the surrender value in the Old Ratio) To All Partner's Capital A/c *Situation 2***: If no JLP appears in the Old Balance Sheet, but the continuing partners decided not to show JLP in the New Balance Sheet.** In this case, JLP will be written-off with the share of the surrender value of JLP of the retiring partner in the *gaining ratio* among the remaining partners in the gaining ratio. In this case, no JLP will be shown on the Assets side of the new Balance Sheet. Remaining Partner's Capital A/c Dr. With the share of surrender value of JLP of the retiring partner (*in gaining ratio*) To Retiring Partner's Capital A/c",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Situation 1: If goodwill** *already appears* **in the books of the firm at the time of retirement/death of partner**",
+    "section": "*Step 2: Adjusting goodwill through Partner's Capital Account*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk explains the accounting treatment for goodwill adjustment when a partner retires or dies, both when goodwill exists in the books and when it doesn't, and also details the treatment of Joint Life Policy (JLP) in case of retirement under different scenarios. How is goodwill adjusted through the Remaining Partners' Capital Account when it is written off and a partner retires? What is the journal entry for adjusting goodwill if a remaining partner is sacrificing instead of gaining upon the retirement of a partner? How is the surrender value of a Joint Life Policy (JLP) distributed among partners if it appears in the old Balance Sheet and continuing partners decide to show it in the new Balance Sheet?"
+  },
+  {
+    "chunk_id": "6893f599-1d40-44da-8cef-4575e0c90f52",
+    "text": "In this case, JLP is treated as an asset and any increase or decrease in its surrender value is credited (or debited) to the Revaluation Account. Also, JLP will be shown on the Assets side of the New Balance Sheet at its final surrender value (i.e. net of increase or decrease).",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Situation 1: If goodwill** *already appears* **in the books of the firm at the time of retirement/death of partner**",
+    "section": "*Situation 3***: If JLP already appears in the Old Balance Sheet**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk explains how to treat Joint Life Policy (JLP) as an asset, including how changes in its surrender value affect the Revaluation Account and the Balance Sheet. How is JLP treated in accounting? Where are increases or decreases in JLP's surrender value recorded? How is JLP presented on the Balance Sheet?"
+  },
+  {
+    "chunk_id": "37972697-d3ac-4704-bc62-1fa88e9eaa90",
+    "text": "The treatment of JLP in case of death of a partner depends on the following two situations.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Situation 1: If goodwill** *already appears* **in the books of the firm at the time of retirement/death of partner**",
+    "section": "**Treatment of JLP (in case of Death)**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk introduces the two situations that determine the treatment of Joint Life Policy (JLP) upon the death of a partner. What is the primary factor determining the treatment of a Joint Life Policy (JLP) when a partner dies? What are the two main scenarios considered for JLP treatment upon a partner's death? How does the death of a partner affect the handling of a Joint Life Policy (JLP)?"
+  },
+  {
+    "chunk_id": "82a7695b-8a70-40e9-a562-fc3a17ec61a2",
+    "text": "In this case, Insurance Company pays amount against the claim for the death of a partner. Insurance Company A/c Dr. With the full value of the policy To Life Policy A/c Life Policy A/c Dr. With the full value of the policy To All Partner's Capital Account (*In Old Ratio*) (Insurance claim credited to all partners) Remaining Partners' Capital A/c Dr. (*In Gaining Ratio*) To Deceased Partner's Capital A/c With the share of the deceased partner in the surrender value of the policy In this case, the amount received from the Insurance Company will be credited to the *all partners' Capital Accounts net of the surrender value***.** Insurance Company A/c Dr. With the full value of the policy To Life Policy A/c Life Policy A/c Dr. (Full value – Surrender Value of the policy) To All Partner's Capital Account (*In Old Ratio*) (Insurance claim credited to all partners) **No entry is to be passed for recording the surrender value of the continuing partners, as their surrender value is already appearing on the Assets side of the Old Balance Sheet.**",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Situation 1***: If the surrender value of JLP is not appearing in the Old Balance Sheet.**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk details the accounting treatment for insurance claims upon the death of a partner, distinguishing between scenarios with and without a surrender value. What is the journal entry when an insurance company pays a claim for the death of a partner? How is the insurance claim amount credited to partners' capital accounts when there is no surrender value? What is the accounting treatment when an insurance claim is received and there is a surrender value for the policy?"
+  },
+  {
+    "chunk_id": "6a5cc54f-486a-41b6-a4d4-665c999281bf",
+    "text": "**Dr. Cr.** *<sup>\\*</sup> If Credit side > Debit Side* *If Credit side < Debit Side*",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Situation 2***: If the surrender value of JLP is already appearing in the Old Balance Sheet.**",
+    "section": "**Revaluation A/c**",
+    "subsection": null,
+    "associated_elements": [
+      "table_21ea7b5a"
+    ],
+    "enriched_text": "This chunk explains the implications of the credit side being greater than or less than the debit side in accounting. What does it mean if the credit side of an account is greater than the debit side? What does it mean if the credit side of an account is less than the debit side? What is the significance of comparing the credit and debit sides of an account?"
+  },
+  {
+    "chunk_id": "0fb489da-087e-42fe-8bd2-3505c24ca12d",
+    "text": "**Particulars A B C Particulars A B C** Profit and Loss (Debit Balance) **–– –– ––** Balance b/d **–– –– ––** Deferred Revenue Expenditure (Advertisement Expenditure) **–– –– ––** General Reserve **–– –– ––** Revaluation Loss **–– –– ––** Profit and Loss (Credit Balance) **–– –– ––** Assets (Taken over by Partners') **–– –– ––** Revaluation Profit **–– –– ––** Cash/Bank/Partner's Loan **––** Workmen's Compensation Fund\\* **–– –– ––** Goodwill A/c **–– ––** Investment Fluctuation Fund\\* **–– –– ––** Profit and Loss Suspense Account (up to date loss of retired/deceased partner) **––** Contingency Reserve\\* **–– –– ––** Balance c/d (If Cr. Side > Dr. side) **–– ––** Liabilities (If taken over by Partners') **–– –– ––** Profit and Loss Suspense Account (If Dr. side > Cr. Side) **–– –– ––** **––** **`** (up to date profit of retired/deceased partner) Balance c/d **<sup>\\*</sup>** Workmen's Compensation Fund, Investment Fluctuation Fund and Contingency Reserve are transferred to All Partners' Capital A/c (Credit side) only with the excess amount. For example, if WCF appears on the Liabilities side of the Old Balance Sheet at Rs 6,000 and if in the adjustment, an amount of Rs 4,000 for Workmen's Compensation Claim is given, then the excess amount of Rs 2,000 (i.e. Rs 6,000 – Rs 4,000) will be transferred to the credit side of All Partners' Capital Account in their old ratio. The amount of claim i.e. Rs 4,000 will be shown on the Liabilities side of the New Balance Sheet. This represents the amount of existing goodwill that is already appearing on the Assets side of the Old Balance sheet. It has to be written-off by debiting All Partners' Capital A/c in their old profit sharing ratio. - 1) If in the question, there are *no adjustments related to WCF, IFF, Contingency Reserve*, then these are transferred to the Partners' Capital Account (with full value given in the question) among all the partners (including the retiring/deceased partner) in their profit sharing ratio. - 2) Reserves such as, Employees' Provident Fund, Provision for Tax, Taxation Reserve, JLP Reserve and Depreciation Reserve are *not* transferred to the Partners' Capital Account and are shown on the Liabilities side of the New Balance Sheet.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Partners' Capital Account- Continuing and Retiring (or Deceased) Partner's Capital Account**",
+    "section": "**Partners' Capital A/c Dr. Cr.**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk details the treatment of various accounts and reserves in a partnership, specifically focusing on their transfer to partners' capital accounts during reconstitution or dissolution, and how to handle excess amounts in funds like Workmen's Compensation Fund. How are reserves like Workmen's Compensation Fund, Investment Fluctuation Fund, and Contingency Reserve treated if there are no related adjustments? What happens to the excess amount of a fund like Workmen's Compensation Fund when a claim is less than the fund amount? Which types of reserves are not transferred to the Partners' Capital Account and remain on the Liabilities side of the New Balance Sheet?"
+  },
+  {
+    "chunk_id": "1d0ca907-fedd-4f2b-bc43-b2b16549d000",
+    "text": "The retired/deceased partner may either be paid in cash or through loan (in instalments) or partly in cash and partly through loan. **Note:** *If nothing is mentioned in the question regarding the mode of the payment to the retiring or the deceased partner, then it is assumed to be paid through loan. The capital account of the retiring or the deceased partner is closed by transferring the balancing figure to the credit side of the Retiring/Deceased Partner's Loan A/c. The Retiring/Deceased Partner's Loan A/c will be shown on the Liabilities side of the New Balance Sheet*",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Partners' Capital Account- Continuing and Retiring (or Deceased) Partner's Capital Account**",
+    "section": "**Modes of Payment to the Retiring and Deceased Partner**",
+    "subsection": null,
+    "associated_elements": [
+      "table_00c34e21"
+    ],
+    "enriched_text": "This section explains the methods of payment to a retired or deceased partner, including cash, loan, or a combination, and the accounting treatment when the payment method is not specified. What are the possible ways a retired or deceased partner can be paid? What is the accounting assumption made if the mode of payment to a retiring or deceased partner is not mentioned in the problem? How is the capital account of a retiring or deceased partner closed, and where is the balance transferred?"
+  },
+  {
+    "chunk_id": "24d19027-3dc5-48c1-b1fb-e6071b5bbde8",
+    "text": "The question may ask to prepare Retiring Partner's Loan Account or Deceased Partner's Executors' Loan Account for one year or for more than one year. *For one year*",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Partners' Capital Account- Continuing and Retiring (or Deceased) Partner's Capital Account**",
+    "section": "**Loan Account- Retiring and Deceased Partner**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This section explains how to prepare a Retiring Partner's Loan Account or a Deceased Partner's Executors' Loan Account for a single year. What is the purpose of preparing a Retiring Partner's Loan Account for one year? How is a Deceased Partner's Executors' Loan Account prepared for a single year? What are the key considerations when accounting for a retiring partner's loan over one year?"
+  },
+  {
+    "chunk_id": "498c7cff-59e2-4070-9041-99c46b0ed2f0",
+    "text": "If in the question, the total capital of the new firm after the retirement or death of a partner is mentioned, then following are the steps involved in the adjustment of capital. *Step1***:** Calculate Cr. – Dr. Balances (Old capital) of the remaining partners, after all adjustments. *Step 2***:** Calculate the individual new capital of the remaining partners by the following formula. New Capital of one of the Remaining Partners = Total Capital of the Firm After Retirement / Death × New Profit Share of Remaining Partner *Step 3***:** If the amount calculated in the Step 1 (old capital after all adjustments) exceeds the amount calculated in the Step 2 (new capital), then the difference amount (surplus) is paid to the partner in cash or through bank, i.e. debited to the Partners' Capital Account. On the other hand, if the amount calculated in the Step 2 exceeds the amount calculated in the Step 1, then the difference amount (shortage) is to be brought in by the partner, i.e. credited to the Partners' Capital Account. *Step 4:* The retiring (or deceased) partner's balance (i.e. Cr. – Dr.) is transferred to his Loan Account or paid in cash (or transferred to the Executors' Account in case of death of a partner).",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Retiring Partner's Loan Account** *or* **Deceased Partner's Executors' Loan Account**",
+    "section": "*Total Capital of New Firm is Mentioned in the Question*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk outlines the four steps for adjusting the capital of remaining partners after a partner's retirement or death, when the new firm's total capital is provided. What is the first step in adjusting the capital of remaining partners when the new firm's total capital is given after a partner's retirement or death? How is the individual new capital of remaining partners calculated after a partner's retirement or death, given the total capital of the firm? What happens if the old capital (after adjustments) of a remaining partner exceeds their calculated new capital, or vice versa, after a partner's retirement or death?"
+  },
+  {
+    "chunk_id": "5436bf53-aef4-466a-852e-24bd6e74887e",
+    "text": "If in the question, the total capital of the new firm after the retirement or death of a partner is not mentioned, then following are the steps involved in the adjustment of capital. *Step1***:** Calculate Cr. – Dr. Balances (Old capital) of the remaining partners, after all adjustments. *Step 2***:** Calculate the total capital of the new firm using the following formula. Total Capital of the New Firm Add Cr. Dr. balances of remaining partners *Step 3***:** Calculate the new capital for each of the continuing partners by the following formula. New Capital of one of the Remaining Partners = Total Capital of the Firm After Retirement / Death × New Profit Share of Remaining Partner - *Step 4:* If the amount calculated in the Step 1 (old capital after all adjustments) exceeds the amount calculated in the Step 3 (new capital), then the difference amount (i.e. surplus) is paid to the partner in cash or through bank, i.e. debited to the Partners' Capital Account. On the other hand, if the amount calculated in the Step 3 exceeds the amount calculated in the Step 1, then the difference amount (shortage) is to be brought in by the partner, i.e. credited to the Partners' Capital Account. - *Step 5:* The retiring (or the deceased) partner's balance (i.e. Cr. Dr.) is transferred to his Loan Account or paid in cash (or Executors' Account in case of death of a partner). - *Amount Payable to Retiring Partner is Contributed by Remaining Partners* If the question specifies that the amount payable to the retiring partner is to be contributed by the remaining partners such that their capitals become proportionate in their new profit sharing ratio, then following are the steps involved in the adjustment of capital. - *Step 1*: Calculate Cr. Dr. Balances (Old capital) of the remaining partners, after all adjustments - *Step 2***:** Calculate the total capital of the new firm using the following formula. Total Capital of the New Firm Add Cr. Dr. balances of Remaining Partners + Amount Payable to Retiring Partner *Step 3***:** Calculate the new capital for each of the continuing partners by the following formula. New Capital of one of the Remaining Partners = Total Capital of the Firm After Retirement / Death × New Profit Share of Remaining Partner - *Step 4:* If the amount calculated in the Step 1 (old capital after all adjustments) exceeds",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Retiring Partner's Loan Account** *or* **Deceased Partner's Executors' Loan Account**",
+    "section": "*Total Capital of New Firm is not Mentioned in the Question*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk outlines the steps for adjusting the capital of remaining partners after a partner's retirement or death, both when the new firm's total capital is not mentioned and when the retiring partner's amount is contributed by the remaining partners. What are the steps to adjust the capital of remaining partners if the total capital of the new firm is not mentioned after a partner's retirement or death? How is the new capital for each continuing partner calculated when adjusting capitals after a partner's retirement or death? What happens if the old capital after adjustments exceeds the new capital for a continuing partner, and how is the retiring partner's balance handled?"
+  },
+  {
+    "chunk_id": "87c0773a-27dd-45de-a093-03f79684ee1d",
+    "text": "of the continuing partners by the following formula. New Capital of one of the Remaining Partners = Total Capital of the Firm After Retirement / Death × New Profit Share of Remaining Partner - *Step 4:* If the amount calculated in the Step 1 (old capital after all adjustments) exceeds the amount calculated in the Step 3 (new capital), then the difference amount (i.e. surplus) is paid to the partner in cash or through bank, i.e. debited to the Partners' Capital Account. On the other hand, if the amount calculated in the Step 3 exceeds the amount calculated in the Step 1, then the difference amount (shortage) is to be brought in by the partner, i.e. credited to the Partners' Capital Account. - *Step 5:* The retiring (or the deceased) partner's balance (i.e. Cr. Dr.) is transferred to his Loan Account or paid in cash (or Executors' Account in case of death of a partner). - *Adjustment of Capital by Maintaining a Minimum Cash/Bank Balance* If the question specifies that the capital of the remaining partners has to be adjusted in their new profit ratio in such a manner that after the payment to the retiring or the deceased partner, a minimum cash balance of Rs \\_\\_\\_\\_\\_\\_ is maintained. The following are the various steps involved in the calculation of the new capitals of the remaining partners. - *Step 1*: Calculate Cr. Dr. Balances (Old capital) of all the partners, after all adjustments (including the retiring or the deceased partner). - *Step 2***:** Calculate the total capital of the new firm using the following formula. Total Capital of the New Firm Add Cr. Dr. balances of all partners + Required (New) Cash Balance Old Cash Balance (give n in the Balance Sheet) *Step 3***:** Calculate the new capital for each of the continuing partners by the following formula. New Capital of one of the Remaining Partners = Total Capital of the Firm After Retirement / Death × New Profit Share of Remaining Partner *Step 4:* If the amount calculated in the Step 1 (old capital after all adjustments) exceeds the amount calculated in the Step 3 (new capital), then the difference amount (i.e. surplus) is paid to the partner in cash or through bank, i.e. debited to the Partners' Capital Account. On the other hand, if the amount calculated in the Step 3 exceeds the amount calculated in the Step",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Retiring Partner's Loan Account** *or* **Deceased Partner's Executors' Loan Account**",
+    "section": "*Total Capital of New Firm is not Mentioned in the Question*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This section details the steps for adjusting the capital of continuing partners after a partner's retirement or death, including methods for calculating new capitals and handling any surplus or shortage, with a specific focus on maintaining a minimum cash balance. How is the new capital of a remaining partner calculated after a partner's retirement or death? What happens if the old capital of a continuing partner is more than their calculated new capital? What is the formula for calculating the total capital of the new firm when a minimum cash balance needs to be maintained?"
+  },
+  {
+    "chunk_id": "f7979b47-761f-4fa2-b25a-3725f637e462",
+    "text": "amount calculated in the Step 3 (new capital), then the difference amount (i.e. surplus) is paid to the partner in cash or through bank, i.e. debited to the Partners' Capital Account. On the other hand, if the amount calculated in the Step 3 exceeds the amount calculated in the Step 1, then the difference amount (shortage) is to be brought in by the partner, i.e. credited to the Partners' Capital Account. *Step 5:* The retiring (or the deceased) partner's balance (i.e. Cr. – Dr.) is transferred to his Loan Account or paid in cash (or Executors' Account in case of death of a partner). *Step 6:* The closing balance of the Cash/Bank Account (i.e. Balance c/d) will reveal the same amount as required to be the minimum amount of Cash (as stated in the question).",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Retiring Partner's Loan Account** *or* **Deceased Partner's Executors' Loan Account**",
+    "section": "*Total Capital of New Firm is not Mentioned in the Question*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This section details the final steps in accounting for a retiring or deceased partner, including settling the partner's balance, managing cash adjustments, and verifying the final cash balance. How is the difference amount (surplus or shortage) handled when a partner retires or passes away? What happens to the retiring or deceased partner's final balance? How can one verify that the minimum cash balance requirement has been met after accounting for a retiring or deceased partner?"
+  },
+  {
+    "chunk_id": "dbd229ba-b6ca-4afe-a99e-129196e66318",
+    "text": "In case a partner is seeking retirement or death of a partner occurs during an accounting year, then the treatment of all the above items (such as, accumulated reserves and losses, Profit and Loss A/c, treatment of goodwill, JLP, etc.) remain the same. In addition to this, we need to calculate the profit/loss for the period for which the partner remained in the business during the retiring (current) year. For example, if B died on Oct. 01, then we need to calculate the profit or loss for the period April to September, if the accounting period is April to March. It is calculated on the following two bases.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Retirement or Death** *during an Accounting Period* **(other than Jan. 01, Dec. 31, March 31 and April 01)**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk explains how to account for reserves, losses, goodwill, and JLP when a partner retires or dies, and introduces the need to calculate profit or loss for the period the partner was active in the current accounting year. What is the treatment for accumulated reserves and losses when a partner retires or dies? How is goodwill treated in the event of a partner's retirement or death? Why is it necessary to calculate profit or loss for a specific period when a partner retires or dies during the accounting year?"
+  },
+  {
+    "chunk_id": "a93155e5-e4b1-4d16-a946-773e87c0c5b1",
+    "text": "According to this approach, the up-to-date profit of the retiring (or deceased) partner is calculated as: Up to Date Profit of Retiring (Deceased) Partner = Average Profits × Share of the Retiring (Deceased) Partner where,",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Retirement or Death** *during an Accounting Period* **(other than Jan. 01, Dec. 31, March 31 and April 01)**",
+    "section": "**Time Basis**",
+    "subsection": null,
+    "associated_elements": [
+      "formula_81f706cd",
+      "formula_81a68018"
+    ],
+    "enriched_text": "This section explains how to calculate the up-to-date profit of a retiring or deceased partner using average profits and their share. How is the up-to-date profit of a retiring partner calculated? What formula is used to determine the profit share of a deceased partner up to the date of their death? What two components are needed to calculate the up-to-date profit of a retiring or deceased partner?"
+  },
+  {
+    "chunk_id": "cf5821a2-ba91-4bee-a001-5c5a21e17f7c",
+    "text": "According to this approach, the up-to-date profit of the retiring (or deceased) partner is calculated as: Up to Date Profit of Retiring (Deceased) Partner = The profit (or loss) whether calculated by Time Basis or Sales Basis is transferred to the credit (or debit) side of the retiring or deceased Partner's Capital Account as *'Profit and Loss Suspense Account'*.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Retirement or Death** *during an Accounting Period* **(other than Jan. 01, Dec. 31, March 31 and April 01)**",
+    "section": "**Sales or Turnover Basis**",
+    "subsection": null,
+    "associated_elements": [
+      "formula_fd4aac6c",
+      "formula_40eb24a6",
+      "formula_b4d1a1e1"
+    ],
+    "enriched_text": "This section explains how to calculate the up-to-date profit of a retiring or deceased partner by transferring it to their Capital Account as 'Profit and Loss Suspense Account'. How is the up-to-date profit of a retiring partner calculated? What is the 'Profit and Loss Suspense Account' used for in the context of a retiring or deceased partner? Where is the up-to-date profit of a retiring or deceased partner transferred in their Capital Account?"
+  },
+  {
+    "chunk_id": "e5b2293d-29b5-44f2-851d-1d3883197ab5",
+    "text": "In case of death of a partner, the Deceased Partner's Capital Account is closed by transferring its balance after all adjustments (i.e. Cr. – Dr.) to the Executors' Account. The Executors' Account is closed by either paying him/her cash or in instalments or partly in cash and partly through loan.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Retirement or Death** *during an Accounting Period* **(other than Jan. 01, Dec. 31, March 31 and April 01)**",
+    "section": "**Executors' Account**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk explains how to close the deceased partner's capital account and settle the amount with their executors. How is the balance of the Deceased Partner's Capital Account closed? What are the methods for closing the Executors' Account? What happens to the balance of the Deceased Partner's Capital Account after all adjustments?"
+  },
+  {
+    "chunk_id": "4ae850c1-06b7-4c82-a61f-dd18ff4fe37c",
+    "text": "**Dr. Cr. Date Particulars J.F. Amount Rs Date Particulars J.F. Amount Rs** Year Year Date of Payment Bank – Date of Death Deceased Partner's Capital A/c – – – **Dr. Cr.** **Note:** *The preparation of Deceased Partner's Executors' Loan A/c has been covered above (under the topic* **'***Loan Account- Retiring and Deceased Partner***'***).*",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Deceased Partner's Executors' Account**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "table_7b004479"
+    ],
+    "enriched_text": "This chunk shows the debit and credit sides of a deceased partner's capital account, with a note referencing the executor's loan account. What are the typical columns found in a deceased partner's capital account? What is the purpose of the 'Particulars' column in a deceased partner's capital account? Where is the preparation of a deceased partner's Executors' Loan Account discussed?"
+  },
+  {
+    "chunk_id": "2a02edf4-41c2-49ce-b3b6-8742fbd1780c",
+    "text": "**Note: The equality of \\*\\* and ○**○ **ensures the arithmetical accuracy of the solution.**",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*(b) When amount due is transferred to Executors' Loan A/c* **Deceased Partner's Executors' Account**",
+    "section": "*Retirement And Death of Partner*",
+    "subsection": null,
+    "associated_elements": [
+      "table_063e503a"
+    ],
+    "enriched_text": "This note emphasizes that the equality of two symbols, ** and ○○, is crucial for ensuring the correctness of arithmetic calculations. What is the significance of the equality between ** and ○○? Why is the arithmetical accuracy of a solution important? What does the note suggest about the relationship between ** and ○○?"
+  }
+]

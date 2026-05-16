@@ -1,0 +1,24 @@
+{
+  "figure_27dc69d3": {
+    "elem_id": "figure_27dc69d3",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**THEORY BASE OF ACCOUNTING**",
+    "section": "**Objectivity Concept**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_27dc69d3.png"
+  },
+  "table_49a6a573": {
+    "elem_id": "table_49a6a573",
+    "type": "table",
+    "page": 1,
+    "chapter": "**THEORY BASE OF ACCOUNTING**",
+    "section": "**GST Set Off Procedure**",
+    "subsection": null,
+    "raw_content": "| Input Tax Credit | IGST  | CGST   | SGST  |\n|------------------|-------|--------|-------|\n| IGST             | First | Second | Last  |\n| CGST             | Last  | First  | Nil   |\n| SGST             | Last  | Nil    | First |",
+    "caption": null,
+    "file_path": null
+  }
+}

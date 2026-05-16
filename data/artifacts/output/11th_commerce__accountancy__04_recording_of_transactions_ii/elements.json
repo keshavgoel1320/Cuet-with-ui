@@ -1,0 +1,79 @@
+{
+  "figure_976d4ac3": {
+    "elem_id": "figure_976d4ac3",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Advantages of Subsidiary Books**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_976d4ac3.png"
+  },
+  "table_d6998a10": {
+    "elem_id": "table_d6998a10",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Simple Cash Book**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Date | Particulars   | L.F. | Amount<br>Rs | Date | Particulars   | L.F. | Amount<br>Rs |\n|------|---------------|------|--------------|------|---------------|------|--------------|\n|      | Cash Receipts |      |              |      | Cash Payments |      |              |\n|      |               |      |              |      | Balance c/d   |      |              |\n|      |               |      |              |      |               |      |              |\n|      |               |      |              |      |               |      |              |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_ae347a4a": {
+    "elem_id": "table_ae347a4a",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Two Column Cash Book**",
+    "section": null,
+    "subsection": "**Cash Book**",
+    "raw_content": "| Date | Particulars     | L.F. | Cash | Bank | Date | Particulars          | L.F. | Cash | Bank |\n|------|-----------------|------|------|------|------|----------------------|------|------|------|\n|      | Receipt of Cash |      | –––  |      |      | Payment in Cash      |      | –––  |      |\n|      | Receipt in Bank |      |      | –––  |      | Payment through Bank |      |      | –––  |\n|      |                 |      |      |      |      |                      |      |      |      |\n|      |                 |      |      |      |      |                      |      |      |      |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_2790133b": {
+    "elem_id": "table_2790133b",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Purchases Book**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "|      | Particulars                        |      |         | Details | Amount |\n|------|------------------------------------|------|---------|---------|--------|\n| Date | (Name of suppliers to be credited) | L.F. | Invoice | Rs      | Rs     |\n|      |                                    |      |         |         |        |\n|      |                                    |      |         |         |        |\n|      |                                    |      |         |         |        |\n|      |                                    |      |         |         |        |\n|      |                                    |      |         |         |        |\n|      |                                    |      |         |         |        |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_965998c4": {
+    "elem_id": "table_965998c4",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Purchases Return Book**",
+    "section": null,
+    "subsection": "**Purchases Return Book**",
+    "raw_content": "| Date | Particulars<br>(Name of suppliers to be debited) | L.F. | Debit<br>Note No. | Details<br>Rs | Amount<br>Rs |\n|------|--------------------------------------------------|------|-------------------|---------------|--------------|\n|      |                                                  |      |                   |               |              |\n|      |                                                  |      |                   |               |              |\n|      |                                                  |      |                   |               |              |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_e1d7b938": {
+    "elem_id": "table_e1d7b938",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Sales Book**",
+    "section": null,
+    "subsection": "**Sales Book**",
+    "raw_content": "| Date | Particulars<br>(Name of customer to be debited) | L.F. | Invoice<br>No. | Details<br>Rs | Amount<br>Rs |\n|------|-------------------------------------------------|------|----------------|---------------|--------------|\n|      |                                                 |      |                |               |              |\n|      |                                                 |      |                |               |              |\n|      |                                                 |      |                |               |              |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_804aa6a5": {
+    "elem_id": "table_804aa6a5",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Sales Return Book**",
+    "section": null,
+    "subsection": "**Sales Return Book**",
+    "raw_content": "|      | Particulars                       |      | Credit   | Details | Amount |\n|------|-----------------------------------|------|----------|---------|--------|\n| Date | (Name of customer to be credited) | L.F. | Note No. | Rs      | Rs     |\n|      |                                   |      |          |         |        |\n|      |                                   |      |          |         |        |\n|      |                                   |      |          |         |        |\n|      |                                   |      |          |         |        |\n|      |                                   |      |          |         |        |\n|      |                                   |      |          |         |        |",
+    "caption": null,
+    "file_path": null
+  }
+}

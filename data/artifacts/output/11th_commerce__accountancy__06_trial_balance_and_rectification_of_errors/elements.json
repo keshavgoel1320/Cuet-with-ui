@@ -1,0 +1,112 @@
+{
+  "figure_b46ee3b9": {
+    "elem_id": "figure_b46ee3b9",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**TRIAL BALANCE AND RECTIFICATION OF ERRORS**",
+    "section": "**Methods of Preparing Trial Balance**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_b46ee3b9.png"
+  },
+  "table_0b7e1ead": {
+    "elem_id": "table_0b7e1ead",
+    "type": "table",
+    "page": 1,
+    "chapter": "**TRIAL BALANCE AND RECTIFICATION OF ERRORS**",
+    "section": "**Methods of Preparing Trial Balance**",
+    "subsection": "**Totals Method**",
+    "raw_content": "|             | Debit    | Credit   |\n|-------------|----------|----------|\n| Particulars | Total    | Total    |\n|             | Rs       | Rs       |\n| Capital     |          | 1,00,000 |\n| Salary      | 5,000    |          |\n| Debtors     | 10,000   | 4,000    |\n| Creditors   | 6,000    | 20,000   |\n| Purchaser   | 80,000   |          |\n| Cash        | 30,000   | 5,000    |\n| Bank        | 4,000    | 6,000    |\n|             | 1,35,000 | 1,35,000 |\n|             |          |          |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_254148bd": {
+    "elem_id": "table_254148bd",
+    "type": "table",
+    "page": 1,
+    "chapter": "**TRIAL BALANCE AND RECTIFICATION OF ERRORS**",
+    "section": "**Methods of Preparing Trial Balance**",
+    "subsection": "**Balances Method**",
+    "raw_content": "|                  | Debit    | Credit   |\n|------------------|----------|----------|\n| Particulars      | Balances | Balances |\n|                  | Rs       | Rs       |\n| Capital          |          | 1,00,000 |\n| Salary           | 5,000    |          |\n| Debtors          | 6,000    |          |\n| Creditors        |          | 14,000   |\n| Purchases        | 80,000   |          |\n| Cash             | 25,000   |          |\n| Bank (Overdraft) |          | 2,000    |\n|                  | 1,16,000 | 1,16,000 |\n|                  |          |          |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_12fa1957": {
+    "elem_id": "table_12fa1957",
+    "type": "table",
+    "page": 1,
+    "chapter": "**TRIAL BALANCE AND RECTIFICATION OF ERRORS**",
+    "section": "**Methods of Preparing Trial Balance**",
+    "subsection": "**Totals cum Balances Method**",
+    "raw_content": "|             | Debit    | Credit   | Debit    | Credit   |\n|-------------|----------|----------|----------|----------|\n| Particulars | Total    | Total    | Balance  | Balance  |\n|             | Rs       | Rs       | Rs       | Rs       |\n| Capital     |          | 1,00,000 |          | 1,00,000 |\n| Salary      | 5,000    |          | 5,000    |          |\n| Debtors     | 10,000   | 4,000    | 6,000    |          |\n| Creditors   | 6,000    | 20,000   |          | 14,000   |\n| Purchases   | 80,000   |          | 80,000   |          |\n| Cash        | 30,000   | 5,000    | 25,000   |          |\n| Bank        | 4,000    | 6,000    |          | 2,000    |\n|             | 1,35,000 | 1,35,000 | 1,16,000 | 1,16,000 |\n|             |          |          |          |          |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_59b227cd": {
+    "elem_id": "figure_59b227cd",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**TRIAL BALANCE AND RECTIFICATION OF ERRORS**",
+    "section": "**Methods of Preparing Trial Balance**",
+    "subsection": "**Types of Errors**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_59b227cd.png"
+  },
+  "table_8740e428": {
+    "elem_id": "table_8740e428",
+    "type": "table",
+    "page": 1,
+    "chapter": "**TRIAL BALANCE AND RECTIFICATION OF ERRORS**",
+    "section": "**Methods of Preparing Trial Balance**",
+    "subsection": "**Errors of Commission**",
+    "raw_content": "| Errors of Commission | Errors                                | Trial Balance | Examples                           |\n|----------------------|---------------------------------------|---------------|------------------------------------|\n| Journalising with    | When the transaction is recorded with | No effect     | Sold goods of Rs 2,000 on cash but |\n| wrong amount         | the (same) wrong amount both in the   |               | were wrongly recorded in the Sales |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_1d41be1e": {
+    "elem_id": "table_1d41be1e",
+    "type": "table",
+    "page": 1,
+    "chapter": "**TRIAL BALANCE AND RECTIFICATION OF ERRORS**",
+    "section": "**Methods of Preparing Trial Balance**",
+    "subsection": "**Errors of Commission**",
+    "raw_content": "|                  | debit and credit side in the Journal<br>Book                                                                                                                          |                       | Book as Rs 200                                                                                                                                                    |\n|------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n|                  | When the transaction is recorded with<br>different wrong amounts both in the<br>debit and credit side in the Journal<br>Book<br>When the transaction is recorded with | Effects<br>Effects    | Sold goods of Rs 2,000 for cash were<br>recorded in the Cash Account as Rs<br>20,000 and in the Sales Account as Rs<br>200<br>Sold goods of Rs 2,000 on cash were |\n|                  | wrong amounts either in the debit or<br>in the credit side in the Journal Book                                                                                        |                       | recorded in the Sales Account with the<br>correct amount but in the Cash<br>Account as Rs 200                                                                     |\n| Posting in wrong | When posting from Journal is done in                                                                                                                                  | No Effect             | Paid commission of Rs 500 for                                                                                                                                     |\n| account          | the wrong account but in the right                                                                                                                                    |                       | purchases of goods were wrongly                                                                                                                                   |\n|                  | column (debit or credit)                                                                                                                                              |                       | debited to the Purchases Account<br>instead of Commission Account.                                                                                                |\n|                  | When posting from Journal is done in                                                                                                                                  | Effects               | Paid commission of Rs 500 on                                                                                                                                      |\n|                  | the right account but in the wrong                                                                                                                                    |                       | Purchases was<br>wrongly credited to the                                                                                                                          |\n|                  | column (debit or credit)                                                                                                                                              |                       | Commission Account instead of                                                                                                                                     |\n|                  |                                                                                                                                                                       |                       | debiting.                                                                                                                                                         |\n|                  | When posting from Subsidiary Book is                                                                                                                                  | May or May Not Effect | The total of Sales Book Rs 12,000 was                                                                                                                             |\n|                  | done in the wrong account                                                                                                                                             |                       | posted to Purchases Account instead of<br>Sales Account                                                                                                           |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_b190ed7a": {
+    "elem_id": "table_b190ed7a",
+    "type": "table",
+    "page": 1,
+    "chapter": "**TRIAL BALANCE AND RECTIFICATION OF ERRORS**",
+    "section": "**Methods of Preparing Trial Balance**",
+    "subsection": "**Errors of Commission**",
+    "raw_content": "| Posting of<br>wrong    | When posting from Journal is done in   | May or May Not Effect | Sale of goods to Rakesh Rs 500 were     |\n|------------------------|----------------------------------------|-----------------------|-----------------------------------------|\n| amount                 | the correct account but with the       |                       | correctly posted in the Sales Account   |\n|                        | wrong amount                           |                       | but posted in the Rakesh Account with   |\n|                        |                                        |                       | wrong amount of Rs 50                   |\n|                        |                                        |                       |                                         |\n| Error in totaling      | When the total of the Subsidiary Books | Effects               | Sales Book undercast by Rs 200          |\n| (casting of Subsidiary | (Sales Book, Purchases Book, etc) are  |                       |                                         |\n| Books)                 | wrong, i.e. wrong casting              |                       |                                         |\n| Error in forwarding    | When the wrong total of Subsidiary     | Effects               | The total of the Sales Book Rs 2,020 on |\n|                        | Book is forwarded from one page to     |                       | page no. 11 was wrongly forwarded to    |\n|                        | another. In other words, when wrong    |                       | page no. 12 as Rs 2200                  |\n|                        | balance is carried forwarded.          |                       |                                         |\n| Errors while balancing | While balancing the accounts           | Effects               | Machinery Account shows balance of Rs   |\n| the ledgers            |                                        |                       | 5,000 instead of Rs 5,500               |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_d320231d": {
+    "elem_id": "figure_d320231d",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**TRIAL BALANCE AND RECTIFICATION OF ERRORS**",
+    "section": "**Methods of Preparing Trial Balance**",
+    "subsection": "**Classification of Errors**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_d320231d.png"
+  },
+  "figure_400bf981": {
+    "elem_id": "figure_400bf981",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**TRIAL BALANCE AND RECTIFICATION OF ERRORS**",
+    "section": "**Methods of Preparing Trial Balance**",
+    "subsection": "**Locating Errors in the Trial Balance**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_400bf981.png"
+  }
+}

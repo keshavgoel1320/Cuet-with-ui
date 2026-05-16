@@ -1,0 +1,108 @@
+[
+  {
+    "chunk_id": "c54ae251-adda-4c45-b391-3fe75db7138c",
+    "text": "For a quantity *y* varying with another quantity *x*, satisfying the rule *y* = *f*(*x*), the rate of change of *y* with respect to *x* is given by The rate of change of *y* with respect to *x* at the point *x* = *x*<sup>0</sup> is given by . - If the variables *x* and *y* are expressed in form of *x* = *f*(*t*) and *y* = *g(t*), then the rate of change of *y* with respect to *x* is given by - a. A function *f*: (*a*, *b*) → **R** is said to be - increasing on (*a*, *b*), if *x*<sup>1</sup> < *x*<sup>2</sup> in (*a*, *b*) - decreasing on (*a*, *b*), if *x*<sup>1</sup> < *x*<sup>2</sup> in (*a*, *b*)",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": null,
+    "section": "**Application of Derivatives**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk defines the rate of change of a variable with respect to another, including parametric forms, and introduces the concepts of increasing and decreasing functions. How is the rate of change of y with respect to x defined when y is a function of x? How is the rate of change of y with respect to x calculated when both x and y are functions of a parameter t? What are the conditions for a function f: (a, b) → R to be considered increasing or decreasing on the interval (a, b)?"
+  },
+  {
+    "chunk_id": "2b191f6f-c006-48d4-ab81-6e74e5863e3a",
+    "text": "If a function *f* is continuous on [*a*, *b*] and differentiable on (*a*, *b*), then - *f* is increasing in [*a*, *b*], if for each *x* (*a*, *b*) - *f* is decreasing in[*a*, *b*], if for each *x* (*a*, *b*) - *f* is constant function in [*a*, *b*], if for each *x* (*a*, *b*) - a. A function *f*: (*a*, *b*) **R** is said to be - strictly increasing on (*a*, *b*), if *x*<sup>1</sup> < *x*<sup>2</sup> in (*a*, *b*) *f*(*x*1) < *f*(*x*2) *x*1, *x*<sup>2</sup> (*a*, *b*) - strictly decreasing on (*a*, *b*), if *x*<sup>1</sup> < *x*<sup>2</sup> in (*a*, *b*) *f*(*x*1) > *f*(*x*2) *x*1, *x*<sup>2</sup> (*a*, *b*) - c. The graphs of various types of functions can be shown as follows: **Example 1:** Find the intervals in which the function *f* given by is strictly increasing or decreasing.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": null,
+    "section": "**OR**",
+    "subsection": null,
+    "associated_elements": [
+      "figure_f2ae97ec",
+      "figure_d2ae6fb4"
+    ],
+    "enriched_text": "This chunk defines strictly increasing and strictly decreasing functions and provides an example of finding intervals for these properties. What is the condition for a function to be strictly increasing on an interval? What is the condition for a function to be strictly decreasing on an interval? How can one determine the intervals in which a given function is strictly increasing or decreasing?"
+  },
+  {
+    "chunk_id": "1de78630-0d26-48dd-91ed-f5e6c523b922",
+    "text": "gives $\\tan x = -\\sqrt{3}$ The points and divide the interval [0, 2π] into three disjoint intervals, . Now, , if $x \\in \\left[0, \\frac{2\\pi}{3}\\right] \\cup \\left(\\frac{5\\pi}{3}, 2\\pi\\right]$ *f* is strictly increasing in the intervals . Also, , if $x \\in \\left(\\frac{2\\pi}{3}, \\frac{5\\pi}{3}\\right)$ is strictly decreasing in the interval $\\left(\\frac{2\\pi}{3}, \\frac{5\\pi}{3}\\right)$ . - For the curve *y* = *f*(*x*), the slope of tangent at the point (*x*0, *y*0) is given by . - For the curve *y* = *f*(*x*), the slope of normal at the point (*x*0, *y*0) is given by . - The equation of tangent to the curve *y = f*(*x*) at the point (*x*0, *y*0) is given by, - If does not exist, then the tangent to the curve *y = f*(*x*) at the point (*x*0, *y*0) is parallel to the *y*-axis and its equation is given by *x* = *x*0. - The equation of normal to the curve *y = f*(*x*) at the point (*x*0, *y*0) is given by, - If does not exist, then the normal to the curve *y = f*(*x*) at the point (*x*0, *y*0) is parallel to the *x*-axis and its equation is given by *y* = *y*0. - If = 0, then the respective equations of the tangent and normal to the curve *y = f*(*x*) at the point (*x*0, *y*0) are *y* = *y*<sup>0</sup> and *x* = *x*0. - Let *y* = *f*(*x*) and let Δ*x* be a small increment in *x* and Δ*y* be the increment in *y* corresponding to the increment in *x* i.e., Δ*y* = *f*(*x* + Δ*x*) – *f*(*x*) Then, is a good approximation of Δ*y*, when *dx* = Δ*x* is relatively small and we denote it by *dy ≈* Δ*y*. - o **Maxima and Minima**: Let a function *f* be defined on an interval I. Then, *f* is said to have maximum value in I, if there exists *c* ∈ I such that *f*(*c*) > *f*(*x*), ∀ *x* ∈ I [In this case, *c* is called the point of maxima] - o minimum value in I, if there exists *c* ∈ I such that *f*(*c*) < *f*(*x*), ∀ *x* ∈ I [In this case, *c* is called the point of minima] - o an extreme value in I, if there exists *c* ∈ I such that *c* is either point of maxima or point of minima [In this case, *c* is called an extreme point]",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": null,
+    "section": "**Solution:**",
+    "subsection": null,
+    "associated_elements": [
+      "formula_55a6dfa6",
+      "formula_e28ae7dc",
+      "formula_2ab06899",
+      "formula_98ad17a1",
+      "formula_8cc83e07",
+      "formula_dd8c6099",
+      "formula_d5513e5e",
+      "figure_6287bbc2",
+      "formula_ad21725f",
+      "formula_4259a57e",
+      "formula_ecf83ab4",
+      "formula_01c2ca5e",
+      "formula_f0d63e79",
+      "formula_f620c989",
+      "formula_ba996f6d"
+    ],
+    "enriched_text": "This chunk explains how to find the slope of the tangent and normal to a curve, the equations for the tangent and normal lines, the approximation of changes using differentials, and the definitions of maxima, minima, and extreme values of a function. How is the slope of the tangent to the curve y = f(x) at a point (x0, y0) calculated? What is the equation of the tangent to the curve y = f(x) at the point (x0, y0)? What is the definition of a maximum value of a function f in an interval I?"
+  },
+  {
+    "chunk_id": "5ca1e691-1c92-4941-bfbb-7609fb125b22",
+    "text": "< *f*(*x*), ∀ *x* ∈ I [In this case, *c* is called the point of minima] - o an extreme value in I, if there exists *c* ∈ I such that *c* is either point of maxima or point of minima [In this case, *c* is called an extreme point] **Note:** Every continuous function on a closed interval has a maximum and a minimum value. - **Local maxima and local minima:** Let *f* be a real-valued function and *c* be an interior point in the domain of *f*. Then, *c* is called a point of - o local maxima, if there exists *h* > 0 such that *f*(*c*) > *f*(*x*), ∀ *x* ∈ (*c h, c* + *h*) [In this case, *f*(*c*) is called the local maximum value of *f*] - o local minima, if there exists *h* > 0 such that *f*(*c*) < *f*(*x*), ∀ *x* ∈ (*c h, c* + *h*) [In this case, *f*(*c*) is called the local maximum value of *f*] - A point *c* in the domain of a function *f* at which either or *f* is not differentiable is called a critical point of *f*. - **First derivative test:** Let *f* be a function defined on an open interval I. Let *f* be continuous at a critical point *c* in I. Then: - o If changes sign from positive to negative as *x* increases through *c*, i.e. if at every point sufficiently close to and to the left of *c*, and at every point sufficiently close to and to the right of *c*, then *c* is a point of local maxima. - o If changes sign from negative to positive as *x* increases through *c*, i.e. if at every point sufficiently close to and to the left of *c*, and at every point sufficiently close to and to the right of *c*, then *c* is a point of local minima. - o If does not change sign as *x* increases through *c*, then *c* is neither a point of local maxima nor a point of local minima. Such a point *c* is called point of inflection. - **Second derivative test:** Let *f* be a function defined on an open interval I and *c* ∈ I. Let *f* be twice differentiable at *c* and Then: - o If , then *c* is a point of local maxima. In this situation, *f*(*c*) is local maximum value",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": null,
+    "section": "**Solution:**",
+    "subsection": null,
+    "associated_elements": [
+      "formula_55a6dfa6",
+      "formula_e28ae7dc",
+      "formula_2ab06899",
+      "formula_98ad17a1",
+      "formula_8cc83e07",
+      "formula_dd8c6099",
+      "formula_d5513e5e",
+      "figure_6287bbc2",
+      "formula_ad21725f",
+      "formula_4259a57e",
+      "formula_ecf83ab4",
+      "formula_01c2ca5e",
+      "formula_f0d63e79",
+      "formula_f620c989",
+      "formula_ba996f6d"
+    ],
+    "enriched_text": "This chunk defines extreme values, local maxima and minima, critical points, and introduces the first and second derivative tests for identifying these points. What is the definition of an extreme value of a function on an interval? What is the condition for a point 'c' to be a local maximum or local minimum? How does the first derivative test help in identifying local maxima and minima?"
+  },
+  {
+    "chunk_id": "8c0b5b2d-a60d-4797-87e4-9cece4657f3d",
+    "text": "of inflection. - **Second derivative test:** Let *f* be a function defined on an open interval I and *c* ∈ I. Let *f* be twice differentiable at *c* and Then: - o If , then *c* is a point of local maxima. In this situation, *f*(*c*) is local maximum value of *f*. - o If , then *c* is a point of local minima. In this situation, *f*(*c*) is local minimum value of *f*. o If , then the test fails. In this situation, we follow first derivative test and find whether *c* is a point of maxima or minima or a point of inflection. **Example 1:** Find all the points of local maxima or local minima of the function *f* given by *f*(*x*) = *x* <sup>3</sup> – 12*x* <sup>2</sup> + 36*x* – 4. We have, and Now, gives $x^2 - 8x + 12 = 0$ However, and $f''(6) = 12$ Therefore, the point of local maxima and local minima are at the points *x* = 2 and *x* = 6 respectively. The local maximum value is *f*(2) = 28 The local minimum value is *f*(6) = –4",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": null,
+    "section": "**Solution:**",
+    "subsection": null,
+    "associated_elements": [
+      "formula_55a6dfa6",
+      "formula_e28ae7dc",
+      "formula_2ab06899",
+      "formula_98ad17a1",
+      "formula_8cc83e07",
+      "formula_dd8c6099",
+      "formula_d5513e5e",
+      "figure_6287bbc2",
+      "formula_ad21725f",
+      "formula_4259a57e",
+      "formula_ecf83ab4",
+      "formula_01c2ca5e",
+      "formula_f0d63e79",
+      "formula_f620c989",
+      "formula_ba996f6d"
+    ],
+    "enriched_text": "This section explains the second derivative test for finding local maxima and minima of a function and provides an example of its application. What is the condition for a point 'c' to be a local maximum using the second derivative test? What is the condition for a point 'c' to be a local minimum using the second derivative test? What happens in the second derivative test if the second derivative at point 'c' is zero?"
+  }
+]

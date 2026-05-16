@@ -1,0 +1,189 @@
+{
+  "figure_f2ae97ec": {
+    "elem_id": "figure_f2ae97ec",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": "**OR**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_f2ae97ec.png"
+  },
+  "figure_d2ae6fb4": {
+    "elem_id": "figure_d2ae6fb4",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": "**OR**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_d2ae6fb4.png"
+  },
+  "formula_55a6dfa6": {
+    "elem_id": "formula_55a6dfa6",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Solution:**",
+    "subsection": null,
+    "raw_content": "$$f(x) = \\sqrt{3} \\sin x - \\cos x$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_e28ae7dc": {
+    "elem_id": "formula_e28ae7dc",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Solution:**",
+    "subsection": null,
+    "raw_content": "$$\\therefore f'(x) = \\sqrt{3}\\cos x + \\sin x$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_2ab06899": {
+    "elem_id": "formula_2ab06899",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Solution:**",
+    "subsection": null,
+    "raw_content": "$$f'(x) = 0$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_98ad17a1": {
+    "elem_id": "formula_98ad17a1",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Solution:**",
+    "subsection": null,
+    "raw_content": "$$\\therefore x = \\frac{2\\pi}{3}, \\frac{5\\pi}{3}$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_8cc83e07": {
+    "elem_id": "formula_8cc83e07",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Solution:**",
+    "subsection": null,
+    "raw_content": "$$f'(x) > 0$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_dd8c6099": {
+    "elem_id": "formula_dd8c6099",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Solution:**",
+    "subsection": null,
+    "raw_content": "$$f'(x) < 0$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_d5513e5e": {
+    "elem_id": "formula_d5513e5e",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Solution:**",
+    "subsection": null,
+    "raw_content": "$$f$$",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_6287bbc2": {
+    "elem_id": "figure_6287bbc2",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": "**Solution:**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_6287bbc2.png"
+  },
+  "formula_ad21725f": {
+    "elem_id": "formula_ad21725f",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Solution:**",
+    "subsection": null,
+    "raw_content": "$$f(x) = x^3 - 12x^2 + 36x - 4$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_4259a57e": {
+    "elem_id": "formula_4259a57e",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Solution:**",
+    "subsection": null,
+    "raw_content": "$$\\therefore f'(x) = 3x^2 - 24x + 36 = 3(x^2 - 8x + 12)$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_ecf83ab4": {
+    "elem_id": "formula_ecf83ab4",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Solution:**",
+    "subsection": null,
+    "raw_content": "$$f''(x) = 3(2x - 8) = 6(x - 4)$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_01c2ca5e": {
+    "elem_id": "formula_01c2ca5e",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Solution:**",
+    "subsection": null,
+    "raw_content": "$$f'(x) = 0$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_f0d63e79": {
+    "elem_id": "formula_f0d63e79",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Solution:**",
+    "subsection": null,
+    "raw_content": "$$\\Rightarrow (x-2)(x-6)=0$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_f620c989": {
+    "elem_id": "formula_f620c989",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Solution:**",
+    "subsection": null,
+    "raw_content": "$$\\Rightarrow x = 2 \\text{ or } x = 6$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_ba996f6d": {
+    "elem_id": "formula_ba996f6d",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Solution:**",
+    "subsection": null,
+    "raw_content": "$$f''(2) = -12$$",
+    "caption": null,
+    "file_path": null
+  }
+}

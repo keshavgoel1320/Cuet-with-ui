@@ -1,0 +1,123 @@
+{
+  "formula_01621570": {
+    "elem_id": "formula_01621570",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Principle of Mathematical Induction**",
+    "subsection": null,
+    "raw_content": "$$\\frac{4}{3} + \\left(\\frac{4}{3}\\right)^2 + \\dots + \\left(\\frac{4}{3}\\right)^n = 4\\left[\\left(\\frac{4}{3}\\right)^n - 1\\right]$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_d76eac79": {
+    "elem_id": "formula_d76eac79",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Principle of Mathematical Induction**",
+    "subsection": null,
+    "raw_content": "$$P(n): \\frac{4}{3} + \\left(\\frac{4}{3}\\right)^2 + \\dots + \\left(\\frac{4}{3}\\right)^n = 4\\left[\\left(\\frac{4}{3}\\right)^n - 1\\right]$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_86265db7": {
+    "elem_id": "formula_86265db7",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Principle of Mathematical Induction**",
+    "subsection": null,
+    "raw_content": "$$n = 1$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_0666a08e": {
+    "elem_id": "formula_0666a08e",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Principle of Mathematical Induction**",
+    "subsection": null,
+    "raw_content": "$$\\frac{4}{3} + \\left(\\frac{4}{3}\\right)^2 + \\dots + \\left(\\frac{4}{3}\\right)^k = 4\\left[\\left(\\frac{4}{3}\\right)^k - 1\\right]$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_aa21974c": {
+    "elem_id": "formula_aa21974c",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Principle of Mathematical Induction**",
+    "subsection": null,
+    "raw_content": "$$\\left[\\frac{4}{3} + \\left(\\frac{4}{3}\\right)^2 + \\dots + \\left(\\frac{4}{3}\\right)^k\\right] + \\left(\\frac{4}{3}\\right)^{k+1}$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_ce4c765c": {
+    "elem_id": "formula_ce4c765c",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Principle of Mathematical Induction**",
+    "subsection": null,
+    "raw_content": "$$= 4\\left[\\left(\\frac{4}{3}\\right)^k - 1\\right] + \\left(\\frac{4}{3}\\right)^k \\times \\frac{4}{3}$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_81a48c9a": {
+    "elem_id": "formula_81a48c9a",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Principle of Mathematical Induction**",
+    "subsection": null,
+    "raw_content": "$$= 4\\left[\\left(\\frac{4}{3}\\right)^k - 4\\right] + \\left(\\frac{4}{3}\\right)^k \\times \\frac{4}{3}$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_853774d4": {
+    "elem_id": "formula_853774d4",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Principle of Mathematical Induction**",
+    "subsection": null,
+    "raw_content": "$$= \\left(\\frac{4}{3}\\right)^k \\times \\left[4 + \\frac{4}{3}\\right] - 4$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_02db667b": {
+    "elem_id": "formula_02db667b",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Principle of Mathematical Induction**",
+    "subsection": null,
+    "raw_content": "$$= \\left(\\frac{4}{3}\\right)^k \\times \\frac{16}{3} - 4$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_7021c7a0": {
+    "elem_id": "formula_7021c7a0",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Principle of Mathematical Induction**",
+    "subsection": null,
+    "raw_content": "$$= \\left(\\frac{4}{3}\\right)^k \\times \\frac{16}{3} - 4$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_e9a2e5bc": {
+    "elem_id": "formula_e9a2e5bc",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Principle of Mathematical Induction**",
+    "subsection": null,
+    "raw_content": "$$= \\left(\\frac{4}{3}\\right)^k \\times \\frac{16}{3} - 4$$",
+    "caption": null,
+    "file_path": null
+  }
+}

@@ -1,0 +1,91 @@
+[
+  {
+    "chunk_id": "291abea3-c9ed-425d-ae97-efa87a416e05",
+    "text": "For an event E such that of an experiment, the event represents 'not E' , which is called the complement of the event E. We say, E and are **complementary** events. $\\Rightarrow P(\\overline{E}) = 1 - P(E)$ **Example:** A pair of dice is thrown once. Find the probability of getting a different number on each die. **Solution:** When a pair of dice is thrown, the possible outcomes of the experiment can be listed as: The number of all possible outcomes = 6 × 6 = 36 Let E be the event of getting the same number on each die. Then, is the event of getting different numbers on each die. Now, the number of outcomes favourable to E is 6. Thus, the required probability is .",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Probability**",
+    "section": null,
+    "subsection": "**Complementary events**",
+    "associated_elements": [
+      "formula_1e12a65b",
+      "formula_c29b61e0"
+    ],
+    "enriched_text": "This chunk defines complementary events and provides an example of calculating the probability of getting different numbers on a pair of dice. What is the complement of an event E? What is the formula for the probability of the complement of an event E? In the example of throwing a pair of dice, what is the probability of getting the same number on each die?"
+  },
+  {
+    "chunk_id": "e19d76d8-2d3b-436c-b3f6-7e7e43ab548d",
+    "text": "o **Complementary event:** For every event *A*, there corresponds another event *A'* called the complementary event to *A*. It is also called the event 'not *A*'. o **The event '***A* **or** *B***':** When sets *A* and *B* are two events associated with a sample space, then the set *A* ∪ *B* is the event 'either *A* or *B* or both'. That is, event '*A* or *B*' = *A* ∪ *B* = {ω: ω ∈ *A* or ω∈ *B*} o **The event '***A* **and** *B***':** When sets *A* and *B* are two events associated with a sample space, then the set *A* ∩ *B* is the event '*A* and *B*'. That is, event '*A* and *B*' = *A* ∩ *B* = {ω: ω ∈ *A* and ω∈ *B*} o **The event '***A* **but not** *B***':** When sets *A* and *B* are two events associated with a sample space, then the set *A* - *B* is the event '*A* but not *B*'. That is, event '*A* but not *B*' = *A* - *B* = *A* ∩ *B'* = {ω: ω ∈ *A* and *B*} **Example:** Consider the experiment of tossing 2 coins. Let *A* be the event 'getting at least one head' and *B* be the event 'getting exactly two heads'. Find the sets representing the events - (i) complement of '*A* or *B*' - (ii) *A* and *B* - (iii) *A* but not *B* ``` Here, S = {HH, HT, TH, TT} A = {HH, HT, TH}, B = {HH} (i) A or B = A ∪ B = {HH, HT, TH} Hence, complement of A or B = (A or B)' = (A ∪ B)' = U – (A ∪ B)= {TT} (ii) A and B = A ∩ B = {HH} (iii) A but not B = A – B = {HT, TH} ```",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Probability**",
+    "section": "**Algebra of events**",
+    "subsection": null,
+    "associated_elements": [
+      "formula_e0ff7d29"
+    ],
+    "enriched_text": "This chunk defines and illustrates complementary events, the events 'A or B', 'A and B', and 'A but not B' using set notation and an example of tossing two coins. What is the complementary event to an event A, also known as 'not A'? How is the event 'A or B' represented using set notation, and what does it signify? How is the event 'A but not B' represented using set notation, and what does it signify?"
+  },
+  {
+    "chunk_id": "30b1206c-4c22-41d2-9ba9-4cc7894c31c4",
+    "text": "Two events, *A* and *B*, are called mutually exclusive events if the occurrence of any one of them excludes the occurrence of the other event i.e., if they cannot occur simultaneously. In this case, sets *A* and *B* are disjoint i.e., *A* ∩ *B* =ø If *E*1, *E*2, … *E<sup>n</sup>* are *n* events of a sample space *S*, and if , $E_1 \\cup E_2 \\cup ... \\cup E_n = \\bigcup_{i=1}^n E_i = S$ then *E*1, *E*2, … *E<sup>n</sup>* are called mutually exclusive and exhaustive events. In other words, at least one of *E*1, *E*2, … *E<sup>n</sup>* necessarily occurs whenever the experiment is performed. The events *E*1, *E*2, … *En*, i.e., *n* events of a sample space (*S*) are called mutually exclusive and exhaustive events if for $i \\neq j$ i.e., events $E_i$ and $E_j$ are pairwise disjoint, and $\\bigcup_{i=1}^n = S$ **Example:** Consider the experiment of tossing a coin twice. Let *A* and *B* be the event of \"getting at least one head\" and \"getting exactly two tails\" respectively. Are the events *A* and *B* mutually exclusive and exhaustive? **Solution:** Here, *S* = {HH, HT, TH, TT} *A* = {HH, HT, TH} *B* = {TT} Now, *A* ∩ *B* = ø and *A* ∪ *B* = {HH, HT, TH, TT} = *S* Thus, *A* and *B* are mutually exclusive and exhaustive events. - The number P (ω*i*) i.e., the probability of the outcome ω*i*, is such that - o 0 ≤ P(ω*i*) ≤ 1 - o ∑ P(ω*i*) = 1 for all ω*i∈ S* - o For any event *A, P(A) =* ∑ *P(*ω*i) for all* ω*i∈ A* - For a finite sample space *S*, with equally likely outcomes, the probability of an event *A* is denoted as P (*A*) and it is given by Where, *n*(*A*) = Number of elements in set *A* and *n*(*S*) = Number of elements in set *S* If *A* and *B* are two events, then o If *A* and *B* are mutually exclusive events, then o If *A* is any event, then **Example:** Consider the experiment of tossing a die. Let *A* be the event \"getting an even number greater than 2\" and *B* be the event \"getting the number 4\". Find the probability of - (i) getting an even number greater than 2 or the number 4 - (ii) getting a number, which is not the number 4, on the top face of",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Probability**",
+    "section": "**Mutually Exclusive Events**",
+    "subsection": null,
+    "associated_elements": [
+      "formula_65490183",
+      "formula_491dfa9f",
+      "formula_dea6ff98",
+      "formula_f0e649db",
+      "formula_a3b17cd2",
+      "formula_1c28d0e3",
+      "formula_d5af4541",
+      "formula_1a429bb7",
+      "formula_2a2e6636",
+      "formula_3a6b06bd",
+      "formula_9bfb6124",
+      "formula_e0590f7b",
+      "formula_e3af47e4",
+      "formula_01ee26a8",
+      "formula_9b2fe481",
+      "formula_74a925a0",
+      "formula_928a5e69",
+      "formula_f87f17fb",
+      "formula_d291f6b7"
+    ],
+    "enriched_text": "This chunk defines mutually exclusive and exhaustive events, explains probability calculations for finite sample spaces with equally likely outcomes, and provides formulas for the probability of the union of events and the complement of an event. What is the condition for two events A and B to be called mutually exclusive? When are a set of n events E1, E2, ..., En called mutually exclusive and exhaustive? How is the probability of an event A calculated in a finite sample space S with equally likely outcomes?"
+  },
+  {
+    "chunk_id": "9e0b528f-0400-4fd1-817f-2093afecd907",
+    "text": "event \"getting an even number greater than 2\" and *B* be the event \"getting the number 4\". Find the probability of - (i) getting an even number greater than 2 or the number 4 - (ii) getting a number, which is not the number 4, on the top face of the die **Solution:** Here, *S* = {1, 2, 3, 4, 5, 6} *A* = {4, 6}, *B* = {4} *A ∩ B* = {4} (i) Required probability = P (*A* ∪ *B*) (ii) $\\therefore P(\\text{not } B) = 1 - P(B) = 1 - \\frac{1}{6} = \\frac{5}{6}$ Hence, the required probability of not getting number 4 on the top face of the die is . **Example:** 20 cards are selected at random from a deck of 52 cards. Find the probability of getting at least 12 diamonds. **Solution:** 20 cards can be selected at random from a deck of 52 cards in <sup>52</sup>C20ways. Hence, Total possible outcomes = <sup>52</sup>C<sup>20</sup> P (at least 12 diamonds) = P (12 diamonds or 13 diamonds) = P (12 diamonds) + P (13 diamonds)",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Probability**",
+    "section": "**Mutually Exclusive Events**",
+    "subsection": null,
+    "associated_elements": [
+      "formula_65490183",
+      "formula_491dfa9f",
+      "formula_dea6ff98",
+      "formula_f0e649db",
+      "formula_a3b17cd2",
+      "formula_1c28d0e3",
+      "formula_d5af4541",
+      "formula_1a429bb7",
+      "formula_2a2e6636",
+      "formula_3a6b06bd",
+      "formula_9bfb6124",
+      "formula_e0590f7b",
+      "formula_e3af47e4",
+      "formula_01ee26a8",
+      "formula_9b2fe481",
+      "formula_74a925a0",
+      "formula_928a5e69",
+      "formula_f87f17fb",
+      "formula_d291f6b7"
+    ],
+    "enriched_text": "This chunk explains how to calculate probabilities for events involving dice rolls and card selections, including the probability of the union of events and the probability of an event not occurring. What is the probability of getting an even number greater than 2 or the number 4 when rolling a die? What is the probability of not getting the number 4 when rolling a die? How is the total number of possible outcomes calculated when selecting 20 cards from a deck of 52 cards?"
+  }
+]

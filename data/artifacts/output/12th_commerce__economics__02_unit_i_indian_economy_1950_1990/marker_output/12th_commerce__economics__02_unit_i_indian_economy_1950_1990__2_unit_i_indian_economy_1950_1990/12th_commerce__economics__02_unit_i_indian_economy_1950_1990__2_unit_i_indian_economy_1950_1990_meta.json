@@ -1,0 +1,366 @@
+{
+  "table_of_contents": [
+    {
+      "title": "CHAPTER 2",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          272.3299865722656,
+          76.0595703125
+        ],
+        [
+          351.2628479003906,
+          76.0595703125
+        ],
+        [
+          351.2628479003906,
+          90.67950439453125
+        ],
+        [
+          272.3299865722656,
+          90.67950439453125
+        ]
+      ]
+    },
+    {
+      "title": "INDIAN ECONOMY 1950-1990",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          214.76953125,
+          108.79949951171875
+        ],
+        [
+          409.16796875,
+          108.79949951171875
+        ],
+        [
+          409.16796875,
+          122.8394775390625
+        ],
+        [
+          214.76953125,
+          122.8394775390625
+        ]
+      ]
+    },
+    {
+      "title": "General Goals of Five Year Plans",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          74.66399383544922,
+          386.71826171875
+        ],
+        [
+          260.9599914550781,
+          386.71826171875
+        ],
+        [
+          260.9599914550781,
+          398.8314514160156
+        ],
+        [
+          74.66399383544922,
+          398.8314514160156
+        ]
+      ]
+    },
+    {
+      "title": "Need for Land Reforms",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          74.66399383544922,
+          554.6181640625
+        ],
+        [
+          216.42001342773438,
+          554.6181640625
+        ],
+        [
+          216.42001342773438,
+          567.9314575195312
+        ],
+        [
+          74.66399383544922,
+          567.9314575195312
+        ]
+      ]
+    },
+    {
+      "title": "Arguments against Subsidy",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          74.5,
+          382.7646484375
+        ],
+        [
+          232.8125,
+          382.7646484375
+        ],
+        [
+          232.8125,
+          395.4714660644531
+        ],
+        [
+          74.5,
+          395.4714660644531
+        ]
+      ]
+    },
+    {
+      "title": "Trade Policy: Import Substitution Industrialisation",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          74.66399383544922,
+          203.92828369140625
+        ],
+        [
+          354.407958984375,
+          203.92828369140625
+        ],
+        [
+          354.407958984375,
+          216.04150390625
+        ],
+        [
+          74.66399383544922,
+          216.04150390625
+        ]
+      ]
+    },
+    {
+      "title": "Importance of Import Substitution Industrialisation",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          74.66399383544922,
+          246.1982421875
+        ],
+        [
+          359.11328125,
+          246.1982421875
+        ],
+        [
+          359.11328125,
+          258.31146240234375
+        ],
+        [
+          74.66399383544922,
+          258.31146240234375
+        ]
+      ]
+    },
+    {
+      "title": "Achievements of Goals of Planning",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          74.5,
+          525.0166015625
+        ],
+        [
+          270.7559814453125,
+          525.0166015625
+        ],
+        [
+          270.7559814453125,
+          538.6514587402344
+        ],
+        [
+          74.5,
+          538.6514587402344
+        ]
+      ]
+    },
+    {
+      "title": "Failures of planning",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          74.66399383544922,
+          654.1282501220703
+        ],
+        [
+          195.29998779296875,
+          654.1282501220703
+        ],
+        [
+          195.29998779296875,
+          666.241455078125
+        ],
+        [
+          74.66399383544922,
+          666.241455078125
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          142
+        ],
+        [
+          "Line",
+          44
+        ],
+        [
+          "ListItem",
+          19
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "ListGroup",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          114
+        ],
+        [
+          "Line",
+          38
+        ],
+        [
+          "ListItem",
+          19
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          155
+        ],
+        [
+          "Line",
+          44
+        ],
+        [
+          "ListItem",
+          19
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          23
+        ],
+        [
+          "Line",
+          8
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/12th_commerce__economics__02_unit_i_indian_economy_1950_1990__2_unit_i_indian_economy_1950_1990"
+}

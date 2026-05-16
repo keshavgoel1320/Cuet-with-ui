@@ -1,0 +1,85 @@
+[
+  {
+    "chunk_id": "c600695a-f671-4acf-94de-25dcc1eddab8",
+    "text": "These refer to those instruments which are written document for making or receiving payment at a pre-determined date or before that date. These are transferable by delivery, i.e. the ownership of these can be transferred from one person to another and hence, these act as a medium of exchange and store of value. #### **Types of Negotiable Instruments** According to Negotiable Instrument Act 1881, there are only three types of Negotiable Instruments.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**BILLS OF EXCHANGE**",
+    "section": "**Negotiable Instruments**",
+    "subsection": null,
+    "associated_elements": [
+      "figure_a4ea69dd"
+    ],
+    "enriched_text": "This chunk defines negotiable instruments as written documents for payment that are transferable and act as a medium of exchange and store of value, and states that the Negotiable Instrument Act of 1881 recognizes three types. What are negotiable instruments? What are the characteristics of negotiable instruments? How many types of negotiable instruments are recognized by the Negotiable Instrument Act 1881?"
+  },
+  {
+    "chunk_id": "f83b8d45-b88a-4e1f-a525-be3f34b829d6",
+    "text": "Bill of Exchange is a negotiable instrument containing unconditional order, that is drawn by a drawer (debtor) to the drawee (creditor) ordering the drawee to pay the specified sum of money to the specified person or the bearer of the bill at the pre-determined date or before.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**BILLS OF EXCHANGE**",
+    "section": "• *Meaning*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk defines a Bill of Exchange as a negotiable instrument with an unconditional order from a debtor to a creditor to pay a specified sum of money to a designated person or bearer by a certain date. What is a Bill of Exchange? Who is the drawer in a Bill of Exchange? What does a Bill of Exchange order the drawee to do?"
+  },
+  {
+    "chunk_id": "e2ef8e86-ad6f-405f-b35f-a8a01e4287ca",
+    "text": "- *Drawer*: A person who draws the bill and makes the order to pay the amount of the bill is called drawer of the bill. - *Drawee*: A person in favour of whom the bill is drawn by the drawer is called drawee. A drawee is obliged to make the payment to the bearer of the bill or any specified person as ordered by the drawer. • *Payee*: A person who receives the amount of the bill from the drawee is called payee. Payee may be drawer himself or the endorsee.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**BILLS OF EXCHANGE**",
+    "section": "• *Parties involved in Bills of Exchange*",
+    "subsection": null,
+    "associated_elements": [
+      "figure_0b3f0c16"
+    ],
+    "enriched_text": "This chunk defines the roles of the drawer, drawee, and payee in a bill of exchange. Who is the drawer of a bill? What is the obligation of the drawee in a bill of exchange? Who is considered the payee of a bill and who can they be?"
+  },
+  {
+    "chunk_id": "edc0364e-840f-4866-987d-fcd98f05adc1",
+    "text": "A Promissory Note is an unconditional written undertaking or promise committed by the maker of the Note (i.e. the creditor) to pay the specified sum of money to the specified person or to the order of the certain person or the bearer of the Note at a pre-determined date or before.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**BILLS OF EXCHANGE**",
+    "section": "• *Meaning*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk defines a Promissory Note as a written, unconditional promise by a maker to pay a specified sum to a person or bearer on a set date. What is a Promissory Note? Who is the maker of a Promissory Note? What are the conditions for payment in a Promissory Note?"
+  },
+  {
+    "chunk_id": "9a80639f-5603-462f-9d94-7c76c2f829d6",
+    "text": "- *Maker*: A person who makes the Promissory Note and thereby promises to pay the specified sum of money at a pre-determined date or before is called the maker. - *Payee*: A person who receives amount of promissory note from the maker is called the payee.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**BILLS OF EXCHANGE**",
+    "section": "• *Parties involved in Promissory Note*",
+    "subsection": null,
+    "associated_elements": [
+      "figure_69953dec"
+    ],
+    "enriched_text": "This chunk defines the roles of the 'maker' and 'payee' in a promissory note. Who is the maker of a promissory note? What does the maker of a promissory note promise to do? Who is the payee in relation to a promissory note?"
+  },
+  {
+    "chunk_id": "b46d65dd-123f-4804-9edb-41aad9a02ba3",
+    "text": "These bills refer to those bills of exchange and Promissory Notes that are drawn for settling trade transactions.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Types of Bills of Exchange**",
+    "section": "• *Trade Bills*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk defines bills of exchange and promissory notes used for settling trade transactions. What are bills of exchange and promissory notes referred to in this context? What is the purpose of the bills mentioned? What kind of transactions are settled by these bills of exchange and promissory notes?"
+  },
+  {
+    "chunk_id": "fa4d990b-9ee2-4321-a26c-4605a836798f",
+    "text": "These bills refer to those bills of exchange that are accepted by a (good creditable) person who acts as a guarantor of the bill without any compensation to help other person (his/her friends or relatives) to obtain credit.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Types of Bills of Exchange**",
+    "section": "• *Accommodation Bills*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk defines accommodation bills as bills of exchange where a guarantor accepts a bill without compensation to help someone else obtain credit. What is an accommodation bill? Under what conditions does a person act as a guarantor for an accommodation bill? What is the primary purpose of an accommodation bill?"
+  }
+]

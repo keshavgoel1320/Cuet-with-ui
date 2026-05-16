@@ -1,0 +1,309 @@
+{
+  "table_of_contents": [
+    {
+      "title": "CHAPTER 8",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          275.009765625,
+          76.0595703125
+        ],
+        [
+          358.6129150390625,
+          76.0595703125
+        ],
+        [
+          358.6129150390625,
+          90.67950439453125
+        ],
+        [
+          275.009765625,
+          90.67950439453125
+        ]
+      ]
+    },
+    {
+      "title": "INFRASTRUCTURE",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          248.236328125,
+          108.79949951171875
+        ],
+        [
+          380.90625,
+          108.79949951171875
+        ],
+        [
+          380.90625,
+          122.8394775390625
+        ],
+        [
+          248.236328125,
+          122.8394775390625
+        ]
+      ]
+    },
+    {
+      "title": "Sources of energy",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          74.66399383544922,
+          613.5682525634766
+        ],
+        [
+          182.37600708007812,
+          613.5682525634766
+        ],
+        [
+          182.37600708007812,
+          625.6814575195312
+        ],
+        [
+          74.66399383544922,
+          625.6814575195312
+        ]
+      ]
+    },
+    {
+      "title": "Pattern of energy consumption In India",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          73.91796875,
+          424.7782897949219
+        ],
+        [
+          295.05596923828125,
+          424.7782897949219
+        ],
+        [
+          295.05596923828125,
+          436.8914794921875
+        ],
+        [
+          73.91796875,
+          436.8914794921875
+        ]
+      ]
+    },
+    {
+      "title": "Sectoral Share of Energy Consumption in India",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          74.66399383544922,
+          580.8082580566406
+        ],
+        [
+          335.85198974609375,
+          580.8082580566406
+        ],
+        [
+          335.85198974609375,
+          593.2646484375
+        ],
+        [
+          74.66399383544922,
+          593.2646484375
+        ]
+      ]
+    },
+    {
+      "title": "Challenges in Power Generation",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          74.66399383544922,
+          76.0595703125
+        ],
+        [
+          260.5580139160156,
+          76.0595703125
+        ],
+        [
+          260.5580139160156,
+          88.3614501953125
+        ],
+        [
+          74.66399383544922,
+          88.3614501953125
+        ]
+      ]
+    },
+    {
+      "title": "Coping with Challenges in the Power Generation",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          74.5,
+          216.255859375
+        ],
+        [
+          342.41998291015625,
+          216.255859375
+        ],
+        [
+          342.41998291015625,
+          229.00152587890625
+        ],
+        [
+          74.5,
+          229.00152587890625
+        ]
+      ]
+    },
+    {
+      "title": "Health: Emerging Challenges in Health Sector in India",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          74.66399383544922,
+          483.3382873535156
+        ],
+        [
+          372.85198974609375,
+          483.3382873535156
+        ],
+        [
+          372.85198974609375,
+          495.45147705078125
+        ],
+        [
+          74.66399383544922,
+          495.45147705078125
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          94
+        ],
+        [
+          "Line",
+          30
+        ],
+        [
+          "ListItem",
+          16
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          131
+        ],
+        [
+          "Line",
+          43
+        ],
+        [
+          "ListItem",
+          19
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          130
+        ],
+        [
+          "Line",
+          40
+        ],
+        [
+          "ListItem",
+          15
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/12th_commerce__economics__08_unit_iii_infrastructure__8_unit_iii_infrastructure"
+}

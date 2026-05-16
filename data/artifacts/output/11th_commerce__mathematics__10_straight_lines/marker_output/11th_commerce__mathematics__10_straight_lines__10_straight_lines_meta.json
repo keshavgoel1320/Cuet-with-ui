@@ -1,0 +1,465 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Straight Lines",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          254.6015625,
+          73.08984375
+        ],
+        [
+          356.62774658203125,
+          73.08984375
+        ],
+        [
+          356.62774658203125,
+          90.87890625
+        ],
+        [
+          254.6015625,
+          90.87890625
+        ]
+      ]
+    },
+    {
+      "title": "Point-slope form of the equation of a line",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          51.99609375,
+          73.4765625
+        ],
+        [
+          296.8160095214844,
+          73.4765625
+        ],
+        [
+          296.8160095214844,
+          85.8515625
+        ],
+        [
+          51.99609375,
+          85.8515625
+        ]
+      ]
+    },
+    {
+      "title": "Two-point form of the equation of a line",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          51.3984375,
+          287.33203125
+        ],
+        [
+          291.16400146484375,
+          287.33203125
+        ],
+        [
+          291.16400146484375,
+          300.48046875
+        ],
+        [
+          51.3984375,
+          300.48046875
+        ]
+      ]
+    },
+    {
+      "title": "Slope-intercept form of a line",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          51.99609375,
+          537.15234375
+        ],
+        [
+          232.89198303222656,
+          537.15234375
+        ],
+        [
+          232.89198303222656,
+          551.84765625
+        ],
+        [
+          51.99609375,
+          551.84765625
+        ]
+      ]
+    },
+    {
+      "title": "Solution:",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          71.12109375,
+          635.765625
+        ],
+        [
+          121.46399688720703,
+          635.765625
+        ],
+        [
+          121.46399688720703,
+          649.6530303955078
+        ],
+        [
+          71.12109375,
+          649.6530303955078
+        ]
+      ]
+    },
+    {
+      "title": "General equation of line",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          52.294921875,
+          341.859375
+        ],
+        [
+          204.33599853515625,
+          341.859375
+        ],
+        [
+          204.33599853515625,
+          355.7230529785156
+        ],
+        [
+          52.294921875,
+          355.7230529785156
+        ]
+      ]
+    },
+    {
+      "title": "Intercept form",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          52.892578125,
+          571.18359375
+        ],
+        [
+          152.98800659179688,
+          571.18359375
+        ],
+        [
+          152.98800659179688,
+          585.87890625
+        ],
+        [
+          52.892578125,
+          585.87890625
+        ]
+      ]
+    },
+    {
+      "title": "Normal form of the equation of a line",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          51.99609375,
+          414.5625
+        ],
+        [
+          274.85601806640625,
+          414.5625
+        ],
+        [
+          274.85601806640625,
+          427.2630310058594
+        ],
+        [
+          51.99609375,
+          427.2630310058594
+        ]
+      ]
+    },
+    {
+      "title": "Distance of a Point From a Line",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          51.99609375,
+          86.23828125
+        ],
+        [
+          242.36399841308594,
+          86.23828125
+        ],
+        [
+          242.36399841308594,
+          99.7330322265625
+        ],
+        [
+          51.99609375,
+          99.7330322265625
+        ]
+      ]
+    },
+    {
+      "title": "Distance between parallel lines",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          51.99609375,
+          303.04302978515625
+        ],
+        [
+          247.41200256347656,
+          303.04302978515625
+        ],
+        [
+          247.41200256347656,
+          315.5625
+        ],
+        [
+          51.99609375,
+          315.5625
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          182
+        ],
+        [
+          "Line",
+          18
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "ListItem",
+          6
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          151
+        ],
+        [
+          "Line",
+          19
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "Equation",
+          4
+        ],
+        [
+          "ListItem",
+          4
+        ],
+        [
+          "ListGroup",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          166
+        ],
+        [
+          "Line",
+          18
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "Equation",
+          8
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          142
+        ],
+        [
+          "Line",
+          20
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Equation",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          109
+        ],
+        [
+          "Line",
+          18
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "Equation",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          246
+        ],
+        [
+          "Line",
+          18
+        ],
+        [
+          "Text",
+          12
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Equation",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/11th_commerce__mathematics__10_straight_lines__10_straight_lines"
+}

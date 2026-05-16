@@ -1,0 +1,887 @@
+{
+  "table_of_contents": [
+    {
+      "title": "CHAPTER 1",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          268.048828125,
+          76.067138671875
+        ],
+        [
+          343.5400085449219,
+          76.067138671875
+        ],
+        [
+          343.5400085449219,
+          91.067138671875
+        ],
+        [
+          268.048828125,
+          91.067138671875
+        ]
+      ]
+    },
+    {
+      "title": "INTRODUCTION",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          249.22265625,
+          101.9871826171875
+        ],
+        [
+          361.010009765625,
+          101.9871826171875
+        ],
+        [
+          361.010009765625,
+          116.9871826171875
+        ],
+        [
+          249.22265625,
+          116.9871826171875
+        ]
+      ]
+    },
+    {
+      "title": "Positive statements",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          90.02399444580078,
+          296.0965576171875
+        ],
+        [
+          213.07376098632812,
+          296.0965576171875
+        ],
+        [
+          213.07376098632812,
+          310.14678955078125
+        ],
+        [
+          90.02399444580078,
+          310.14678955078125
+        ]
+      ]
+    },
+    {
+      "title": "Normative Statements",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          90.02399444580078,
+          386.45654296875
+        ],
+        [
+          229.06637573242188,
+          386.45654296875
+        ],
+        [
+          229.06637573242188,
+          400.50677490234375
+        ],
+        [
+          90.02399444580078,
+          400.50677490234375
+        ]
+      ]
+    },
+    {
+      "title": "Examples of positive and normative statements",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          89.05078125,
+          476.95654296875
+        ],
+        [
+          366.0924987792969,
+          476.95654296875
+        ],
+        [
+          366.0924987792969,
+          491.1328125
+        ],
+        [
+          89.05078125,
+          491.1328125
+        ]
+      ]
+    },
+    {
+      "title": "Microeconomics and Macroeconomics",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          89.6484375,
+          587.5065307617188
+        ],
+        [
+          322.00262451171875,
+          587.5065307617188
+        ],
+        [
+          322.00262451171875,
+          601.5567932128906
+        ],
+        [
+          89.6484375,
+          601.5567932128906
+        ]
+      ]
+    },
+    {
+      "title": "Scarcity of Resources & Problem of Choice",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          90.02399444580078,
+          615.26953125
+        ],
+        [
+          343.17974853515625,
+          615.26953125
+        ],
+        [
+          343.17974853515625,
+          629.3967742919922
+        ],
+        [
+          90.02399444580078,
+          629.3967742919922
+        ]
+      ]
+    },
+    {
+      "title": "Central Problems of an Economy",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          89.6484375,
+          210.0264892578125
+        ],
+        [
+          287.60675048828125,
+          210.0264892578125
+        ],
+        [
+          287.60675048828125,
+          224.07672119140625
+        ],
+        [
+          89.6484375,
+          224.07672119140625
+        ]
+      ]
+    },
+    {
+      "title": "Labour Intensive Technique",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          94.4296875,
+          485.71875
+        ],
+        [
+          267.64642333984375,
+          485.71875
+        ],
+        [
+          267.64642333984375,
+          500.0067138671875
+        ],
+        [
+          94.4296875,
+          500.0067138671875
+        ]
+      ]
+    },
+    {
+      "title": "Capital Intensive Technique",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          94.5840072631836,
+          574.27734375
+        ],
+        [
+          267.64642333984375,
+          574.27734375
+        ],
+        [
+          267.64642333984375,
+          590.3667297363281
+        ],
+        [
+          94.5840072631836,
+          590.3667297363281
+        ]
+      ]
+    },
+    {
+      "title": "Production Possibility Curve (PPC)",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          90.02400207519531,
+          688.359375
+        ],
+        [
+          301.1369934082031,
+          688.359375
+        ],
+        [
+          301.1369934082031,
+          703.828125
+        ],
+        [
+          90.02400207519531,
+          703.828125
+        ]
+      ]
+    },
+    {
+      "title": "Opportunity Cost (Economic Cost)",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          89.6484375,
+          389.8125
+        ],
+        [
+          299.56207275390625,
+          389.8125
+        ],
+        [
+          299.56207275390625,
+          404.34674072265625
+        ],
+        [
+          89.6484375,
+          404.34674072265625
+        ]
+      ]
+    },
+    {
+      "title": "Production Possibility Schedule",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          89.6484375,
+          547.7565155029297
+        ],
+        [
+          283.5891418457031,
+          547.7565155029297
+        ],
+        [
+          283.5891418457031,
+          561.8067779541016
+        ],
+        [
+          89.6484375,
+          561.8067779541016
+        ]
+      ]
+    },
+    {
+      "title": "Shifting and Rotation of PPC",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          90.02399444580078,
+          615.946533203125
+        ],
+        [
+          265.5773620605469,
+          615.946533203125
+        ],
+        [
+          265.5773620605469,
+          629.9967956542969
+        ],
+        [
+          90.02399444580078,
+          629.9967956542969
+        ]
+      ]
+    },
+    {
+      "title": "1) Change in Endowment of Resources",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          107.578125,
+          76.11676025390625
+        ],
+        [
+          304.7384033203125,
+          76.11676025390625
+        ],
+        [
+          304.7384033203125,
+          89.07672119140625
+        ],
+        [
+          107.578125,
+          89.07672119140625
+        ]
+      ]
+    },
+    {
+      "title": "2) Change in Technology",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          106.681640625,
+          295.83984375
+        ],
+        [
+          240.27896118164062,
+          295.83984375
+        ],
+        [
+          240.27896118164062,
+          309.0667724609375
+        ],
+        [
+          106.681640625,
+          309.0667724609375
+        ]
+      ]
+    },
+    {
+      "title": "a) Change in technology in production of capital goods:-",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          128.49609375,
+          318.4267578125
+        ],
+        [
+          413.07037353515625,
+          318.4267578125
+        ],
+        [
+          413.07037353515625,
+          331.3867492675781
+        ],
+        [
+          128.49609375,
+          331.3867492675781
+        ]
+      ]
+    },
+    {
+      "title": "b) Change in technology in production of consumer goods",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          125.5078125,
+          657.1167907714844
+        ],
+        [
+          417.1640625,
+          657.1167907714844
+        ],
+        [
+          417.1640625,
+          670.0767822265625
+        ],
+        [
+          125.5078125,
+          670.0767822265625
+        ]
+      ]
+    },
+    {
+      "title": "c) Change in technology in production of both the goods",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          125.5078125,
+          316.8667907714844
+        ],
+        [
+          406.42095947265625,
+          316.8667907714844
+        ],
+        [
+          406.42095947265625,
+          329.8267822265625
+        ],
+        [
+          125.5078125,
+          329.8267822265625
+        ]
+      ]
+    },
+    {
+      "title": "Economic Activity",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          89.349609375,
+          564.0765380859375
+        ],
+        [
+          209.7041473388672,
+          564.0765380859375
+        ],
+        [
+          209.7041473388672,
+          578.1268005371094
+        ],
+        [
+          89.349609375,
+          578.1268005371094
+        ]
+      ]
+    },
+    {
+      "title": "Classification of Economic Activity",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          90.02398681640625,
+          654.5865478515625
+        ],
+        [
+          300.3970642089844,
+          654.5865478515625
+        ],
+        [
+          300.3970642089844,
+          668.6368103027344
+        ],
+        [
+          90.02398681640625,
+          668.6368103027344
+        ]
+      ]
+    },
+    {
+      "title": "Market Economy/Capitalist Economy",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          90.02399444580078,
+          142.946533203125
+        ],
+        [
+          316.053955078125,
+          142.946533203125
+        ],
+        [
+          316.053955078125,
+          156.99676513671875
+        ],
+        [
+          90.02399444580078,
+          156.99676513671875
+        ]
+      ]
+    },
+    {
+      "title": "Centrally Planned Economy",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          90.02399444580078,
+          434.5965576171875
+        ],
+        [
+          261.17578125,
+          434.5965576171875
+        ],
+        [
+          261.17578125,
+          448.64678955078125
+        ],
+        [
+          90.02399444580078,
+          448.64678955078125
+        ]
+      ]
+    },
+    {
+      "title": "Mixed Economy",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          90.02399444580078,
+          681.4625244140625
+        ],
+        [
+          198.3123016357422,
+          681.4625244140625
+        ],
+        [
+          198.3123016357422,
+          696.48046875
+        ],
+        [
+          90.02399444580078,
+          696.48046875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          96
+        ],
+        [
+          "Line",
+          28
+        ],
+        [
+          "TableCell",
+          12
+        ],
+        [
+          "SectionHeader",
+          6
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          118
+        ],
+        [
+          "TableCell",
+          69
+        ],
+        [
+          "Line",
+          46
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Text",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          81
+        ],
+        [
+          "Line",
+          22
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "ListItem",
+          3
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          60
+        ],
+        [
+          "Line",
+          18
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          36
+        ],
+        [
+          "Line",
+          12
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "Figure",
+          2
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          50
+        ],
+        [
+          "Line",
+          14
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Figure",
+          2
+        ],
+        [
+          "Caption",
+          2
+        ],
+        [
+          "FigureGroup",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          129
+        ],
+        [
+          "Line",
+          28
+        ],
+        [
+          "ListItem",
+          15
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "Text",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          49
+        ],
+        [
+          "Line",
+          10
+        ],
+        [
+          "ListItem",
+          4
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/11th_commerce__economics__01_introduction__1_introduction"
+}

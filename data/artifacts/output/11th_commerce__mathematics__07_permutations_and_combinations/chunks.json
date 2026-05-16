@@ -1,0 +1,77 @@
+[
+  {
+    "chunk_id": "dbdffbea-530d-4302-9bc0-e03d53c5d180",
+    "text": "**Fundamental Principle of Counting:** If an event occurs in *m* different ways, following which another event occurs in *n* different ways, then the total number of occurrence of the events in the given order is *m* × *n*. This is called the fundamental principle of counting. **Example:**Find the number of 5-letter words, with or without meaning, which can be formed out of the letters of the word MATHS, where the repetition of digits is not allowed. **Solution:** There are as many words as there are ways of filling 5 vacant places by the 5 letters. The first place can be filled with any of the 5 letters in 5 different ways, following which the second place can be filled with any of the remaining 4 letters in 4 different ways, following which the third place can be filled in 3 different ways, following which the fourth place can be in 2 different ways, following which the fifth place can be filled in 1 way. Thus, the number of ways in which the 5 places can be filled, by the multiplication principle, is 5 × 4 × 3 × 2 × 1 = 120. **Note:** If repetition of letters had been allowed, then the required number of words would be 5 × 5 × 5 × 5 × 5 = 3125. **Factorial notation:** The notation *n*! represents the product of the first *n* natural numbers, i.e. *n*! = *n* × (*n* − 1) × (*n* − 2) × …… × 5 × 4 × 3 × 2 × 1 0! = 1 **Example:** **Permutation when all objects are distinct:** A permutation is an arrangement in a definite order of a number of objects taken some or all at a time.The number of permutations of *n* different things taken *r* at a time, when o repetition is not allowed, is , where $0 \\le r \\le n$ . o repetition is allowed, is *n<sup>r</sup> ,* where 0 *≤ r* ≤ *n*. **Example 1:** Twenty five students are participating in a competition. In how many ways, can the first three prizes be won in such a way that a prize cannot be shared by more than one student? **Solution:** The total number of ways in which first three prizes can be won is the number of arrangements of 25 different things taken 3 at a time. So, required number of ways = <sup>25</sup>P<sup>3</sup>",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": null,
+    "section": "**Permutations and Combinations**",
+    "subsection": null,
+    "associated_elements": [
+      "formula_d660e5ff",
+      "formula_24e074fc",
+      "formula_6d1d0c2e",
+      "formula_e92d20fe",
+      "formula_4cc17794",
+      "formula_ed6e0bf4",
+      "formula_7e6273c8",
+      "formula_068a25db"
+    ],
+    "enriched_text": "This chunk introduces the fundamental principle of counting, factorial notation, and permutations with and without repetition, illustrated with examples. What is the fundamental principle of counting? What does the factorial notation 'n!' represent, and what is the value of 0!? How is the number of permutations of n different things taken r at a time calculated when repetition is not allowed?"
+  },
+  {
+    "chunk_id": "94c25541-d390-46df-afe3-53e3008a0d7b",
+    "text": "in such a way that a prize cannot be shared by more than one student? **Solution:** The total number of ways in which first three prizes can be won is the number of arrangements of 25 different things taken 3 at a time. So, required number of ways = <sup>25</sup>P<sup>3</sup> **Example 2:** Find the total number of four digit numbers that can be formed by using the digits 0, 2, 5, and 6? **Solution:** A four digit number has four places i.e., units, tens, hundreds and thousands. Units, tens and hundreds place can be filled with either 0, 2, 5, or 6 where as thousands place can be filled with 2, 5 or 6 only. Number of ways to fill the units place = 4 Number of ways to fill the tens place = 4 Number of ways to fill the hundreds place = 4 Number of ways to fill the thousands place = 3 ways. ∴ Total number of four digit numbers = 4 × 4 × 4 × 3 = 192",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": null,
+    "section": "**Permutations and Combinations**",
+    "subsection": null,
+    "associated_elements": [
+      "formula_d660e5ff",
+      "formula_24e074fc",
+      "formula_6d1d0c2e",
+      "formula_e92d20fe",
+      "formula_4cc17794",
+      "formula_ed6e0bf4",
+      "formula_7e6273c8",
+      "formula_068a25db"
+    ],
+    "enriched_text": "This chunk explains how to calculate the number of ways to award prizes without sharing and how to form four-digit numbers using a given set of digits. How can the number of ways to award the first three prizes from 25 different prizes be calculated if no prize can be shared? What is the formula for calculating the number of arrangements of 25 different things taken 3 at a time? How many four-digit numbers can be formed using the digits 0, 2, 5, and 6, considering the constraints of forming a four-digit number?"
+  },
+  {
+    "chunk_id": "78eaa757-7f32-4e2c-8468-030ae964b3ba",
+    "text": "- o The number of permutations of *n* objects, when *p* objects are of the same kind and the rest are all different, is . - o In general, the number of permutations of *n* objects, when *p*<sup>1</sup> objects are of one kind, *p*<sup>2</sup> are of the second kind , … , *p<sup>k</sup>* are of the *k* th kind and the rest, if any, are of different kinds, **Example:** Find the number of permutations of the letters of the word ARRANGEMENT. **Solution:** Here, there are 11 objects (letters) of which there are 2A's, 2R's, 2N's, 2E's and the rest are all different. ∴ Required number of arrangements **Combinations:** The number of combinations of *n* different things taken *r* at a time is denoted by *<sup>n</sup>*C*<sup>r</sup>* , which is given by , where $0 \\le r \\le n$ . In particular, *<sup>n</sup>*C<sup>0</sup> = *<sup>n</sup>*C*<sup>n</sup>* = 1 **Example 1:** A box contains 8 red bulbs and 5 blue bulbs. Determine the number of ways in which 4 red and 2 blue bulbs can be selected. **Solution:** It is given that a box contains 8 red bulbs and 5 blue bulbs. Now, 4 red bulbs can be selected from 8 red bulbs in <sup>8</sup>C<sup>4</sup> number of ways, and 2 blue bulbs can be selected from 4 blue bulbs in <sup>4</sup>C<sup>2</sup> number of ways. Hence, 4 red bulbs and 2 blue bulbs can be selected from a box containing 8 red bulbs and 4 blue bulbs in <sup>8</sup>C<sup>4</sup> × <sup>4</sup>C<sup>2</sup> number of ways. Now, Thus, the number of ways of selecting the bulbs is 420. In other words, selecting *r* objects out of *n* objects is the same as rejecting (*n* – *r*) objects. *<sup>n</sup>*C*<sup>a</sup>* = *<sup>n</sup>*C*<sup>b</sup>* ⇒ *a* = *b* or *a* = *n*, i.e., *n* = *a + b* **Example 2:** If <sup>19</sup>C3*<sup>r</sup>* = <sup>19</sup>C2*<sup>r</sup>* + 4, then find the value of *r*.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": null,
+    "section": "**Concept of permutations when all objects are not distinct**",
+    "subsection": null,
+    "associated_elements": [
+      "formula_535271ee",
+      "formula_bed32087",
+      "formula_8fc75bfe",
+      "formula_f3d57d82",
+      "formula_938e68f8",
+      "formula_9cd2ca70",
+      "formula_8271a968",
+      "formula_b4f06b55",
+      "formula_33bf9c46",
+      "formula_cb6a7738"
+    ],
+    "enriched_text": "This chunk explains permutations with repeated objects and introduces combinations, including formulas and examples for selection problems and solving for unknown variables in combination equations. What is the formula for the number of permutations of n objects when p objects are of the same kind and the rest are all different? How is the number of combinations of n different things taken r at a time denoted and calculated? If 19Cr = 19C2r + 4, what is the value of r?"
+  },
+  {
+    "chunk_id": "4a7b1c80-1067-4abb-a2b7-10d0a237d8cb",
+    "text": "$\\Rightarrow 3r + (2r+4) = 19$ or $3r = 2r+4$ $\\Rightarrow 3r + (2r+4) = 19$ $\\Rightarrow r = 4$ $\\Rightarrow 5r + 4 = 19$ $\\Rightarrow 5r = 19 - 4 = 15$ $\\Rightarrow r = 3$ ∴ The value of *r* is either 3 or 4. *<sup>n</sup>*C*<sup>r</sup>* – <sup>1</sup> + *<sup>n</sup>*C*<sup>r</sup>* = *<sup>n</sup>* + 1C*<sup>r</sup>* > **Example 3:**If *<sup>n</sup>*C*<sup>r</sup>* – <sup>1</sup> + *<sup>n</sup>*C*<sup>r</sup>* + *<sup>n</sup>* + 1C*<sup>r</sup>* + 1 + *<sup>n</sup>* + 2C*<sup>r</sup>* + 2 = n + *<sup>a</sup>*C*<sup>r</sup>* + (*<sup>a</sup>* – 1), then find the value of a.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": null,
+    "section": "**Solution:**",
+    "subsection": null,
+    "associated_elements": [
+      "formula_dcef293a"
+    ],
+    "enriched_text": "This chunk demonstrates solving for the value of 'r' in a combinatorial equation and introduces a more complex combinatorial identity problem. What are the possible values of 'r' if 3r + (2r+4) = 19 or 3r = 2r+4? What is the identity relating combinations that is stated in the text? What is the goal of Example 3 in terms of finding an unknown value?"
+  }
+]

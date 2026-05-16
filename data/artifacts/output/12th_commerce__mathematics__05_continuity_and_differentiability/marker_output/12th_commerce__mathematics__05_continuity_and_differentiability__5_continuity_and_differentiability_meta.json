@@ -1,0 +1,411 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Continuity and Differentiability",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          187.06640625,
+          73.4765625
+        ],
+        [
+          421.2812194824219,
+          73.4765625
+        ],
+        [
+          421.2812194824219,
+          90.4921875
+        ],
+        [
+          187.06640625,
+          90.4921875
+        ]
+      ]
+    },
+    {
+      "title": "Example:",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          71.12109375,
+          165.12890625
+        ],
+        [
+          122.98799896240234,
+          165.12890625
+        ],
+        [
+          122.98799896240234,
+          177.613037109375
+        ],
+        [
+          71.12109375,
+          177.613037109375
+        ]
+      ]
+    },
+    {
+      "title": "Mean value theorem:",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          53.490234375,
+          301.25390625
+        ],
+        [
+          188.3000030517578,
+          301.25390625
+        ],
+        [
+          188.3000030517578,
+          314.5630187988281
+        ],
+        [
+          53.490234375,
+          314.5630187988281
+        ]
+      ]
+    },
+    {
+      "title": "Solution:",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          70.224609375,
+          428.87109375
+        ],
+        [
+          121.46399688720703,
+          428.87109375
+        ],
+        [
+          121.46399688720703,
+          441.9030456542969
+        ],
+        [
+          70.224609375,
+          441.9030456542969
+        ]
+      ]
+    },
+    {
+      "title": "Rolle's Theorem:",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          51.99609375,
+          443.94305419921875
+        ],
+        [
+          165.50399780273438,
+          443.94305419921875
+        ],
+        [
+          165.50399780273438,
+          455.94305419921875
+        ],
+        [
+          51.99609375,
+          455.94305419921875
+        ]
+      ]
+    },
+    {
+      "title": "Solution:",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          70.224609375,
+          561.515625
+        ],
+        [
+          121.46399688720703,
+          561.515625
+        ],
+        [
+          121.46399688720703,
+          575.1330413818359
+        ],
+        [
+          70.224609375,
+          575.1330413818359
+        ]
+      ]
+    },
+    {
+      "title": "Mean value theorem:",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          52.59375,
+          191.29296875
+        ],
+        [
+          188.25599670410156,
+          191.29296875
+        ],
+        [
+          188.25599670410156,
+          203.29296875
+        ],
+        [
+          52.59375,
+          203.29296875
+        ]
+      ]
+    },
+    {
+      "title": "Solution:",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          70.224609375,
+          317.8828125
+        ],
+        [
+          121.46399688720703,
+          317.8828125
+        ],
+        [
+          121.46399688720703,
+          330.6430358886719
+        ],
+        [
+          70.224609375,
+          330.6430358886719
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          191
+        ],
+        [
+          "Line",
+          20
+        ],
+        [
+          "ListItem",
+          12
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Equation",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          120
+        ],
+        [
+          "Line",
+          16
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "Equation",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          97
+        ],
+        [
+          "Line",
+          17
+        ],
+        [
+          "Equation",
+          6
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          20
+        ],
+        [
+          "Line",
+          6
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "Equation",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          208
+        ],
+        [
+          "Line",
+          19
+        ],
+        [
+          "Equation",
+          11
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          98
+        ],
+        [
+          "Line",
+          17
+        ],
+        [
+          "Equation",
+          12
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/12th_commerce__mathematics__05_continuity_and_differentiability__5_continuity_and_differentiability"
+}

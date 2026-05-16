@@ -1,0 +1,255 @@
+{
+  "table_of_contents": [
+    {
+      "title": "CHAPTER 9",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          275.009765625,
+          76.0595703125
+        ],
+        [
+          358.6129150390625,
+          76.0595703125
+        ],
+        [
+          358.6129150390625,
+          90.67950439453125
+        ],
+        [
+          275.009765625,
+          90.67950439453125
+        ]
+      ]
+    },
+    {
+      "title": "ENVIRONMENT AND SUSTAINABLE DEVELOPMENT",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          136.1953125,
+          108.5390625
+        ],
+        [
+          493.336669921875,
+          108.5390625
+        ],
+        [
+          493.336669921875,
+          122.8394775390625
+        ],
+        [
+          136.1953125,
+          122.8394775390625
+        ]
+      ]
+    },
+    {
+      "title": "Causes of Environmental Degradation",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          74.66399383544922,
+          200.4482421875
+        ],
+        [
+          288.10546875,
+          200.4482421875
+        ],
+        [
+          288.10546875,
+          212.56146240234375
+        ],
+        [
+          74.66399383544922,
+          212.56146240234375
+        ]
+      ]
+    },
+    {
+      "title": "Steps to Save Environment",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          74.66399383544922,
+          329.0128173828125
+        ],
+        [
+          229.57199096679688,
+          329.0128173828125
+        ],
+        [
+          229.57199096679688,
+          341.2314453125
+        ],
+        [
+          74.66399383544922,
+          341.2314453125
+        ]
+      ]
+    },
+    {
+      "title": "Features of Sustainable Development",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          74.5,
+          625.6882629394531
+        ],
+        [
+          281.9720153808594,
+          625.6882629394531
+        ],
+        [
+          281.9720153808594,
+          637.8014678955078
+        ],
+        [
+          74.5,
+          637.8014678955078
+        ]
+      ]
+    },
+    {
+      "title": "Strategies for Sustainable Development",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          73.91796875,
+          76.24822998046875
+        ],
+        [
+          292.7759704589844,
+          76.24822998046875
+        ],
+        [
+          292.7759704589844,
+          88.3614501953125
+        ],
+        [
+          73.91796875,
+          88.3614501953125
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          126
+        ],
+        [
+          "Line",
+          34
+        ],
+        [
+          "ListItem",
+          19
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          137
+        ],
+        [
+          "Line",
+          42
+        ],
+        [
+          "ListItem",
+          21
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          44
+        ],
+        [
+          "Line",
+          13
+        ],
+        [
+          "ListItem",
+          8
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/12th_commerce__economics__09_unit_iii_environment_and_sustainable_development__9_unit_iii_environment_and_sustainable_development"
+}

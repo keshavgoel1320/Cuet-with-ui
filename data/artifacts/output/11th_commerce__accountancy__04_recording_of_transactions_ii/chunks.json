@@ -1,0 +1,28 @@
+[
+  {
+    "chunk_id": "2de1341e-4832-49a2-9b65-b104d0f4dad9",
+    "text": "It is very difficult to record large number of transactions through Journal entries, so, Journal is sub-divided into special purpose books known as Subsidiary Books. Important Subsidiary Books are: - Cash Book - Purchases Book - Sales Book - Purchases Return Book - Sales Return Book - Bills Receivable Book - Bills Payable Book - Journal Proper - Division of work among accountants and clerks. - Improves efficiency of accountants and clerks. - Time saving - Retrieving information is quicker. - Facilitates in locating and rectifying errors. Infuses higher degree of accountability and responsibility of the accountants for the particular Subsidiary Books assigned to them. *NOTE***:** Besides the above mentioned Subsidiary Books, many other books can be prepared for the credit-transactions that are of routine and repetitive nature like, Office Equipment Book, etc. Cash Book serves the purpose of Book of Original Entry as well as of Principal Book. - *Book of Original Entry* All cash transactions are recorded directly in the Cash Book, so no need to record them separately in the Journal. That is why, Cash Book serves the purpose of Book of Original Entry. - *Principal Book* There is no need to prepare Cash Account (ledger) separately and the closing balance of Cash Book is directly shown in the Trial Balance. That is why, Cash Book serves the purpose of Principal Book. Cash Book is a Subsidiary Book that is prepared for recording all cash receipts and cash payments in the chronological order. This Cash Book is prepared for recording cash receipts and cash payments in chronological order. This Cash Book consists of both the Cash column and the Bank column on either sides. All receipts and payments either in cash or through cheques are recorded in this Cash Book. Purchases book is prepared to record credit purchases of goods and raw materials that are used in the production of goods and services with the sole motive of sale in the ordinary course of the business. This book is prepared to record return of goods to the suppliers (from whom the goods were purchased). This book is prepared to record return of goods from the customers to whom the business had sold goods on credit. This book is prepared to record those transactions (left out transactions) for which the special purpose books are not prepared. The following transactions are recorded in the Journal Proper: - Opening entries",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Subsidiary Book**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "figure_976d4ac3"
+    ],
+    "enriched_text": "This chunk explains the subdivision of the Journal into Subsidiary Books for efficient recording of transactions, detailing various types of subsidiary books like the Cash Book, Purchases Book, and Sales Book, and highlighting the advantages and specific functions of each. Why is the Journal subdivided into Subsidiary Books? What are the main types of Subsidiary Books mentioned in the text? How does the Cash Book serve as both a Book of Original Entry and a Principal Book?"
+  },
+  {
+    "chunk_id": "7c38e1c4-b4ae-45eb-ba2b-61d15ce95baf",
+    "text": "prepared to record return of goods from the customers to whom the business had sold goods on credit. This book is prepared to record those transactions (left out transactions) for which the special purpose books are not prepared. The following transactions are recorded in the Journal Proper: - Opening entries - Adjustment entries - Rectification entries - Transfer entries - Other entries which are not mentioned in the above four This book is prepared to record the details of bills of exchange or Promissory Note *received* from the *debtors* (to whom the goods are sold on credit). This book is prepared to record the details of bills of exchange *accepted* or Promissory note *made* to the *creditors* (from whom the goods are purchased on credit).",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Subsidiary Book**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "figure_976d4ac3"
+    ],
+    "enriched_text": "This chunk describes the Journal Proper and its purpose in recording various transactions not covered by special purpose books, including opening, adjustment, rectification, and transfer entries, as well as detailing the recording of bills of exchange received from debtors and accepted for creditors. What types of transactions are recorded in the Journal Proper? What is the purpose of the Journal Proper in accounting? What specific details are recorded in the book for bills of exchange received from debtors and accepted for creditors?"
+  }
+]

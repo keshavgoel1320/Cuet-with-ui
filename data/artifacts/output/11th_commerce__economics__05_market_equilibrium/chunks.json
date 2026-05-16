@@ -1,0 +1,94 @@
+[
+  {
+    "chunk_id": "2ba6a453-22e3-4765-b107-19767701f615",
+    "text": "- **Market Equilibrium:** It is defined as the state of rest which is determined by the rational objectives of consumers and producers. The rational objective of consumers is to maximise their satisfaction, given their money income, while that of the producers is to maximise their profit, given their cost structure. - **Equilibrium Price:** The price at which the market supply and market demand intersect each other gives equilibrium price and the corresponding quantity of output is called **equilibrium output.** Symbolically Market Equilibrium is denoted as: *Q<sup>S</sup>* = Market supply at equilibrium price *Q<sup>D</sup>* = Market Demand at equilibrium price *P <sup>e</sup>* = Equilibrium price - **Excess Demand** It is defined as a situation where the market demand exceeds the market supply at a particular price. - **Excess Supply** It is defined as a situation where the market demand falls short of the market supply at a particular price. Excess Demand = *qd – qs =* 6 units Excess Supply = *qs* – *qd =* 4 units Equilibrium Price = Rs 8 Equilibrium Output = 4 units The change in the equilibrium price and quantity with respect to shift in demand and supply is fragmented under three situations: **Changes in market demand only** **Change in market supply only** **Simultaneous changes in both – market demand and market supply.**",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**MARKET EQUILIBRIUM**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "figure_1716465a",
+      "formula_b8d14185",
+      "figure_49a5e051"
+    ],
+    "enriched_text": "This chunk defines market equilibrium, equilibrium price and output, and explains excess demand and excess supply, while also outlining the three situations for changes in equilibrium. What is market equilibrium and what are the rational objectives of consumers and producers in this state? How are equilibrium price and equilibrium output defined, and what symbols are used to denote market supply and demand at equilibrium? What are excess demand and excess supply, and how do they occur in a market?"
+  },
+  {
+    "chunk_id": "4ccc103d-a5cc-4855-850d-3d8b8740d4f9",
+    "text": "The change in market demand can be: - a) **Increase in demand** - b) **Decrease in demand**",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Shift in Demand and Supply**",
+    "section": "1) **Changes in market demand**",
+    "subsection": null,
+    "associated_elements": [
+      "table_a90d7d01",
+      "table_d12daa83"
+    ],
+    "enriched_text": "This chunk describes the two main ways market demand can change: an increase in demand and a decrease in demand. What are the two primary ways market demand can change? What is one type of change in market demand? What is the other type of change in market demand?"
+  },
+  {
+    "chunk_id": "69fe32db-0e01-4130-bb0a-fd0c2bd5bd3f",
+    "text": "The change in market supply can be: - a) **Increase in Market Supply** - b) **Decrease in Market Supply**",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Shift in Demand and Supply**",
+    "section": "**2) Change in Market Supply**",
+    "subsection": null,
+    "associated_elements": [
+      "table_2af4426c",
+      "table_18c7336c"
+    ],
+    "enriched_text": "This chunk outlines the two primary ways market supply can change: an increase or a decrease. What are the two main ways market supply can change? What is one type of change in market supply? What is the other type of change in market supply?"
+  },
+  {
+    "chunk_id": "380c5f8e-a8a8-41d4-b307-7e6b20945075",
+    "text": "The simultaneous change in market demand and market supply affects the equilibrium price and output depends on the magnitude of the change in demand and supply.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Shift in Demand and Supply**",
+    "section": "**3) Simultaneous change in market demand and market supply.**",
+    "subsection": null,
+    "associated_elements": [
+      "table_38b2b3e1",
+      "table_6e3c7cd0",
+      "table_6d3b6124",
+      "table_80a5ef00",
+      "table_ba07e148"
+    ],
+    "enriched_text": "The simultaneous change in market demand and supply influences equilibrium price and output based on the magnitude of these shifts. What factors determine the effect of simultaneous changes in market demand and supply on equilibrium price and output? How does the magnitude of shifts in demand and supply affect equilibrium price and output when both change simultaneously? What happens to equilibrium price and output when both market demand and market supply change at the same time?"
+  },
+  {
+    "chunk_id": "e614b513-915e-4afa-a280-f79a7f62632e",
+    "text": "#### **Market Equilibrium with free Entry and Exit** This is a long run concept. The implication of free entry and exit of firm is that at the equilibrium point, no individual firm will be earning super-normal or abnormal profits or losses. This implicitly means that all firms will operate at a point where the minimum of long run average cost curve is equal to the price. Thus, all the firms earn zero economic profit or normal profit. Thus, at Equilibrium, Price = Min LAC #### **Number of Firms** The equilibrium number of firms is determined as where, *n* denotes the number of firms at market equilibrium point *q*<sup>1</sup> denotes the equilibrium quantity demanded *q*1*<sup>f</sup>* denotes the quantity of output supplied by each firm #### **Shifts in Demand with Free entry and Exit** #### **1) Increase in Demand** **Such that** *q***2>** *q***1and** *n***2>** *n***<sup>1</sup>** #### **2) Decrease in Demand** **Such that** *q***2>** *q***1and** *n***2>** *n***<sup>1</sup>** The government intervention in the open market leads to: #### **Price Ceiling** #### **Price Floor or Minimum Support Price**",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**When both demand and supply changes simultaneously but in opposite direction**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "table_89bb36ed",
+      "table_a27ff22f",
+      "figure_cfc1230a",
+      "formula_189dc706",
+      "table_d207bb96",
+      "table_e92de292"
+    ],
+    "enriched_text": "This chunk explains market equilibrium in the long run with free entry and exit, detailing how firms earn zero economic profit and how the number of firms adjusts to demand shifts, along with mentioning government interventions like price ceilings and floors. What is the implication of free entry and exit of firms on profits in the long run? How is the equilibrium number of firms determined in a market with free entry and exit? What happens to the price and quantity in the long run when there is an increase in demand with free entry and exit?"
+  },
+  {
+    "chunk_id": "728311e1-a8d8-445b-b440-35ec6edf1d8a",
+    "text": "It is the legislated or government imposed maximum level of price that can be charged for a product or service. Usually government fixes this maximum price much below the equilibrium price, in order to preserve the welfare of poorer and vulnerable section of the society. For example, prices of wheat, rice, sugar and other goods of necessity. The various undesired consequences of price ceiling are: - a)Excess demand - b) Inferior goods - c) Black-marketing d) Fixed quota and dissatisfied consumers. #### 2) **Price Floor or Minimum Support Price** It implies the minimum price fixed by the government that should be charged by the seller. These minimum prices are fixed above the price at which the market clears. In India, minimum wages laws are fixed to safeguard the welfare of labourers, minimum support price to safeguard and protect the interests of farmers by ensuring minimum return. In the figure, *Oq'<sup>d</sup>* output of wheat will be purchased in open market at price P\\*and *q'<sup>d</sup> q's*output of wheat will be purchased by the government from the farmers at price P\\*. The portion of wheat purchased by the government will kept as buffer stock.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**When both demand and supply changes simultaneously but in opposite direction**",
+    "section": "**1) Price Ceiling**",
+    "subsection": null,
+    "associated_elements": [
+      "figure_e3eeaa54",
+      "figure_f23aa107"
+    ],
+    "enriched_text": "This chunk explains price ceilings, their purpose, consequences, and price floors, including examples like minimum wages and minimum support prices. What is a price ceiling and why is it usually set below the equilibrium price? What are some of the undesired consequences of a price ceiling? What is a price floor or minimum support price, and what are some examples in India?"
+  }
+]

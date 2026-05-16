@@ -1,0 +1,470 @@
+{
+  "table_of_contents": [
+    {
+      "title": "CHAPTER 5",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          267.15234375,
+          76.54718017578125
+        ],
+        [
+          343.5199890136719,
+          76.54718017578125
+        ],
+        [
+          343.5199890136719,
+          91.54718017578125
+        ],
+        [
+          267.15234375,
+          91.54718017578125
+        ]
+      ]
+    },
+    {
+      "title": "BANK RECONCILIATION STATEMENT",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          182.5399932861328,
+          102.34716796875
+        ],
+        [
+          429.469970703125,
+          102.34716796875
+        ],
+        [
+          429.469970703125,
+          117.34716796875
+        ],
+        [
+          182.5399932861328,
+          117.34716796875
+        ]
+      ]
+    },
+    {
+      "title": "Meaning",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          76.34400177001953,
+          148.52825927734375
+        ],
+        [
+          139.45199584960938,
+          148.52825927734375
+        ],
+        [
+          139.45199584960938,
+          161.5377197265625
+        ],
+        [
+          76.34400177001953,
+          161.5377197265625
+        ]
+      ]
+    },
+    {
+      "title": "Example:",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          92.935546875,
+          232.0977783203125
+        ],
+        [
+          140.5559844970703,
+          232.0977783203125
+        ],
+        [
+          140.5559844970703,
+          244.0977783203125
+        ],
+        [
+          92.935546875,
+          244.0977783203125
+        ]
+      ]
+    },
+    {
+      "title": "Reasons/Causes of differences",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          75.90234375,
+          527.87109375
+        ],
+        [
+          250.53599548339844,
+          527.87109375
+        ],
+        [
+          250.53599548339844,
+          541.5077667236328
+        ],
+        [
+          75.90234375,
+          541.5077667236328
+        ]
+      ]
+    },
+    {
+      "title": "General Instructions:",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          76.34400177001953,
+          357.8382873535156
+        ],
+        [
+          202.1519775390625,
+          357.8382873535156
+        ],
+        [
+          202.1519775390625,
+          370.8477783203125
+        ],
+        [
+          76.34400177001953,
+          370.8477783203125
+        ]
+      ]
+    },
+    {
+      "title": "Explanation of the figure",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          93.234375,
+          527.8277587890625
+        ],
+        [
+          212.70001220703125,
+          527.8277587890625
+        ],
+        [
+          212.70001220703125,
+          539.8277740478516
+        ],
+        [
+          93.234375,
+          539.8277740478516
+        ]
+      ]
+    },
+    {
+      "title": "Explanation of the figure",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          93.533203125,
+          203.4140625
+        ],
+        [
+          215.4359588623047,
+          203.4140625
+        ],
+        [
+          215.4359588623047,
+          216.0177001953125
+        ],
+        [
+          93.533203125,
+          216.0177001953125
+        ]
+      ]
+    },
+    {
+      "title": "Performa of Bank Reconciliation Statement when:Balance as per the Pass Book (Favourable)",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          76.34400177001953,
+          76.26824951171875
+        ],
+        [
+          539.9859619140625,
+          76.26824951171875
+        ],
+        [
+          539.9859619140625,
+          89.2777099609375
+        ],
+        [
+          76.34400177001953,
+          89.2777099609375
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          69
+        ],
+        [
+          "Line",
+          29
+        ],
+        [
+          "ListItem",
+          7
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          54
+        ],
+        [
+          "Line",
+          22
+        ],
+        [
+          "ListItem",
+          8
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          101
+        ],
+        [
+          "TableCell",
+          50
+        ],
+        [
+          "Line",
+          31
+        ],
+        [
+          "ListItem",
+          4
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "TableCell",
+          129
+        ],
+        [
+          "Span",
+          126
+        ],
+        [
+          "Line",
+          40
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "TableCell",
+          156
+        ],
+        [
+          "Span",
+          149
+        ],
+        [
+          "Line",
+          48
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          55
+        ],
+        [
+          "TableCell",
+          38
+        ],
+        [
+          "Line",
+          21
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "Text",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/11th_commerce__accountancy__05_bank_reconciliation_statement__5_bank_reconciliation_statement"
+}

@@ -1,0 +1,1843 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Business Services",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          240.2578125,
+          73.86328125
+        ],
+        [
+          370.7813720703125,
+          73.86328125
+        ],
+        [
+          370.7813720703125,
+          90.16314697265625
+        ],
+        [
+          240.2578125,
+          90.16314697265625
+        ]
+      ]
+    },
+    {
+      "title": "\u2756 Services",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          72.02399444580078,
+          123.36328125
+        ],
+        [
+          130.9320068359375,
+          123.36328125
+        ],
+        [
+          130.9320068359375,
+          135.7330322265625
+        ],
+        [
+          72.02399444580078,
+          135.7330322265625
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Meaning",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          72.02399444580078,
+          139.375
+        ],
+        [
+          133.875,
+          139.375
+        ],
+        [
+          133.875,
+          151.6929931640625
+        ],
+        [
+          72.02399444580078,
+          151.6929931640625
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Types of Services",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          72.02399444580078,
+          225.8050537109375
+        ],
+        [
+          180.947998046875,
+          225.8050537109375
+        ],
+        [
+          180.947998046875,
+          238.123046875
+        ],
+        [
+          72.02399444580078,
+          238.123046875
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Nature of Services",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          72.02399444580078,
+          684.5149993896484
+        ],
+        [
+          185.97598266601562,
+          684.5149993896484
+        ],
+        [
+          185.97598266601562,
+          696.8330383300781
+        ],
+        [
+          72.02399444580078,
+          696.8330383300781
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Goods",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          71.419921875,
+          404.12109375
+        ],
+        [
+          120.3479995727539,
+          404.12109375
+        ],
+        [
+          120.3479995727539,
+          417.0630187988281
+        ],
+        [
+          71.419921875,
+          417.0630187988281
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Difference between Services and Goods",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          71.71875,
+          448.905029296875
+        ],
+        [
+          305.0299987792969,
+          448.905029296875
+        ],
+        [
+          305.0299987792969,
+          461.2230529785156
+        ],
+        [
+          71.71875,
+          461.2230529785156
+        ]
+      ]
+    },
+    {
+      "title": "\u2756 Banking Services",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          72.02399444580078,
+          276.68499755859375
+        ],
+        [
+          179.89453125,
+          276.68499755859375
+        ],
+        [
+          179.89453125,
+          289.0030212402344
+        ],
+        [
+          72.02399444580078,
+          289.0030212402344
+        ]
+      ]
+    },
+    {
+      "title": "\u2022 Banks",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          71.419921875,
+          445.7430419921875
+        ],
+        [
+          115.048828125,
+          445.7430419921875
+        ],
+        [
+          115.048828125,
+          457.7430419921875
+        ],
+        [
+          71.419921875,
+          457.7430419921875
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Types of Banks",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          70.822265625,
+          530.19140625
+        ],
+        [
+          169.44000244140625,
+          530.19140625
+        ],
+        [
+          169.44000244140625,
+          543.5730438232422
+        ],
+        [
+          70.822265625,
+          543.5730438232422
+        ]
+      ]
+    },
+    {
+      "title": "i. Savings deposit account",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          70.5234375,
+          386.94305419921875
+        ],
+        [
+          210.1320037841797,
+          386.94305419921875
+        ],
+        [
+          210.1320037841797,
+          398.94305419921875
+        ],
+        [
+          70.5234375,
+          398.94305419921875
+        ]
+      ]
+    },
+    {
+      "title": "ii. Current deposit account",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          72.02399444580078,
+          478.9830322265625
+        ],
+        [
+          214.1999969482422,
+          478.9830322265625
+        ],
+        [
+          214.1999969482422,
+          490.9830322265625
+        ],
+        [
+          72.02399444580078,
+          490.9830322265625
+        ]
+      ]
+    },
+    {
+      "title": "iii. Fixed deposit account",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          71.419921875,
+          570.9330444335938
+        ],
+        [
+          204.7439727783203,
+          570.9330444335938
+        ],
+        [
+          204.7439727783203,
+          582.9330444335938
+        ],
+        [
+          71.419921875,
+          582.9330444335938
+        ]
+      ]
+    },
+    {
+      "title": "iv. Recurring deposit account",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          71.71875,
+          661.0730438232422
+        ],
+        [
+          229.25599670410156,
+          661.0730438232422
+        ],
+        [
+          229.25599670410156,
+          673.0730438232422
+        ],
+        [
+          71.71875,
+          673.0730438232422
+        ]
+      ]
+    },
+    {
+      "title": "v. Multiple options deposit account",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          70.5234375,
+          87.3984375
+        ],
+        [
+          259.3828125,
+          87.3984375
+        ],
+        [
+          259.3828125,
+          99.7330322265625
+        ],
+        [
+          70.5234375,
+          99.7330322265625
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Services Provided by Banks",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          71.71875,
+          500.0550231933594
+        ],
+        [
+          237.947998046875,
+          500.0550231933594
+        ],
+        [
+          237.947998046875,
+          513.17578125
+        ],
+        [
+          71.71875,
+          513.17578125
+        ]
+      ]
+    },
+    {
+      "title": "i. Bank Draft:",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          72.02399444580078,
+          514.89306640625
+        ],
+        [
+          143.58799743652344,
+          514.89306640625
+        ],
+        [
+          143.58799743652344,
+          526.89306640625
+        ],
+        [
+          72.02399444580078,
+          526.89306640625
+        ]
+      ]
+    },
+    {
+      "title": "ii. Banker's Cheque:",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          71.419921875,
+          633.2130432128906
+        ],
+        [
+          177.74000549316406,
+          633.2130432128906
+        ],
+        [
+          177.74000549316406,
+          645.2130432128906
+        ],
+        [
+          71.419921875,
+          645.2130432128906
+        ]
+      ]
+    },
+    {
+      "title": "iii. Real Time Gross Settlement System (RTGS):",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          71.71875,
+          73.6929931640625
+        ],
+        [
+          320.4499816894531,
+          73.6929931640625
+        ],
+        [
+          320.4499816894531,
+          85.6929931640625
+        ],
+        [
+          71.71875,
+          85.6929931640625
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Functions of Commercial Banks",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          71.12109375,
+          219.26953125
+        ],
+        [
+          259.7879943847656,
+          219.26953125
+        ],
+        [
+          259.7879943847656,
+          231.64300537109375
+        ],
+        [
+          71.12109375,
+          231.64300537109375
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 e- Banking",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          72.02399444580078,
+          74.25
+        ],
+        [
+          144.9720001220703,
+          74.25
+        ],
+        [
+          144.9720001220703,
+          87.133056640625
+        ],
+        [
+          72.02399444580078,
+          87.133056640625
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Meaning",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          72.02399444580078,
+          90.7750244140625
+        ],
+        [
+          133.55999755859375,
+          90.7750244140625
+        ],
+        [
+          133.55999755859375,
+          103.093017578125
+        ],
+        [
+          72.02399444580078,
+          103.093017578125
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Services provided by e-banking/Electronic Services",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          71.12109375,
+          148.9749755859375
+        ],
+        [
+          369.51800537109375,
+          148.9749755859375
+        ],
+        [
+          369.51800537109375,
+          161.29296875
+        ],
+        [
+          71.12109375,
+          161.29296875
+        ]
+      ]
+    },
+    {
+      "title": "\u2022 Benefits of e-Banking to Banks:",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          71.71875,
+          621.0930328369141
+        ],
+        [
+          251.62400817871094,
+          621.0930328369141
+        ],
+        [
+          251.62400817871094,
+          633.0930328369141
+        ],
+        [
+          71.71875,
+          633.0930328369141
+        ]
+      ]
+    },
+    {
+      "title": "\u2756 Insurance",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          71.71875,
+          88.85504150390625
+        ],
+        [
+          140.63999938964844,
+          88.85504150390625
+        ],
+        [
+          140.63999938964844,
+          101.17303466796875
+        ],
+        [
+          71.71875,
+          101.17303466796875
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Meaning",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          72.017578125,
+          104.8150634765625
+        ],
+        [
+          133.576171875,
+          104.8150634765625
+        ],
+        [
+          133.576171875,
+          117.133056640625
+        ],
+        [
+          72.017578125,
+          117.133056640625
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Features of Insurance",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          71.71875,
+          177.05499267578125
+        ],
+        [
+          205.8839874267578,
+          177.05499267578125
+        ],
+        [
+          205.8839874267578,
+          189.37298583984375
+        ],
+        [
+          71.71875,
+          189.37298583984375
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Functions of Insurance",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          72.017578125,
+          375.50390625
+        ],
+        [
+          212.466796875,
+          375.50390625
+        ],
+        [
+          212.466796875,
+          388.2630310058594
+        ],
+        [
+          72.017578125,
+          388.2630310058594
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Fundamental Principles of Insurance",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          72.02399444580078,
+          257.7249755859375
+        ],
+        [
+          289.60797119140625,
+          257.7249755859375
+        ],
+        [
+          289.60797119140625,
+          270.04296875
+        ],
+        [
+          72.02399444580078,
+          270.04296875
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Principles of Insurance",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          72.017578125,
+          442.5450134277344
+        ],
+        [
+          213.4440155029297,
+          442.5450134277344
+        ],
+        [
+          213.4440155029297,
+          454.863037109375
+        ],
+        [
+          72.017578125,
+          454.863037109375
+        ]
+      ]
+    },
+    {
+      "title": "\u2756 Types of Insurance",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          71.419921875,
+          131.09503173828125
+        ],
+        [
+          189.8159942626953,
+          131.09503173828125
+        ],
+        [
+          189.8159942626953,
+          144.24609375
+        ],
+        [
+          71.419921875,
+          144.24609375
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Elements of Insurance",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          72.017578125,
+          249.32501220703125
+        ],
+        [
+          208.656005859375,
+          249.32501220703125
+        ],
+        [
+          208.656005859375,
+          261.64300537109375
+        ],
+        [
+          72.017578125,
+          261.64300537109375
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Types of Life Insurance Policies:",
+      "heading_level": null,
+      "page_id": 11,
+      "polygon": [
+        [
+          72.02399444580078,
+          102.89501953125
+        ],
+        [
+          262.64398193359375,
+          102.89501953125
+        ],
+        [
+          262.64398193359375,
+          115.62890625
+        ],
+        [
+          72.02399444580078,
+          115.62890625
+        ]
+      ]
+    },
+    {
+      "title": "\u2756 General Insurance",
+      "heading_level": null,
+      "page_id": 11,
+      "polygon": [
+        [
+          72.02399444580078,
+          651.62109375
+        ],
+        [
+          186.70799255371094,
+          651.62109375
+        ],
+        [
+          186.70799255371094,
+          663.9530334472656
+        ],
+        [
+          72.02399444580078,
+          663.9530334472656
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Types of Fire Insurance Policies",
+      "heading_level": null,
+      "page_id": 12,
+      "polygon": [
+        [
+          70.5234375,
+          88.85504150390625
+        ],
+        [
+          255.3359832763672,
+          88.85504150390625
+        ],
+        [
+          255.3359832763672,
+          101.17303466796875
+        ],
+        [
+          70.5234375,
+          101.17303466796875
+        ]
+      ]
+    },
+    {
+      "title": "\u2756 Other Insurances",
+      "heading_level": null,
+      "page_id": 13,
+      "polygon": [
+        [
+          72.02399444580078,
+          418.5450134277344
+        ],
+        [
+          180.552001953125,
+          418.5450134277344
+        ],
+        [
+          180.552001953125,
+          430.863037109375
+        ],
+        [
+          72.02399444580078,
+          430.863037109375
+        ]
+      ]
+    },
+    {
+      "title": "\u2756 Difference between Life Insurance and General Insurance",
+      "heading_level": null,
+      "page_id": 14,
+      "polygon": [
+        [
+          72.02399444580078,
+          88.85504150390625
+        ],
+        [
+          402.8203125,
+          88.85504150390625
+        ],
+        [
+          402.8203125,
+          101.17303466796875
+        ],
+        [
+          72.02399444580078,
+          101.17303466796875
+        ]
+      ]
+    },
+    {
+      "title": "\u2756 Communication Services",
+      "heading_level": null,
+      "page_id": 14,
+      "polygon": [
+        [
+          71.71875,
+          335.2449951171875
+        ],
+        [
+          221.12399291992188,
+          335.2449951171875
+        ],
+        [
+          221.12399291992188,
+          347.5630187988281
+        ],
+        [
+          71.71875,
+          347.5630187988281
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Types of Communication Services",
+      "heading_level": null,
+      "page_id": 14,
+      "polygon": [
+        [
+          72.02399444580078,
+          365.2650146484375
+        ],
+        [
+          271.031982421875,
+          365.2650146484375
+        ],
+        [
+          271.031982421875,
+          377.5830383300781
+        ],
+        [
+          72.02399444580078,
+          377.5830383300781
+        ]
+      ]
+    },
+    {
+      "title": "\u2022 Postal Services",
+      "heading_level": null,
+      "page_id": 14,
+      "polygon": [
+        [
+          70.5234375,
+          380.10302734375
+        ],
+        [
+          162.46800231933594,
+          380.10302734375
+        ],
+        [
+          162.46800231933594,
+          392.10302734375
+        ],
+        [
+          70.5234375,
+          392.10302734375
+        ]
+      ]
+    },
+    {
+      "title": "\u2022 Telecom Services",
+      "heading_level": null,
+      "page_id": 14,
+      "polygon": [
+        [
+          71.12109375,
+          468.30303955078125
+        ],
+        [
+          175.45199584960938,
+          468.30303955078125
+        ],
+        [
+          175.45199584960938,
+          480.30303955078125
+        ],
+        [
+          71.12109375,
+          480.30303955078125
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Types of Postal Services",
+      "heading_level": null,
+      "page_id": 14,
+      "polygon": [
+        [
+          72.02399444580078,
+          529.4550170898438
+        ],
+        [
+          217.77598571777344,
+          529.4550170898438
+        ],
+        [
+          217.77598571777344,
+          541.7730407714844
+        ],
+        [
+          72.02399444580078,
+          541.7730407714844
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Types of Telecom Services",
+      "heading_level": null,
+      "page_id": 15,
+      "polygon": [
+        [
+          72.02399444580078,
+          400.3050231933594
+        ],
+        [
+          230.74798583984375,
+          400.3050231933594
+        ],
+        [
+          230.74798583984375,
+          413.7890625
+        ],
+        [
+          72.02399444580078,
+          413.7890625
+        ]
+      ]
+    },
+    {
+      "title": "\u2756 Transportation and Warehousing",
+      "heading_level": null,
+      "page_id": 15,
+      "polygon": [
+        [
+          71.71875,
+          613.3349914550781
+        ],
+        [
+          270.0719909667969,
+          613.3349914550781
+        ],
+        [
+          270.0719909667969,
+          625.6530303955078
+        ],
+        [
+          71.71875,
+          625.6530303955078
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Transportation",
+      "heading_level": null,
+      "page_id": 15,
+      "polygon": [
+        [
+          71.71875,
+          629.2949981689453
+        ],
+        [
+          171.1320037841797,
+          629.2949981689453
+        ],
+        [
+          171.1320037841797,
+          641.613037109375
+        ],
+        [
+          71.71875,
+          641.613037109375
+        ]
+      ]
+    },
+    {
+      "title": "\u2022 Warehousing",
+      "heading_level": null,
+      "page_id": 16,
+      "polygon": [
+        [
+          72.017578125,
+          73.4765625
+        ],
+        [
+          153.7200164794922,
+          73.4765625
+        ],
+        [
+          153.7200164794922,
+          85.6929931640625
+        ],
+        [
+          72.017578125,
+          85.6929931640625
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Types of Warehouses",
+      "heading_level": null,
+      "page_id": 16,
+      "polygon": [
+        [
+          71.71875,
+          162.80859375
+        ],
+        [
+          203.6280059814453,
+          162.80859375
+        ],
+        [
+          203.6280059814453,
+          175.3330078125
+        ],
+        [
+          71.71875,
+          175.3330078125
+        ]
+      ]
+    },
+    {
+      "title": "\u27a2 Functions of Warehouses",
+      "heading_level": null,
+      "page_id": 16,
+      "polygon": [
+        [
+          72.02399444580078,
+          661.1150054931641
+        ],
+        [
+          224.9639892578125,
+          661.1150054931641
+        ],
+        [
+          224.9639892578125,
+          673.4330368041992
+        ],
+        [
+          72.02399444580078,
+          673.4330368041992
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          83
+        ],
+        [
+          "Line",
+          33
+        ],
+        [
+          "TableCell",
+          12
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          136
+        ],
+        [
+          "TableCell",
+          43
+        ],
+        [
+          "Line",
+          40
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          66
+        ],
+        [
+          "Line",
+          22
+        ],
+        [
+          "TableCell",
+          9
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          88
+        ],
+        [
+          "Line",
+          15
+        ],
+        [
+          "ListItem",
+          7
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          71
+        ],
+        [
+          "Line",
+          19
+        ],
+        [
+          "ListItem",
+          13
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          109
+        ],
+        [
+          "Line",
+          24
+        ],
+        [
+          "ListItem",
+          11
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          99
+        ],
+        [
+          "Line",
+          24
+        ],
+        [
+          "ListItem",
+          9
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          130
+        ],
+        [
+          "Line",
+          29
+        ],
+        [
+          "ListItem",
+          11
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "ListGroup",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          75
+        ],
+        [
+          "Line",
+          19
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 9,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          174
+        ],
+        [
+          "Line",
+          42
+        ],
+        [
+          "ListItem",
+          17
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Text",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 10,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          138
+        ],
+        [
+          "Line",
+          30
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 11,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          96
+        ],
+        [
+          "Line",
+          22
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 12,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          107
+        ],
+        [
+          "Line",
+          22
+        ],
+        [
+          "ListItem",
+          9
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 13,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          211
+        ],
+        [
+          "Line",
+          76
+        ],
+        [
+          "TableCell",
+          28
+        ],
+        [
+          "ListItem",
+          7
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 14,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          147
+        ],
+        [
+          "Line",
+          56
+        ],
+        [
+          "TableCell",
+          18
+        ],
+        [
+          "ListItem",
+          12
+        ],
+        [
+          "SectionHeader",
+          6
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 15,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          187
+        ],
+        [
+          "Line",
+          40
+        ],
+        [
+          "ListItem",
+          18
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 16,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          110
+        ],
+        [
+          "Line",
+          21
+        ],
+        [
+          "ListItem",
+          7
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 17,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          48
+        ],
+        [
+          "Line",
+          11
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/11th_commerce__business_studies__04_business_services__4_business_services"
+}

@@ -1,0 +1,19 @@
+[
+  {
+    "chunk_id": "2b1781cd-5fdc-4686-bd51-697b95d743b2",
+    "text": "The coefficients of the expansions of a binomial are arranged in an array. This array is called Pascal's triangle. It can be written as **General Term:** The (*r* + 1)th term (denoted by *T<sup>r</sup>* + 1) is known as the general term of the expansion (*a* + *b*) *<sup>n</sup>* and it is given by T*<sup>r</sup>* + 1 = *<sup>n</sup>*C*<sup>r</sup> an – <sup>r</sup> b<sup>r</sup>* **Example 1:** In the expansion of (5*x* – 7*y*) <sup>9</sup>, find the general term? **Solution:** - **Middle term in the expansion of (***a* **+** *b***)** *n***:** - o If *n* is even, then the number of terms in the expansion will be *n* + 1. Since *n* is even, *n* + 1 is odd. Therefore, the middle term is term. - o If *n* is odd, then *n* + 1 is even. So, there will be two middle terms in the expansion. They are term and term. - In the expansion of , where *x* ≠ 0, the middle term is , i.e., (*n* + 1)th term [since 2*n* is even]. It is given by which is a constant. This term is called the term independent of *x* or the constant term. **Note**: In the expansion of (*a* + *b*) *<sup>n</sup>*, *r* th term from the end = (*n* – *r* +2)th term from the beginning **Example 2:** In the expansion of , find the middle term and find the term which is independent of *x*. **Solution:** As 4 is even, the middle term in the expansion of is the term, i.e., 3rd term, which is given by Now, we will find the term in the expansion which is independent of *x*. Suppose (*r* + 1)th term is independent of *x*. The (*r* + 1)th term in the expansion of (*a* + *b*) *<sup>n</sup>* is given by T*<sup>r</sup>* +1 = *<sup>n</sup>*C*<sup>r</sup> an – <sup>r</sup> b<sup>r</sup>* Hence, the (*r* + 1)th term in the expansion of is given by",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": null,
+    "section": "**Binomial Theorem**",
+    "subsection": null,
+    "associated_elements": [
+      "table_22a1c5b0",
+      "formula_530fb8ca",
+      "formula_636ba4d7",
+      "formula_655ce07b",
+      "formula_16b8274e"
+    ],
+    "enriched_text": "This chunk explains the general term and middle terms in binomial expansions, including how to find the term independent of a variable. What is the formula for the general term (T^{r+1}) in the expansion of (a + b)^n? How do you find the middle term(s) in the expansion of (a + b)^n when n is even? How do you find the middle term(s) in the expansion of (a + b)^n when n is odd?"
+  }
+]

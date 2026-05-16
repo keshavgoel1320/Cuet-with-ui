@@ -1,0 +1,134 @@
+{
+  "formula_adb71674": {
+    "elem_id": "formula_adb71674",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Relations and Functions**",
+    "subsection": null,
+    "raw_content": "$$Φ$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_7169d859": {
+    "elem_id": "formula_7169d859",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Relations and Functions**",
+    "subsection": null,
+    "raw_content": "$$(x - y + 1, 4x - 2y - 6) = (y - x - 4, 7x - 5y - 2)$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_06fe4307": {
+    "elem_id": "formula_06fe4307",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Relations and Functions**",
+    "subsection": null,
+    "raw_content": "$$f$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_0bf20510": {
+    "elem_id": "formula_0bf20510",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Relations and Functions**",
+    "subsection": null,
+    "raw_content": "$$f(x) = \\begin{cases} x, x \\ge 0 \\\\ -x, x < 0 \\end{cases}$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_2ad5579e": {
+    "elem_id": "formula_2ad5579e",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Relations and Functions**",
+    "subsection": null,
+    "raw_content": "$$f(x) = \\begin{cases} 1, & \\text{if } x > 0 \\\\ 0, & \\text{if } x = 0 \\\\ -1, & \\text{if } x < 0 \\end{cases}$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_31ebcb2b": {
+    "elem_id": "formula_31ebcb2b",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Relations and Functions**",
+    "subsection": null,
+    "raw_content": "$$[-2.7] = -3$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_8e24fa29": {
+    "elem_id": "formula_8e24fa29",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Relations and Functions**",
+    "subsection": null,
+    "raw_content": "$$(f+g): X \\to R \\text{ by } (f+g)(x) = f(x) + g(x), x \\in X$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_5e385511": {
+    "elem_id": "formula_5e385511",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Relations and Functions**",
+    "subsection": null,
+    "raw_content": "$$(f - g): X \\to R$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_6affc6f3": {
+    "elem_id": "formula_6affc6f3",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Relations and Functions**",
+    "subsection": null,
+    "raw_content": "$$=-x^2-x-5$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_ad9efa53": {
+    "elem_id": "formula_ad9efa53",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Relations and Functions**",
+    "subsection": null,
+    "raw_content": "$$(fg): X \\to R$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_410cf218": {
+    "elem_id": "formula_410cf218",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Relations and Functions**",
+    "subsection": null,
+    "raw_content": "$$(f+g): X \\to R \\text{ by } (f+g)(x) = f(x) + g(x), x \\in X$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_fcba5207": {
+    "elem_id": "formula_fcba5207",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Relations and Functions**",
+    "subsection": null,
+    "raw_content": "$$(f - g): X \\to R$$",
+    "caption": null,
+    "file_path": null
+  }
+}

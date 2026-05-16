@@ -1,0 +1,105 @@
+[
+  {
+    "chunk_id": "f346e8a8-6900-4ce1-8679-11929eb75f2b",
+    "text": "The theory of accounting explains principles, concepts, rules and guidelines which were formed, developed and gradually changed time to time to: - bring uniformity and consistency in the process of accounting. - enhance utility of accounting information to users of accounting information. - set a universal guidelines to record the transactions and events.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**THEORY BASE OF ACCOUNTING**",
+    "section": "**Theory Base of Accounting**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "The theory of accounting provides principles, concepts, rules, and guidelines to ensure uniformity, consistency, and enhance the utility of accounting information for its users, while establishing universal guidelines for recording transactions. What is the purpose of the theory of accounting? How does accounting theory contribute to the process of accounting? What are the main objectives of forming and developing accounting principles, concepts, rules, and guidelines?"
+  },
+  {
+    "chunk_id": "a464daf4-6f0c-46ba-a8f8-e74f4ac49144",
+    "text": "These concepts are used for recording business transactions, preparing financial statements and presenting accounting information in the best possible manner. These concepts comprise of basic accounting assumptions. #### **Various Accounting Concepts and Conventions are as follows:**",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**THEORY BASE OF ACCOUNTING**",
+    "section": "**Basic Accounting Concepts and Conventions**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk introduces the purpose and components of various accounting concepts and conventions, highlighting their role in recording transactions, preparing financial statements, and presenting accounting information. What is the primary purpose of using accounting concepts and conventions? What do accounting concepts and conventions comprise of? In what ways do accounting concepts and conventions help in presenting accounting information?"
+  },
+  {
+    "chunk_id": "e0f89cd8-c924-48d3-bfbe-b4013b284a56",
+    "text": "This concept treats business as a separate identity from its owner. All business transactions are recorded in the books of business from the business's point of view not from the owner's point of view. **For example:** Started business with cash Rs 1,00,000. According to the Business Entity Concept, business being a separate entity needs to pay back this amount at the time of closure. Thus Rs 1,00,000 is a liability for the business. #### **Money Measurement Concept** According to this concept, only those events are recorded in the books of account, to which money value is attached or which can be expressed in monetary terms. #### **Going Concern Concept** This concept holds that the business will continue its operation for indefinite period, irrespective of its owners. The purpose of this concept is to differentiate between capital expenditure and revenue expenditure.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**THEORY BASE OF ACCOUNTING**",
+    "section": "**Business Entity Concept**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk explains the Business Entity Concept, Money Measurement Concept, and Going Concern Concept in accounting. What is the Business Entity Concept and how does it treat the owner's investment? According to the Money Measurement Concept, what types of events are recorded in the books of account? What is the main assumption of the Going Concern Concept and what is its purpose?"
+  },
+  {
+    "chunk_id": "a4a74818-7550-430b-b381-77075b40792c",
+    "text": "According to this concept, the life of an enterprise is divided into different accounting period (say years, half-yearly, quarterly, days), so that the performance of the business in each period and at regular intervals can be measured and assessed. #### **Cost Concept** According to this concept, all assets of a business are recorded at their acquisition price (i.e. the price paid to acquire them) and not at their current market price. The acquisition price forms the basis for charging depreciation and maintaining other accounting records of the asset in the subsequent periods.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**THEORY BASE OF ACCOUNTING**",
+    "section": "**Accounting Period Concept**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk explains the accounting period concept, which divides an enterprise's life into regular intervals for performance measurement, and the cost concept, which states that assets should be recorded at their acquisition price, not market value. What is the purpose of dividing the life of an enterprise into different accounting periods? According to the cost concept, at what price should assets be recorded? What is the significance of the acquisition price of an asset according to the cost concept?"
+  },
+  {
+    "chunk_id": "1af57822-a44b-4ffa-a076-a8461691784a",
+    "text": "According to this concept, all the transactions that are recorded in the books of account have dual aspects. In other words, every transaction effects two accounts simultaneously, i.e. debit and credit. #### **Revenue Recognition Concept** According to this concept, revenue is recognised when the right of receiving of the revenue is established and not when the revenue is actually received. **For Example**: Goods sold on credit Rs 5,000 on January 01 and the payment is received on February 11. In this case, revenue is recognised in the month of January and not in February, as the right of receiving the amount is established in January. #### **Matching Concept** This concept suggests that in order to ascertain actual profit or loss made during a period, expenses incurred (during the period) for earning revenues should be matched with their related revenues earned during that particular period. In other words, both the expenses and revenues should belong to the same accounting period. #### **Consistency Concept** This concept suggests that the accounting policies and practices once adopted should be followed from year to year. In other words, accounting practices should not be frequently changed. Adherence to Consistency Concept infuses higher degree of consistency and thereby enabling meaningful comparison and better assessment of the performance of the business over the years. #### **Full Disclosure Concept** According to Full Disclosure Concept, besides disclosing statutory required information, vital information that is significant and relevant to the different users of accounting information must also be disclosed. #### **Conservatism Concept** This concept holds that in order to ascertain profit or loss made during an accounting period, all anticipated losses should be deducted from the revenues but all anticipated profits should not be taken into consideration until and unless they are realised. #### **Materiality Concept** This concept implies that only those items which may affect the decisions of the informed investors are considered as material. Materiality of an item depends on the nature and the amount of the item.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**THEORY BASE OF ACCOUNTING**",
+    "section": "**Dual Aspect Concept**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk explains several fundamental accounting concepts including the dual-aspect, revenue recognition, matching, consistency, full disclosure, conservatism, and materiality concepts. What is the dual-aspect concept in accounting? When is revenue recognized according to the revenue recognition concept? What does the matching concept state about expenses and revenues?"
+  },
+  {
+    "chunk_id": "47637bf7-6922-4ef7-a639-84d2f4db4a8e",
+    "text": "According to this concept, transactions recorded in the books of accounts should be free from personal bias. In other words, transactions recorded should be objective, i.e. should be supported by verifiable evidences. - **Cash basis** In the cash basis of accounting, expenses are considered only when they are paid and not at the time when they are due. Similarly, revenues are considered only when they are actually received and not when the right of receiving them is established - **Accrual basis** Under the accrual basis of accounting, expenses are considered only when they are due for payment and not when the payment is actually made. Similarly revenues are considered only when the right of receiving them is established and not when they are actually received. #### **Accounting Standards** Accounting professionals all across the world need to follow accounting practices abided by the accounting standards. In other words, Accounting Standards comprise of a set of accounting guidelines that are issued by the main accounting body. In India, accounting standards are issued by The Institute of Chartered Accountants of India (ICAI). #### **Usefulness and Significance of Accounting Standards** o These provide a set of ruler on the basis of which accounts are maintained. o These infuse greater uniformity and easy comparability of financial statements of different firms and different industries.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**THEORY BASE OF ACCOUNTING**",
+    "section": "**Objectivity Concept**",
+    "subsection": null,
+    "associated_elements": [
+      "figure_27dc69d3"
+    ],
+    "enriched_text": "This chunk explains the objectivity principle in accounting, differentiates between the cash and accrual bases of accounting, and introduces accounting standards and their importance for uniformity and comparability. What is the objectivity principle in accounting? What is the difference between the cash basis and accrual basis of accounting? What are accounting standards and why are they important?"
+  },
+  {
+    "chunk_id": "b00c4aad-803d-4f5a-9319-0e366f09a53b",
+    "text": "- 1. To keep a check on manipulation associated with the figures related to financial statements. - 2. Helps the economies of world to establish global harmony, uniformity and comparability in the process of preparation of their financial statements. - 3. Makes flow of foreign investments smooth across the countries.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**THEORY BASE OF ACCOUNTING**",
+    "section": "**Need of International Financial Reporting Standards (IFRS)**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk outlines three key benefits of standardized financial reporting: preventing manipulation, fostering global harmony and comparability, and facilitating foreign investment. How does standardized financial reporting help prevent manipulation? In what ways does standardized financial reporting contribute to global harmony and comparability? What is the impact of standardized financial reporting on the flow of foreign investments?"
+  },
+  {
+    "chunk_id": "f31cb38d-6dd6-4e42-98a9-c94a066e462f",
+    "text": "- An indirect collective tax levied on the consumption of both goods and services under a single tax structure. It is a destination based tax system. - GST is categorized in three ways - Central GST- Levied and collected by central government being 50% of the applicable tax rate - State GST -Levied and collected by state government being 50% of the applicable tax rate - Integrated GST-Levied and collected by central government being 100% of the applicable tax rate and shared equally with the state government #### **Characteristics of GST** - 1. Single tax structure meant for indirect taxes - 2. Destination based tax - 3. Comprehensive tax structure as it covers both the goods and services - 4. Assesses under GST get the benefit of Input tax credit - 5. Abolishes different tax structures - 6. Both Centre and State Governments have equal share in IGST - 7. Covers territorial water rights up to 12NM #### **Advantages of GST** - 1. Abolition of different tax structures - 2. Widening of tax bases - 3. Benefit of Input tax credit - 4. Equal share for both Centre and States. - 5. Single Tax Structure- - 6. Neutralization to process, business models, structure and location - 7. Increase in export - 8. Voluntary registration - 9. Increased demand and production of goods services",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**THEORY BASE OF ACCOUNTING**",
+    "section": "**Goods and Service Tax**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk explains the Goods and Services Tax (GST) as a single, destination-based indirect tax on goods and services, detailing its categorization into CGST, SGST, and IGST, and outlining its key characteristics and advantages. What is GST and how is it levied? What are the three categories of GST and how are they collected and shared? What are the main characteristics and advantages of the GST system?"
+  },
+  {
+    "chunk_id": "efe4783b-eb62-4769-9546-3d32c4c4eb29",
+    "text": "#### **Applicability of GST** Computation of GST is applicable in the following chapters: - Journal Entries - Ledger - Cash Book - Day Books - Petty Cash Book - Accounting for depreciation - Bills of Exchange - Final Accounts of Sole Proprietorship",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**THEORY BASE OF ACCOUNTING**",
+    "section": "**GST Set Off Procedure**",
+    "subsection": null,
+    "associated_elements": [
+      "table_49a6a573"
+    ],
+    "enriched_text": "This section outlines the accounting chapters where Goods and Services Tax (GST) computation is applicable. In which accounting chapters is the computation of GST applicable? Does the applicability of GST computation extend to the Bills of Exchange chapter? Is GST computation relevant for the Final Accounts of a Sole Proprietorship?"
+  }
+]

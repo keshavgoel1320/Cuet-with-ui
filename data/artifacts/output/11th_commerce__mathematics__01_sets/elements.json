@@ -1,0 +1,211 @@
+{
+  "figure_8d880ee9": {
+    "elem_id": "figure_8d880ee9",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": "**Some important points:**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_8d880ee9.png"
+  },
+  "figure_5e2623cc": {
+    "elem_id": "figure_5e2623cc",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": "**Some important points:**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_5e2623cc.png"
+  },
+  "formula_84ce1377": {
+    "elem_id": "formula_84ce1377",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Some important points:**",
+    "subsection": null,
+    "raw_content": "$$n\\left(A \\odot B\\right) = n\\left(A\\right) + n\\left(B\\right)$$",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_f3fdfb88": {
+    "elem_id": "figure_f3fdfb88",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": "**Some important points:**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_f3fdfb88.png"
+  },
+  "figure_43f63090": {
+    "elem_id": "figure_43f63090",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": "**Some important points:**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_43f63090.png"
+  },
+  "figure_d79a619e": {
+    "elem_id": "figure_d79a619e",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": "**Some important points:**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_d79a619e.png"
+  },
+  "figure_c0d055f7": {
+    "elem_id": "figure_c0d055f7",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": "**Some important points:**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_c0d055f7.png"
+  },
+  "figure_07a591af": {
+    "elem_id": "figure_07a591af",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": "**Some important points:**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_07a591af.png"
+  },
+  "figure_16e79604": {
+    "elem_id": "figure_16e79604",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": "**Some important points:**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_16e79604.png"
+  },
+  "figure_34c0e0d9": {
+    "elem_id": "figure_34c0e0d9",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": "**Some important points:**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_34c0e0d9.png"
+  },
+  "figure_b0717d9d": {
+    "elem_id": "figure_b0717d9d",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": "**Some important points:**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_b0717d9d.png"
+  },
+  "figure_38305dce": {
+    "elem_id": "figure_38305dce",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": "**Some important points:**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_38305dce.png"
+  },
+  "formula_db330c95": {
+    "elem_id": "formula_db330c95",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Some important points:**",
+    "subsection": null,
+    "raw_content": "$$X \\cap X' = \\emptyset$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_27e5e79d": {
+    "elem_id": "formula_27e5e79d",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Some important points:**",
+    "subsection": null,
+    "raw_content": "$$X \\cup X' = \\xi$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_4fd7257a": {
+    "elem_id": "formula_4fd7257a",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Some important points:**",
+    "subsection": null,
+    "raw_content": "$$\\xi' = \\phi$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_7ba8f6fc": {
+    "elem_id": "formula_7ba8f6fc",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Some important points:**",
+    "subsection": null,
+    "raw_content": "$$\\phi' = \\xi$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_4f06dc28": {
+    "elem_id": "formula_4f06dc28",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Some important points:**",
+    "subsection": null,
+    "raw_content": "$$(A \\cap B)' = A' \\cup B'$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_0095ddb5": {
+    "elem_id": "formula_0095ddb5",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Some important points:**",
+    "subsection": null,
+    "raw_content": "$$(A \\cup B)' = A' \\cap B$$",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_cd54c356": {
+    "elem_id": "figure_cd54c356",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": "**Some important points:**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_cd54c356.png"
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "table_93764ffc": {
+    "elem_id": "table_93764ffc",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Not-For-Profit Organisations**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Basis of Difference  | NPO                                                                                                     | Profit-Motive Organisation                                                                                               |\n|----------------------|---------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|\n| Formation            | Formed by promoters<br>who are<br>not entitled to share surplus and<br>bear deficiency of organisation. | Formed by entrepreneur(s),<br>who are entitled to profit and<br>bear loss of the business.                               |\n| Management           | Managed by the trustees.                                                                                | Managed by the<br>owner(s)<br>or<br>managers.                                                                            |\n| Motive               | To render services                                                                                      | To earn profits                                                                                                          |\n| Sources of Revenue   | Main sources of revenue are<br>subscriptions, gifts, donations,<br>etc.                                 | Main Sources of<br>revenue are<br>profit on sale and purchase of<br>goods and services, etc.                             |\n| Financial Statements | Income and Expenditure<br>Account and Balance Sheet are<br>prepared as Financial<br>Statements.         | Income Statement (Trading<br>Account and Profit and Loss<br>Account) and Balance Sheet are<br>main Financial Statements. |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_2fd30faf": {
+    "elem_id": "figure_2fd30faf",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Not-For-Profit Organisations**",
+    "section": "**Basis of Maintaining Accounts by Not-for-Profit Organisations**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_2fd30faf.png"
+  },
+  "table_6d1d0f85": {
+    "elem_id": "table_6d1d0f85",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Not-For-Profit Organisations**",
+    "section": "**Difference between Cash Basis and Accrual Basis**",
+    "subsection": null,
+    "raw_content": "| Basis of Difference                                                             | Cash Basis                                                                                                                               | Accrual Basis                                                                                                                                  |\n|---------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|\n| Daily Records                                                                   | Only transactions related to Cash<br>or Bank are recorded on daily<br>basis by maintaining Cash Book.                                    | Journals<br>and Ledgers<br>are<br>maintained to record all the<br>transactions irrespective of the<br>fact whether they are cash or<br>credit. |\n| Summary of Transaction                                                          | Receipts and Payments<br>Account<br>is prepared to exhibit<br>the<br>summary of all cash<br>transactions.                                | Trial Balance<br>is prepared to<br>exhibit the summary of all<br>transactions.                                                                 |\n| Sources for Preparing<br>Income and Expenditure<br>Account and Balance<br>Sheet | Receipts and Payment Account<br>and additional information of<br>items affecting Income and<br>Expenditure Account and<br>Balance Sheet. | Trial Balance and additional<br>information of items affecting<br>Income and Expenditure Account<br>and Balance Sheet.                         |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_4df15be3": {
+    "elem_id": "table_4df15be3",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Not-For-Profit Organisations**",
+    "section": "**Comparison between Receipts and Payment Account and Cash Book**",
+    "subsection": null,
+    "raw_content": "| Basis of Difference     | Receipts<br>and Payments Account                                                                                                                 | Cash Book                                                                                                                                                  |\n|-------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| Statement or<br>Account | It can be regarded as<br>statement<br>rather than an account. Unlike<br>ordinary accounts,<br>it does not show<br>Date and Ledger Folio columns. | It can be regarded as an account as<br>it<br>works both as Journal as well as<br>ledger<br>and<br>its balances are directly<br>shown in the Balance Sheet. |\n| Period                  | It<br>is prepared at the end of an<br>accounting period.                                                                                         | It is prepared (or maintained) on daily<br>basis                                                                                                           |\n| Date Column             | Date column is not present<br>because<br>it shows the summary of receipts and<br>payments.                                                       | Date column is present<br>as<br>it shows<br>detailed<br>records<br>of receipts and<br>payments date-wise.                                                  |\n| Objectives              | To provide summary<br>of cash<br>transactions                                                                                                    | To provide detailed<br>record<br>of each<br>and every cash transactions in the<br>order of<br>their<br>occurrence.                                         |\n| Organisations           | It prepared by the organisation who<br>want to show summary<br>of cash<br>receipts<br>and payments<br>separately                                 | It is prepared by all those<br>organisation<br>who maintain books of<br>accounts                                                                           |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_fdd28722": {
+    "elem_id": "table_fdd28722",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Not-For-Profit Organisations**",
+    "section": "**Comparison between Receipts and Payment Account and Cash Book**",
+    "subsection": null,
+    "raw_content": "| Receipts                           | Amount<br>Rs | Payments                        | Amount<br>Rs |\n|------------------------------------|--------------|---------------------------------|--------------|\n| Balance b/d:                       |              | Balance b/d<br>(Bank Overdraft) | * * *        |\n| Cash in Hand                       | * * *        | Capital Payments:               |              |\n| Cash at Bank                       | * * *        | Purchase of Fixed Assets        |              |\n| Capital Receipts:                  |              | Purchase of Investments         |              |\n| Life Membership Fees               |              | Fixed Deposits                  |              |\n| Specific Donation                  |              | Revenue Payments:               |              |\n| Sale of<br>Investment              |              | Rent                            |              |\n| Sale of Fixed Assets               |              | Rent and Taxes                  |              |\n| Legacies (capital nature)          |              | Wages and Salaries              |              |\n| Endowment Fund                     |              | Insurance                       |              |\n| Entrance Fees (if it is assumed to |              | Audit Fees                      |              |\n| be capitalized)                    |              | Advertisement Expenses          |              |\n|                                    |              |                                 |              |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_033c09b9": {
+    "elem_id": "table_033c09b9",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Not-For-Profit Organisations**",
+    "section": "**Comparison between Receipts and Payment Account and Cash Book**",
+    "subsection": null,
+    "raw_content": "| Revenue Receipts:                   | Postage and Courier       |       |\n|-------------------------------------|---------------------------|-------|\n| Subscription                        | Printing and Stationery   |       |\n| Sale of Old Newspapers/             | Sundry Expenses           |       |\n| Periodicals/Waste<br>Paper          | Telephone Expenses        |       |\n| Locker Rent                         | Conveyance                |       |\n| Sale of Old Sports Material         | Repair and Renewals       |       |\n| Interest on Fixed Deposit           | Entertainment expenses    |       |\n| Interest/Dividends on Investment    | Honorarium                |       |\n| Sale of Scraps                      | Electric Charges          |       |\n| General Donation                    | Upkeep of Ground          |       |\n| Proceeds from Charity Show          | Petty Cash Payment        |       |\n| Grant (Grant in aid)                | Newspaper and Periodicals |       |\n| Miscellaneous Receipts              |                           |       |\n| Entrance Fees (If it is not assumed | *Balance c/d:             |       |\n| to be capitalised)                  | Cash in Hand              | * * * |\n|                                     | Cash at Bank              | * * * |\n| **Balance c/d:                      |                           |       |\n| (Bank Overdraft)                    |                           |       |\n|                                     |                           |       |\n|                                     |                           |       |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_43feef41": {
+    "elem_id": "table_43feef41",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Not-For-Profit Organisations**",
+    "section": "**Format of Income and Expenditure Account Income and Expenditure Account**",
+    "subsection": null,
+    "raw_content": "| Expenditure                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | Amount<br>Rs   | Income                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | Amount<br>Rs   |\n|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------|\n| All revenue expenses for current<br>period (after making adjustment for<br>outstanding and prepaid expenses)<br>Salaries and Wages<br>Telephone Charges<br>Electricity Charges<br>Insurance Premium<br>Audit Fees<br>Printing and Stationery<br>Postage and Stamps<br>Repairs and Renewals<br>Honorarium<br>Sports Material Consumed<br>Meeting Expense<br>Rent, Rates and Taxes<br>Entertainment Expenses<br>General Expenses<br>Miscellaneous Expense<br>Tournament Expenses<br>Advertisements<br>Sundry Expenses<br>Power and Fuel<br>Refreshment Expenses<br>Charity Show Expenses<br>Canteen Expenses<br>Legacies (ordinary)<br>Match Expenses<br>Depreciation<br>Loss on Sale of Fixed Assets<br>Consumed part of Medicine,<br>Stationery, Sports Equipments, etc.<br>Surplus (or excess of income over<br>expenditure) | * * *<br>* * * | All revenue income<br>for current<br>period (after making adjustments<br>for outstanding and advance<br>income<br>)<br>Subscription<br>Entrance Fees (if<br>treated as<br>revenue)<br>Donation (not specific)<br>Rent from the Use of Hall<br>Sale of Old Newspaper<br>Sundry Receipts<br>Interest Received<br>Admission Fees<br>Tuition Fees<br>Entertainment Receipts<br>Dividends<br>Profit on Sale of Fixed Assets<br>Deficit (or excess of expenditure<br>over income) | * * *<br>* * * |\n|                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |                |                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |                |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_05df24cb": {
+    "elem_id": "table_05df24cb",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Not-For-Profit Organisations**",
+    "section": "**Format of Income and Expenditure Account Income and Expenditure Account**",
+    "subsection": null,
+    "raw_content": "| Basis of     | Receipts and Payments Account                                                                                                                                  | Income and<br>Expenditure Account                                                                                                                                    |\n|--------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| Difference   |                                                                                                                                                                |                                                                                                                                                                      |\n| Meaning      | It is an account showing<br>summary of<br>all cash transactions along with<br>opening and closing balances of cash<br>and bank during an accounting<br>period. | It is account showing<br>revenue<br>income earned<br>and revenue<br>expenses incurred<br>during an<br>accounting period.                                             |\n| Nature       | It is a Real Account<br>in nature.                                                                                                                             | It is a Nominal Account<br>in nature.                                                                                                                                |\n| Objective    | It is prepared with an objective to<br>show summary of all cash receipts<br>and all cash payments<br>during an<br>account period.                              | It is prepared with an objective to<br>ascertain surplus or deficit<br>arising<br>from revenue incomes<br>and revenue<br>expenses<br>during an accounting<br>period. |\n| System of    | It is prepared by following Cash                                                                                                                               | It prepared by following                                                                                                                                             |\n| Account      | Basis.                                                                                                                                                         | Mercantile (Accrual) Basis.                                                                                                                                          |\n| Nature of    | It records transactions related to both                                                                                                                        | It records transactions<br>related to                                                                                                                                |\n| Transactions | capital and revenue nature.                                                                                                                                    | revenue<br>nature only.                                                                                                                                              |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_afa7c0ac": {
+    "elem_id": "table_afa7c0ac",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Not-For-Profit Organisations**",
+    "section": "**Format of Income and Expenditure Account Income and Expenditure Account**",
+    "subsection": null,
+    "raw_content": "| Basis of<br>Difference | Income and Expenditure<br>Account                                                                           | Profit and Loss Account                                                                                       |\n|------------------------|-------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------|\n| Summary                | It shows the summary of all<br>revenue, income and revenue<br>expenses of a Not-for-Profit<br>Organisation. | It shows<br>summary of all revenue<br>incomes<br>and revenue expenses of<br>a<br>profit-seeking organisation. |\n| Objective              | To ascertain Surplus or Deficit.                                                                            | To ascertain Net Profit or Net<br>Loss                                                                        |\n| Sources<br>Required    | Receipts and Payments<br>Account<br>is the<br>basis for preparing this account.                             | Trial Balance<br>is the basis for preparing<br>this account.                                                  |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_2878fa1e": {
+    "elem_id": "figure_2878fa1e",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Not-For-Profit Organisations**",
+    "section": "**Types of Funds**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_2878fa1e.png"
+  },
+  "table_d640c153": {
+    "elem_id": "table_d640c153",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Not-For-Profit Organisations**",
+    "section": "**Types of Funds**",
+    "subsection": "**Balance Sheet**",
+    "raw_content": "| Liabilities                   |         | Amount<br>Rs | Assets | Amount<br>Rs |\n|-------------------------------|---------|--------------|--------|--------------|\n| Tournament Fund               | 20,000  |              |        |              |\n| Sale of Ticket for Tournament | 10,000  |              |        |              |\n| Donation for Tournament       | 2,000   |              |        |              |\n| Less: Tournament Expenses     | (5,000) | 27,000       |        |              |\n|                               |         |              |        |              |\n|                               |         |              |        |              |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_6882bc87": {
+    "elem_id": "table_6882bc87",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Not-For-Profit Organisations**",
+    "section": "**Balance Sheet**",
+    "subsection": null,
+    "raw_content": "| Liabilities                                                                |                                     | Amount<br>Rs | Assets                                  | Amount<br>Rs |\n|----------------------------------------------------------------------------|-------------------------------------|--------------|-----------------------------------------|--------------|\n| Capital Fund                                                               | 5,00,000                            |              | Construction of Building<br>in progress | 5,00,000     |\n| Add: Construction of<br>Building in progress                               | 5,00,000                            | 10,00,000    |                                         |              |\n| Building Fund<br>Donation<br>Less: Construction of<br>Building in progress | 10,00,000<br>2,00,000<br>(5,00,000) | 7,00,000     |                                         |              |\n|                                                                            |                                     |              |                                         |              |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_ea3868cb": {
+    "elem_id": "table_ea3868cb",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Not-For-Profit Organisations**",
+    "section": "**Format of Balance Sheet**",
+    "subsection": null,
+    "raw_content": "| Liabilities                                                        |       | Amount<br>Rs | Assets                            |             | Amount<br>Rs |\n|--------------------------------------------------------------------|-------|--------------|-----------------------------------|-------------|--------------|\n| Capital Fund                                                       |       |              | Cash in Hand                      |             | * * *        |\n| (+) Surplus or                                                     | * * * |              | Cash at Bank                      |             | * * *        |\n| (–) Deficit                                                        | * * * | * * *        |                                   |             |              |\n| (+) Life Membership Fees<br>(and other items to be<br>capitalised) | ***   |              |                                   |             |              |\n|                                                                    |       |              | Fixed Assets:                     |             |              |\n| Funds (e.g. Sports Fund)                                           | * * * |              | e.g. Furniture,                   | * * *       |              |\n|                                                                    |       |              | Machinery                         |             |              |\n| (+) Donation and other                                             | * * * |              | (+) Additions                     | * * *       |              |\n| receipts for the fund                                              |       |              | ( –) Depreciation                 | * * *       |              |\n| (+) Interest or other income<br>on the fund                        | * * * | * * *        | ( –) Book-value of<br>Asset Sold  | * * *       | * * *        |\n| Creditors                                                          |       |              | Stock (e.g. Stock of Printing and |             |              |\n|                                                                    |       |              | Stationery, Stock of Medicine,    |             |              |\n|                                                                    |       |              | etc<br>at the end)                |             |              |\n| Expenses Outstanding (e.g.                                         |       |              | Prepaid expenses (Rent, Salary    |             |              |\n| Outstanding-<br>Rent, Salary and<br>other<br>expenses)             |       |              | and other expenses-               | at the end) |              |\n| Income Received in Advance (e.g.                                   |       |              | Outstanding incomes               |             |              |\n| Advance-Subscription, Locker Rent and                              |       |              | (Subscription, Locker Rent other  |             |              |\n| other incomes)                                                     |       |              | incomes-<br>at the end)           |             |              |\n|                                                                    |       |              |                                   |             |              |\n|                                                                    |       |              |                                   |             |              |\n|                                                                    |       |              |                                   |             |              |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_3d0b0313": {
+    "elem_id": "figure_3d0b0313",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Not-For-Profit Organisations**",
+    "section": "**Treatment of Some Peculiar Items and Adjustments in the Income and Expenditure Account and Balance Sheet**",
+    "subsection": "**Subscription**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_3d0b0313.png"
+  },
+  "table_60618a95": {
+    "elem_id": "table_60618a95",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Not-For-Profit Organisations**",
+    "section": "**Treatment of Some Peculiar Items and Adjustments in the Income and Expenditure Account and Balance Sheet**",
+    "subsection": "**Subscription**",
+    "raw_content": "|       | Subscription received during the year<br>(as shown in the<br>Receipt and Payments A/c) | ×××  |\n|-------|----------------------------------------------------------------------------------------|------|\n| Add:  | Subscription outstanding at the end of the year                                        | ××   |\n| Add:  | Subscription received in advance at the beginning of the year                          | ××   |\n| Less: | Subscription outstanding at the beginning of the year                                  | (××) |\n| Less: | Subscription<br>received in advance at the end of the year                             | (××) |\n|       | Subscription to be shown in the Income and Expenditure Account                         | ×××  |\n|       |                                                                                        |      |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_afd01562": {
+    "elem_id": "table_afd01562",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Not-For-Profit Organisations**",
+    "section": "**Treatment of Some Peculiar Items and Adjustments in the Income and Expenditure Account and Balance Sheet**",
+    "subsection": "**Subscription**",
+    "raw_content": "| Dr.                          |        |                                 | Cr.    |\n|------------------------------|--------|---------------------------------|--------|\n| Particulars                  | Amount | Particulars                     | Amount |\n|                              | Rs     |                                 | Rs     |\n| Outstanding Subscription A/c | ×××    | Advance Subscription A/c<br>(in | ×××    |\n| (in the<br>beginning)        |        | the beginning)                  |        |\n| Advance Subscription A/c     | ×××    |                                 |        |\n| (at the end)                 |        | Bank A/c                        | ×××    |\n| Income and Expenditure A/c   | ×××    | (Subscription received during   |        |\n|                              |        | the year)                       |        |\n| (Balancing Figure)           |        | Outstanding subscription A/c    | ×××    |\n|                              |        | (at the end)                    |        |\n|                              |        |                                 |        |\n|                              |        |                                 |        |\n|                              |        |                                 |        |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_8946b9b4": {
+    "elem_id": "figure_8946b9b4",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Not-For-Profit Organisations**",
+    "section": "**Treatment of Some Peculiar Items and Adjustments in the Income and Expenditure Account and Balance Sheet**",
+    "subsection": "**Subscription**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_8946b9b4.png"
+  },
+  "figure_fa2cf852": {
+    "elem_id": "figure_fa2cf852",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Not-For-Profit Organisations**",
+    "section": "**Treatment of Some Peculiar Items and Adjustments in the Income and Expenditure Account and Balance Sheet**",
+    "subsection": "**Sale of Old Assets**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_fa2cf852.png"
+  }
+}

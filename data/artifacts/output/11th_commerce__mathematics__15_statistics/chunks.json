@@ -1,0 +1,105 @@
+[
+  {
+    "chunk_id": "5552e5e1-df91-4147-87a5-9cf9d818160e",
+    "text": "Mean deviation about mean For ungrouped data: M.D. , where $\\overline{x}$ is the mean given by $\\overline{x} = \\frac{1}{n} \\sum_{i=1}^{n} x_i$ Mean deviation about mean For grouped data: M.D. , where $\\overline{x}$ is the mean given by $\\overline{x} = \\frac{1}{N} \\sum_{i=1}^{n} f_i x_i$ **Example:**Calculate mean deviation about mean for the following data: **Solution:** Here, assumed mean (*a*) = 25 and class size (*h*) = 10 Here, Now, Mean,",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": null,
+    "section": "**Statistics**",
+    "subsection": null,
+    "associated_elements": [
+      "formula_60e7cef4",
+      "formula_39c9b1b7",
+      "table_d57b5037",
+      "table_dad942a4",
+      "formula_6ea5fca1",
+      "formula_609531f8",
+      "formula_5271f081"
+    ],
+    "enriched_text": "This chunk explains how to calculate the mean deviation about the mean for both ungrouped and grouped data, providing formulas and an example. What is the formula for mean deviation about the mean for ungrouped data? What is the formula for mean deviation about the mean for grouped data? How is the mean calculated for grouped data when determining mean deviation?"
+  },
+  {
+    "chunk_id": "ed2aba58-24b0-4695-8dad-ff21d7920eb4",
+    "text": "Find the mean deviation about the median for the following data: 181, 29, 150, 270, 160, 16, 27, 180, 200",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": null,
+    "section": "**Example:**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk provides an example of calculating the mean deviation about the median for a given set of data. What is the first step in finding the mean deviation about the median for the given data? What is the median of the data set 181, 29, 150, 270, 160, 16, 27, 180, 200? How is the mean deviation about the median calculated after finding the median?"
+  },
+  {
+    "chunk_id": "67924362-2f40-4f9e-828c-66a949beb737",
+    "text": "Here, the number of observations is 9 and these can be arranged in ascending order as 16, 27, 29, 150, 160, 180, 181, 200, 270 Median, observation or $5^{\\text{th}}$ observation = $160$ $\\therefore M.D.(M) = \\frac{1}{9} \\sum_{i=1}^{9} \\left| x_i - M \\right|$ - The mean of the squares of the deviations from mean is called the variance and it is denoted by *s* 2. - Variance of Data: o **For ungrouped data:** (In direct method) or (In shortcut method), where is the mean. Standard deviation is the square root of variance and it is denoted by*s*. This means:",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": null,
+    "section": "**Solution:**",
+    "subsection": null,
+    "associated_elements": [
+      "formula_cc626f68",
+      "formula_7ade566f",
+      "formula_3afd638c",
+      "formula_97defa1b",
+      "formula_99b38701"
+    ],
+    "enriched_text": "This chunk explains how to calculate the median for ungrouped data and introduces the concepts of variance and standard deviation for ungrouped data using both direct and shortcut methods. How is the median calculated for a set of ungrouped data? What is variance and how is it calculated for ungrouped data using the direct method? What is standard deviation and how is it related to variance?"
+  },
+  {
+    "chunk_id": "9530d97e-94d5-479e-9ca2-829886d1f6e6",
+    "text": "The mean and standard deviations of 50 observations were calculated as 30 and 4 respectively. Later, it was found that by mistake, 13 was taken instead of 18 for one observation during the calculation. Find the correct mean and the correct standard deviation. **Solution:**It is given that, number of observations (*n*) = 50 Incorrect mean, Incorrect standard deviation (*s*) = 4 We know that i.e. $30 = \\frac{1}{50} \\sum_{i=1}^{50} x_i$ or $\\sum_{i=1}^{50} x_i = 1500$ Incorrect sum of observations = 1500 ∴Correct sum of observations = 1500 – 13 + 18 = 1505 :. Correct mean = = 30.1 Now, standard deviation, Now, correct $i=1$ - Variance of Data: - **For discrete frequency distribution:** (In direct method) or (In shortcut method), where is the mean and - Standard deviation is the square root of variance and it is denoted by σ. - Variance of Data: - o **For continuous frequency** **distribution:** (Indirect method) or *x<sup>i</sup>* = class marks of the class intervals, = mean, , *h* = width of the class intervals, , where A is the assumed mean. Standard deviation is the square root of variance and it is denoted by*s*. This means: **Example:**Find the variance and standard deviation for the following data. **Solution:** Let assumed mean, A = 35 Here, *h* = 10, N = 20 We obtain the following table from the given data. The measure of variability, which is independent of units, is called the coefficient of variation. The coefficient of variation (C.V.) is defined as C.V = , $\\overline{x} \\neq 0$ Where, σ and are standard deviation and mean of the data respectively. - For comparing the variability or dispersion of two series, we first calculate the C.Vs of each series. The series having higher C.V. is said to be more variable than the other and the series having lower C.V. is said to be more consistent than the other. - For two series with equal mean values, the series with greater standard deviation (or variance) is more variable or dispersed than the other. Also, the series with lower value of standard deviation (or variance) is said to be more consistent or less scattered than the other. **Example:**Which series, I or II, is more consistent? **Solution:** Standard deviation of series I, σ<sup>1</sup> = Standard deviation of series II, σ<sup>2</sup> = Since the mean of both the series is the same, the series with lower standard",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": null,
+    "section": "**Example:**",
+    "subsection": null,
+    "associated_elements": [
+      "formula_6497d740",
+      "formula_ab003cb0",
+      "formula_e4d71830",
+      "formula_2eb2d430",
+      "formula_bd8331e0",
+      "formula_e2b9a808",
+      "formula_48d4ec5a",
+      "formula_8ccb0253",
+      "formula_5f2a3aaf",
+      "formula_52835130",
+      "formula_7e0e0d6e",
+      "formula_53fd4f27",
+      "table_51950cad",
+      "table_929605e9",
+      "formula_ba8970fb",
+      "table_2f5c15fe"
+    ],
+    "enriched_text": "This chunk explains how to calculate the correct mean and standard deviation when an error is found in the data, and also defines variance, coefficient of variation, and how to compare consistency between datasets. How do you correct the mean and standard deviation if one observation was recorded incorrectly? What is the formula for variance in a discrete frequency distribution using the direct method? How is the coefficient of variation used to compare the consistency of two datasets with equal means?"
+  },
+  {
+    "chunk_id": "70463661-e624-4106-8864-672c929e908c",
+    "text": "is said to be more consistent or less scattered than the other. **Example:**Which series, I or II, is more consistent? **Solution:** Standard deviation of series I, σ<sup>1</sup> = Standard deviation of series II, σ<sup>2</sup> = Since the mean of both the series is the same, the series with lower standard deviation will be more consistent. Thus, series I will be more consistent.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": null,
+    "section": "**Example:**",
+    "subsection": null,
+    "associated_elements": [
+      "formula_6497d740",
+      "formula_ab003cb0",
+      "formula_e4d71830",
+      "formula_2eb2d430",
+      "formula_bd8331e0",
+      "formula_e2b9a808",
+      "formula_48d4ec5a",
+      "formula_8ccb0253",
+      "formula_5f2a3aaf",
+      "formula_52835130",
+      "formula_7e0e0d6e",
+      "formula_53fd4f27",
+      "table_51950cad",
+      "table_929605e9",
+      "formula_ba8970fb",
+      "table_2f5c15fe"
+    ],
+    "enriched_text": "This chunk explains that a series with a lower standard deviation is considered more consistent, especially when the means of the series are the same, and provides an example to illustrate this concept. What does it mean for a series to be more consistent or less scattered? How is consistency determined when comparing two series with the same mean? In the given example, which series is more consistent and why?"
+  }
+]

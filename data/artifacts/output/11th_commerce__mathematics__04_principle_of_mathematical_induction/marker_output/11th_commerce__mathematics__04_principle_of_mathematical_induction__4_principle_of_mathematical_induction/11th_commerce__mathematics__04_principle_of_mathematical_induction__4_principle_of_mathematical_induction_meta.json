@@ -1,0 +1,125 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Principle of Mathematical Induction",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          173.3203125,
+          73.86328125
+        ],
+        [
+          438.1255187988281,
+          73.86328125
+        ],
+        [
+          438.1255187988281,
+          90.16314697265625
+        ],
+        [
+          173.3203125,
+          90.16314697265625
+        ]
+      ]
+    },
+    {
+      "title": "Principle of Mathematical Induction",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          53.19140625,
+          126.9730224609375
+        ],
+        [
+          270.3119812011719,
+          126.9730224609375
+        ],
+        [
+          270.3119812011719,
+          138.9730224609375
+        ],
+        [
+          53.19140625,
+          138.9730224609375
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          102
+        ],
+        [
+          "Line",
+          16
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "Equation",
+          4
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          13
+        ],
+        [
+          "Line",
+          2
+        ],
+        [
+          "Equation",
+          1
+        ],
+        [
+          "Text",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/11th_commerce__mathematics__04_principle_of_mathematical_induction__4_principle_of_mathematical_induction"
+}

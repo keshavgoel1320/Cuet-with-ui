@@ -1,0 +1,627 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Conic Sections",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          252.2109375,
+          74.203125
+        ],
+        [
+          358.4187316894531,
+          74.203125
+        ],
+        [
+          358.4187316894531,
+          90.16314697265625
+        ],
+        [
+          252.2109375,
+          90.16314697265625
+        ]
+      ]
+    },
+    {
+      "title": "Conic sections",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          52.294921875,
+          126.85296630859375
+        ],
+        [
+          150.15599060058594,
+          126.85296630859375
+        ],
+        [
+          150.15599060058594,
+          138.85296630859375
+        ],
+        [
+          52.294921875,
+          138.85296630859375
+        ]
+      ]
+    },
+    {
+      "title": "Degenerated conics",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          52.892578125,
+          581.9730377197266
+        ],
+        [
+          180.193359375,
+          581.9730377197266
+        ],
+        [
+          180.193359375,
+          593.9730377197266
+        ],
+        [
+          52.892578125,
+          593.9730377197266
+        ]
+      ]
+    },
+    {
+      "title": "Circle",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          54.0,
+          475.27734375
+        ],
+        [
+          103.81199645996094,
+          475.27734375
+        ],
+        [
+          103.81199645996094,
+          487.623046875
+        ],
+        [
+          54.0,
+          487.623046875
+        ]
+      ]
+    },
+    {
+      "title": "Equation of a circle",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          52.892578125,
+          545.8530426025391
+        ],
+        [
+          177.56398010253906,
+          545.8530426025391
+        ],
+        [
+          177.56398010253906,
+          557.8530426025391
+        ],
+        [
+          52.892578125,
+          557.8530426025391
+        ]
+      ]
+    },
+    {
+      "title": "Parabola",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          53.7890625,
+          101.77301025390625
+        ],
+        [
+          121.83599090576172,
+          101.77301025390625
+        ],
+        [
+          121.83599090576172,
+          113.77301025390625
+        ],
+        [
+          53.7890625,
+          113.77301025390625
+        ]
+      ]
+    },
+    {
+      "title": "Standard equations of parabola",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          53.19140625,
+          270.40301513671875
+        ],
+        [
+          245.5079803466797,
+          270.40301513671875
+        ],
+        [
+          245.5079803466797,
+          282.69140625
+        ],
+        [
+          53.19140625,
+          282.69140625
+        ]
+      ]
+    },
+    {
+      "title": "Ellipse",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          53.490234375,
+          87.7330322265625
+        ],
+        [
+          109.19999694824219,
+          87.7330322265625
+        ],
+        [
+          109.19999694824219,
+          99.7734375
+        ],
+        [
+          53.490234375,
+          99.7734375
+        ]
+      ]
+    },
+    {
+      "title": "Standard equations of ellipse:",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          52.59375,
+          485.10302734375
+        ],
+        [
+          235.84800720214844,
+          485.10302734375
+        ],
+        [
+          235.84800720214844,
+          497.70703125
+        ],
+        [
+          52.59375,
+          497.70703125
+        ]
+      ]
+    },
+    {
+      "title": "Hyperbola",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          54.0,
+          136.4530029296875
+        ],
+        [
+          130.15199279785156,
+          136.4530029296875
+        ],
+        [
+          130.15199279785156,
+          148.4530029296875
+        ],
+        [
+          54.0,
+          148.4530029296875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          85
+        ],
+        [
+          "Line",
+          20
+        ],
+        [
+          "TableCell",
+          6
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          90
+        ],
+        [
+          "Line",
+          21
+        ],
+        [
+          "TableCell",
+          15
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          151
+        ],
+        [
+          "Line",
+          21
+        ],
+        [
+          "TableCell",
+          9
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Equation",
+          2
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          162
+        ],
+        [
+          "Line",
+          32
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Figure",
+          2
+        ],
+        [
+          "Equation",
+          1
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          173
+        ],
+        [
+          "Line",
+          32
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "Figure",
+          2
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          118
+        ],
+        [
+          "Line",
+          27
+        ],
+        [
+          "TableCell",
+          20
+        ],
+        [
+          "ListItem",
+          8
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          165
+        ],
+        [
+          "TableCell",
+          32
+        ],
+        [
+          "Line",
+          28
+        ],
+        [
+          "Equation",
+          4
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          153
+        ],
+        [
+          "Line",
+          40
+        ],
+        [
+          "ListItem",
+          12
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          196
+        ],
+        [
+          "Line",
+          39
+        ],
+        [
+          "ListItem",
+          8
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "Equation",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/11th_commerce__mathematics__11_conic_sections__11_conic_sections"
+}

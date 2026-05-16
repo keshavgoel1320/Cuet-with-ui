@@ -1,0 +1,267 @@
+{
+  "table_of_contents": [
+    {
+      "title": "CHAPTER 7",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          276.1700134277344,
+          76.0595703125
+        ],
+        [
+          355.62109375,
+          76.0595703125
+        ],
+        [
+          355.62109375,
+          90.67950439453125
+        ],
+        [
+          276.1700134277344,
+          90.67950439453125
+        ]
+      ]
+    },
+    {
+      "title": "EMPLOYMENT: GROWTH, INFORMALISATION AND \nOTHER ISSUES",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          137.359375,
+          108.79949951171875
+        ],
+        [
+          495.4007263183594,
+          108.79949951171875
+        ],
+        [
+          495.4007263183594,
+          139.03948974609375
+        ],
+        [
+          137.359375,
+          139.03948974609375
+        ]
+      ]
+    },
+    {
+      "title": "Two Types of Unemployment",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          74.66399383544922,
+          310.8782958984375
+        ],
+        [
+          240.98001098632812,
+          310.8782958984375
+        ],
+        [
+          240.98001098632812,
+          323.150390625
+        ],
+        [
+          74.66399383544922,
+          323.150390625
+        ]
+      ]
+    },
+    {
+      "title": "Causes Responsible for Increasing Unemployment in India",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          74.5,
+          464.3782958984375
+        ],
+        [
+          392.2439880371094,
+          464.3782958984375
+        ],
+        [
+          392.2439880371094,
+          476.4914855957031
+        ],
+        [
+          74.5,
+          476.4914855957031
+        ]
+      ]
+    },
+    {
+      "title": "Economic Consequences of Unemployment",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          74.66399383544922,
+          76.24822998046875
+        ],
+        [
+          312.1800231933594,
+          76.24822998046875
+        ],
+        [
+          312.1800231933594,
+          88.3614501953125
+        ],
+        [
+          74.66399383544922,
+          88.3614501953125
+        ]
+      ]
+    },
+    {
+      "title": "Steps to Solve the Problem of Unemployment",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          73.91796875,
+          216.255859375
+        ],
+        [
+          322.4880065917969,
+          216.255859375
+        ],
+        [
+          322.4880065917969,
+          229.84149169921875
+        ],
+        [
+          73.91796875,
+          229.84149169921875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          87
+        ],
+        [
+          "Line",
+          28
+        ],
+        [
+          "ListItem",
+          10
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Equation",
+          1
+        ],
+        [
+          "Text",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          134
+        ],
+        [
+          "Line",
+          43
+        ],
+        [
+          "ListItem",
+          15
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          107
+        ],
+        [
+          "Line",
+          28
+        ],
+        [
+          "ListItem",
+          13
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/12th_commerce__economics__07_unit_iii_employment_growth_informalisation_and_other_issues__7_unit_iii_employment_growth_informalisation_and_other_issues"
+}

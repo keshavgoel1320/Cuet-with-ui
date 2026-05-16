@@ -1,0 +1,438 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Mathematical Reasoning",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          213.9609375,
+          73.4765625
+        ],
+        [
+          396.2372131347656,
+          73.4765625
+        ],
+        [
+          396.2372131347656,
+          90.4921875
+        ],
+        [
+          213.9609375,
+          90.4921875
+        ]
+      ]
+    },
+    {
+      "title": "Mathematically Acceptable Statement",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          51.99609375,
+          140.89300537109375
+        ],
+        [
+          280.30078125,
+          140.89300537109375
+        ],
+        [
+          280.30078125,
+          152.89300537109375
+        ],
+        [
+          51.99609375,
+          152.89300537109375
+        ]
+      ]
+    },
+    {
+      "title": "Negations of Statements",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          53.19140625,
+          186.133056640625
+        ],
+        [
+          204.99609375,
+          186.133056640625
+        ],
+        [
+          204.99609375,
+          198.133056640625
+        ],
+        [
+          53.19140625,
+          198.133056640625
+        ]
+      ]
+    },
+    {
+      "title": "Compound Statement",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          53.490234375,
+          452.84765625
+        ],
+        [
+          191.05198669433594,
+          452.84765625
+        ],
+        [
+          191.05198669433594,
+          465.30303955078125
+        ],
+        [
+          53.490234375,
+          465.30303955078125
+        ]
+      ]
+    },
+    {
+      "title": "Connectives in Compound Statements",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          53.19140625,
+          635.765625
+        ],
+        [
+          279.4920349121094,
+          635.765625
+        ],
+        [
+          279.4920349121094,
+          648.0930328369141
+        ],
+        [
+          53.19140625,
+          648.0930328369141
+        ]
+      ]
+    },
+    {
+      "title": "Rules regarding the connector \"And\"",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          53.7890625,
+          73.4765625
+        ],
+        [
+          273.7265625,
+          73.4765625
+        ],
+        [
+          273.7265625,
+          85.572998046875
+        ],
+        [
+          53.7890625,
+          85.572998046875
+        ]
+      ]
+    },
+    {
+      "title": "Rules regarding the connector \"Or\"",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          54.0,
+          214.2421875
+        ],
+        [
+          264.7919921875,
+          214.2421875
+        ],
+        [
+          264.7919921875,
+          226.24298095703125
+        ],
+        [
+          54.0,
+          226.24298095703125
+        ]
+      ]
+    },
+    {
+      "title": "Types of \"Or\"",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          54.0,
+          354.7830505371094
+        ],
+        [
+          145.529296875,
+          354.7830505371094
+        ],
+        [
+          145.529296875,
+          366.7830505371094
+        ],
+        [
+          54.0,
+          366.7830505371094
+        ]
+      ]
+    },
+    {
+      "title": "Quantifiers in Compound Statements",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          53.19140625,
+          537.4530334472656
+        ],
+        [
+          275.31201171875,
+          537.4530334472656
+        ],
+        [
+          275.31201171875,
+          549.4530334472656
+        ],
+        [
+          53.19140625,
+          549.4530334472656
+        ]
+      ]
+    },
+    {
+      "title": "Validity of \"If-then\" and \"If and only if\" statements",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          53.7890625,
+          706.0730438232422
+        ],
+        [
+          346.1960144042969,
+          706.0730438232422
+        ],
+        [
+          346.1960144042969,
+          718.0730438232422
+        ],
+        [
+          53.7890625,
+          718.0730438232422
+        ]
+      ]
+    },
+    {
+      "title": "Validity of \"If-then\" and \"If and only if\" statements",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          53.7890625,
+          512.40234375
+        ],
+        [
+          346.1960144042969,
+          512.40234375
+        ],
+        [
+          346.1960144042969,
+          527.09765625
+        ],
+        [
+          53.7890625,
+          527.09765625
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          77
+        ],
+        [
+          "Line",
+          22
+        ],
+        [
+          "Text",
+          18
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          121
+        ],
+        [
+          "Line",
+          37
+        ],
+        [
+          "Text",
+          17
+        ],
+        [
+          "ListItem",
+          7
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          184
+        ],
+        [
+          "Line",
+          40
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "ListItem",
+          6
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "ListGroup",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          267
+        ],
+        [
+          "Line",
+          29
+        ],
+        [
+          "ListItem",
+          17
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "Equation",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          105
+        ],
+        [
+          "Line",
+          10
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "Equation",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/11th_commerce__mathematics__14_mathematical_reasoning__14_mathematical_reasoning"
+}

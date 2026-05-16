@@ -1,0 +1,859 @@
+{
+  "table_of_contents": [
+    {
+      "title": "CHAPTER 2",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          247.072265625,
+          80.69000244140625
+        ],
+        [
+          336.32000732421875,
+          80.69000244140625
+        ],
+        [
+          336.32000732421875,
+          95.69000244140625
+        ],
+        [
+          247.072265625,
+          95.69000244140625
+        ]
+      ]
+    },
+    {
+      "title": "THEORY BASE OF ACCOUNTING",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          167.04296875,
+          119.69000244140625
+        ],
+        [
+          416.7350158691406,
+          119.69000244140625
+        ],
+        [
+          416.7350158691406,
+          134.69000244140625
+        ],
+        [
+          167.04296875,
+          134.69000244140625
+        ]
+      ]
+    },
+    {
+      "title": "Theory Base of Accounting",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          83.54399871826172,
+          188.74798583984375
+        ],
+        [
+          245.69601440429688,
+          188.74798583984375
+        ],
+        [
+          245.69601440429688,
+          201.0439453125
+        ],
+        [
+          83.54399871826172,
+          201.0439453125
+        ]
+      ]
+    },
+    {
+      "title": "Basic Accounting Concepts and Conventions",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          83.54399871826172,
+          399.3780212402344
+        ],
+        [
+          337.8440246582031,
+          399.3780212402344
+        ],
+        [
+          337.8440246582031,
+          411.5439453125
+        ],
+        [
+          83.54399871826172,
+          411.5439453125
+        ]
+      ]
+    },
+    {
+      "title": "Various Accounting Concepts and Conventions are as follows:",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          77.9921875,
+          550.238037109375
+        ],
+        [
+          406.4880065917969,
+          550.238037109375
+        ],
+        [
+          406.4880065917969,
+          562.238037109375
+        ],
+        [
+          77.9921875,
+          562.238037109375
+        ]
+      ]
+    },
+    {
+      "title": "Business Entity Concept",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          83.54399871826172,
+          580.9306640625
+        ],
+        [
+          231.66799926757812,
+          580.9306640625
+        ],
+        [
+          231.66799926757812,
+          593.3782501220703
+        ],
+        [
+          83.54399871826172,
+          593.3782501220703
+        ]
+      ]
+    },
+    {
+      "title": "Money Measurement Concept",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          83.54399871826172,
+          139.66802978515625
+        ],
+        [
+          265.0520324707031,
+          139.66802978515625
+        ],
+        [
+          265.0520324707031,
+          151.728271484375
+        ],
+        [
+          83.54399871826172,
+          151.728271484375
+        ]
+      ]
+    },
+    {
+      "title": "Going Concern Concept",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          83.54399871826172,
+          260.53802490234375
+        ],
+        [
+          229.029296875,
+          260.53802490234375
+        ],
+        [
+          229.029296875,
+          272.5982666015625
+        ],
+        [
+          83.54399871826172,
+          272.5982666015625
+        ]
+      ]
+    },
+    {
+      "title": "Accounting Period Concept",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          62.27734375,
+          395.9208984375
+        ],
+        [
+          226.82809448242188,
+          395.9208984375
+        ],
+        [
+          226.82809448242188,
+          408.1915283203125
+        ],
+        [
+          62.27734375,
+          408.1915283203125
+        ]
+      ]
+    },
+    {
+      "title": "Cost Concept",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          45.107421875,
+          566.5082397460938
+        ],
+        [
+          134.87704467773438,
+          566.5082397460938
+        ],
+        [
+          134.87704467773438,
+          578.5684814453125
+        ],
+        [
+          45.107421875,
+          578.5684814453125
+        ]
+      ]
+    },
+    {
+      "title": "Dual Aspect Concept",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          83.54399871826172,
+          139.3740234375
+        ],
+        [
+          214.25601196289062,
+          139.3740234375
+        ],
+        [
+          214.25601196289062,
+          151.728271484375
+        ],
+        [
+          83.54399871826172,
+          151.728271484375
+        ]
+      ]
+    },
+    {
+      "title": "Revenue Recognition Concept",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          83.54399871826172,
+          260.53802490234375
+        ],
+        [
+          261.40399169921875,
+          260.53802490234375
+        ],
+        [
+          261.40399169921875,
+          272.5982666015625
+        ],
+        [
+          83.54399871826172,
+          272.5982666015625
+        ]
+      ]
+    },
+    {
+      "title": "Matching Concept",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          83.54399871826172,
+          472.3580322265625
+        ],
+        [
+          199.0399932861328,
+          472.3580322265625
+        ],
+        [
+          199.0399932861328,
+          484.41827392578125
+        ],
+        [
+          83.54399871826172,
+          484.41827392578125
+        ]
+      ]
+    },
+    {
+      "title": "Consistency Concept",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          83.54399871826172,
+          653.1080169677734
+        ],
+        [
+          215.85202026367188,
+          653.1080169677734
+        ],
+        [
+          215.85202026367188,
+          665.1682586669922
+        ],
+        [
+          83.54399871826172,
+          665.1682586669922
+        ]
+      ]
+    },
+    {
+      "title": "Full Disclosure Concept",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          71.298828125,
+          184.3114013671875
+        ],
+        [
+          219.95892333984375,
+          184.3114013671875
+        ],
+        [
+          219.95892333984375,
+          196.37164306640625
+        ],
+        [
+          71.298828125,
+          196.37164306640625
+        ]
+      ]
+    },
+    {
+      "title": "Conservatism Concept",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          61.026973724365234,
+          320.15667724609375
+        ],
+        [
+          198.36297607421875,
+          320.15667724609375
+        ],
+        [
+          198.36297607421875,
+          332.2169189453125
+        ],
+        [
+          61.026973724365234,
+          332.2169189453125
+        ]
+      ]
+    },
+    {
+      "title": "Materiality Concept",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          61.026973724365234,
+          490.5235900878906
+        ],
+        [
+          186.24295043945312,
+          490.5235900878906
+        ],
+        [
+          186.24295043945312,
+          502.5838317871094
+        ],
+        [
+          61.026973724365234,
+          502.5838317871094
+        ]
+      ]
+    },
+    {
+      "title": "Objectivity Concept",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          48.599609375,
+          636.9026641845703
+        ],
+        [
+          173.63389587402344,
+          636.9026641845703
+        ],
+        [
+          173.63389587402344,
+          649.1787109375
+        ],
+        [
+          48.599609375,
+          649.1787109375
+        ]
+      ]
+    },
+    {
+      "title": "Accounting Standards",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          110.5859375,
+          434.15283203125
+        ],
+        [
+          249.81204223632812,
+          434.15283203125
+        ],
+        [
+          249.81204223632812,
+          446.1980285644531
+        ],
+        [
+          110.5859375,
+          446.1980285644531
+        ]
+      ]
+    },
+    {
+      "title": "Usefulness and Significance of Accounting Standards",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          114.66015625,
+          644.7828216552734
+        ],
+        [
+          411.49609375,
+          644.7828216552734
+        ],
+        [
+          411.49609375,
+          656.8280029296875
+        ],
+        [
+          114.66015625,
+          656.8280029296875
+        ]
+      ]
+    },
+    {
+      "title": "Need of International Financial Reporting Standards (IFRS)",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          79.15625,
+          159.468017578125
+        ],
+        [
+          418.4520263671875,
+          159.468017578125
+        ],
+        [
+          418.4520263671875,
+          171.853515625
+        ],
+        [
+          79.15625,
+          171.853515625
+        ]
+      ]
+    },
+    {
+      "title": "Goods and Service Tax",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          78.57421875,
+          299.7158203125
+        ],
+        [
+          219.66000366210938,
+          299.7158203125
+        ],
+        [
+          219.66000366210938,
+          311.958251953125
+        ],
+        [
+          78.57421875,
+          311.958251953125
+        ]
+      ]
+    },
+    {
+      "title": "Characteristics of GST",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          97.19921875,
+          571.0634765625
+        ],
+        [
+          236.2880096435547,
+          571.0634765625
+        ],
+        [
+          236.2880096435547,
+          583.1782836914062
+        ],
+        [
+          97.19921875,
+          583.1782836914062
+        ]
+      ]
+    },
+    {
+      "title": "Advantages of GST",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          96.326171875,
+          751.3840255737305
+        ],
+        [
+          218.74398803710938,
+          751.3840255737305
+        ],
+        [
+          218.74398803710938,
+          763.4442672729492
+        ],
+        [
+          96.326171875,
+          763.4442672729492
+        ]
+      ]
+    },
+    {
+      "title": "GST Set Off Procedure",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          97.19921875,
+          278.3369140625
+        ],
+        [
+          239.1920166015625,
+          278.3369140625
+        ],
+        [
+          239.1920166015625,
+          291.1982421875
+        ],
+        [
+          97.19921875,
+          291.1982421875
+        ]
+      ]
+    },
+    {
+      "title": "Applicability of GST",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          96.6171875,
+          402.087890625
+        ],
+        [
+          225.2239990234375,
+          402.087890625
+        ],
+        [
+          225.2239990234375,
+          414.1982727050781
+        ],
+        [
+          96.6171875,
+          414.1982727050781
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          48
+        ],
+        [
+          "Line",
+          20
+        ],
+        [
+          "SectionHeader",
+          6
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "ListItem",
+          3
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          19
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          4
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          50
+        ],
+        [
+          "Line",
+          23
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "SectionHeader",
+          4
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          43
+        ],
+        [
+          "Line",
+          20
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          4
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          49
+        ],
+        [
+          "Line",
+          19
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          90
+        ],
+        [
+          "Line",
+          28
+        ],
+        [
+          "ListItem",
+          15
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "Text",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          78
+        ],
+        [
+          "Line",
+          24
+        ],
+        [
+          "ListItem",
+          17
+        ],
+        [
+          "TableCell",
+          16
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "Text",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/11th_commerce__accountancy__02_theory_base_of_accounting__2_theory_base_of_accounting"
+}

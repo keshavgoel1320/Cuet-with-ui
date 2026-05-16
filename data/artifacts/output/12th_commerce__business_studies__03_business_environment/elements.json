@@ -1,0 +1,79 @@
+{
+  "figure_570b5328": {
+    "elem_id": "figure_570b5328",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Features / Characteristics of Business Environment**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_570b5328.png"
+  },
+  "figure_3c833d2b": {
+    "elem_id": "figure_3c833d2b",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Features / Characteristics of Business Environment**",
+    "section": "**Importance of Business Environment**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_3c833d2b.png"
+  },
+  "figure_8d32582a": {
+    "elem_id": "figure_8d32582a",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Dimensions of Business Environment / Components of Business Environment / Factors Affecting Business**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_8d32582a.png"
+  },
+  "table_56df64b7": {
+    "elem_id": "table_56df64b7",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Dimensions of Business Environment / Components of Business Environment / Factors Affecting Business**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Dimension     | Consists of               | Example                      |\n|---------------|---------------------------|------------------------------|\n| Economic      | Changes in economic       | Interest rate, income, stock |\n|               | variables                 | market indices               |\n| Social        | Social forces             | Customs, traditions,         |\n|               |                           | religious celebrations       |\n| Technological | Technological changes and | Technology used in the       |\n|               | improvements              | production of a product      |\n|               |                           | becoming obsolete            |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_baa9c23f": {
+    "elem_id": "table_baa9c23f",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Dimensions of Business Environment / Components of Business Environment / Factors Affecting Business**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Legal     | Laws passed by the        | Laws such as Companies        |\n|-----------|---------------------------|-------------------------------|\n|           | government                | Act<br>and<br>Trade Union Act |\n| Political | Changes in political      | A change in the               |\n|           | conditions and situations | government<br>bringing a      |\n|           |                           | change in rules and policies  |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_fdf05138": {
+    "elem_id": "figure_fdf05138",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Dimensions of Business Environment / Components of Business Environment / Factors Affecting Business**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_fdf05138.png"
+  },
+  "table_51ae77d1": {
+    "elem_id": "table_51ae77d1",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Economic Environment in India at the Time of Independence**",
+    "section": "**Major Objectives of Development Plans in India**",
+    "subsection": null,
+    "raw_content": "| Objective         | Meaning                                     |  |\n|-------------------|---------------------------------------------|--|\n|                   | Increase in the GDP i.e.,<br>over time a    |  |\n| Rapid economic    | continuous increase in the market value of  |  |\n| growth            | the goods and services produced in the      |  |\n|                   | economy during an accounting year           |  |\n|                   | Discouraging imports of those goods that    |  |\n| Self-reliance     | could be produced domestically              |  |\n|                   | Equitable distribution of GDP such that     |  |\n| Equity            | the benefits of higher growth are shared by |  |\n|                   | all sections of society                     |  |\n| Socialist pattern | Focus on equality and overall welfare       |  |",
+    "caption": null,
+    "file_path": null
+  }
+}

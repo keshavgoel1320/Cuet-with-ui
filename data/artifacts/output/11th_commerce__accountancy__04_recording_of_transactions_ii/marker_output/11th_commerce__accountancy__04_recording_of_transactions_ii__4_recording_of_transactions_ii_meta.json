@@ -1,0 +1,722 @@
+{
+  "table_of_contents": [
+    {
+      "title": "CHAPTER 4",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          383.17578125,
+          77.34716796875
+        ],
+        [
+          458.82421875,
+          77.34716796875
+        ],
+        [
+          458.82421875,
+          92.34716796875
+        ],
+        [
+          383.17578125,
+          92.34716796875
+        ]
+      ]
+    },
+    {
+      "title": "RECORDING OFTRANSACTIONS \u2013 II",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          300.94921875,
+          103.14718627929688
+        ],
+        [
+          538.9450073242188,
+          103.14718627929688
+        ],
+        [
+          538.9450073242188,
+          118.14718627929688
+        ],
+        [
+          300.94921875,
+          118.14718627929688
+        ]
+      ]
+    },
+    {
+      "title": "Subsidiary Book",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          93.73828125,
+          149.291015625
+        ],
+        [
+          195.72801208496094,
+          149.291015625
+        ],
+        [
+          195.72801208496094,
+          162.3377685546875
+        ],
+        [
+          93.73828125,
+          162.3377685546875
+        ]
+      ]
+    },
+    {
+      "title": "Advantages of Subsidiary Books",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          94.34400177001953,
+          395.0482482910156
+        ],
+        [
+          274.54400634765625,
+          395.0482482910156
+        ],
+        [
+          274.54400634765625,
+          408.294921875
+        ],
+        [
+          94.34400177001953,
+          408.294921875
+        ]
+      ]
+    },
+    {
+      "title": "Cash Book \u2013 Book of Original Entry (Journal) and Principal Book (Ledger)",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          94.34400939941406,
+          329.7383117675781
+        ],
+        [
+          491.0480651855469,
+          329.7383117675781
+        ],
+        [
+          491.0480651855469,
+          343.3984375
+        ],
+        [
+          94.34400939941406,
+          343.3984375
+        ]
+      ]
+    },
+    {
+      "title": "Meaning",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          94.34400939941406,
+          459.00830078125
+        ],
+        [
+          157.447998046875,
+          459.00830078125
+        ],
+        [
+          157.447998046875,
+          472.0177917480469
+        ],
+        [
+          94.34400939941406,
+          472.0177917480469
+        ]
+      ]
+    },
+    {
+      "title": "Simple Cash Book",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          94.1494140625,
+          77.0882568359375
+        ],
+        [
+          203.5279998779297,
+          77.0882568359375
+        ],
+        [
+          203.5279998779297,
+          90.09774780273438
+        ],
+        [
+          94.1494140625,
+          90.09774780273438
+        ]
+      ]
+    },
+    {
+      "title": "Simple Cash Book",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          295.193359375,
+          118.443359375
+        ],
+        [
+          388.931640625,
+          118.443359375
+        ],
+        [
+          388.931640625,
+          131.37777709960938
+        ],
+        [
+          295.193359375,
+          131.37777709960938
+        ]
+      ]
+    },
+    {
+      "title": "Two Column Cash Book",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          94.34400177001953,
+          309.3382873535156
+        ],
+        [
+          234.47596740722656,
+          309.3382873535156
+        ],
+        [
+          234.47596740722656,
+          322.3477783203125
+        ],
+        [
+          94.34400177001953,
+          322.3477783203125
+        ]
+      ]
+    },
+    {
+      "title": "Cash Book",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          350.28515625,
+          372.26776123046875
+        ],
+        [
+          406.19921875,
+          372.26776123046875
+        ],
+        [
+          406.19921875,
+          384.26776123046875
+        ],
+        [
+          350.28515625,
+          384.26776123046875
+        ]
+      ]
+    },
+    {
+      "title": "Purchases Book",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          89.30400085449219,
+          77.0882568359375
+        ],
+        [
+          192.84800720214844,
+          77.0882568359375
+        ],
+        [
+          192.84800720214844,
+          90.09774780273438
+        ],
+        [
+          89.30400085449219,
+          90.09774780273438
+        ]
+      ]
+    },
+    {
+      "title": "Purchases Book",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          322.7392578125,
+          138.5234375
+        ],
+        [
+          404.5580139160156,
+          138.5234375
+        ],
+        [
+          404.5580139160156,
+          152.01776123046875
+        ],
+        [
+          322.7392578125,
+          152.01776123046875
+        ]
+      ]
+    },
+    {
+      "title": "Purchases Return Book",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          94.34400177001953,
+          292.7782897949219
+        ],
+        [
+          231.3319854736328,
+          292.7782897949219
+        ],
+        [
+          231.3319854736328,
+          305.78778076171875
+        ],
+        [
+          94.34400177001953,
+          305.78778076171875
+        ]
+      ]
+    },
+    {
+      "title": "Purchases Return Book",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          328.083984375,
+          340.46775817871094
+        ],
+        [
+          448.3219909667969,
+          340.46775817871094
+        ],
+        [
+          448.3219909667969,
+          352.46775817871094
+        ],
+        [
+          328.083984375,
+          352.46775817871094
+        ]
+      ]
+    },
+    {
+      "title": "Sales Book",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          94.1494140625,
+          77.0882568359375
+        ],
+        [
+          166.6999969482422,
+          77.0882568359375
+        ],
+        [
+          166.6999969482422,
+          90.09774780273438
+        ],
+        [
+          94.1494140625,
+          90.09774780273438
+        ]
+      ]
+    },
+    {
+      "title": "Sales Book",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          336.306640625,
+          119.31640625
+        ],
+        [
+          391.6100158691406,
+          119.31640625
+        ],
+        [
+          391.6100158691406,
+          131.37777709960938
+        ],
+        [
+          336.306640625,
+          131.37777709960938
+        ]
+      ]
+    },
+    {
+      "title": "Sales Return Book",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          94.34400177001953,
+          272.1182556152344
+        ],
+        [
+          205.4239959716797,
+          272.1182556152344
+        ],
+        [
+          205.4239959716797,
+          285.12774658203125
+        ],
+        [
+          94.34400177001953,
+          285.12774658203125
+        ]
+      ]
+    },
+    {
+      "title": "Sales Return Book",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          314.5166015625,
+          314.4277648925781
+        ],
+        [
+          409.0771484375,
+          314.4277648925781
+        ],
+        [
+          409.0771484375,
+          326.4277648925781
+        ],
+        [
+          314.5166015625,
+          326.4277648925781
+        ]
+      ]
+    },
+    {
+      "title": "Journal Proper",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          94.34400177001953,
+          467.080078125
+        ],
+        [
+          188.9239959716797,
+          467.080078125
+        ],
+        [
+          188.9239959716797,
+          480.1777572631836
+        ],
+        [
+          94.34400177001953,
+          480.1777572631836
+        ]
+      ]
+    },
+    {
+      "title": "Bills Receivable Book",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          94.34400177001953,
+          191.197265625
+        ],
+        [
+          222.7159881591797,
+          191.197265625
+        ],
+        [
+          222.7159881591797,
+          204.48776245117188
+        ],
+        [
+          94.34400177001953,
+          204.48776245117188
+        ]
+      ]
+    },
+    {
+      "title": "Bills Payable Book",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          94.34400177001953,
+          233.5982666015625
+        ],
+        [
+          206.4199981689453,
+          233.5982666015625
+        ],
+        [
+          206.4199981689453,
+          246.60775756835938
+        ],
+        [
+          94.34400177001953,
+          246.60775756835938
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          55
+        ],
+        [
+          "Line",
+          19
+        ],
+        [
+          "ListItem",
+          13
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Text",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          46
+        ],
+        [
+          "Line",
+          11
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "TableCell",
+          90
+        ],
+        [
+          "Span",
+          85
+        ],
+        [
+          "Line",
+          20
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "Table",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "TableCell",
+          72
+        ],
+        [
+          "Span",
+          55
+        ],
+        [
+          "Line",
+          23
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "Table",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "TableCell",
+          72
+        ],
+        [
+          "Span",
+          60
+        ],
+        [
+          "Line",
+          25
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "Table",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          41
+        ],
+        [
+          "Line",
+          10
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/11th_commerce__accountancy__04_recording_of_transactions_ii__4_recording_of_transactions_ii"
+}

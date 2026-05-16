@@ -1,0 +1,956 @@
+{
+  "table_of_contents": [
+    {
+      "title": "CHAPTER 8",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          283.88671875,
+          77.1795654296875
+        ],
+        [
+          358.5899963378906,
+          77.1795654296875
+        ],
+        [
+          358.5899963378906,
+          92.1795654296875
+        ],
+        [
+          283.88671875,
+          92.1795654296875
+        ]
+      ]
+    },
+    {
+      "title": "BILLS OF EXCHANGE",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          255.0,
+          103.21954345703125
+        ],
+        [
+          389.970703125,
+          103.21954345703125
+        ],
+        [
+          389.970703125,
+          118.21954345703125
+        ],
+        [
+          255.0,
+          118.21954345703125
+        ]
+      ]
+    },
+    {
+      "title": "Negotiable Instruments",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          94.31999969482422,
+          149.2734375
+        ],
+        [
+          238.9199981689453,
+          149.2734375
+        ],
+        [
+          238.9199981689453,
+          162.1263427734375
+        ],
+        [
+          94.31999969482422,
+          162.1263427734375
+        ]
+      ]
+    },
+    {
+      "title": "Types of Negotiable Instruments",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          94.31999969482422,
+          253.801025390625
+        ],
+        [
+          283.3080139160156,
+          253.801025390625
+        ],
+        [
+          283.3080139160156,
+          266.5115966796875
+        ],
+        [
+          94.31999969482422,
+          266.5115966796875
+        ]
+      ]
+    },
+    {
+      "title": "Bills of Exchange",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          94.31999969482422,
+          382.46484375
+        ],
+        [
+          202.0078125,
+          382.46484375
+        ],
+        [
+          202.0078125,
+          395.51165771484375
+        ],
+        [
+          94.31999969482422,
+          395.51165771484375
+        ]
+      ]
+    },
+    {
+      "title": "\u2022 Meaning",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          120.7265625,
+          404.9950866699219
+        ],
+        [
+          185.8679962158203,
+          404.9950866699219
+        ],
+        [
+          185.8679962158203,
+          417.84417724609375
+        ],
+        [
+          120.7265625,
+          417.84417724609375
+        ]
+      ]
+    },
+    {
+      "title": "\u2022 Parties involved in Bills of Exchange",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          121.32421875,
+          510.715087890625
+        ],
+        [
+          318.55078125,
+          510.715087890625
+        ],
+        [
+          318.55078125,
+          523.5641784667969
+        ],
+        [
+          121.32421875,
+          523.5641784667969
+        ]
+      ]
+    },
+    {
+      "title": "Promissory Note",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          94.130859375,
+          119.76104736328125
+        ],
+        [
+          199.7279815673828,
+          119.76104736328125
+        ],
+        [
+          199.7279815673828,
+          132.64453125
+        ],
+        [
+          94.130859375,
+          132.64453125
+        ]
+      ]
+    },
+    {
+      "title": "\u2022 Meaning",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          121.623046875,
+          141.955078125
+        ],
+        [
+          185.8679962158203,
+          141.955078125
+        ],
+        [
+          185.8679962158203,
+          154.80419921875
+        ],
+        [
+          121.623046875,
+          154.80419921875
+        ]
+      ]
+    },
+    {
+      "title": "\u2022 Parties involved in Promissory Note",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          121.921875,
+          247.675048828125
+        ],
+        [
+          315.7440185546875,
+          247.675048828125
+        ],
+        [
+          315.7440185546875,
+          260.524169921875
+        ],
+        [
+          121.921875,
+          260.524169921875
+        ]
+      ]
+    },
+    {
+      "title": "Accounting Treatment for Bills of Exchange and Promissory Note",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          94.31999969482422,
+          418.81640625
+        ],
+        [
+          455.0880432128906,
+          418.81640625
+        ],
+        [
+          455.0880432128906,
+          432.1116638183594
+        ],
+        [
+          94.31999969482422,
+          432.1116638183594
+        ]
+      ]
+    },
+    {
+      "title": "\u2022 Case I: When bill is retained by the drawer till maturity and honoured",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          122.4000015258789,
+          441.5950927734375
+        ],
+        [
+          508.0078125,
+          441.5950927734375
+        ],
+        [
+          508.0078125,
+          454.4441833496094
+        ],
+        [
+          122.4000015258789,
+          454.4441833496094
+        ]
+      ]
+    },
+    {
+      "title": "\u2022 Case II: When bill is retained by the drawer till maturity and dishonoured",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          121.921875,
+          76.95703125
+        ],
+        [
+          523.6439819335938,
+          76.95703125
+        ],
+        [
+          523.6439819335938,
+          90.3642578125
+        ],
+        [
+          121.921875,
+          90.3642578125
+        ]
+      ]
+    },
+    {
+      "title": "Discounting of the Bill and Promissory Note",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          94.31999969482422,
+          343.4410705566406
+        ],
+        [
+          343.0080261230469,
+          343.4410705566406
+        ],
+        [
+          343.0080261230469,
+          356.1516418457031
+        ],
+        [
+          94.31999969482422,
+          356.1516418457031
+        ]
+      ]
+    },
+    {
+      "title": "\u2022 Case I: When the bill is discounted and honoured",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          126.0,
+          365.635009765625
+        ],
+        [
+          399.234375,
+          365.635009765625
+        ],
+        [
+          399.234375,
+          378.4841003417969
+        ],
+        [
+          126.0,
+          378.4841003417969
+        ]
+      ]
+    },
+    {
+      "title": "\u2022 Case II: When the bill is discounted and dishonoured",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          122.4000015258789,
+          77.34375
+        ],
+        [
+          412.3828125,
+          77.34375
+        ],
+        [
+          412.3828125,
+          90.3642578125
+        ],
+        [
+          122.4000015258789,
+          90.3642578125
+        ]
+      ]
+    },
+    {
+      "title": "Endorsement of the bill",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          94.31999969482422,
+          440.64105224609375
+        ],
+        [
+          235.92001342773438,
+          440.64105224609375
+        ],
+        [
+          235.92001342773438,
+          453.35162353515625
+        ],
+        [
+          94.31999969482422,
+          453.35162353515625
+        ]
+      ]
+    },
+    {
+      "title": "\u2022 Case I: When the bill is endorsed and honoured",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          112.359375,
+          462.8351135253906
+        ],
+        [
+          368.15625,
+          462.8351135253906
+        ],
+        [
+          368.15625,
+          475.6842041015625
+        ],
+        [
+          112.359375,
+          475.6842041015625
+        ]
+      ]
+    },
+    {
+      "title": "\u2022 Case II: When the bill is endorsed and dishonoured",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          111.76171875,
+          286.3150939941406
+        ],
+        [
+          385.48828125,
+          286.3150939941406
+        ],
+        [
+          385.48828125,
+          299.1641845703125
+        ],
+        [
+          111.76171875,
+          299.1641845703125
+        ]
+      ]
+    },
+    {
+      "title": "Bill sent for collection",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          94.31999969482422,
+          76.44110107421875
+        ],
+        [
+          228.7320098876953,
+          76.44110107421875
+        ],
+        [
+          228.7320098876953,
+          89.15167236328125
+        ],
+        [
+          94.31999969482422,
+          89.15167236328125
+        ]
+      ]
+    },
+    {
+      "title": "\u2022 Case I: When the bill is sent for collection and honoured",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          121.921875,
+          98.63507080078125
+        ],
+        [
+          435.4439697265625,
+          98.63507080078125
+        ],
+        [
+          435.4439697265625,
+          111.48419189453125
+        ],
+        [
+          121.921875,
+          111.48419189453125
+        ]
+      ]
+    },
+    {
+      "title": "\u2022 Case II: When bill is sent for collection and is dishonoured",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          121.921875,
+          393.3551025390625
+        ],
+        [
+          442.265625,
+          393.3551025390625
+        ],
+        [
+          442.265625,
+          406.2041931152344
+        ],
+        [
+          121.921875,
+          406.2041931152344
+        ]
+      ]
+    },
+    {
+      "title": "Rebate \u2013 Payment of bill before maturity",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          94.55999755859375,
+          75.796875
+        ],
+        [
+          326.2560119628906,
+          75.796875
+        ],
+        [
+          326.2560119628906,
+          89.15167236328125
+        ],
+        [
+          94.55999755859375,
+          89.15167236328125
+        ]
+      ]
+    },
+    {
+      "title": "Renewal of the bill",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          94.130859375,
+          332.16107177734375
+        ],
+        [
+          210.36001586914062,
+          332.16107177734375
+        ],
+        [
+          210.36001586914062,
+          344.87164306640625
+        ],
+        [
+          94.130859375,
+          344.87164306640625
+        ]
+      ]
+    },
+    {
+      "title": "Types of Bills of Exchange",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          93.83203125,
+          75.796875
+        ],
+        [
+          248.8080291748047,
+          75.796875
+        ],
+        [
+          248.8080291748047,
+          89.15167236328125
+        ],
+        [
+          93.83203125,
+          89.15167236328125
+        ]
+      ]
+    },
+    {
+      "title": "\u2022 Trade Bills",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          121.025390625,
+          205.0750732421875
+        ],
+        [
+          195.76800537109375,
+          205.0750732421875
+        ],
+        [
+          195.76800537109375,
+          217.9241943359375
+        ],
+        [
+          121.025390625,
+          217.9241943359375
+        ]
+      ]
+    },
+    {
+      "title": "\u2022 Accommodation Bills",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          121.623046875,
+          269.15509033203125
+        ],
+        [
+          244.60797119140625,
+          269.15509033203125
+        ],
+        [
+          244.60797119140625,
+          282.0041809082031
+        ],
+        [
+          121.623046875,
+          282.0041809082031
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          61
+        ],
+        [
+          "Line",
+          23
+        ],
+        [
+          "SectionHeader",
+          7
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          108
+        ],
+        [
+          "Line",
+          27
+        ],
+        [
+          "TableCell",
+          16
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          160
+        ],
+        [
+          "TableCell",
+          46
+        ],
+        [
+          "Line",
+          35
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          129
+        ],
+        [
+          "Line",
+          34
+        ],
+        [
+          "TableCell",
+          31
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          149
+        ],
+        [
+          "TableCell",
+          75
+        ],
+        [
+          "Line",
+          37
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          149
+        ],
+        [
+          "Line",
+          37
+        ],
+        [
+          "TableCell",
+          35
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          177
+        ],
+        [
+          "TableCell",
+          68
+        ],
+        [
+          "Line",
+          37
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          22
+        ],
+        [
+          "Line",
+          9
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/11th_commerce__accountancy__08_bills_of_exchange__8_bills_of_exchange"
+}

@@ -1,0 +1,90 @@
+{
+  "table_07df94ed": {
+    "elem_id": "table_07df94ed",
+    "type": "table",
+    "page": 1,
+    "chapter": "**INTRODUCTION**",
+    "section": "**Microeconomics and Macroeconomics**",
+    "subsection": null,
+    "raw_content": "| Points of Difference | Microeconomics                  | Macroeconomics              |\n|----------------------|---------------------------------|-----------------------------|\n| 1.<br>Study matters  | It studies about individual     | It studies about an economy |\n|                      | economic units like households, | as a whole.                 |\n|                      | firms, consumers, etc.          |                             |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_ca16ccd8": {
+    "elem_id": "table_ca16ccd8",
+    "type": "table",
+    "page": 1,
+    "chapter": "**INTRODUCTION**",
+    "section": "**Microeconomics and Macroeconomics**",
+    "subsection": null,
+    "raw_content": "| 2.<br>Deals with     | It deals with how consumers or   | It deals with how different    |\n|----------------------|----------------------------------|--------------------------------|\n|                      | producers make their decisions   | economic sectors such as       |\n|                      | depending on their given budget  | households, industries,        |\n|                      | and other variables.             | government and foreign         |\n|                      |                                  | sector make their decisions.   |\n| 3.<br>Method         | It uses the method of partial    | It uses the method of general  |\n|                      | equilibrium, i.e. equilibrium in | equilibrium, i.e. equilibrium  |\n|                      | one market.                      | in all markets of an economy   |\n|                      |                                  | as a whole.                    |\n| 4.<br>Variables      | The major microeconomic          | The major macroeconomic        |\n|                      | variables are price, individual  | variables are aggregate price, |\n|                      | consumer's demand, wages,        | aggregate demand, aggregate    |\n|                      | rent, profit, revenues, etc.     | supply, inflation,             |\n|                      |                                  | unemployment, etc.             |\n| 5.<br>Theories       | Various theories studied are:    | Various theories studied are:  |\n|                      | 1) Theory of Consumer's          | 1) Theory of National Income   |\n|                      | Behaviour and Demand             | 2) Theory of Money             |\n|                      | 2) Theory of Producer's          | 3) Theory of General Price     |\n|                      | Behaviour and Supply             | Level                          |\n|                      | 3) Theory of Price               | 4) Theory of Employment        |\n|                      | Determination under Different    | 5) Theory of International     |\n|                      | Market Conditions                | Trade                          |\n| 6.<br>Popularised by | Alfred Marshall                  | Keynes                         |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_74b2b771": {
+    "elem_id": "figure_74b2b771",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**INTRODUCTION**",
+    "section": "**Central Problems of an Economy**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_74b2b771.png"
+  },
+  "figure_a73e872a": {
+    "elem_id": "figure_a73e872a",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Production Possibility Curve (PPC)**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_a73e872a.png"
+  },
+  "figure_2deddfc3": {
+    "elem_id": "figure_2deddfc3",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Production Possibility Curve (PPC)**",
+    "section": "**Shifting and Rotation of PPC**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_2deddfc3.png"
+  },
+  "figure_7784056c": {
+    "elem_id": "figure_7784056c",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Production Possibility Curve (PPC)**",
+    "section": "**Shifting and Rotation of PPC**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_7784056c.png"
+  },
+  "figure_47d64b41": {
+    "elem_id": "figure_47d64b41",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Production Possibility Curve (PPC)**",
+    "section": "**Shifting and Rotation of PPC**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_47d64b41.png"
+  },
+  "figure_65ac169b": {
+    "elem_id": "figure_65ac169b",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Production Possibility Curve (PPC)**",
+    "section": "**Shifting and Rotation of PPC**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_65ac169b.png"
+  }
+}

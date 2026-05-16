@@ -1,0 +1,23 @@
+[
+  {
+    "chunk_id": "3e4de42a-4bcd-4de9-99ed-aedd89d59cb3",
+    "text": "- o The coordinate axes of a rectangular Cartesian coordinate system are three mutually perpendicular lines. The axes are called *x*, *y*, and *z*-axes. - o The three planes determined by the pair of axes are the coordinate planes, called XY, YZ and ZX-planes. - o The three coordinate planes divide the space into eight parts known as octants. - o In three-dimensional geometry, the coordinates of a point P are always written in the form of triplets i.e., (*x*, *y*, *z*). Here, *x*, *y*, and *z* are the distances from the YZ, ZX and XY-planes. Also, the coordinates of the origin are (0, 0, 0). The sign of the coordinates of a point determine the octant in which the point lies. The following table shows the signs of the coordinates in the eight octants. **Example**: The point (–5, 6, –7) lies in the VI octant. - In Coordinates of points lying on different axes: - o Any point on the *x*-axis is of the form (*x*, 0, 0) - o Any point on the *y*-axis is of the form (0, *y*, 0) - o Any point on the *z*-axis is of the form (0, 0, *z*) - Coordinates of points lying in different planes: - o Coordinates of a point in the YZ-plane are of the form (0, *y*, *z*) - o Coordinates of a point in the XY-plane are of the form (*x*, *y*, 0) - o Coordinates of a point in the ZX-plane are of the form (*x*, 0, *z*) **Example**: The points (–5, 6, 0), (0, –5, 6), (–5, 0, 6) lies in the XY-plane, YZ-plane and ZXplane respectively. **distance formula** Distance between two points is given by **Example:** Find the point(s), lying on the *z*-axis, whose distance from point (2, –1, 3) is 3 units. **Solution:** Let the required point be (0, 0, *z*). We know that the distance between two points is given by . Therefore, Thus, the required points on the *z*-axis are (0, 0, 1) and (0, 0, 5).",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": null,
+    "section": "**Three-dimensions coordinate planes**",
+    "subsection": null,
+    "associated_elements": [
+      "figure_642067c2",
+      "table_74a3a322",
+      "formula_792257f1",
+      "formula_ee8deb6d",
+      "formula_da7fa828",
+      "formula_d1fee9d3",
+      "formula_d8836c71",
+      "formula_3db06366",
+      "formula_c9a258c3"
+    ],
+    "enriched_text": "This chunk introduces the Cartesian coordinate system in three dimensions, defining coordinate axes, coordinate planes, octants, and the representation of points in 3D space, along with formulas for points on axes, in planes, and the distance formula. What are the three coordinate axes in a rectangular Cartesian coordinate system? How are the coordinate planes defined and what are they called? What is the general form of coordinates for a point lying on the x-axis, y-axis, and z-axis respectively?"
+  }
+]

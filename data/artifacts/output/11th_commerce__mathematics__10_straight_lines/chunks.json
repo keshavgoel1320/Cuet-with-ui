@@ -1,0 +1,108 @@
+[
+  {
+    "chunk_id": "01428f11-3d92-4dbc-868c-c4961643fab8",
+    "text": "**Slope of a line:** If θ is the inclination of a line *l* (the angle between positive *x*-axis and line *l*), then *m* = tan θ is called the slope or gradient of line *l*. - o The slope of a line whose inclination is 90º is not defined. Hence, the slope of the vertical line, *y*-axis is undefined. - o The slope of the horizontal line, *x*-axis is zero. For example, the slope of a line making an angle of 135 with the positive direction of *x*axis is *m* = tan 135 = tan (180 – 45 ) = – tan45 = –1 - **Slope of line passing through two given points:** The slope (*m*) of a non-vertical line passing through the points (*x*1, *y*1) and (*x*2, *y*2) is given by . For example, the slope of the line joining the points (–1, 3) and (4, –2) is given by, **Conditions for parallelism and perpendicularity of lines:** Suppose *l*<sup>1</sup> and *l*<sup>2</sup> are non-vertical lines having slopes *m*<sup>1</sup> and *m*<sup>2</sup> respectively. - o *l*<sup>1</sup> is parallel to *l*<sup>2</sup> if and only if *m*<sup>1</sup> = *m*<sup>2</sup> i.e., their slopes are equal. - o *l*<sup>1</sup> is perpendicular to *l*<sup>2</sup> if and only if *m*1*m*<sup>2</sup> = –1 i.e., the product of their slopes is –1. **Example:** Find the slope of the line which makes an angle of 45 with a line of slope 3. **Solution:**Let *m* be the slope of the required line. - **Collinearity of three points:** Three points A, B and C are collinear if and only if slope of AB = slope of BC - **Angle between two lines:** An acute angle, θ, between line *l*<sup>1</sup> and *l*2with slopes *m*<sup>1</sup> and *m*2 respectively is given by **Example 1:**Two lines AB and CB, intersect at point B. The coordinates of end points are A(−4, −3), B(0, 5), and C(10, 5). Find the measures of angles between AB and CB. **Solution:** Let the angle between the lines AB and BC be θ. Slope of line Slope of line $BC = \\frac{5 - 5}{10 - 0} = 0$ We know that the angle between two lines with slopes *m*<sup>1</sup> and *m*<sup>2</sup> is given tan . Therefore, $\\tan \\theta = \\left| \\frac{2 - 0}{1 + 2 \\times 0} \\right| = 2$ $\\Rightarrow \\theta = \\tan^{-1}(2)$ . - The equation of a horizontal line at distance *a* from the *x*-axis is either *y* = *a*",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Straight Lines**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "figure_9ef1e796",
+      "formula_5e01391b",
+      "formula_e58f31e8",
+      "formula_41ce21f0",
+      "formula_eda9b005",
+      "formula_01e8b3b7",
+      "formula_243ea0ed",
+      "formula_1bc92a7d",
+      "formula_5f8ca389",
+      "formula_96cdcae8",
+      "formula_47e7de34",
+      "formula_fe5ac11c"
+    ],
+    "enriched_text": "This section defines the slope of a line, provides formulas for calculating the slope between two points, outlines conditions for parallel and perpendicular lines, explains collinearity of points, and gives the formula for the angle between two lines. What is the slope of a line if its inclination is 90 degrees? How is the slope of a non-vertical line passing through two given points calculated? Under what condition are two non-vertical lines parallel to each other?"
+  },
+  {
+    "chunk_id": "55b33595-b05d-4e32-a593-88e393bd3586",
+    "text": "between two lines with slopes *m*<sup>1</sup> and *m*<sup>2</sup> is given tan . Therefore, $\\tan \\theta = \\left| \\frac{2 - 0}{1 + 2 \\times 0} \\right| = 2$ $\\Rightarrow \\theta = \\tan^{-1}(2)$ . - The equation of a horizontal line at distance *a* from the *x*-axis is either *y* = *a* (above *x*-axis) or *y* = –*a* (below *x*-axis). - The equation of a vertical line at distance *b* from the *y*-axis is either *x* = *b* (right of *y*-axis) or *x* = –*b* (left of *y*-axis). #### **Point-slope form of the equation of a line** The point (*x*, *y*) lies on the line with slope *m* through the fixed point (*x*0, *y*0) if and only if its coordinates satisfy the equation. This means *y* – *y*<sup>0</sup> = *m* (*x* – *x*0). **Example :** Find the equation of the line passing through (4, 5) and making an angle of 120° with the positive direction of *x*-axis? **Solution :** Slope of the line, Equation of the required line is, The equation of the line passing through the points (*x*1, *y*1) and (*x*2, *y*2) is given by . **Example:** Find the equation of the line passing through the points (–5, 2) and (1, 6). **Solution:** Equation of the line passing through points (–5, 2) and (1, 6) is - o The equation of the line, with slope *m*, which makes *y*-intercept *c* is given by *y* = *mx* + *c*. - o The equation of the line, with slope *m*, which makes *x*-intercept *d* is given by *y* = *m* (*x d*). **Example:** Find the equation of the line which cuts off an intercept 5 on the *x*-axis and makes an angle of 30° with the *y*-axis.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Straight Lines**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "figure_9ef1e796",
+      "formula_5e01391b",
+      "formula_e58f31e8",
+      "formula_41ce21f0",
+      "formula_eda9b005",
+      "formula_01e8b3b7",
+      "formula_243ea0ed",
+      "formula_1bc92a7d",
+      "formula_5f8ca389",
+      "formula_96cdcae8",
+      "formula_47e7de34",
+      "formula_fe5ac11c"
+    ],
+    "enriched_text": "This chunk explains various forms of linear equations, including the point-slope form, the two-point form, the slope-intercept form, and the slope-intercept form with x-intercept. What is the point-slope form of the equation of a line? How is the equation of a line determined if it passes through two given points? What is the equation of a line with slope m and y-intercept c?"
+  },
+  {
+    "chunk_id": "e85d20e6-1c39-4ff8-b54e-f0876c2e0d68",
+    "text": "Slope of the line, *m* = tan 60° OB = 5 Intercept on the x-axis, *c* = –OB = –5 and tan 60° = Equation of the required line is .",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Slope-intercept form of a line**",
+    "section": "**Solution:**",
+    "subsection": null,
+    "associated_elements": [
+      "figure_61ba1949"
+    ],
+    "enriched_text": "This chunk explains how to find the equation of a line given its slope and x-intercept, using the formula y = mx + c. What is the formula for the slope of a line? If the slope of a line is tan 60° and the x-intercept is -5, what is the equation of the line? How is the x-intercept related to the point where the line crosses the x-axis?"
+  },
+  {
+    "chunk_id": "b9909575-e0f5-4436-84c5-238949b59aac",
+    "text": "Any equation of the form *Ax* + *By* + *C* = 0, where *A* and *B* are not zero simultaneously is called the general linear equation or general equation of line. Slope of the line = y- intercept = $\\frac{C}{B}$ **Example**: Find the slope and the *y*-intercept of the line 2*x* – 3*y* = –16. **Solution**: The equation of the given line can be rewritten as 2*x* – 3*y* +16 = 0. Here, *A* = 2, *B* = –3 and *C* = 16. Slope of the line Intercept on the *y*-axis",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Slope-intercept form of a line**",
+    "section": "**General equation of line**",
+    "subsection": null,
+    "associated_elements": [
+      "formula_ae0bc4dc"
+    ],
+    "enriched_text": "This chunk defines the general linear equation of a line and provides formulas for its slope and y-intercept, illustrated with an example. What is the general form of a linear equation? How is the slope of a line represented in its general linear equation form? What is the formula for the y-intercept of a line given in the general linear equation form Ax + By + C = 0?"
+  },
+  {
+    "chunk_id": "14862049-906c-4705-947b-a4cfca378cb3",
+    "text": "The equation of the line making intercepts *a* and *b* on *x*-axis and *y*-axis respectively is **Example:** If a line passes through (3, 2) and cuts off intercepts on the axes in such a way that the product of the intercepts is 24, then find the equation of the line. **Solution:** The equation of a line in intercept form is ...(1) Where, $a$ and $b$ are the intercepts on $x$ and $y$ axes respectively. Since the line passes through (3, 2), we obtain $\\frac{3}{a} + \\frac{2}{b} = 1$ ⇒ $3b + 2a = ab$ ⇒ $2a + 3b = 24$ ...(2) (Since product of intercepts is given as 24) Now, $(2a - 3b)^2 = 24ab$ = $(24)^2 - 24(24)$ [From equation (2)] = 0 ∴ $2a - 3b = 0$ ...(3) On adding equations (2) and (3), we obtain $4a = 24 \\Rightarrow a = 6$ ∴ $3b = 2a = 2 \\times 6 = 12$ ⇒ $b = 4$ Hence, from (1), the required equation of line is $\\frac{x}{6} + \\frac{y}{4} = 1$ ⇒ $4x + 6y = 24$ #### **Normal form of the equation of a line** The equation of the line at normal distance *p* from the origin and angle *ω*, which the normal makes with the positive direction of the *x*-axis is given by **Example:** Reduce the equation to normal form and hence find the length of perpendicular to the line from the origin. Also find angle between the normal and positive direction of the *x*-axis. Solution: The given equation is . On dividing (1) by , we obtain On comparing equation (2) with , we obtain *ω* = 300° and *p* = 3 Therefore, the length of perpendicular to the line from the origin is 3 units and the angle between the normal and the positive *x*-axis is 300°.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Intercept form**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "formula_6206c090",
+      "formula_70dc3517",
+      "formula_b5b58b99",
+      "formula_3fa1c01f",
+      "formula_98ca2089",
+      "formula_9c1b5afd"
+    ],
+    "enriched_text": "This chunk explains the intercept form and the normal form of the equation of a line, providing examples for each. What is the equation of a line in intercept form? How is the normal form of the equation of a line defined? Given a line passes through (3, 2) and the product of its intercepts is 24, what is the equation of the line?"
+  },
+  {
+    "chunk_id": "231355fe-19d7-4b50-bb2e-8626c065b33e",
+    "text": "The perpendicular distance (*d*) of a line *Ax* + *By* + *C* = 0 from a point (*x*1, *y*1) is . **Example:** Find the distance of point (1, –2) from the line 8*x* – 6*y* – 12 = 0. **Solution:**On comparing the equation of the given line i.e., 8*x* – 6*y* – 12 = 0 with *Ax* + *By* + *C* = 0, we obtain , $B = -6$ , $C = -12$ The distance (*d*) of point (1, –2) from line 8*x* – 6*y* – 12 = 0 is #### **Distance between parallel lines** The distance (*d*) between two parallel lines i.e., *Ax* + *By* + *C*<sup>1</sup> = 0 and *Ax* + *By* + *C*<sup>2</sup> = 0 is given by, **Example:** Find the distance between the lines 4*x* + 3*y* = 11 and 4*x* + 3*y* = 8. **Solution:** The given lines are 4*x* + 3*y* – 11 = 0 and 4*x* + 3*y* – 8 = 0 Slope of the line is . Slope of the line 4*x* + 3*y* – 8 = 0 is . Since the slopes of the given lines are equal, the lines are parallel. Here, *A* = 4, *B* = 3, *C*<sup>1</sup> = – 11 and *C*2 = –8 Distance between the lines",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Intercept form**",
+    "section": "**Distance of a Point From a Line**",
+    "subsection": null,
+    "associated_elements": [
+      "formula_67313141",
+      "formula_16e57853"
+    ],
+    "enriched_text": "This section explains how to calculate the perpendicular distance of a point from a line and the distance between two parallel lines, providing examples for each. What is the formula for the perpendicular distance of a line Ax + By + C = 0 from a point (x1, y1)? How do you calculate the distance between two parallel lines Ax + By + C1 = 0 and Ax + By + C2 = 0? Given a point and a line equation, how can you find the perpendicular distance between them?"
+  }
+]

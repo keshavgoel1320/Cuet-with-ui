@@ -1,0 +1,156 @@
+{
+  "figure_761e273f": {
+    "elem_id": "figure_761e273f",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Reconstitution- Change in Existing Profit Sharing Ratio**",
+    "section": "❖ **Modes of Reconstitution of a Partnership Firm**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_761e273f.png"
+  },
+  "figure_8cd18d13": {
+    "elem_id": "figure_8cd18d13",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Reconstitution- Change in Existing Profit Sharing Ratio**",
+    "section": "❖ **Gaining Ratio**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_8cd18d13.png"
+  },
+  "figure_a10bff7f": {
+    "elem_id": "figure_a10bff7f",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Reconstitution- Change in Existing Profit Sharing Ratio**",
+    "section": "❖ **Treatment of Goodwill**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_a10bff7f.png"
+  },
+  "figure_ad8434db": {
+    "elem_id": "figure_ad8434db",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Reconstitution- Change in Existing Profit Sharing Ratio**",
+    "section": "❖ **Treatment of Reserves and Accumulated Profits and Losses**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_ad8434db.png"
+  },
+  "figure_ef4ea3d3": {
+    "elem_id": "figure_ef4ea3d3",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Reconstitution- Change in Existing Profit Sharing Ratio**",
+    "section": "❖ **Treatment of Investment Fluctuation Fund**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_ef4ea3d3.png"
+  },
+  "figure_fdb74097": {
+    "elem_id": "figure_fdb74097",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Reconstitution- Change in Existing Profit Sharing Ratio**",
+    "section": "❖ **Treatment of Investment Fluctuation Fund**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_fdb74097.png"
+  },
+  "figure_0ab18417": {
+    "elem_id": "figure_0ab18417",
+    "type": "figure",
+    "page": 1,
+    "chapter": "❖ **When Reserves are to be shown in the New Books**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_0ab18417.png"
+  },
+  "table_ab748a1a": {
+    "elem_id": "table_ab748a1a",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Revaluation A/c**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Particulars                             | Amount<br>(Rs) | Particulars                             | Amount<br>(Rs) |\n|-----------------------------------------|----------------|-----------------------------------------|----------------|\n| Decrease in Value of Assets             | ×××            | Increase in Value of Assets             | ×××            |\n| Increase in Value of Liabilities        | ×××            | Decrease in Value of Liabilities        | ×××            |\n| Unrecorded<br>Liabilities               | ×××            | Unrecorded Assets                       | ×××            |\n| Outstanding Expenses (e.g.<br>Salaries) | ×××            | Prepaid Expenses (Salaries in advance)  | ×××            |\n| Income received in advance              | ×××            | Income Earned but not yet received      | ×××            |\n|                                         | ×××            | Revaluation Loss#                       | ×××            |\n| Revaluation Profit*                     |                | A's Capital A/c                         |                |\n| A's Capital A/c                         |                | B's Capital A/c                         |                |\n| B's Capital A/c                         |                | (Transferred to Debit side of Partners' |                |\n| (Transferred to Credit side of          |                | Capital Account<br>in Old Ratio)        |                |\n| Partners' Capital Account in            |                |                                         |                |\n| Old Ratio)                              |                |                                         |                |\n|                                         |                |                                         |                |\n|                                         |                |                                         |                |\n|                                         |                |                                         |                |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_da192f8a": {
+    "elem_id": "figure_da192f8a",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Revaluation A/c**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_da192f8a.png"
+  },
+  "figure_8a032f83": {
+    "elem_id": "figure_8a032f83",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Revaluation A/c**",
+    "section": "*Important Note*:",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_8a032f83.png"
+  },
+  "table_0629afef": {
+    "elem_id": "table_0629afef",
+    "type": "table",
+    "page": 1,
+    "chapter": "❖ **Partners' Capital Account**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Partners' Capital Account |  |\n|---------------------------|--|\n|                           |  |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_bbfc1916": {
+    "elem_id": "table_bbfc1916",
+    "type": "table",
+    "page": 1,
+    "chapter": "❖ **Partners' Capital Account**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Dr.                                                            |   |   |   | Cr.                                         |   |   |   |\n|----------------------------------------------------------------|---|---|---|---------------------------------------------|---|---|---|\n| Particulars                                                    | A | B | C | Particulars                                 | A | B | C |\n| Profit and Loss A/c (Debit<br>Balance)                         | _ | _ | _ | Balance b/d                                 | _ | _ | _ |\n|                                                                |   |   |   | General Reserve                             | _ | _ | _ |\n| Deferred Revenue<br>Expenditure<br>(Advertisement Expenditure) | _ | _ | _ | Reserve Fund                                | _ | _ | _ |\n| Goodwill A/c ♣                                                 | _ | _ | _ | Profit and Loss (Credit Balance)            | _ | _ | _ |\n| Revaluation Loss                                               | _ | _ | _ | Liabilities (If taken over by<br>Partners') | _ | _ | _ |\n| Assets                                                         | _ | _ | _ | Revaluation Profit                          | _ | _ | _ |\n| (Taken over by Partners')                                      |   |   |   | Workmen's Compensation Fund*                | _ | _ | _ |\n|                                                                |   |   |   | Investment Fluctuation Fund*                | _ | _ | _ |\n|                                                                |   |   |   | Contingency Reserve*                        | _ | _ | _ |\n| Balance c/d<br>(If Cr. Side > Dr. side)                        | _ | _ | _ | Balance c/d<br>(If Dr. side > Cr. Side)     | _ | _ | _ |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_3fe95b96": {
+    "elem_id": "table_3fe95b96",
+    "type": "table",
+    "page": 1,
+    "chapter": "❖ **Partners' Capital Account**",
+    "section": "❖ **Balance Sheet of the Reconstituted Firm**",
+    "subsection": null,
+    "raw_content": "| Liabilities                      | Amount<br>(Rs) | Assets                             | Amount<br>(Rs) |\n|----------------------------------|----------------|------------------------------------|----------------|\n| Bank Overdraft                   |                | Cash in Hand                       |                |\n| Creditors                        |                | Cash at Bank                       |                |\n| General Reserve                  |                | Debtors                            |                |\n| Depreciation Reserve             |                | Less: Provision for Doubtful Debts |                |\n| Contingency Reserve              |                | Bills Receivable                   |                |\n| Workmen's Compensation           |                | Stock                              |                |\n| Fund                             |                | Land and Building                  |                |\n| Investment Fluctuation Fund      |                | Plant and Machinery                |                |\n| Machinery Replacement            |                | JLP                                |                |\n| Reserve                          |                | Unrecorded Assets (if given in the |                |\n| Employees Provident Fund         |                | adjustments)                       |                |\n| Provision for Tax                |                | Investments                        |                |\n| JLP Reserve                      |                | Goodwill                           |                |\n| Bills Payable                    |                | Patents                            |                |\n| Unrecorded Liabilities (if given |                | Capitals**:                        |                |\n| in the adjustments)              |                | A:                                 |                |\n| Capitals:                        |                | B:                                 |                |\n| A:                               |                | C:                                 |                |\n| B:                               |                |                                    |                |\n| C:                               |                |                                    |                |\n|                                  | *              |                                    | ○              |\n|                                  |                |                                    |                |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_c45e061a": {
+    "elem_id": "table_c45e061a",
+    "type": "table",
+    "page": 1,
+    "chapter": "❖ **Partners' Capital Account**",
+    "section": "❖ **Balance Sheet of the Reconstituted Firm**",
+    "subsection": null,
+    "raw_content": "| ✔<br>Workmen's Compensation Fund, Investment Fluctuation Fund and Contingency Reserve<br>are shown in the New Balance Sheet at the value given in the adjustment. |\n|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n|                                                                                                                                                                   |\n|                                                                                                                                                                   |\n|                                                                                                                                                                   |\n|                                                                                                                                                                   |\n|                                                                                                                                                                   |\n|                                                                                                                                                                   |\n|                                                                                                                                                                   |\n|                                                                                                                                                                   |\n|                                                                                                                                                                   |\n|                                                                                                                                                                   |",
+    "caption": null,
+    "file_path": null
+  }
+}

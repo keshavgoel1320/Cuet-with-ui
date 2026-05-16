@@ -1,0 +1,79 @@
+{
+  "figure_cd1e5ece": {
+    "elem_id": "figure_cd1e5ece",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Principles of Management**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_cd1e5ece.png"
+  },
+  "figure_82001f8d": {
+    "elem_id": "figure_82001f8d",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Principles of Management**",
+    "section": null,
+    "subsection": "*Importance of Principles of Management*",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_82001f8d.png"
+  },
+  "figure_281ff923": {
+    "elem_id": "figure_281ff923",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Principles of Management**",
+    "section": null,
+    "subsection": "*Importance of Principles of Management*",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_281ff923.png"
+  },
+  "figure_26e4b096": {
+    "elem_id": "figure_26e4b096",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Principles of Management**",
+    "section": null,
+    "subsection": "*Importance of Principles of Management*",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_26e4b096.png"
+  },
+  "table_60033642": {
+    "elem_id": "table_60033642",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Principles of Management**",
+    "section": null,
+    "subsection": "*Importance of Principles of Management*",
+    "raw_content": "| Basis of<br>difference | Unity of command                                                                               | Unity of direction                                                                                                                                                                                                       |\n|------------------------|------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| Meaning                | This principle suggests that a<br>subordinate should receive orders<br>from only one superior. | This<br>principle suggests that all<br>organisational activities that have the<br>same objectives should be grouped<br>together and carried<br>out as per one<br>common plan under the supervision of<br>one supervisor. |\n| Objective              | The main objective is to avoid<br>dual subordination.                                          | The main objective is to avoid<br>overlapping and duplication<br>of work.                                                                                                                                                |\n| Focus                  | The focus<br>is on the individual.                                                             | The focus<br>is<br>on the organisation as a<br>whole.                                                                                                                                                                    |\n| Aim                    | The aim is to prevent confusion in<br>the functioning of the individual<br>employees.          | The aim is to unify the efforts of the<br>individual employees towards the<br>achievement of departmental goals.                                                                                                         |\n| Result                 | Following this principle results in<br>systemised functioning of the<br>organisation.          | Following this principle results in better<br>coordination among<br>different individuals<br>to carry<br>out tasks.                                                                                                      |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_647893c4": {
+    "elem_id": "table_647893c4",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Principles of Management**",
+    "section": null,
+    "subsection": "*Importance of Principles of Management*",
+    "raw_content": "| Example | Suppose Mr. A<br>(sales manager)<br>assigns Mr. B (subordinate) a task<br>that has to be completed in five<br>working days. At the same time,<br>Mr. C (finance manager) asks Mr.<br>B to complete the same task in<br>three<br>working days. This will lead<br>to confusion in terms of target,<br>and | Suppose an organisation deals in two<br>product lines—cosmetics and<br>accessories. In this scenario, the principle<br>of unity of direction suggests that the<br>organisation should have two separate<br>departments,<br>and each will focus<br>primarily on its respective product. |\n|---------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n|         |                                                                                                                                                                                                                                                                                                         |                                                                                                                                                                                                                                                                                        |\n|         | the principle of unity of command<br>gets violated.                                                                                                                                                                                                                                                     |                                                                                                                                                                                                                                                                                        |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_61c6be0c": {
+    "elem_id": "table_61c6be0c",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Principles of Management**",
+    "section": null,
+    "subsection": "*Difference between the Contributions of F. W. Taylor and Henri Fayol*",
+    "raw_content": "| Basis of difference       | Contributions by<br>Taylor                                                                                                                                               | Contributions by<br>Fayol                                                                                             |\n|---------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|\n| Contributions             | The scientific management<br>theory,<br>or 'Taylorism',<br>was<br>evolved by Taylor in 1911.                                                                             | The general theory of<br>administration,<br>or 'Fayolism',<br>was propounded by Fayol in<br>1916.                     |\n| Personality               | Taylor was a mechanical<br>engineer<br>and scientist.                                                                                                                    | Fayol was a mining engineer<br>and<br>practitioner.                                                                   |\n| Principles and techniques | Taylor introduced the principles<br>of scientific management and<br>functional foremanship along<br>with various techniques such as<br>method study<br>and motion study. | Fayol<br>introduced 14 principles of<br>management that include<br>order,<br>equity<br>and<br>espirit<br>de<br>corps. |\n| Application of principles | Taylor's principles are applicable<br>to specialised and particular<br>situations.                                                                                       | Fayol's<br>principles are accepted<br>everywhere and have universal<br>applicability.                                 |\n| Perspective               | Taylor's principles are aimed at<br>improving the conditions of<br>floor-level workers first.                                                                            | Fayol's principles are based on<br>the functions of the higher level<br>managers.                                     |\n| Emphasis and focus        | The focus is on improving the<br>overall administration of an<br>organisation.                                                                                           | The focus is on increasing the<br>productivity and the workers'<br>efficiency.                                        |\n| Title                     | Taylor is popularly known as<br>'the father of scientific<br>management'.                                                                                                | Fayol is regarded as<br>'the father<br>of general management'.                                                        |",
+    "caption": null,
+    "file_path": null
+  }
+}

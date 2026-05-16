@@ -1,0 +1,211 @@
+{
+  "formula_66e109f0": {
+    "elem_id": "formula_66e109f0",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Linear Inequalities**",
+    "subsection": null,
+    "raw_content": "$$5(x - 3) > 2x + 9$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_14e1d6a6": {
+    "elem_id": "formula_14e1d6a6",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Linear Inequalities**",
+    "subsection": null,
+    "raw_content": "$$\\Rightarrow 5x - 15 > 2x + 9$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_264ac4f6": {
+    "elem_id": "formula_264ac4f6",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Linear Inequalities**",
+    "subsection": null,
+    "raw_content": "$$\\Rightarrow 5x - 15 - 2x > 2x + 9 - 2x$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_8d4e245f": {
+    "elem_id": "formula_8d4e245f",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Linear Inequalities**",
+    "subsection": null,
+    "raw_content": "$$\\Rightarrow$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_33d00870": {
+    "elem_id": "formula_33d00870",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Linear Inequalities**",
+    "subsection": null,
+    "raw_content": "$$\\Rightarrow 3x > 9 + 15$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_6b976f4f": {
+    "elem_id": "formula_6b976f4f",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Linear Inequalities**",
+    "subsection": null,
+    "raw_content": "$$\\Rightarrow 3x > 24$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_d5fd12dd": {
+    "elem_id": "formula_d5fd12dd",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Linear Inequalities**",
+    "subsection": null,
+    "raw_content": "$$\\Rightarrow x > 8$$",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_ffa8cd0c": {
+    "elem_id": "figure_ffa8cd0c",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": "**Linear Inequalities**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_ffa8cd0c.png"
+  },
+  "formula_9a80c73b": {
+    "elem_id": "formula_9a80c73b",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Linear Inequalities**",
+    "subsection": null,
+    "raw_content": "$$3\\left(\\frac{3}{5}x + 4\\right) \\ge 2(x - 3)$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_6beb7950": {
+    "elem_id": "formula_6beb7950",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Linear Inequalities**",
+    "subsection": null,
+    "raw_content": "$$3\\left(\\frac{3}{5}x + 4\\right) \\ge 2\\left(x - 3\\right)$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_49c6fa6c": {
+    "elem_id": "formula_49c6fa6c",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Linear Inequalities**",
+    "subsection": null,
+    "raw_content": "$$\\Rightarrow 3\\left(\\frac{3x + 20}{5}\\right) \\ge 2\\left(x - 3\\right)$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_6bfb9d23": {
+    "elem_id": "formula_6bfb9d23",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Linear Inequalities**",
+    "subsection": null,
+    "raw_content": "$$\\Rightarrow 3(3x + 20) \\ge 10(x - 3)$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_0f91038a": {
+    "elem_id": "formula_0f91038a",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Linear Inequalities**",
+    "subsection": null,
+    "raw_content": "$$\\Rightarrow 9x + 60 \\ge 10x - 30$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_eb87640a": {
+    "elem_id": "formula_eb87640a",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Linear Inequalities**",
+    "subsection": null,
+    "raw_content": "$$\\Rightarrow 9x - 10x \\ge -30 - 60$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_bfbb2baf": {
+    "elem_id": "formula_bfbb2baf",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Linear Inequalities**",
+    "subsection": null,
+    "raw_content": "$$\\Rightarrow -x \\ge -90$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_cc3d1073": {
+    "elem_id": "formula_cc3d1073",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Linear Inequalities**",
+    "subsection": null,
+    "raw_content": "$$\\Rightarrow x \\le 90$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_e9478f48": {
+    "elem_id": "formula_e9478f48",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Linear Inequalities**",
+    "subsection": null,
+    "raw_content": "$$2x - y \\le 4 \\qquad \\dots (i)$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_5192bb1e": {
+    "elem_id": "formula_5192bb1e",
+    "type": "formula",
+    "page": 1,
+    "chapter": null,
+    "section": "**Linear Inequalities**",
+    "subsection": null,
+    "raw_content": "$$x < 2$$",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_773f82fe": {
+    "elem_id": "figure_773f82fe",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": "**Linear Inequalities**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_773f82fe.png"
+  }
+}

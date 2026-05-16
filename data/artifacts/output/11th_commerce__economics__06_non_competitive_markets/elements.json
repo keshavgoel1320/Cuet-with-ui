@@ -1,0 +1,79 @@
+{
+  "figure_a05c3a79": {
+    "elem_id": "figure_a05c3a79",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": "**Features of Monopoly**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_a05c3a79.png"
+  },
+  "table_7b47f51f": {
+    "elem_id": "table_7b47f51f",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Short-run Equilibrium under Monopoly**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Cases                                                               | Revenue                                | Cost of<br>Production                 | Profit                                 | Figure |\n|---------------------------------------------------------------------|----------------------------------------|---------------------------------------|----------------------------------------|--------|\n| a) When<br>monopolist<br>faces zero<br>cost of<br>production        | Area of<br>rectangle<br>OPe<br>e<br>Eq | Zero                                  | Area of<br>rectangle<br>OPe<br>e<br>Eq |        |\n| b) When<br>monopolist<br>faces<br>positive<br>cost of<br>production | Area of<br>rectangle<br>OPe<br>e<br>Eq | Area of<br>rectangle<br>e<br>Oq<br>LC | Area of<br>rectangle<br>eCKL<br>P      |        |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_3383450b": {
+    "elem_id": "figure_3383450b",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Short-run Equilibrium under Monopoly**",
+    "section": "**Long Run Equilibrium under Monopoly**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_3383450b.png"
+  },
+  "figure_c22d7fed": {
+    "elem_id": "figure_c22d7fed",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Short-run Equilibrium under Monopoly**",
+    "section": "**Long Run Equilibrium under Monopoly**",
+    "subsection": "**The equilibrium price greater than LAC is because of two reasons:**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_c22d7fed.png"
+  },
+  "figure_799baae9": {
+    "elem_id": "figure_799baae9",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Short-run Equilibrium under Monopoly**",
+    "section": "**Long Run Equilibrium under Monopoly**",
+    "subsection": "**The equilibrium price greater than LAC is because of two reasons:**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_799baae9.png"
+  },
+  "figure_cbc96644": {
+    "elem_id": "figure_cbc96644",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Short-run Equilibrium under Monopoly**",
+    "section": "**Long Run Equilibrium under Monopoly**",
+    "subsection": "**The equilibrium price greater than LAC is because of two reasons:**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_cbc96644.png"
+  },
+  "figure_84a35367": {
+    "elem_id": "figure_84a35367",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Short-run Equilibrium under Monopoly**",
+    "section": "**Features of Oligopoly**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_84a35367.png"
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "table_of_contents": [
+    {
+      "title": "CHAPTER 5",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          257.2578125,
+          76.0595703125
+        ],
+        [
+          337.1028747558594,
+          76.0595703125
+        ],
+        [
+          337.1028747558594,
+          90.67950439453125
+        ],
+        [
+          257.2578125,
+          90.67950439453125
+        ]
+      ]
+    },
+    {
+      "title": "HUMAN CAPITAL FORMATION IN INDIA",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          160.5800018310547,
+          108.79949951171875
+        ],
+        [
+          434.77734375,
+          108.79949951171875
+        ],
+        [
+          434.77734375,
+          122.8394775390625
+        ],
+        [
+          160.5800018310547,
+          122.8394775390625
+        ]
+      ]
+    },
+    {
+      "title": "Human Development",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          74.208984375,
+          276.438232421875
+        ],
+        [
+          200.89199829101562,
+          276.438232421875
+        ],
+        [
+          200.89199829101562,
+          288.55145263671875
+        ],
+        [
+          74.208984375,
+          288.55145263671875
+        ]
+      ]
+    },
+    {
+      "title": "Sources of Human Capital Formation",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          74.5,
+          390.1982727050781
+        ],
+        [
+          284.97601318359375,
+          390.1982727050781
+        ],
+        [
+          284.97601318359375,
+          402.31146240234375
+        ],
+        [
+          74.5,
+          402.31146240234375
+        ]
+      ]
+    },
+    {
+      "title": "Role of Human Capital Formation in Economic Growth",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          74.66399383544922,
+          532.5382690429688
+        ],
+        [
+          378.3203125,
+          532.5382690429688
+        ],
+        [
+          378.3203125,
+          544.6514587402344
+        ],
+        [
+          74.66399383544922,
+          544.6514587402344
+        ]
+      ]
+    },
+    {
+      "title": "Indicators of Educational Achievement",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          74.66399383544922,
+          659.8681640625
+        ],
+        [
+          291.56396484375,
+          659.8681640625
+        ],
+        [
+          291.56396484375,
+          672.3614654541016
+        ],
+        [
+          74.66399383544922,
+          672.3614654541016
+        ]
+      ]
+    },
+    {
+      "title": "Education and Health- A Vital Input for the Economic Development",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          74.5,
+          314.927734375
+        ],
+        [
+          442.39398193359375,
+          314.927734375
+        ],
+        [
+          442.39398193359375,
+          328.1514892578125
+        ],
+        [
+          74.5,
+          328.1514892578125
+        ]
+      ]
+    },
+    {
+      "title": "Problems faced by Human Capital formation in India",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          74.66399383544922,
+          557.4982604980469
+        ],
+        [
+          367.26171875,
+          557.4982604980469
+        ],
+        [
+          367.26171875,
+          569.6114501953125
+        ],
+        [
+          74.66399383544922,
+          569.6114501953125
+        ]
+      ]
+    },
+    {
+      "title": "Importance of Women Education",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          74.66399383544922,
+          159.8883056640625
+        ],
+        [
+          262.7760009765625,
+          159.8883056640625
+        ],
+        [
+          262.7760009765625,
+          172.00152587890625
+        ],
+        [
+          74.66399383544922,
+          172.00152587890625
+        ]
+      ]
+    },
+    {
+      "title": "Need for Government Intervention in Education and Health Sectors",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          74.5,
+          301.3603515625
+        ],
+        [
+          440.015625,
+          301.3603515625
+        ],
+        [
+          440.015625,
+          314.3514404296875
+        ],
+        [
+          74.5,
+          314.3514404296875
+        ]
+      ]
+    },
+    {
+      "title": "Education- What more needs to be done?",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          74.66399383544922,
+          542.8582763671875
+        ],
+        [
+          302.96002197265625,
+          542.8582763671875
+        ],
+        [
+          302.96002197265625,
+          554.9714660644531
+        ],
+        [
+          74.66399383544922,
+          554.9714660644531
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          132
+        ],
+        [
+          "Line",
+          39
+        ],
+        [
+          "ListItem",
+          18
+        ],
+        [
+          "SectionHeader",
+          6
+        ],
+        [
+          "ListGroup",
+          5
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          131
+        ],
+        [
+          "Line",
+          43
+        ],
+        [
+          "ListItem",
+          20
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          140
+        ],
+        [
+          "Line",
+          47
+        ],
+        [
+          "ListItem",
+          20
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/12th_commerce__economics__05_unit_iii_human_capital_formation_in_india__5_unit_iii_human_capital_formation_in_india"
+}

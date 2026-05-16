@@ -1,0 +1,1180 @@
+{
+  "table_of_contents": [
+    {
+      "title": "CHAPTER 6",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          365.3299865722656,
+          77.34716796875
+        ],
+        [
+          440.3599853515625,
+          77.34716796875
+        ],
+        [
+          440.3599853515625,
+          92.34716796875
+        ],
+        [
+          365.3299865722656,
+          92.34716796875
+        ]
+      ]
+    },
+    {
+      "title": "TRIAL BALANCE AND RECTIFICATION OF ERRORS",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          235.990234375,
+          103.14718627929688
+        ],
+        [
+          569.1950073242188,
+          103.14718627929688
+        ],
+        [
+          569.1950073242188,
+          118.14718627929688
+        ],
+        [
+          235.990234375,
+          118.14718627929688
+        ]
+      ]
+    },
+    {
+      "title": "Meaning",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          94.34400177001953,
+          149.291015625
+        ],
+        [
+          157.447998046875,
+          149.291015625
+        ],
+        [
+          157.447998046875,
+          162.3377685546875
+        ],
+        [
+          94.34400177001953,
+          162.3377685546875
+        ]
+      ]
+    },
+    {
+      "title": "Objectives",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          94.34400177001953,
+          212.150390625
+        ],
+        [
+          165.9080047607422,
+          212.150390625
+        ],
+        [
+          165.9080047607422,
+          225.24777221679688
+        ],
+        [
+          94.34400177001953,
+          225.24777221679688
+        ]
+      ]
+    },
+    {
+      "title": "Methods of Preparing Trial Balance",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          94.34400177001953,
+          301.4921875
+        ],
+        [
+          293.17999267578125,
+          301.4921875
+        ],
+        [
+          293.17999267578125,
+          315.3877868652344
+        ],
+        [
+          94.34400177001953,
+          315.3877868652344
+        ]
+      ]
+    },
+    {
+      "title": "Totals Method",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          121.2841796875,
+          452.0628662109375
+        ],
+        [
+          218.20404052734375,
+          452.0628662109375
+        ],
+        [
+          218.20404052734375,
+          465.1777801513672
+        ],
+        [
+          121.2841796875,
+          465.1777801513672
+        ]
+      ]
+    },
+    {
+      "title": "Example:",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          146.77999877929688,
+          77.13775634765625
+        ],
+        [
+          190.3280029296875,
+          77.13775634765625
+        ],
+        [
+          190.3280029296875,
+          89.13775634765625
+        ],
+        [
+          146.77999877929688,
+          89.13775634765625
+        ]
+      ]
+    },
+    {
+      "title": "Balances Method",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          121.2841796875,
+          369.47283935546875
+        ],
+        [
+          231.76400756835938,
+          369.47283935546875
+        ],
+        [
+          231.76400756835938,
+          382.58775329589844
+        ],
+        [
+          121.2841796875,
+          382.58775329589844
+        ]
+      ]
+    },
+    {
+      "title": "Totals cum Balances Method",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          120.873046875,
+          410.78285217285156
+        ],
+        [
+          289.8080139160156,
+          410.78285217285156
+        ],
+        [
+          289.8080139160156,
+          423.89776611328125
+        ],
+        [
+          120.873046875,
+          423.89776611328125
+        ]
+      ]
+    },
+    {
+      "title": "Trial Balance And Errors",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          93.3271484375,
+          390.84825134277344
+        ],
+        [
+          237.60800170898438,
+          390.84825134277344
+        ],
+        [
+          237.60800170898438,
+          403.8577575683594
+        ],
+        [
+          93.3271484375,
+          403.8577575683594
+        ]
+      ]
+    },
+    {
+      "title": "Objectives of Rectifying Errors",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          94.34400177001953,
+          77.0882568359375
+        ],
+        [
+          268.8919677734375,
+          77.0882568359375
+        ],
+        [
+          268.8919677734375,
+          90.09774780273438
+        ],
+        [
+          94.34400177001953,
+          90.09774780273438
+        ]
+      ]
+    },
+    {
+      "title": "Types of Errors",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          94.34400177001953,
+          190.15826416015625
+        ],
+        [
+          189.24801635742188,
+          190.15826416015625
+        ],
+        [
+          189.24801635742188,
+          203.16775512695312
+        ],
+        [
+          94.34400177001953,
+          203.16775512695312
+        ]
+      ]
+    },
+    {
+      "title": "Principle Errors",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          94.34400177001953,
+          77.0882568359375
+        ],
+        [
+          193.46002197265625,
+          77.0882568359375
+        ],
+        [
+          193.46002197265625,
+          90.09774780273438
+        ],
+        [
+          94.34400177001953,
+          90.09774780273438
+        ]
+      ]
+    },
+    {
+      "title": "Examples:",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          146.3000030517578,
+          252.01953125
+        ],
+        [
+          193.94000244140625,
+          252.01953125
+        ],
+        [
+          193.94000244140625,
+          264.12774658203125
+        ],
+        [
+          146.3000030517578,
+          264.12774658203125
+        ]
+      ]
+    },
+    {
+      "title": "Errors of Omission",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          93.73828125,
+          318.3382873535156
+        ],
+        [
+          206.86399841308594,
+          318.3382873535156
+        ],
+        [
+          206.86399841308594,
+          331.3477783203125
+        ],
+        [
+          93.73828125,
+          331.3477783203125
+        ]
+      ]
+    },
+    {
+      "title": "Examples :",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          112.58000183105469,
+          427.01776123046875
+        ],
+        [
+          162.97999572753906,
+          427.01776123046875
+        ],
+        [
+          162.97999572753906,
+          439.01776123046875
+        ],
+        [
+          112.58000183105469,
+          439.01776123046875
+        ]
+      ]
+    },
+    {
+      "title": "Errors of Partial Omission",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          108.0199966430664,
+          77.0882568359375
+        ],
+        [
+          256.66400146484375,
+          77.0882568359375
+        ],
+        [
+          256.66400146484375,
+          90.09774780273438
+        ],
+        [
+          108.0199966430664,
+          90.09774780273438
+        ]
+      ]
+    },
+    {
+      "title": "Examples",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          122.1064453125,
+          162.38671875
+        ],
+        [
+          166.97601318359375,
+          162.38671875
+        ],
+        [
+          166.97601318359375,
+          174.8477783203125
+        ],
+        [
+          122.1064453125,
+          174.8477783203125
+        ]
+      ]
+    },
+    {
+      "title": "Errors of Commission",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          93.73828125,
+          270.4382629394531
+        ],
+        [
+          222.01171875,
+          270.4382629394531
+        ],
+        [
+          222.01171875,
+          283.44775390625
+        ],
+        [
+          93.73828125,
+          283.44775390625
+        ]
+      ]
+    },
+    {
+      "title": "Compensating Errors",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          93.3271484375,
+          389.64825439453125
+        ],
+        [
+          219.8360137939453,
+          389.64825439453125
+        ],
+        [
+          219.8360137939453,
+          402.6577606201172
+        ],
+        [
+          93.3271484375,
+          402.6577606201172
+        ]
+      ]
+    },
+    {
+      "title": "Detection and Rectification of Errors",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          94.34400177001953,
+          77.0882568359375
+        ],
+        [
+          300.6799621582031,
+          77.0882568359375
+        ],
+        [
+          300.6799621582031,
+          90.09774780273438
+        ],
+        [
+          94.34400177001953,
+          90.09774780273438
+        ]
+      ]
+    },
+    {
+      "title": "Classification of Errors",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          93.3271484375,
+          208.51824951171875
+        ],
+        [
+          227.5159912109375,
+          208.51824951171875
+        ],
+        [
+          227.5159912109375,
+          221.52774047851562
+        ],
+        [
+          93.3271484375,
+          221.52774047851562
+        ]
+      ]
+    },
+    {
+      "title": "Rectification of Errors Before Preparation of Trial Balance",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          93.73828125,
+          351.81829833984375
+        ],
+        [
+          408.0140380859375,
+          351.81829833984375
+        ],
+        [
+          408.0140380859375,
+          364.8278045654297
+        ],
+        [
+          93.73828125,
+          364.8278045654297
+        ]
+      ]
+    },
+    {
+      "title": "One Sided Errors",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          120.873046875,
+          374.6328887939453
+        ],
+        [
+          223.35203552246094,
+          374.6328887939453
+        ],
+        [
+          223.35203552246094,
+          387.747802734375
+        ],
+        [
+          120.873046875,
+          387.747802734375
+        ]
+      ]
+    },
+    {
+      "title": "Two Sided Errors",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          120.05078125,
+          438.7428741455078
+        ],
+        [
+          226.60403442382812,
+          438.7428741455078
+        ],
+        [
+          226.60403442382812,
+          451.8577880859375
+        ],
+        [
+          120.05078125,
+          451.8577880859375
+        ]
+      ]
+    },
+    {
+      "title": "Rectification of Errors After Preparation of The Trial Balance but Before Preparation of Financial Statements",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          93.73828125,
+          77.0882568359375
+        ],
+        [
+          662.74609375,
+          77.0882568359375
+        ],
+        [
+          662.74609375,
+          90.09774780273438
+        ],
+        [
+          93.73828125,
+          90.09774780273438
+        ]
+      ]
+    },
+    {
+      "title": "One Sided Errors",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          121.6953125,
+          99.90286254882812
+        ],
+        [
+          223.35202026367188,
+          99.90286254882812
+        ],
+        [
+          223.35202026367188,
+          113.01776123046875
+        ],
+        [
+          121.6953125,
+          113.01776123046875
+        ]
+      ]
+    },
+    {
+      "title": "Two Sided Errors",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          121.2841796875,
+          164.01284790039062
+        ],
+        [
+          223.9760284423828,
+          164.01284790039062
+        ],
+        [
+          223.9760284423828,
+          177.12774658203125
+        ],
+        [
+          121.2841796875,
+          177.12774658203125
+        ]
+      ]
+    },
+    {
+      "title": "Suspense Account",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          94.34400177001953,
+          206.3582763671875
+        ],
+        [
+          204.37998962402344,
+          206.3582763671875
+        ],
+        [
+          204.37998962402344,
+          219.36776733398438
+        ],
+        [
+          94.34400177001953,
+          219.36776733398438
+        ]
+      ]
+    },
+    {
+      "title": "Rectification of Errors After Preparation of Financial Statements",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          94.34400177001953,
+          335.4982604980469
+        ],
+        [
+          438.267578125,
+          335.4982604980469
+        ],
+        [
+          438.267578125,
+          348.5077667236328
+        ],
+        [
+          94.34400177001953,
+          348.5077667236328
+        ]
+      ]
+    },
+    {
+      "title": "Locating Errors in the Trial Balance",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          94.1494140625,
+          398.4082489013672
+        ],
+        [
+          295.2080078125,
+          398.4082489013672
+        ],
+        [
+          295.2080078125,
+          411.4177551269531
+        ],
+        [
+          94.1494140625,
+          411.4177551269531
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          34
+        ],
+        [
+          "Line",
+          13
+        ],
+        [
+          "SectionHeader",
+          6
+        ],
+        [
+          "ListItem",
+          3
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          70
+        ],
+        [
+          "TableCell",
+          36
+        ],
+        [
+          "Line",
+          23
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          65
+        ],
+        [
+          "TableCell",
+          36
+        ],
+        [
+          "Line",
+          19
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Text",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          104
+        ],
+        [
+          "TableCell",
+          60
+        ],
+        [
+          "Line",
+          28
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          17
+        ],
+        [
+          "Line",
+          6
+        ],
+        [
+          "ListItem",
+          4
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          54
+        ],
+        [
+          "Line",
+          19
+        ],
+        [
+          "ListItem",
+          11
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "Text",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          61
+        ],
+        [
+          "Line",
+          21
+        ],
+        [
+          "TableCell",
+          12
+        ],
+        [
+          "ListItem",
+          7
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          89
+        ],
+        [
+          "TableCell",
+          48
+        ],
+        [
+          "Line",
+          39
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          79
+        ],
+        [
+          "TableCell",
+          56
+        ],
+        [
+          "Line",
+          31
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Text",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 9,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          33
+        ],
+        [
+          "Line",
+          13
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "ListItem",
+          3
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 10,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          47
+        ],
+        [
+          "Line",
+          17
+        ],
+        [
+          "SectionHeader",
+          6
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 11,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/11th_commerce__accountancy__06_trial_balance_and_rectification_of_errors__6_trial_balance_and_rectification_of_errors"
+}

@@ -1,0 +1,79 @@
+[
+  {
+    "chunk_id": "f4809a59-4b82-4055-9bb4-c1942a5cb682",
+    "text": "#### **Mathematically Acceptable Statement** A sentence is called a mathematically acceptable statement if it is either true or false, but not both. We denote statements by small letters *p*, *q*, *r*,*s*, etc. **Example:** Consider the following sentences: \"Complete your homework.\" It is not a statement as it is an order. o \"I can't wait to open my present!\" It is not a statement as it is an exclamatory sentence. o \"The value of iota is –1.\" It is a statement. Since we know that , the given sentence is false. o \"He is going to America.\" It is not a statement as in this sentence we do not know who \"he\" is. o \"The number 0 is the smallest whole number.\" It is a statement as this sentence is always true. o \"Do you have internet at your home?\" It is not a statement as it is a question. o \"The probability of getting a head when a coin is tossed is \" It is a statement as this sentence is always false. The probability of getting a head when a coin is tossed is . **Note:** - o Sentences involving variable time such as today, tomorrow and yesterday are not statements. - o Sentences involving an exclamation, a question or an order are not statements. - o Sentences involving pronouns such as he or she, unless a particular person is referred to, are not statements. - o Sentences involving pronouns for variable places such as here and there are not statements. #### **Negations of Statements** - o The denial of a statement is called the negation of the statement. - o If *p* is a statement, then the negation of *p* is also a statement, and is denoted by ~*p*, and is read as \"not *p*\". - o While writing the negation of a statement, phrases such as \"It is not the case\" or \"It is false that\" are used. **Example 1:** Write the negation of the following statement: *p*: The square root of every positive number is positive. **Solution:**The negation of the given statement can be written as: The square root of every positive number is not positive. Or It is false that the square root of every positive number is positive. Or It is not the case that the square root of every positive number is positive. Or There exists a positive number whose square root is",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Mathematical Reasoning**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk defines a mathematically acceptable statement as a sentence that is either true or false, and introduces the concept of negating statements using the symbol ~p. What is a mathematically acceptable statement? What are some examples of sentences that are not mathematically acceptable statements? How is the negation of a statement denoted and written?"
+  },
+  {
+    "chunk_id": "2555f79a-0676-4e8a-b327-18fbce90048f",
+    "text": "The square root of every positive number is not positive. Or It is false that the square root of every positive number is positive. Or It is not the case that the square root of every positive number is positive. Or There exists a positive number whose square root is not positive.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Mathematical Reasoning**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk discusses the negation of the statement that the square root of every positive number is positive, highlighting that there exists at least one positive number whose square root is not positive. Is the statement 'the square root of every positive number is positive' true or false? What is the negation of the statement 'the square root of every positive number is positive'? Does there exist a positive number whose square root is not positive?"
+  },
+  {
+    "chunk_id": "6f0323f2-816b-4d43-85dd-f613f02c3ef4",
+    "text": "A compound statement is one that is made up of two or more statements. In this case, each smaller statement is called the component of the compound statement. These component statements are joined by words such as \"And\" and \"Or\". These are called connectors or connecting words. **Example:** The statement \"27 is a multiple of 9 and it is even\" is a compound statement. Its component statements are: *p*: \"27 is a multiple of 9.\" *q*: \"27 is even.\" Here, the connecting word is \"And\".",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Mathematical Reasoning**",
+    "section": "**Compound Statement**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk defines a compound statement as a statement composed of two or more smaller statements called components, joined by connectors like 'And' or 'Or', and provides an example. What is a compound statement? What are component statements? What are connecting words or connectors in compound statements?"
+  },
+  {
+    "chunk_id": "ded5e39f-98cf-4214-8cfe-7652c36dbee1",
+    "text": "A statement with \"And\" is not always a compound statement. **Example:** Water can be prepared by the mixture of hydrogen and oxygen in a certain ratio. This statement is not a compound statement. #### **Rules regarding the connector \"And\"** - o The compound statement with the connector \"And\" is true if all its component statements are true. - o The compound statement with the connector \"And\" is false if any/both of its component statements is/are false. **Example:** The compound statement \"27 is a multiple of 9 and it is even\" is false. The component statement \"27 is a multiple of 9\" is true; however, the other component statement \"27 is even\" is false. #### **Rules regarding the connector \"Or\"** - o A compound statement with the connector \"Or\" is true when one component statement is true, or both the component statements are true. - o A compound statement with the connector \"Or\" is false when both the component statements are false. **Example:** The compound statement \"The equation *x* <sup>2</sup> – 1 = 0 is true for *x* = 1 or *x* = –1\" is true. This is because both its component statements \"The equation *x* <sup>2</sup> – 1 = 0 is true for *x* = 1\" and \"The equation *x* <sup>2</sup> – 1 = 0 is true for *x* = –1\" are true. #### **Types of \"Or\"** o Exclusive \"Or\": A compound statement with the connector \"Or\" in which either of the component statements may be true, but not both **Example:** A student can take home science or painting as his/her additional subject in class XI. o Inclusive \"Or\": A compound statement with the connector \"Or\" in which either of the component statements or both may be true. **Example:** In an equilateral triangle, all the three sides are of equal length or all the three angles are of equal measure. #### **Quantifiers in Compound Statements** Some statements may contain special phrases such as \"There exists\", \"For all\", \"For every\". These are called quantifiers. - o The quantifier for the statement \"For every prime number *x*, *n* ∈ N, *x <sup>n</sup>*has exactly (*n* + 1) factors\" is \"For every\". This statement is equivalent to \"If A is the set of all prime numbers, then for any number *x* in the set A and *n* ∈ N, *x <sup>n</sup>* has exactly (*n* + 1) factors\". - o The quantifier for the statement",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Mathematical Reasoning**",
+    "section": "**Compound Statement**",
+    "subsection": "**Connectives in Compound Statements**",
+    "associated_elements": [
+      "formula_5ca034da",
+      "formula_efe208f6",
+      "formula_f44b31a1"
+    ],
+    "enriched_text": "This chunk explains the rules for compound statements using the connectors 'And' and 'Or', including the conditions for truth and falsehood, and introduces the concepts of exclusive and inclusive 'Or', as well as quantifiers. Under what conditions is a compound statement with the connector 'And' true? When is a compound statement using the connector 'Or' considered false? What is the difference between an exclusive 'Or' and an inclusive 'Or' in compound statements?"
+  },
+  {
+    "chunk_id": "bb497213-8240-487b-8a40-1357a6533d8a",
+    "text": "exactly (*n* + 1) factors\" is \"For every\". This statement is equivalent to \"If A is the set of all prime numbers, then for any number *x* in the set A and *n* ∈ N, *x <sup>n</sup>* has exactly (*n* + 1) factors\". - o The quantifier for the statement \"There exists a number which is divisible by 4 and 7, but not by 2\" is \"There exists\". This statement is equivalent to \"Out of all numbers that are divisible by both 4 and 7, there is at least one number which is not divisible by 2\". #### **Validity of \"If-then\" and \"If and only if\" statements** - o In order to show that the statement \"*p* and *q*\" is true, the following steps are followed: - **Step 1:** Show that statement *p* is true. - **Step 2:** Show that statement *q* is true. - o In order to show that the statement \"*p* or *q*\" is true, the following cases are to be considered: - **Case 1:** Assuming that *p* is false, show that *q* must be true - **Case 2:** Assuming that *q* is false, show that *p* must be true - o In order to prove the statement \"if *p*, then *q*', we need to show that any one of the following cases is true. - **Case 1:** Assuming that *p* is true, prove that *q* must be true. (Direct method) - **Case 2:** Assuming that *q* is false, prove that *p* must be false. (Contrapositive method) - **Example 1:** Prove the following statement: \"If *r* is irrational, then is irrational.\" **Solution:** We shall prove the contrapositive of the given statement. This means that we will prove if is rational, then *r* is rational. Let be rational. Now, since *a* and *b* are integers, *a*<sup>3</sup> and *b*<sup>3</sup> are also integers. Since *b* ≠ 0, *b*<sup>3</sup> ≠ 0. Hence, *r* is rational. Thus, if *r* is irrational, then is irrational.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Mathematical Reasoning**",
+    "section": "**Compound Statement**",
+    "subsection": "**Connectives in Compound Statements**",
+    "associated_elements": [
+      "formula_5ca034da",
+      "formula_efe208f6",
+      "formula_f44b31a1"
+    ],
+    "enriched_text": "This chunk explains the quantifiers 'for every' and 'there exists', and outlines methods for proving 'if-then' and 'if and only if' statements, including direct and contrapositive methods with an example. What is the meaning of the quantifier 'for every' in mathematical statements? How can one prove a statement of the form 'p and q'? What are the two methods for proving an 'if p, then q' statement?"
+  },
+  {
+    "chunk_id": "1ab8495a-a179-4887-ab8c-db45f40f9920",
+    "text": "- o In order to show that the statement \"*p* and *q*\" is true, the following steps are followed: - **Step 1:** Show that statement *p* is true. - **Step 2:** Show that statement *q* is true. - o In order to show that the statement \"*p* or *q*\" is true, the following cases are to be considered: - **Case 1:** Assuming that *p* is false, show that *q* must be true - **Case 2:** Assuming that *q* is false, show that *p* must be true - o In order to prove the statement \"if *p*, then *q*', we need to show that any one of the following cases is true. **Case 1:** Assuming that *p* is true, prove that *q* must be true. (Direct method) **Case 2:** Assuming that *q* is false, prove that *p* must be false. (Contrapositive method) **Example 1:** Prove the following statement: \"If *r* is irrational, then is irrational.\" **Solution:** We shall prove the contrapositive of the given statement. This means that we will prove if is rational, then *r* is rational. Let be rational. Now, since *a* and *b* are integers, *a*<sup>3</sup> and *b*<sup>3</sup> are also integers. Since *b* ≠ 0, *b*<sup>3</sup> ≠ 0. Hence, *r* is rational. Thus, if *r* is irrational, then is irrational.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Validity of \"If-then\" and \"If and only if\" statements**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "formula_eb9dbf0e",
+      "formula_49dfde31"
+    ],
+    "enriched_text": "This chunk explains the methods for proving compound statements involving 'and', 'or', and 'if-then', including direct and contrapositive methods, with an example of proving a statement about irrational numbers using the contrapositive method. What are the steps to show that the statement 'p and q' is true? What are the two cases to consider when proving the statement 'p or q'? What are the two methods for proving the statement 'if p, then q'?"
+  }
+]
