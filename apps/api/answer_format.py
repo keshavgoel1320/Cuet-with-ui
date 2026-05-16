@@ -72,6 +72,11 @@ FORMAT_TEMPLATES: dict[str, str] = {
         "  Issue Price = 10 + 2 = ₹12\n"
         "  1000 × 12 = ₹12,000\n"
         "  ```\n"
+        "- **CRITICAL ARITHMETIC RULES:**\n"
+        "  - NEVER omit multiplication operators.\n"
+        "  - ALWAYS explicitly use '×' or '*' for multiplication (e.g., write '2 × 4' or '2 * 4', NEVER '(2)(4)' or '2(4)').\n"
+        "  - Never merge adjacent numbers together (e.g. '1×2' must not become '12').\n"
+        "  - Preserve multiple lines for derivations.\n"
         "- **Journal Entry (if applicable):** If this is an accounting question, provide the related journal entry inside a fenced code block tagged `journal`. Use this EXACT alignment format:\n"
         "  ```journal\n"
         "  Bank A/c                Dr.   ₹12,000\n"
@@ -96,18 +101,21 @@ FORMAT_TEMPLATES: dict[str, str] = {
         "  ```formula\n"
         "  A^(-1) = (1/|A|) * adj(A)\n"
         "  ```\n"
-        "- **Step-by-step Working:** Show ALL intermediate steps inside a `calculation` code block. "
-        "Do NOT skip steps. Use plain text arithmetic. Example:\n"
-        "  ```calculation\n"
-        "  |A| = (2)(4) - (3)(1) = 8 - 3 = 5\n"
-        "  ```\n"
-        "- **Matrix Display:** When showing a matrix result, use $$ LaTeX display blocks. Example:\n"
-        "  $$A^{-1} = \\frac{1}{5} \\begin{bmatrix} 4 & -3 \\\\ -1 & 2 \\end{bmatrix} = "
-        "\\begin{bmatrix} 4/5 & -3/5 \\\\ -1/5 & 2/5 \\end{bmatrix}$$\n\n"
+        "- **Step-by-step Working:** Show ALL intermediate steps. Do NOT skip steps.\n"
+        "  - For scalar arithmetic, use a `calculation` code block. Example:\n"
+        "    ```calculation\n"
+        "    |A| = 2 × 4 - 3 × 1 = 8 - 3 = 5\n"
+        "    ```\n"
+        "  - For ANY step involving a matrix, you MUST use a $$ LaTeX display block. NEVER put matrices inside a `calculation` block. Example:\n"
+        "    $$AB = \\begin{bmatrix} 1 \\times 2 + 2 \\times 0 & 1 \\times 1 + 2 \\times 5 \\\\ 3 \\times 2 + 4 \\times 0 & 3 \\times 1 + 4 \\times 5 \\end{bmatrix}$$\n\n"
         "Rules:\n"
-        "- **For matrices:** ALWAYS use $$ ... $$ with LaTeX \\begin{bmatrix} for displaying matrices.\n"
+        "- **CRITICAL ARITHMETIC RULES:**\n"
+        "  - NEVER omit multiplication operators, even for variables.\n"
+        "  - ALWAYS explicitly show '×' or '\\times' for multiplication (e.g., write 'a11 × b11' or 'a_{11} \\times b_{11}', NEVER 'a11b11' or 'a_{11}b_{11}').\n"
+        "  - Never merge adjacent numbers or variables together.\n"
+        "  - Preserve matrix row/column structure perfectly in multi-line LaTeX matrices.\n"
+        "- **For matrices:** ALWAYS use $$ ... $$ with LaTeX \\begin{bmatrix} for ANY matrix. Do NOT output a matrix inline as [a, b; c, d] under any circumstances.\n"
         "- **For inline math:** Use $ ... $ with LaTeX, e.g. $|A| = 5$.\n"
-        "- **For explanations and step-by-step working:** Use plain text inside `calculation` code blocks.\n"
         "- There is NO word limit. Show the COMPLETE solution with ALL steps.\n"
         "- You MUST compute the final numerical/symbolic answer — do not stop at just stating the formula.\n"
         "- Use the textbook context for the METHOD, but you must PERFORM the actual computation yourself.\n"
@@ -219,8 +227,23 @@ def get_format_instructions(profile: QuestionProfile) -> str:
             # No existing line found — append before the last newline
             template = template.rstrip("\n") + "\n" + user_limit
 
-    return template
+    # Append global mathematical rules universally to prevent markdown corruption and linear matrix flattening
+    # This ensures that even if a question is classified as "general" or "summary", math is strictly formatted.
+    universal_math_rules = (
+        "\n\n**UNIVERSAL MATH & ARITHMETIC RULES (APPLIES TO ALL ANSWERS):**\n"
+        "- NEVER omit multiplication operators, even for variables.\n"
+        "- ALWAYS explicitly show '×' or '\\times' for multiplication (e.g., write '2 × 4' or 'a_{11} \\times b_{11}'). NEVER use '*' for multiplication because it breaks markdown formatting. NEVER use implicit multiplication like '(2)(4)' or 'a11b11'.\n"
+        "- Never merge adjacent numbers or variables together.\n"
+        "- **CRITICAL - MATRIX OPERATIONS LOGIC:**\n"
+        "  - **Matrix Addition/Subtraction:** Perform ELEMENT-WISE operations ONLY. Example: `$$A + B = \\begin{bmatrix} 1+2 & 3+4 \\end{bmatrix}$$`. DO NOT use row-column dot products for addition!\n"
+        "  - **Matrix Multiplication:** Perform row-column dot products. Example: `$$AB = \\begin{bmatrix} 1 \\times 2 + 2 \\times 0 & 1 \\times 1 + 2 \\times 5 \\end{bmatrix}$$`.\n"
+        "  - Pay extremely close attention to the operation requested. Do not apply multiplication logic to an addition problem.\n"
+        "- For ANY step involving a matrix, you MUST use a $$ LaTeX display block. NEVER put matrices in plain text.\n"
+        "- Do NOT output a matrix inline as [a, b; c, d] under any circumstances.\n"
+    )
+    template = template.rstrip("\n") + universal_math_rules
 
+    return template
 
 def classify_and_format(question: str) -> tuple[QuestionProfile, str]:
     """

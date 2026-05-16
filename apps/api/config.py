@@ -9,12 +9,12 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-# ── Cerebras API (main LLM) ────────────────────────────
-CEREBRAS_API_KEY = os.environ.get(
-    "CEREBRAS_API_KEY",
+# ── Groq API (main LLM) ────────────────────────────
+GROQ_API_KEY = os.environ.get(
+    "GROQ_API_KEY",
     ""
 )
-MODEL_NAME = os.environ.get("CEREBRAS_MODEL", "llama3.1-8b")
+MODEL_NAME = os.environ.get("GROQ_MODEL", "llama-3.3-70b-versatile")
 
 # ── OpenRouter API (OCR vision only) ───────────────────
 OPENROUTER_API_KEY = os.environ.get(

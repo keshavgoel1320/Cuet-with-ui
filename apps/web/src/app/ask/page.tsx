@@ -3,6 +3,8 @@
 import { useState, useRef, useCallback, useEffect } from 'react';
 import { useSession } from 'next-auth/react';
 import { useUser } from '@/hooks/useUser';
+import katex from 'katex';
+import 'katex/dist/katex.min.css';
 import styles from './ask.module.css';
 
 /* ── Types matching webapp.py / api_server.py response ── */
@@ -89,6 +91,35 @@ function renderMarkdown(md: string): string {
 
   let html = md;
 
+  // Pre-process: Protect multiplication asterisks from being parsed as italics
+  // Matches "number/variable * number/variable" (e.g. "1 * 2" or "a * b")
+  html = html.replace(/([0-9a-zA-Z]+)\s*\*\s*([0-9a-zA-Z]+)/g, '$1 × $2');
+
+  // ── Protect math expressions from markdown parsing (matches webapp.py) ──
+  // Display math: $$...$$ or \[...\] → placeholder
+  const mathBlocks: string[] = [];
+  html = html.replace(/(\$\$|\\\[)([\s\S]*?)(\$\$|\\\])/g, (_match, _open, content: string, _close) => {
+    const idx = mathBlocks.length;
+    mathBlocks.push(content);
+    return `MATHBLOCK_${idx}_PLACEHOLDER`;
+  });
+
+  // Inline math: $...$ or \(...\) → placeholder (but not $$ which is already handled)
+  const inlineMath: string[] = [];
+  html = html.replace(/(?:(?<!\$)\$(?!\$)|\\\()([^\$\n]+?)(?:(?<!\$)\$(?!\$)|\\\))/g, (_match, content: string) => {
+    const idx = inlineMath.length;
+    inlineMath.push(content);
+    return `INLINEMATH_${idx}_PLACEHOLDER`;
+  });
+
+  // Code blocks: extract to protect from markdown formatting (like * being turned into italic)
+  const codeBlocks: string[] = [];
+  html = html.replace(/```([\s\S]*?)```/g, (match) => {
+    const idx = codeBlocks.length;
+    codeBlocks.push(match);
+    return `CODEBLOCK_${idx}_PLACEHOLDER`;
+  });
+
   // Headers
   html = html.replace(/^#### (.+)$/gm, '<h4 class="' + styles.aiH4 + '">$1</h4>');
   html = html.replace(/^### (.+)$/gm, '<h3 class="' + styles.aiH3 + '">$1</h3>');
@@ -99,35 +130,8 @@ function renderMarkdown(md: string): string {
   html = html.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
   html = html.replace(/\*(.+?)\*/g, '<em>$1</em>');
 
-  // Inline code
+  // Inline code (but NOT math placeholders)
   html = html.replace(/`([^`]+)`/g, '<code class="' + styles.aiInlineCode + '">$1</code>');
-
-  // Styled code blocks (formula/calculation/journal) — must come before generic code blocks
-  const blockTypes: Record<string, { label: string; cls: string }> = {
-    formula: { label: 'Formula', cls: styles.formulaBox },
-    calculation: { label: 'Calculation', cls: styles.calculationBox },
-    journal: { label: 'Journal Entry', cls: styles.journalBox },
-  };
-
-  for (const [lang, { label, cls }] of Object.entries(blockTypes)) {
-    const regex = new RegExp('```' + lang + '\\n([\\s\\S]*?)```', 'g');
-    html = html.replace(regex, (_match, content: string) => {
-      return `<div class="${styles.styledBlock} ${cls}">` +
-        `<span class="${styles.blockLabel}">${label}</span>` +
-        `<button class="${styles.copyBtn}" onclick="(function(btn){const t=btn.closest('.${styles.styledBlock}').querySelector('.${styles.blockContent}').textContent;navigator.clipboard.writeText(t).then(()=>{btn.textContent='✓';setTimeout(()=>{btn.textContent='⎘'},1500)})})(this)" title="Copy">⎘</button>` +
-        `<div class="${styles.blockContent}">${escapeHtml(content)}</div>` +
-        `</div>`;
-    });
-  }
-
-  // Generic code blocks
-  html = html.replace(/```(\w*)\n([\s\S]*?)```/g, (_match, _lang: string, content: string) => {
-    return `<div class="${styles.styledBlock} ${styles.genericBox}">` +
-      `<span class="${styles.blockLabel}">Code</span>` +
-      `<button class="${styles.copyBtn}" onclick="(function(btn){const t=btn.closest('.${styles.styledBlock}').querySelector('.${styles.blockContent}').textContent;navigator.clipboard.writeText(t).then(()=>{btn.textContent='✓';setTimeout(()=>{btn.textContent='⎘'},1500)})})(this)" title="Copy">⎘</button>` +
-      `<div class="${styles.blockContent}">${escapeHtml(content)}</div>` +
-      `</div>`;
-  });
 
   // Tables
   html = html.replace(/^(\|.+\|)\n(\|[-:| ]+\|)\n((?:\|.+\|\n?)+)/gm, (_match, header: string, _sep: string, body: string) => {
@@ -158,6 +162,64 @@ function renderMarkdown(md: string): string {
 
   // Line breaks
   html = html.replace(/\n{2,}/g, '');
+
+  // ── Restore math expressions (matches webapp.py) ──
+  // Display math: render $$ blocks with KaTeX
+  html = html.replace(/MATHBLOCK_(\d+)_PLACEHOLDER/g, (_match, idx: string) => {
+    try {
+      return katex.renderToString(mathBlocks[parseInt(idx)], { displayMode: true, throwOnError: false });
+    } catch (e) {
+      return `$$${mathBlocks[parseInt(idx)]}$$`;
+    }
+  });
+
+  // Inline math: render $ blocks with KaTeX
+  html = html.replace(/INLINEMATH_(\d+)_PLACEHOLDER/g, (_match, idx: string) => {
+    try {
+      return katex.renderToString(inlineMath[parseInt(idx)], { displayMode: false, throwOnError: false });
+    } catch (e) {
+      return `$${inlineMath[parseInt(idx)]}$`;
+    }
+  });
+
+  // ── Restore protected code blocks ──
+  html = html.replace(/CODEBLOCK_(\d+)_PLACEHOLDER/g, (_match, idx: string) => {
+    let block = codeBlocks[parseInt(idx)];
+    const blockTypes: Record<string, { label: string; cls: string }> = {
+      formula: { label: 'Formula', cls: styles.formulaBox },
+      calculation: { label: 'Calculation', cls: styles.calculationBox },
+      journal: { label: 'Journal Entry', cls: styles.journalBox },
+    };
+
+    let rendered = block;
+    let matched = false;
+
+    for (const [lang, { label, cls }] of Object.entries(blockTypes)) {
+      const regex = new RegExp('^```' + lang + '\\n([\\s\\S]*?)```$');
+      if (regex.test(block)) {
+        rendered = block.replace(regex, (_m, content: string) => {
+          return `<div class="${styles.styledBlock} ${cls}">` +
+            `<span class="${styles.blockLabel}">${label}</span>` +
+            `<button class="${styles.copyBtn}" onclick="(function(btn){const t=btn.closest('.${styles.styledBlock}').querySelector('.${styles.blockContent}').textContent;navigator.clipboard.writeText(t).then(()=>{btn.textContent='✓';setTimeout(()=>{btn.textContent='⎘'},1500)})})(this)" title="Copy">⎘</button>` +
+            `<div class="${styles.blockContent}">${escapeHtml(content)}</div>` +
+            `</div>`;
+        });
+        matched = true;
+        break;
+      }
+    }
+
+    if (!matched) {
+      rendered = block.replace(/^```(\w*)\n([\s\S]*?)```$/, (_m, _lang: string, content: string) => {
+        return `<div class="${styles.styledBlock} ${styles.genericBox}">` +
+          `<span class="${styles.blockLabel}">Code</span>` +
+          `<button class="${styles.copyBtn}" onclick="(function(btn){const t=btn.closest('.${styles.styledBlock}').querySelector('.${styles.blockContent}').textContent;navigator.clipboard.writeText(t).then(()=>{btn.textContent='✓';setTimeout(()=>{btn.textContent='⎘'},1500)})})(this)" title="Copy">⎘</button>` +
+          `<div class="${styles.blockContent}">${escapeHtml(content)}</div>` +
+          `</div>`;
+      });
+    }
+    return rendered;
+  });
 
   return html;
 }
@@ -307,7 +369,7 @@ export default function AskPage() {
       try {
         if (useDirectApi) {
           // Direct call to FastAPI — same as webapp.py, no proxy overhead
-          const response = await fetch(`${ragApiUrl}/api/ask?slim=1`, {
+          const response = await fetch(`${ragApiUrl}/api/ask`, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify(payload),

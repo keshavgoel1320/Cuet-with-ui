@@ -5,26 +5,26 @@
 #                          (retry + exponential backoff)
 
 import time
-from langchain_cerebras import ChatCerebras
-from config import CEREBRAS_API_KEY, MODEL_NAME
+from langchain_groq import ChatGroq
+from config import GROQ_API_KEY, MODEL_NAME
 
 
-def create_llm() -> ChatCerebras:
+def create_llm() -> ChatGroq:
     """
-    Instantiate the Cerebras-hosted LLM.
+    Instantiate the Groq-hosted LLM.
 
-    Uses ChatCerebras from langchain-cerebras.
+    Uses ChatGroq from langchain-groq.
     ``safe_invoke_llm`` handles extracting the text content
     from the response object.
     """
-    if not CEREBRAS_API_KEY:
+    if not GROQ_API_KEY:
         raise ValueError(
-            "Missing CEREBRAS_API_KEY. Set it in your environment before running CUET-RAG."
+            "Missing GROQ_API_KEY. Set it in your environment before running CUET-RAG."
         )
 
-    return ChatCerebras(
+    return ChatGroq(
         model=MODEL_NAME,
-        cerebras_api_key=CEREBRAS_API_KEY,
+        groq_api_key=GROQ_API_KEY,
         temperature=0.1,
     )
 
@@ -42,7 +42,7 @@ def safe_invoke_llm(prompt_text: str, llm, max_retries: int = 3) -> str:
     ----------
     prompt_text : str
         The prompt string to send.
-    llm : ChatCerebras | Any
+    llm : ChatGroq | Any
         A LangChain-compatible LLM instance.
     max_retries : int
         Maximum number of attempts (default 3 — tuned for interactive
@@ -57,7 +57,7 @@ def safe_invoke_llm(prompt_text: str, llm, max_retries: int = 3) -> str:
     for attempt in range(1, max_retries + 1):
         try:
             raw = llm.invoke(prompt_text)
-            # Handle both ChatCerebras (AIMessage) and string outputs
+            # Handle both ChatGroq (AIMessage) and string outputs
             import re
             if hasattr(raw, "content"):
                 text = raw.content

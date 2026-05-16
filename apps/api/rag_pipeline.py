@@ -24,6 +24,7 @@ from config import (
 from llm import create_llm, safe_invoke_llm
 from loader import load_and_split
 from vectorstore import build_bm25_index, build_faiss_index, create_embeddings
+from math_validator import validate_and_correct_math
 
 
 ANSWER_PROMPT = """
@@ -451,6 +452,10 @@ class RAGEngine:
             )
 
         answer = safe_invoke_llm(prompt, self._llm()).strip()
+        
+        # ── Symbolic Math Validation Layer ──
+        # Detects if the model incorrectly used multiplication dot-products for an addition problem, etc.
+        answer = validate_and_correct_math(question, answer)
 
         # ── Retrieval confidence: exponentially weighted toward top chunks ──
         # Weights decay by 0.5 per rank so chunk #1 matters ~2x more than #2,
