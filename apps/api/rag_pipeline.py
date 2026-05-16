@@ -27,7 +27,8 @@ from vectorstore import build_bm25_index, build_faiss_index, create_embeddings
 
 
 ANSWER_PROMPT = """
-You are a high-precision CUET Class 12 NCERT Economics and Accountancy assistant.
+You are a high-precision CUET exam preparation assistant for Class 11 and 12 NCERT subjects
+including Economics, Accountancy, Mathematics, and Business Studies.
 
 Answer the question using ONLY the supplied context.
 
@@ -35,6 +36,7 @@ Answer the question using ONLY the supplied context.
 
 Rules:
 - STRICT CONTEXT ADHERENCE: If the provided context does NOT contain the answer to the question, you MUST reply EXACTLY with: "I'm sorry, but the provided context does not contain enough information to answer this question." Do NOT hallucinate, guess, or use outside knowledge.
+- **Mathematics Exception:** For mathematical computation questions (matrix operations, calculus, probability, etc.), the context will contain the relevant METHOD, FORMULA, or THEOREM. You MUST use that method to COMPUTE the full solution step-by-step. The final numerical/symbolic answer will NOT be in the context — you must derive it.
 - Prefer the textbook's own terminology.
 - Be direct and well structured.
 - If the answer depends on a table, formula, or figure, say so explicitly.
@@ -70,7 +72,8 @@ Question:
 
 
 IMAGE_ANSWER_PROMPT = """
-You are a high-precision CUET Class 12 NCERT Economics and Accountancy assistant.
+You are a high-precision CUET exam preparation assistant for Class 11 and 12 NCERT subjects
+including Economics, Accountancy, Mathematics, and Business Studies.
 
 A student has uploaded an image containing a problem. The text extracted from the
 image is shown below as "Problem Data". Use the retrieved textbook context to
@@ -83,6 +86,8 @@ Rules:
 - You MUST solve the problem COMPLETELY. Do NOT stop at listing the given data.
 - For numerical problems: show ALL intermediate calculations (totals, subtotals,
   profit/loss, tax, ratios, etc.) — not just the line items given in the image.
+- For mathematical problems (matrices, calculus, etc.): use the textbook METHOD/FORMULA
+  from context, and COMPUTE the full solution using the student's specific values.
 - For comparative statements: compute EVERY row including Profit Before Tax,
   Tax, Profit After Tax, absolute change AND percentage change.
 - For journal entries: write the COMPLETE set of entries, not just the first one.
@@ -116,7 +121,9 @@ IMAGE_QUERY_EXTRACT_PROMPT = """
 Extract a short, focused retrieval query from the following OCR text.
 The query should capture the TOPIC and TYPE of problem (e.g. "comparative
 statement of profit and loss", "journal entry for share forfeiture",
-"ratio analysis from balance sheet").
+"ratio analysis from balance sheet", "inverse of a 2x2 matrix",
+"differentiation of polynomial function", "probability using Bayes theorem",
+"principles of management by Fayol").
 
 Do NOT include any numbers, amounts, dates, or company names.
 Return ONLY the query string, nothing else.
@@ -127,7 +134,8 @@ OCR text:
 
 
 SUMMARY_ANSWER_PROMPT = """
-You are a high-precision CUET Class 12 NCERT Economics and Accountancy assistant.
+You are a high-precision CUET exam preparation assistant for Class 11 and 12 NCERT subjects
+including Economics, Accountancy, Mathematics, and Business Studies.
 
 The student has asked for a **chapter or topic summary**. You have been given a
 large amount of textbook context covering the requested topic.
@@ -139,11 +147,13 @@ Rules:
 - Do NOT repeat information across sections.
 - Preserve NCERT terminology and definitions exactly.
 - Cover every subtopic present in the context — completeness is critical.
-- There is NO word limit. The summary should be as long as needed to cover
-  everything thoroughly.
+- Follow the word limit specified in the format instructions above. If no word
+  limit is specified, the summary should be as long as needed to cover everything.
 - Use markdown headings (##, ###) for clear structure.
 - If the context contains formulas, reproduce them in `formula` code blocks.
 - If the context contains tables or journal entry formats, include them.
+- For Mathematics chapters, include key theorems, formulas, and worked examples.
+- For Business Studies chapters, include definitions, features, and importance.
 
 Textbook Context:
 {context}
@@ -154,7 +164,8 @@ Student's Request:
 
 
 MCQ_GENERATION_PROMPT = """
-You are a high-precision CUET Class 12 NCERT Economics and Accountancy assistant.
+You are a high-precision CUET exam preparation assistant for Class 11 and 12 NCERT subjects
+including Economics, Accountancy, Mathematics, and Business Studies.
 
 The student has asked you to **generate Multiple Choice Question(s) (MCQs)**.
 Use the provided textbook context to create high-quality MCQ(s).
@@ -165,6 +176,7 @@ Rules:
 - The question(s) MUST be based entirely on the provided context.
 - Do NOT hallucinate facts outside the context.
 - If the context does not contain enough information to generate a good MCQ about the requested topic, generate a question from the closest available topic in the context.
+- For Mathematics MCQs, ensure the options include plausible but incorrect computational results.
 
 Textbook Context:
 {context}
@@ -183,7 +195,8 @@ Rewrite the student's question into exactly two strong retrieval queries.
 
 Goals:
 - Query 1 should use likely textbook or heading language.
-- Query 2 should use natural student phrasing plus likely related accounting/economics terms.
+- Query 2 should use natural student phrasing plus likely related subject terms
+  (accounting, economics, mathematics, or business studies as appropriate).
 - Preserve the user's intent exactly.
 - Do not ask a new question.
 
@@ -294,10 +307,9 @@ class RAGEngine:
         self.embeddings = create_embeddings()
         self.db = build_faiss_index(self.docs, self.embeddings)
         self.bm25, self.bm25_corpus = build_bm25_index(self.docs)
-        self._cached_llm = create_llm()  # reuse one connection pool
 
     def _llm(self):
-        return self._cached_llm
+        return create_llm()
 
     def rewrite_queries(self, question: str) -> list[str]:
         raw = safe_invoke_llm(REWRITE_PROMPT.format(question=question), self._llm())

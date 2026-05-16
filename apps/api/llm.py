@@ -25,7 +25,7 @@ def create_llm() -> ChatCerebras:
     return ChatCerebras(
         model=MODEL_NAME,
         cerebras_api_key=CEREBRAS_API_KEY,
-        temperature=0.3,
+        temperature=0.1,
     )
 
 

@@ -77,11 +77,11 @@ class DevFormatter(logging.Formatter):
         ts = datetime.now().strftime("%H:%M:%S.%f")[:-3]
 
         msg = f"{color}[{ts}] {record.levelname:8s}{self.RESET} "
-        msg += f"{self.DIM}{record.name}{self.RESET} → {record.getMessage()}"
+        msg += f"{self.DIM}{record.name}{self.RESET} -> {record.getMessage()}"
 
         if hasattr(record, "extra_data") and record.extra_data:
             for k, v in record.extra_data.items():
-                msg += f"\n    {color}│{self.RESET} {k}={v}"
+                msg += f"\n    {color}|{self.RESET} {k}={v}"
 
         if record.exc_info and record.exc_info[0]:
             msg += f"\n{self.formatException(record.exc_info)}"
@@ -126,8 +126,9 @@ def setup_logging(
     root.setLevel(getattr(logging, env_level, logging.INFO))
     root.handlers.clear()
 
-    # Console handler
-    console = logging.StreamHandler(sys.stdout)
+    # Console handler — force UTF-8 to avoid cp1252 crashes on Windows
+    stream = open(sys.stdout.fileno(), mode='w', encoding='utf-8', closefd=False)
+    console = logging.StreamHandler(stream)
     console.setFormatter(DevFormatter() if dev_mode else JSONFormatter())
     root.addHandler(console)
 

@@ -17,7 +17,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { auth } from '@/auth';
 import { prisma } from '@/lib/prisma';
 
-const RAG_API_URL = process.env.RAG_API_URL || 'http://0.0.0.0:8001';
+const RAG_API_URL = process.env.RAG_API_URL || 'http://127.0.0.1:8001';
 
 // Allow up to 120 seconds for RAG processing (OCR + multi-iteration)
 export const maxDuration = 120;

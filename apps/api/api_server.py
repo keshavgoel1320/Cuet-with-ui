@@ -79,7 +79,7 @@ async def log_requests(request: Request, call_next):
     request.state.request_id = request_id
 
     req_log.info(
-        f"→ {request.method} {request.url.path}",
+        f">> {request.method} {request.url.path}",
         extra={"extra_data": {
             "request_id": request_id,
             "method": request.method,
@@ -94,7 +94,7 @@ async def log_requests(request: Request, call_next):
     except Exception as exc:
         duration_ms = round((time.monotonic() - start) * 1000, 1)
         req_log.error(
-            f"✗ {request.method} {request.url.path} — unhandled exception",
+            f"FAIL {request.method} {request.url.path} - unhandled exception",
             extra={"extra_data": {
                 "request_id": request_id,
                 "duration_ms": duration_ms,
@@ -106,7 +106,7 @@ async def log_requests(request: Request, call_next):
     duration_ms = round((time.monotonic() - start) * 1000, 1)
     log_fn = req_log.warning if response.status_code >= 400 else req_log.info
     log_fn(
-        f"← {request.method} {request.url.path} {response.status_code} ({duration_ms}ms)",
+        f"<< {request.method} {request.url.path} {response.status_code} ({duration_ms}ms)",
         extra={"extra_data": {
             "request_id": request_id,
             "status": response.status_code,
@@ -151,7 +151,7 @@ _engine = None
 def _get_engine():
     global _engine
     if _engine is None:
-        log.info("Loading RAG engine (first request — this takes ~30s)...")
+        log.info("Loading RAG engine (first request - this takes ~30s)...")
         from rag_pipeline import RAGEngine
         _engine = RAGEngine()
         log.info("RAG engine loaded successfully.")

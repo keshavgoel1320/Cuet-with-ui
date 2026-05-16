@@ -300,36 +300,62 @@ export default function AskPage() {
 
       let data: RAGResponse;
 
-      if (useDirectApi) {
-        // Direct call to FastAPI — same as webapp.py, no proxy overhead
-        const response = await fetch(`${ragApiUrl}/api/ask?slim=1`, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(payload),
-        });
+      // Abort controller with 180s timeout for OCR + RAG processing
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 180_000);
 
-        const responseData = await response.json();
+      try {
+        if (useDirectApi) {
+          // Direct call to FastAPI — same as webapp.py, no proxy overhead
+          const response = await fetch(`${ragApiUrl}/api/ask?slim=1`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload),
+            signal: controller.signal,
+          });
 
-        if (!response.ok) {
-          throw new Error(responseData.detail || responseData.error || 'RAG request failed');
+          const responseData = await response.json();
+
+          if (!response.ok) {
+            if (response.status === 429) {
+              throw new Error('Daily query limit reached. Please try again tomorrow or upgrade your plan.');
+            }
+            throw new Error(responseData.detail || responseData.error || 'RAG request failed');
+          }
+
+          data = responseData;
+        } else {
+          // Fallback: proxy through Next.js /api/rag
+          const response = await fetch('/api/rag', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload),
+            signal: controller.signal,
+          });
+
+          const responseData = await response.json();
+
+          if (!response.ok) {
+            if (response.status === 429) {
+              throw new Error('Daily query limit reached. Please try again tomorrow or upgrade your plan.');
+            }
+            throw new Error(responseData.error || responseData.detail || 'Request failed');
+          }
+
+          data = responseData;
         }
-
-        data = responseData;
-      } else {
-        // Fallback: proxy through Next.js /api/rag
-        const response = await fetch('/api/rag', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(payload),
-        });
-
-        const responseData = await response.json();
-
-        if (!response.ok) {
-          throw new Error(responseData.error || responseData.detail || 'Request failed');
+      } catch (fetchErr) {
+        clearTimeout(timeout);
+        // Provide user-friendly messages for common network errors
+        if (fetchErr instanceof DOMException && fetchErr.name === 'AbortError') {
+          throw new Error('Request timed out. The AI backend took too long to respond. Please try again.');
         }
-
-        data = responseData;
+        if (fetchErr instanceof TypeError && fetchErr.message.includes('fetch')) {
+          throw new Error('AI service unavailable. Please make sure the RAG backend server is running on port 8001.');
+        }
+        throw fetchErr; // re-throw other errors (including our own Error() above)
+      } finally {
+        clearTimeout(timeout);
       }
 
       clearInterval(stageTimer);

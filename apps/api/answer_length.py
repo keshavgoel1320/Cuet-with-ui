@@ -14,6 +14,26 @@ import re
 from dataclasses import dataclass
 
 
+# ── Regex to detect explicit word-count requests ──────────
+# Matches patterns like: "in 100 words", "100 words", "around 50 words",
+# "approximately 200 words", "within 150 words", etc.
+_WORD_COUNT_RE = re.compile(
+    r"(?:in\s+|around\s+|approximately\s+|approx\.?\s+|within\s+|about\s+|under\s+|~\s*)?\b(\d{1,4})\s*words?\b",
+    re.IGNORECASE,
+)
+
+
+def _extract_explicit_word_count(question: str) -> int | None:
+    """Return the explicit word count from the query, or None if not specified."""
+    match = _WORD_COUNT_RE.search(question)
+    if match:
+        count = int(match.group(1))
+        # Sanity: only honour counts between 10 and 5000
+        if 10 <= count <= 5000:
+            return count
+    return None
+
+
 @dataclass(frozen=True)
 class QuestionProfile:
     """Result of classifying a question."""
@@ -21,6 +41,7 @@ class QuestionProfile:
     question_type: str
     label: str
     word_target: int
+    explicit_word_count: int | None = None  # user-requested word count (if any)
 
 
 # ── Question type metadata ──────────────────────────────
@@ -32,12 +53,14 @@ _TYPE_META: dict[str, dict] = {
     "match": {"word_target": 120, "label": "Match the Columns"},
     "sequence": {"word_target": 120, "label": "Sequencing / Ordering"},
     "numerical": {"word_target": 0, "label": "Numerical / Calculation"},  # 0 = no limit
+    "math": {"word_target": 0, "label": "Mathematical Problem-Solving"},  # 0 = no limit
     "mcq": {"word_target": 120, "label": "MCQ"},
     "case_based": {"word_target": 120, "label": "Case / Passage Based"},
     "assertion": {"word_target": 120, "label": "Assertion-Reason"},
     "multi_correct": {"word_target": 120, "label": "Multi-Correct Selection"},
     "general": {"word_target": 150, "label": "General Inquiry"},
     "mcq_generation": {"word_target": 0, "label": "MCQ Generation"},
+    "comparison": {"word_target": 0, "label": "Comparison / Distinction"},
 }
 
 
@@ -47,7 +70,7 @@ _PATTERNS: list[tuple[re.Pattern, str]] = [
     # ── Summary / Chapter Overview (HIGHEST PRIORITY) ──
     (
         re.compile(
-            r"summari[sz]e|summary\s+of|give\s+(?:a\s+)?summary"
+            r"summari[sz]e|summary\s+of|give\s+(?:me\s+)?(?:a\s+)?summary"
             r"|overview\s+of|chapter\s+(?:summary|overview|revision|recap)"
             r"|revise\s+(?:chapter|topic|unit)"
             r"|explain\s+(?:the\s+)?(?:whole|entire|complete|full)\s+(?:chapter|topic|unit)"
@@ -99,7 +122,46 @@ _PATTERNS: list[tuple[re.Pattern, str]] = [
         ),
         "sequence",
     ),
-    # ── Numerical / calculation ──
+    # ── Mathematical problem-solving (BEFORE numerical so math isn't caught by accountancy patterns) ──
+    (
+        re.compile(
+            # Matrix & linear algebra
+            r"(?:find|compute|obtain|determine|calculate)\s+.*(?:inverse|adjoint|transpose|rank|eigenvalue)"
+            r"|A\s*[⁻\^]\s*[\(\{]?\s*-?\s*1\s*[\)\}]?"  # A^(-1), A^{-1}, A⁻¹
+            r"|A\s*inverse"
+            r"|\bmatrix\b|\bmatrices\b|\bdeterminant\b"
+            r"|\badj\s*\(?\s*A\s*\)?"
+            # LaTeX fallback patterns (in case OCR outputs LaTeX)
+            r"|\\begin\{[bp]?matrix\}|\\end\{[bp]?matrix\}"
+            r"|\\frac\b|\\sqrt\b|\\int\b|\\sum\b|\\lim\b"
+            r"|\\begin\{array\}|\\begin\{cases\}"
+            # Calculus
+            r"|\bdifferentiat[ei]|\bintegrat[ei]|\bderivative\b"
+            r"|\bdy\s*/\s*dx\b|\bdx\s*/\s*dy\b|d²y\s*/\s*dx²"
+            r"|\blimit\b|\blim\b|\bcontinuit(?:y|ous)\b"
+            r"|\bmaxima\b|\bminima\b|\brate\s+of\s+change\b"
+            r"|\banti[- ]?derivative\b|\bindefinite\s+integral\b|\bdefinite\s+integral\b"
+            # Trigonometry
+            r"|\btrigonometr|\bsin\b|\bcos\b|\btan\b|\bcot\b|\bsec\b|\bcosec\b"
+            r"|\bsin⁻¹|\bcos⁻¹|\btan⁻¹"
+            # Probability & statistics
+            r"|\bprobabilit(?:y|ies)\b|\bpermutation|\bcombination"
+            r"|\bmean\s+deviation\b|\bstandard\s+deviation\b|\bvariance\b"
+            r"|\bbayes\b|\bbernoull"
+            # General math
+            r"|\bsolve\s+(?:the\s+)?(?:equation|system|inequality)"
+            r"|\bprove\s+that\b|\bshow\s+that\b|\bverify\s+that\b"
+            r"|\bfind\s+(?:the\s+)?(?:value|area|volume|slope|equation|root|zero)"
+            r"|\bL\.?H\.?S\.?\s*=\s*R\.?H\.?S"
+            r"|\busing\s+(?:Cramer|cofactor|row\s+reduction|elementary)"
+            # Sets, relations, functions
+            r"|\bonto\s+function|\bone[- ]?one\s+function|\bbijective\b|\binjective\b|\bsurjective\b"
+            r"|\bdomain\b.*\brange\b|\brange\b.*\bdomain\b",
+            re.IGNORECASE,
+        ),
+        "math",
+    ),
+    # ── Numerical / calculation (accountancy-oriented) ──
     (
         re.compile(
             r"what\s+(amount|value|will\s+be)"
@@ -157,6 +219,15 @@ _PATTERNS: list[tuple[re.Pattern, str]] = [
         ),
         "multi_correct",
     ),
+    # ── Comparison / Distinction ──
+    (
+        re.compile(
+            r"\bdifferentiate\b|\bdistinguish\b|\bdiffer\b|\bdifferences?\b|\bcompare\b|\bcomparison\b"
+            r"|अंतर|तुलना",
+            re.IGNORECASE,
+        ),
+        "comparison",
+    ),
     # ── Fill-in / definition / identification ──
     (
         re.compile(
@@ -192,9 +263,14 @@ def classify_question(question: str) -> QuestionProfile:
     Returns a ``QuestionProfile`` with the detected type, a human-readable
     label, and a target word count for the answer.
 
+    If the user explicitly requests a word count (e.g. "in 100 words"),
+    that value is stored in ``explicit_word_count`` and overrides the
+    default ``word_target``.
+
     Zero LLM calls — pure regex for minimal latency.
     """
     question_clean = question.strip()
+    explicit_wc = _extract_explicit_word_count(question_clean)
 
     for pattern, question_type in _PATTERNS:
         if pattern.search(question_clean):
@@ -202,7 +278,8 @@ def classify_question(question: str) -> QuestionProfile:
             return QuestionProfile(
                 question_type=question_type,
                 label=meta["label"],
-                word_target=meta["word_target"],
+                word_target=explicit_wc or meta["word_target"],
+                explicit_word_count=explicit_wc,
             )
 
     # Default fallback
@@ -210,5 +287,6 @@ def classify_question(question: str) -> QuestionProfile:
     return QuestionProfile(
         question_type="general",
         label=meta["label"],
-        word_target=meta["word_target"],
+        word_target=explicit_wc or meta["word_target"],
+        explicit_word_count=explicit_wc,
     )
