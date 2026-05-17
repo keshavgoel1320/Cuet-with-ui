@@ -167,7 +167,7 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
         confidence: data.confidence,
         citations: data.citations,
         model: data.model,
-        sources: (data.sources || []).slice(0, 3).map((s: Record<string, string>) => ({
+        sources: (data.sources || []).slice(0, 3).map((s: any) => ({
           book_slug: s.book_slug || '',
           page_label: s.page_label || '',
           heading: s.heading || '',
