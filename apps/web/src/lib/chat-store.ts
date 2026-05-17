@@ -73,7 +73,9 @@ interface ChatStore {
   persistMessages: (
     question: string,
     answer: string,
-    metadata?: Record<string, unknown>
+    metadata?: Record<string, unknown>,
+    userMetadata?: Record<string, unknown>,
+    customTitle?: string
   ) => Promise<string | null>;
   deleteSession: (sessionId: string) => Promise<void>;
   refreshSessionInList: (sessionId: string) => Promise<void>;
@@ -126,6 +128,9 @@ export const useChatStore = create<ChatStore>((set, get) => ({
           metadata: m.role === 'assistant' && m.metadata
             ? (m.metadata as ChatMessageData['metadata'])
             : undefined,
+          imageUrls: m.role === 'user' && m.metadata && (m.metadata as any).imageUrls
+            ? (m.metadata as any).imageUrls
+            : undefined,
         })
       );
 
@@ -159,7 +164,7 @@ export const useChatStore = create<ChatStore>((set, get) => ({
 
   setError: (error) => set({ error }),
 
-  persistMessages: async (question, answer, metadata) => {
+  persistMessages: async (question, answer, metadata, userMetadata, customTitle) => {
     const { activeSessionId } = get();
     let sessionId = activeSessionId;
 
@@ -170,9 +175,9 @@ export const useChatStore = create<ChatStore>((set, get) => ({
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
-            title: question.length > 60
+            title: customTitle || (question.length > 60
               ? question.substring(0, 57) + '…'
-              : question,
+              : question),
           }),
         });
         if (createRes.ok) {
@@ -189,7 +194,7 @@ export const useChatStore = create<ChatStore>((set, get) => ({
         await fetch(`/api/rag-sessions/${sessionId}/messages`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ question, answer, metadata }),
+          body: JSON.stringify({ question, answer, metadata, userMetadata }),
         });
 
         // Refresh session list to show new/updated session

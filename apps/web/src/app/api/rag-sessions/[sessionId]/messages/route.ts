@@ -39,7 +39,7 @@ export async function POST(
     }
 
     const body = await request.json();
-    const { question, answer, metadata } = body;
+    const { question, answer, metadata, userMetadata } = body;
 
     if (!question && !answer) {
       return NextResponse.json(
@@ -58,6 +58,7 @@ export async function POST(
             sessionId,
             role: 'user',
             content: question,
+            metadata: userMetadata || null,
           },
         });
         created.push(userMsg);

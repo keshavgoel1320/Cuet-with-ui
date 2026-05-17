@@ -403,14 +403,11 @@ export default function AskPage() {
         }
 
         persistMessages(
-          sessionTitle,
+          trimmedQuery,
           data.answer_markdown,
-          {
-            confidence: data.confidence,
-            model: data.model,
-            iterations: data.iterations_used,
-            input_type: data.input_type,
-          }
+          assistantMessage.metadata,
+          { imageUrls: imageDataUrls },
+          sessionTitle
         );
 
         // Track usage
