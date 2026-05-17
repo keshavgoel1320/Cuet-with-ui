@@ -7,7 +7,7 @@ import os
 from dotenv import load_dotenv
 
 
-load_dotenv()
+load_dotenv(override=True)
 
 # ── Groq API (main LLM) ────────────────────────────
 GROQ_API_KEY = os.environ.get(
@@ -27,10 +27,10 @@ EMBEDDING_MODEL = "BAAI/bge-base-en-v1.5"
 
 # RAG runtime
 QUERY_REWRITE_COUNT = 1
-BASE_RETRIEVAL_K = 6
-MAX_CONTEXT_DOCS = 5
+BASE_RETRIEVAL_K = 10
+MAX_CONTEXT_DOCS = 10
 CONFIDENCE_THRESHOLD = 0.68
-MAX_REFINEMENT_ROUNDS = 1
+MAX_REFINEMENT_ROUNDS = 2
 API_MAX_WORKERS = int(os.environ.get("API_MAX_WORKERS", 10))
 RESPONSE_CACHE_SIZE = int(os.environ.get("RESPONSE_CACHE_SIZE", 500))
 

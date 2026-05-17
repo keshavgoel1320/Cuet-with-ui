@@ -29,7 +29,15 @@ def create_llm() -> ChatGroq:
     )
 
 
-# ── ★ Feature pulled from secondary file ★ ─────────────
+def create_router_llm() -> ChatGroq:
+    """Instantiate a small, fast model for routing decisions."""
+    if not GROQ_API_KEY:
+        raise ValueError("Missing GROQ_API_KEY.")
+    return ChatGroq(
+        model="llama-3.1-8b-instant",
+        groq_api_key=GROQ_API_KEY,
+        temperature=0.0,
+    )
 
 def safe_invoke_llm(prompt_text: str, llm, max_retries: int = 3) -> str:
     """
@@ -51,8 +59,7 @@ def safe_invoke_llm(prompt_text: str, llm, max_retries: int = 3) -> str:
     Returns
     -------
     str
-        The text content of the LLM response, or ``""`` on
-        final failure.
+        The text content of the LLM response.
     """
     for attempt in range(1, max_retries + 1):
         try:
@@ -72,8 +79,9 @@ def safe_invoke_llm(prompt_text: str, llm, max_retries: int = 3) -> str:
                 wait = 2 * (2 ** (attempt - 1))   # 2 s → 4 s → 8 s
                 msg = f"[WARN] {err_name} on attempt {attempt}/{max_retries}. Retrying in {wait}s ..."
                 print(msg.encode("ascii", "ignore").decode())
+                import time
                 time.sleep(wait)
             else:
-                msg = f"[FAIL] {err_name} after {max_retries} attempts. Returning empty string."
+                msg = f"[FAIL] {err_name} after {max_retries} attempts."
                 print(msg.encode("ascii", "ignore").decode())
-                return ""
+                return f"**LLM Service Error:** The AI provider rejected the request after multiple attempts (Rate Limit or Server Error). Please wait a moment and try again."

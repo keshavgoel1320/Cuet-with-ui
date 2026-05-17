@@ -21,7 +21,7 @@ from config import (
     MODEL_NAME,
     QUERY_REWRITE_COUNT,
 )
-from llm import create_llm, safe_invoke_llm
+from llm import create_llm, create_router_llm, safe_invoke_llm
 from loader import load_and_split
 from vectorstore import build_bm25_index, build_faiss_index, create_embeddings
 from math_validator import validate_and_correct_math
@@ -68,6 +68,34 @@ Context:
 {context}
 
 Question:
+{question}
+"""
+
+
+ROUTER_PROMPT = """
+You are a routing assistant. The student is asking a follow-up question in an ongoing chat.
+Review the conversation history and the new question.
+Decide if the new question can be answered using ONLY the provided conversation history, or if you need to search the textbook for more information.
+
+Conversation History:
+{conversation_context}
+
+New Question:
+{question}
+
+If the question is just asking for clarification on a previous point (e.g. "what did you do in step 2", "explain that further", "what about the other one"), reply exactly with: ANSWER
+If the question introduces a new topic or requires factual knowledge not present in the history, reply exactly with: SEARCH
+"""
+
+
+FOLLOW_UP_ANSWER_PROMPT = """
+You are a helpful CUET exam preparation assistant.
+Answer the student's follow-up question based on the conversation history.
+
+Conversation History:
+{conversation_context}
+
+New Question:
 {question}
 """
 
@@ -193,6 +221,7 @@ MAX_SUMMARY_CONTEXT_DOCS = 20  # use up to 20 chunks in the summary prompt
 
 REWRITE_PROMPT = """
 Rewrite the student's question into exactly two strong retrieval queries.
+If the student's question is a follow-up (e.g., "what did you do here in the multiplication step" or "can you explain the second part"), use the provided Conversation Context to understand what they are referring to, and generate complete, self-contained queries that capture the actual topic.
 
 Goals:
 - Query 1 should use likely textbook or heading language.
@@ -203,6 +232,9 @@ Goals:
 
 Return JSON only in this format:
 {{"rewrites": ["query one", "query two"]}}
+
+Conversation Context (Recent history):
+{conversation_context}
 
 Student question:
 {question}
@@ -312,8 +344,11 @@ class RAGEngine:
     def _llm(self):
         return create_llm()
 
-    def rewrite_queries(self, question: str) -> list[str]:
-        raw = safe_invoke_llm(REWRITE_PROMPT.format(question=question), self._llm())
+    def rewrite_queries(self, question: str, conversation_context: str = "") -> list[str]:
+        raw = safe_invoke_llm(
+            REWRITE_PROMPT.format(question=question, conversation_context=conversation_context),
+            self._llm()
+        )
         payload = _extract_json_object(raw) or {}
         rewrites = payload.get("rewrites") or []
         clean = [str(item).strip() for item in rewrites if str(item).strip()]
@@ -505,6 +540,9 @@ class RAGEngine:
             0.35 * retrieval_confidence + 0.40 * answer_support_confidence + 0.25 * top_score,
         )
 
+        if "I'm sorry, but the provided context does not contain enough information" in answer:
+            confidence = 0.1
+
         return CandidateResult(
             rewrite=rewrite,
             iteration=iteration,
@@ -667,7 +705,48 @@ class RAGEngine:
         self,
         question: str,
         image_data: str = "",
+        conversation_context: str = "",
     ) -> dict[str, Any]:
+        # ── Check if this is a follow-up query ──
+        if conversation_context:
+            route_decision = safe_invoke_llm(
+                ROUTER_PROMPT.format(
+                    conversation_context=conversation_context,
+                    question=question
+                ),
+                create_router_llm()
+            ).strip().upper()
+            
+            if "ANSWER" in route_decision and "SEARCH" not in route_decision:
+                # Direct follow-up answer
+                follow_up_answer = safe_invoke_llm(
+                    FOLLOW_UP_ANSWER_PROMPT.format(
+                        conversation_context=conversation_context,
+                        question=question
+                    ),
+                    self._llm()
+                ).strip()
+                
+                profile = classify_and_format(question)[0]
+                
+                return {
+                    "query": question,
+                    "model": MODEL_NAME,
+                    "confidence_threshold": CONFIDENCE_THRESHOLD,
+                    "question_type": profile.question_type,
+                    "question_type_label": profile.label,
+                    "word_target": profile.word_target,
+                    "selected_rewrite": question,
+                    "confidence": 0.99,
+                    "retrieval_confidence": 0.99,
+                    "answer_support_confidence": 0.99,
+                    "iterations_used": 1,
+                    "answer_markdown": follow_up_answer,
+                    "citations": "",
+                    "rewrites_considered": [],
+                    "sources": [],
+                }
+
         # ── Check if this is a summary request ──
         classify_text = image_data if image_data else question
         profile = classify_and_format(classify_text)[0]
@@ -685,7 +764,7 @@ class RAGEngine:
         else:
             retrieval_query = question
 
-        rewrites = self.rewrite_queries(retrieval_query)
+        rewrites = self.rewrite_queries(retrieval_query, conversation_context)
         all_candidates: list[CandidateResult] = []
         best_candidate: CandidateResult | None = None
 

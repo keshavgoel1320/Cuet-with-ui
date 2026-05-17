@@ -259,7 +259,7 @@ export default function ChatMessage({ message, renderMarkdown }: ChatMessageProp
                               />
                             </div>
                           ) : (
-                            <pre className={styles.sourceText}>{el.raw_content || ''}</pre>
+                            <div className={styles.sourceText} dangerouslySetInnerHTML={{ __html: renderMarkdown(el.raw_content || '') }} />
                           )}
                         </div>
                       ))}

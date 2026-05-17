@@ -142,6 +142,7 @@ class AskRequest(BaseModel):
     # Simplified PWA fields (aliased for compatibility)
     question: str = ""
     image_data: str = ""
+    conversation_context: str = ""
 
 
 # ── Engine — singleton, identical to webapp.py ──────────
@@ -170,7 +171,7 @@ async def _eager_load_engine():
     log.info("Engine loaded and ready to serve requests")
 
 
-def _run_ask(query: str, images: list[ImageData], image_data_raw: str) -> dict[str, Any]:
+def _run_ask(query: str, images: list[ImageData], image_data_raw: str, conversation_context: str = "") -> dict[str, Any]:
     """Synchronous worker — runs in the thread pool.
 
     Handles OCR + RAG exactly like webapp.py:
@@ -231,6 +232,7 @@ def _run_ask(query: str, images: list[ImageData], image_data_raw: str) -> dict[s
     result = _get_engine().answer_question(
         question=query,
         image_data=ocr_text,
+        conversation_context=conversation_context,
     )
 
     duration_ms = round((time.monotonic() - start) * 1000, 1)
@@ -353,7 +355,7 @@ async def ask_question(
 
     try:
         result = await scheduler.submit(
-            work_fn=lambda: _run_ask(query, req.images, req.image_data),
+            work_fn=lambda: _run_ask(query, req.images, req.image_data, req.conversation_context),
             user_id=user_id,
             priority=priority,
         )
