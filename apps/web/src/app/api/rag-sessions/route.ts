@@ -54,9 +54,9 @@ export async function POST(request: NextRequest) {
       const sessionCount = await prisma.ragSession.count({
         where: { userId: session.user.id },
       });
-      if (sessionCount >= 5) {
+      if (sessionCount >= 10) {
         return NextResponse.json(
-          { error: 'Free plan limit: maximum 5 saved sessions. Upgrade for unlimited.' },
+          { error: 'Free plan limit: maximum 10 saved sessions. Upgrade for unlimited.' },
           { status: 429 }
         );
       }

@@ -1,17 +1,37 @@
 /* ═══════════════════════════════════════════════════════
-   Sidebar — Main navigation component
+   Sidebar — Main navigation + Chat History
    ═══════════════════════════════════════════════════════ */
 
 'use client';
 
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useSession, signOut } from 'next-auth/react';
 import { NAV_ITEMS, SUBJECTS } from '@/lib/constants';
 import { useSidebarStore, useThemeStore } from '@/lib/store';
+import { useChatStore } from '@/lib/chat-store';
 import { useUser } from '@/hooks/useUser';
 import styles from './Sidebar.module.css';
+
+/** Format relative time like "2h ago", "Yesterday", etc. */
+function formatRelativeTime(dateStr: string): string {
+  const now = Date.now();
+  const date = new Date(dateStr).getTime();
+  const diffMs = now - date;
+  const diffMin = Math.floor(diffMs / 60000);
+  if (diffMin < 1) return 'Just now';
+  if (diffMin < 60) return `${diffMin}m ago`;
+  const diffHrs = Math.floor(diffMin / 60);
+  if (diffHrs < 24) return `${diffHrs}h ago`;
+  const diffDays = Math.floor(diffHrs / 24);
+  if (diffDays === 1) return 'Yesterday';
+  if (diffDays < 7) return `${diffDays}d ago`;
+  return new Date(dateStr).toLocaleDateString('en-IN', {
+    day: 'numeric',
+    month: 'short',
+  });
+}
 
 export default function Sidebar() {
   const pathname = usePathname();
@@ -19,6 +39,29 @@ export default function Sidebar() {
   const { theme, toggleTheme } = useThemeStore();
   const { data: session, status } = useSession();
   const user = useUser();
+
+  // Chat store
+  const {
+    sessions,
+    sessionsLoaded,
+    activeSessionId,
+    loadingSessionId,
+    fetchSessions,
+    loadSession,
+    startNewChat,
+    deleteSession,
+  } = useChatStore();
+
+  const [hoveredSession, setHoveredSession] = useState<string | null>(null);
+
+  const isAskPage = pathname === '/ask';
+
+  // Fetch sessions on mount if authenticated and on ask page
+  useEffect(() => {
+    if (status === 'authenticated' && !sessionsLoaded) {
+      fetchSessions();
+    }
+  }, [status, sessionsLoaded, fetchSessions]);
 
   useEffect(() => {
     const checkMobile = () => {
@@ -33,6 +76,21 @@ export default function Sidebar() {
   }, [setMobile, setOpen]);
 
   const handleLinkClick = () => {
+    if (isMobile) setOpen(false);
+  };
+
+  const handleChatClick = (sessionId: string) => {
+    loadSession(sessionId);
+    if (isMobile) setOpen(false);
+  };
+
+  const handleDeleteChat = async (e: React.MouseEvent, sessionId: string) => {
+    e.stopPropagation();
+    await deleteSession(sessionId);
+  };
+
+  const handleNewChat = () => {
+    startNewChat();
     if (isMobile) setOpen(false);
   };
 
@@ -98,6 +156,71 @@ export default function Sidebar() {
               </Link>
             ))}
           </div>
+
+          {/* Chat History — shown when on /ask and authenticated */}
+          {isAskPage && status === 'authenticated' && (
+            <div className={styles.navSection}>
+              <div className={styles.navSectionLabel}>
+                Recent Chats
+                <button
+                  className={styles.newChatSidebarBtn}
+                  onClick={handleNewChat}
+                  title="New Chat"
+                  id="sidebar-new-chat"
+                >
+                  +
+                </button>
+              </div>
+
+              {sessions.length === 0 && sessionsLoaded && (
+                <div className={styles.chatEmpty}>
+                  No conversations yet
+                </div>
+              )}
+
+              <div className={styles.chatList}>
+                {sessions.slice(0, 20).map((s) => (
+                  <div
+                    key={s.id}
+                    className={`${styles.chatItem} ${
+                      activeSessionId === s.id ? styles.chatItemActive : ''
+                    } ${loadingSessionId === s.id ? styles.chatItemLoading : ''}`}
+                    onClick={() => handleChatClick(s.id)}
+                    onMouseEnter={() => setHoveredSession(s.id)}
+                    onMouseLeave={() => setHoveredSession(null)}
+                    role="button"
+                    tabIndex={0}
+                    id={`chat-${s.id}`}
+                  >
+                    {loadingSessionId === s.id ? (
+                      <span className={styles.chatItemSpinner} />
+                    ) : (
+                      <span className={styles.chatItemIcon}>💬</span>
+                    )}
+                    <div className={styles.chatItemContent}>
+                      <span className={styles.chatItemTitle}>
+                        {s.title || 'Untitled'}
+                      </span>
+                      <span className={styles.chatItemTime}>
+                        {loadingSessionId === s.id
+                          ? 'Loading…'
+                          : formatRelativeTime(s.updatedAt)}
+                      </span>
+                    </div>
+                    {hoveredSession === s.id && loadingSessionId !== s.id && (
+                      <button
+                        className={styles.chatDeleteBtn}
+                        onClick={(e) => handleDeleteChat(e, s.id)}
+                        title="Delete chat"
+                      >
+                        ×
+                      </button>
+                    )}
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
 
           {/* Subject quick-links */}
           <div className={styles.navSection}>

@@ -27,6 +27,7 @@ model User {
   membership  Membership?
   ragSessions RagSession[]
   usageLogs   UsageLog[]
+  mcqAttempts McqAttempt[]
 
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
@@ -98,6 +99,8 @@ model RagSession {
   id       String       @id @default(cuid())
   userId   String
   title    String?
+  summary  String?      @db.Text  // Compressed older conversation context
+  topic    String?               // Current topic for retrieval reuse
   messages RagMessage[]
 
   user User @relation(fields: [userId], references: [id], onDelete: Cascade)
@@ -109,17 +112,39 @@ model RagSession {
 }
 
 model RagMessage {
-  id        String @id @default(cuid())
-  sessionId String
-  role      String // 'user' or 'assistant'
-  content   String @db.Text
-  metadata  Json? // confidence, sources, model, etc.
+  id               String  @id @default(cuid())
+  sessionId        String
+  role             String  // 'user' or 'assistant'
+  content          String  @db.Text
+  metadata         Json?   // confidence, sources, model, etc.
+  retrievedContext Json?   // RAG chunks retrieved for this message
+  tokenCount       Int?    // Estimated token count for optimization
 
   session RagSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
 
   createdAt DateTime @default(now())
 
   @@index([sessionId, createdAt])
+}
+
+// ── MCQ Attempts ───────────────────────────────────────
+
+model McqAttempt {
+  id             String  @id @default(cuid())
+  userId         String
+  topic          String
+  difficulty     String?
+  score          Int
+  totalQuestions Int
+  answers        Json    // [{question, selected, correct, isCorrect}]
+  generatedMcqs  Json?   // The MCQ questions for replay
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  createdAt DateTime @default(now())
+
+  @@index([userId, createdAt(sort: Desc)])
+  @@index([userId, topic])
 }
 
 // ── Usage Tracking ─────────────────────────────────────

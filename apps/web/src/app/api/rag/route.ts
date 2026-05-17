@@ -103,6 +103,14 @@ export async function POST(request: NextRequest) {
         tier,
       };
 
+      // Include conversation context for follow-up queries (rolling window)
+      if (body.conversation_context) {
+        payload.conversation_context = body.conversation_context;
+      }
+      if (body.session_id) {
+        payload.session_id = body.session_id;
+      }
+
       if (images.length > 0) {
         // Multi-image format (webapp.py style)
         payload.images = images;
