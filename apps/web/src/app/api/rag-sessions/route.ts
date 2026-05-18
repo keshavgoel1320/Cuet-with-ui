@@ -23,12 +23,27 @@ export async function GET() {
         title: true,
         createdAt: true,
         updatedAt: true,
+        isStarred: true,
         _count: { select: { messages: true } },
       },
       take: 50,
     });
 
-    return NextResponse.json({ sessions: ragSessions });
+    const membership = await prisma.membership.findUnique({
+      where: { userId: session.user.id },
+    });
+    const maxSessions = membership?.tier === 'FREE' ? 10 : 30;
+    const maxStarred = membership?.tier === 'FREE' ? 5 : 15;
+
+    return NextResponse.json({ 
+      sessions: ragSessions,
+      limits: {
+        maxSessions,
+        maxStarred,
+        currentTotal: ragSessions.length,
+        currentStarred: ragSessions.filter(s => s.isStarred).length
+      }
+    });
   } catch (error) {
     console.error('Failed to fetch RAG sessions:', error);
     return NextResponse.json({ error: 'Internal server error' }, { status: 500 });
@@ -45,21 +60,29 @@ export async function POST(request: NextRequest) {
     const body = await request.json();
     const title = body.title || 'New conversation';
 
-    // Check membership limits for saved sessions
     const membership = await prisma.membership.findUnique({
       where: { userId: session.user.id },
     });
 
-    if (membership?.tier === 'FREE') {
-      const sessionCount = await prisma.ragSession.count({
-        where: { userId: session.user.id },
-      });
-      if (sessionCount >= 10) {
+    const maxSessions = membership?.tier === 'FREE' ? 10 : 30;
+
+    const userSessions = await prisma.ragSession.findMany({
+      where: { userId: session.user.id },
+      orderBy: { updatedAt: 'asc' }, // oldest first
+    });
+
+    if (userSessions.length >= maxSessions) {
+      const oldestUnstarred = userSessions.find(s => !s.isStarred);
+      if (!oldestUnstarred) {
         return NextResponse.json(
-          { error: 'Free plan limit: maximum 10 saved sessions. Upgrade for unlimited.' },
+          { error: `You have reached the maximum of ${maxSessions} chats, and all of them are starred. Please unstar some chats to start a new one.` },
           { status: 429 }
         );
       }
+      
+      await prisma.ragSession.delete({
+        where: { id: oldestUnstarred.id }
+      });
     }
 
     const ragSession = await prisma.ragSession.create({
@@ -75,3 +98,4 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ error: 'Internal server error' }, { status: 500 });
   }
 }
+

@@ -77,3 +77,60 @@ export async function DELETE(
     return NextResponse.json({ error: 'Internal server error' }, { status: 500 });
   }
 }
+
+export async function PATCH(
+  request: Request,
+  { params }: { params: Promise<{ sessionId: string }> }
+) {
+  const session = await auth();
+  if (!session?.user?.id) {
+    return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+  }
+
+  const { sessionId } = await params;
+
+  try {
+    const body = await request.json();
+    const { isStarred } = body;
+
+    const ragSession = await prisma.ragSession.findFirst({
+      where: {
+        id: sessionId,
+        userId: session.user.id,
+      },
+    });
+
+    if (!ragSession) {
+      return NextResponse.json({ error: 'Session not found' }, { status: 404 });
+    }
+
+    if (isStarred) {
+      const membership = await prisma.membership.findUnique({
+        where: { userId: session.user.id },
+      });
+      const maxStarred = membership?.tier === 'FREE' ? 5 : 15;
+      
+      const starredCount = await prisma.ragSession.count({
+        where: { userId: session.user.id, isStarred: true }
+      });
+
+      if (starredCount >= maxStarred) {
+        return NextResponse.json(
+          { error: `You have reached the maximum of ${maxStarred} starred chats. Please unstar an old chat first.` },
+          { status: 429 }
+        );
+      }
+    }
+
+    const updatedSession = await prisma.ragSession.update({
+      where: { id: sessionId },
+      data: { isStarred },
+    });
+
+    return NextResponse.json({ success: true, session: updatedSession });
+  } catch (error) {
+    console.error('Failed to update RAG session:', error);
+    return NextResponse.json({ error: 'Internal server error' }, { status: 500 });
+  }
+}
+

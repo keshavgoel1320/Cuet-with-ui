@@ -101,6 +101,7 @@ model RagSession {
   title    String?
   summary  String?      @db.Text  // Compressed older conversation context
   topic    String?               // Current topic for retrieval reuse
+  isStarred Boolean     @default(false)
   messages RagMessage[]
 
   user User @relation(fields: [userId], references: [id], onDelete: Cascade)

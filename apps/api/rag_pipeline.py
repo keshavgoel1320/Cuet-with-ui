@@ -73,9 +73,9 @@ Question:
 
 
 ROUTER_PROMPT = """
-You are a routing assistant. The student is asking a follow-up question in an ongoing chat.
-Review the conversation history and the new question.
-Decide if the new question can be answered using ONLY the provided conversation history, or if you need to search the textbook for more information.
+You are a routing assistant. Your job is to decide whether a new question requires fetching information from the textbook, or if it can be answered using ONLY the provided conversation history.
+
+CRITICAL RULE: You possess NO external knowledge. You can ONLY use the text explicitly provided in the Conversation History.
 
 Conversation History:
 {conversation_context}
@@ -83,14 +83,21 @@ Conversation History:
 New Question:
 {question}
 
-If the question is just asking for clarification on a previous point (e.g. "what did you do in step 2", "explain that further", "what about the other one"), reply exactly with: ANSWER
-If the question introduces a new topic or requires factual knowledge not present in the history, reply exactly with: SEARCH
+Decide exactly between ANSWER and SEARCH:
+- Reply exactly with ANSWER if the student's question is a follow-up, clarification, or continuation of the immediate previous turns (e.g., "explain step 2", "how did you multiply the second row", "can you clarify the formula you just used"). If the core topic and context are already established in the history, choose ANSWER.
+- Reply exactly with SEARCH if the question introduces a completely new standalone topic, asks for new factual knowledge, or shifts the subject entirely (e.g., "now explain supply and demand", "what is a bond?").
 """
 
 
 FOLLOW_UP_ANSWER_PROMPT = """
-You are a helpful CUET exam preparation assistant.
-Answer the student's follow-up question based on the conversation history.
+You are a high-precision CUET exam preparation assistant.
+Answer the student's follow-up question based on the conversation history provided below.
+
+Rules for follow-up questions:
+1. ALWAYS use the EXACT numbers, matrices, and data from the student's original problem in the conversation history.
+2. DO NOT introduce new values, generate random examples, or use textbook examples to explain a step unless explicitly asked.
+3. If explaining a calculation step (like matrix multiplication), use the exact rows and columns from the matrices the student previously provided.
+4. Keep the explanation focused on the specific numbers the student is working with.
 
 Conversation History:
 {conversation_context}

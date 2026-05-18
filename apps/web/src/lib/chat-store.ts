@@ -15,6 +15,7 @@ export interface SessionSummary {
   title: string | null;
   createdAt: string;
   updatedAt: string;
+  isStarred?: boolean;
   _count: { messages: number };
 }
 
@@ -49,9 +50,17 @@ export interface ChatMessageData {
   ocr_extracted_text?: string;
 }
 
+export interface SessionLimits {
+  maxSessions: number;
+  maxStarred: number;
+  currentTotal: number;
+  currentStarred: number;
+}
+
 interface ChatStore {
   /* Session list (sidebar) */
   sessions: SessionSummary[];
+  limits: SessionLimits | null;
   sessionsLoaded: boolean;
   
   /* Active conversation */
@@ -78,11 +87,13 @@ interface ChatStore {
     customTitle?: string
   ) => Promise<string | null>;
   deleteSession: (sessionId: string) => Promise<void>;
+  toggleStar: (sessionId: string, currentStatus: boolean) => Promise<void>;
   refreshSessionInList: (sessionId: string) => Promise<void>;
 }
 
 export const useChatStore = create<ChatStore>((set, get) => ({
   sessions: [],
+  limits: null,
   sessionsLoaded: false,
   activeSessionId: null,
   loadingSessionId: null,
@@ -96,7 +107,11 @@ export const useChatStore = create<ChatStore>((set, get) => ({
       const res = await fetch('/api/rag-sessions');
       if (!res.ok) return;
       const data = await res.json();
-      set({ sessions: data.sessions || [], sessionsLoaded: true });
+      set({ 
+        sessions: data.sessions || [], 
+        limits: data.limits || null,
+        sessionsLoaded: true 
+      });
     } catch {
       set({ sessionsLoaded: true });
     }
@@ -220,9 +235,42 @@ export const useChatStore = create<ChatStore>((set, get) => ({
             ? { activeSessionId: null, messages: [] }
             : {}),
         }));
+        get().fetchSessions();
       }
     } catch {
       // Silently fail
+    }
+  },
+
+  toggleStar: async (sessionId: string, currentStatus: boolean) => {
+    // Optimistic update
+    const previousSessions = get().sessions;
+    set((state) => ({
+      sessions: state.sessions.map(s => 
+        s.id === sessionId ? { ...s, isStarred: !currentStatus } : s
+      )
+    }));
+
+    try {
+      const res = await fetch(`/api/rag-sessions/${sessionId}`, {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ isStarred: !currentStatus })
+      });
+      if (res.ok) {
+        // Fetch in background to update limits object
+        get().fetchSessions();
+      } else {
+        // Revert on error
+        set({ sessions: previousSessions });
+        const data = await res.json();
+        if (data.error) {
+          get().setError(data.error);
+        }
+      }
+    } catch {
+      // Revert on network error
+      set({ sessions: previousSessions });
     }
   },
 

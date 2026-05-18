@@ -43,6 +43,7 @@ export default function Sidebar() {
   // Chat store
   const {
     sessions,
+    limits,
     sessionsLoaded,
     activeSessionId,
     loadingSessionId,
@@ -50,6 +51,7 @@ export default function Sidebar() {
     loadSession,
     startNewChat,
     deleteSession,
+    toggleStar,
   } = useChatStore();
 
   const [hoveredSession, setHoveredSession] = useState<string | null>(null);
@@ -87,6 +89,11 @@ export default function Sidebar() {
   const handleDeleteChat = async (e: React.MouseEvent, sessionId: string) => {
     e.stopPropagation();
     await deleteSession(sessionId);
+  };
+
+  const handleStarToggle = async (e: React.MouseEvent, sessionId: string, currentStatus: boolean) => {
+    e.stopPropagation();
+    await toggleStar(sessionId, currentStatus);
   };
 
   const handleNewChat = () => {
@@ -172,6 +179,18 @@ export default function Sidebar() {
                 </button>
               </div>
 
+              {limits && (
+                <div style={{ fontSize: '0.75rem', color: 'var(--text-muted)', marginBottom: '8px', padding: '0 12px' }}>
+                  {limits.currentTotal}/{limits.maxSessions} chats 
+                  (★ {limits.currentStarred}/{limits.maxStarred})
+                  {limits.currentTotal >= limits.maxSessions && (
+                    <div style={{ color: 'var(--accent-amber)', marginTop: '4px' }}>
+                      ⚠️ Oldest unstarred chat will be replaced next
+                    </div>
+                  )}
+                </div>
+              )}
+
               {sessions.length === 0 && sessionsLoaded && (
                 <div className={styles.chatEmpty}>
                   No conversations yet
@@ -179,7 +198,7 @@ export default function Sidebar() {
               )}
 
               <div className={styles.chatList}>
-                {sessions.slice(0, 20).map((s) => (
+                {sessions.slice(0, 30).map((s) => (
                   <div
                     key={s.id}
                     className={`${styles.chatItem} ${
@@ -197,7 +216,7 @@ export default function Sidebar() {
                     ) : (
                       <span className={styles.chatItemIcon}>💬</span>
                     )}
-                    <div className={styles.chatItemContent}>
+                    <div className={styles.chatItemContent} style={{ paddingRight: '45px' }}>
                       <span className={styles.chatItemTitle}>
                         {s.title || 'Untitled'}
                       </span>
@@ -207,6 +226,30 @@ export default function Sidebar() {
                           : formatRelativeTime(s.updatedAt)}
                       </span>
                     </div>
+
+                    <button
+                      className={styles.chatStarBtn}
+                      onClick={(e) => handleStarToggle(e, s.id, !!s.isStarred)}
+                      title={s.isStarred ? "Unstar chat" : "Star chat"}
+                      style={{ 
+                        opacity: s.isStarred ? 1 : (hoveredSession === s.id ? 0.5 : 0),
+                        background: 'none',
+                        border: 'none',
+                        cursor: 'pointer',
+                        color: s.isStarred ? '#fbbf24' : 'var(--text-muted)',
+                        padding: '0',
+                        fontSize: '1rem',
+                        position: 'absolute',
+                        right: (hoveredSession === s.id && loadingSessionId !== s.id) ? '32px' : '8px',
+                        top: '50%',
+                        transform: 'translateY(-50%)',
+                        transition: 'all 0.2s',
+                        zIndex: 2,
+                      }}
+                    >
+                      {s.isStarred ? '★' : '☆'}
+                    </button>
+
                     {hoveredSession === s.id && loadingSessionId !== s.id && (
                       <button
                         className={styles.chatDeleteBtn}
