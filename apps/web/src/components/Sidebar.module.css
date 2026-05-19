@@ -383,16 +383,26 @@
   font-size: 0.82rem;
   font-family: var(--font-sans);
   cursor: pointer;
-  transition: all var(--transition-fast);
+  transition: all 0.15s ease, opacity 0.2s ease, transform 0.2s ease;
   width: 100%;
   text-align: left;
   position: relative;
   min-height: 36px;
+  animation: chatItemEnter 0.2s ease-out;
+}
+
+@keyframes chatItemEnter {
+  from { opacity: 0; transform: translateX(-8px); }
+  to   { opacity: 1; transform: translateX(0); }
 }
 
 .chatItem:hover {
   background: var(--bg-tertiary);
   color: var(--text-primary);
+}
+
+.chatItem:active {
+  transform: scale(0.98);
 }
 
 .chatItemActive {
@@ -409,6 +419,15 @@
 .chatItemLoading {
   opacity: 0.7;
   pointer-events: none;
+}
+
+.chatSectionHeader {
+  padding: 6px 12px 2px;
+  font-size: 0.68rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
 }
 
 .chatItemSpinner {

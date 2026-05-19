@@ -1,12 +1,21 @@
 /* ═══════════════════════════════════════════════════════
    RAG Sessions API — List & Create sessions
-   GET  /api/rag-sessions  → list user's sessions
+   GET  /api/rag-sessions  → list user's recent sessions
    POST /api/rag-sessions  → create a new session
+
+   Rolling window: When a user hits their chat thread limit,
+   the oldest non-starred chat is DELETED to make room.
    ═══════════════════════════════════════════════════════ */
 
 import { NextRequest, NextResponse } from 'next/server';
 import { auth } from '@/auth';
 import { prisma } from '@/lib/prisma';
+
+/** Chat thread limits per tier */
+const CHAT_LIMITS = {
+  FREE: { maxThreads: 10, maxVisible: 5, maxStarred: 3 },
+  PRO: { maxThreads: 30, maxVisible: 15, maxStarred: 10 },
+} as const;
 
 export async function GET() {
   const session = await auth();
@@ -15,34 +24,40 @@ export async function GET() {
   }
 
   try {
+    // Fetch sessions: starred first, then by lastActiveAt desc
     const ragSessions = await prisma.ragSession.findMany({
       where: { userId: session.user.id },
-      orderBy: { updatedAt: 'desc' },
+      orderBy: [
+        { isStarred: 'desc' },
+        { lastActiveAt: 'desc' },
+      ],
       select: {
         id: true,
         title: true,
+        isStarred: true,
+        lastActiveAt: true,
         createdAt: true,
         updatedAt: true,
-        isStarred: true,
         _count: { select: { messages: true } },
       },
-      take: 50,
+      take: 50, // Safety cap
     });
 
     const membership = await prisma.membership.findUnique({
       where: { userId: session.user.id },
     });
-    const maxSessions = membership?.tier === 'FREE' ? 10 : 30;
-    const maxStarred = membership?.tier === 'FREE' ? 5 : 15;
+    const tier = membership?.tier || 'FREE';
+    const limits = CHAT_LIMITS[tier];
 
-    return NextResponse.json({ 
+    return NextResponse.json({
       sessions: ragSessions,
       limits: {
-        maxSessions,
-        maxStarred,
+        maxThreads: limits.maxThreads,
+        maxVisible: limits.maxVisible,
+        maxStarred: limits.maxStarred,
         currentTotal: ragSessions.length,
-        currentStarred: ragSessions.filter(s => s.isStarred).length
-      }
+        currentStarred: ragSessions.filter(s => s.isStarred).length,
+      },
     });
   } catch (error) {
     console.error('Failed to fetch RAG sessions:', error);
@@ -63,25 +78,37 @@ export async function POST(request: NextRequest) {
     const membership = await prisma.membership.findUnique({
       where: { userId: session.user.id },
     });
+    const tier = membership?.tier || 'FREE';
+    const { maxThreads } = CHAT_LIMITS[tier];
 
-    const maxSessions = membership?.tier === 'FREE' ? 10 : 30;
-
-    const userSessions = await prisma.ragSession.findMany({
+    // Count current sessions
+    const totalSessions = await prisma.ragSession.count({
       where: { userId: session.user.id },
-      orderBy: { updatedAt: 'asc' }, // oldest first
     });
 
-    if (userSessions.length >= maxSessions) {
-      const oldestUnstarred = userSessions.find(s => !s.isStarred);
+    // Rolling window: if at limit, delete oldest non-starred chat
+    if (totalSessions >= maxThreads) {
+      const oldestUnstarred = await prisma.ragSession.findFirst({
+        where: {
+          userId: session.user.id,
+          isStarred: false,
+        },
+        orderBy: { lastActiveAt: 'asc' },
+        select: { id: true },
+      });
+
       if (!oldestUnstarred) {
         return NextResponse.json(
-          { error: `You have reached the maximum of ${maxSessions} chats, and all of them are starred. Please unstar some chats to start a new one.` },
+          {
+            error: `You have reached the maximum of ${maxThreads} chats, and all are starred. Please unstar or delete a chat to start a new one.`,
+          },
           { status: 429 }
         );
       }
-      
+
+      // Delete the oldest non-starred chat (cascade deletes messages)
       await prisma.ragSession.delete({
-        where: { id: oldestUnstarred.id }
+        where: { id: oldestUnstarred.id },
       });
     }
 
@@ -89,6 +116,7 @@ export async function POST(request: NextRequest) {
       data: {
         userId: session.user.id,
         title,
+        lastActiveAt: new Date(),
       },
     });
 
@@ -98,4 +126,3 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ error: 'Internal server error' }, { status: 500 });
   }
 }
-

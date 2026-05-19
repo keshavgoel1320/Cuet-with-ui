@@ -3,6 +3,12 @@
    
    Manages: session list, active conversation, messages,
    and DB synchronization via API routes.
+   
+   Design principles:
+   - Optimistic UI: all actions update state BEFORE API calls
+   - No duplicate fetches: uses fetch lock to prevent races
+   - Rollback on failure: reverts state if API call fails
+   - Minimal re-renders: targeted state updates only
    ═══════════════════════════════════════════════════════ */
 
 'use client';
@@ -13,9 +19,10 @@ import { create } from 'zustand';
 export interface SessionSummary {
   id: string;
   title: string | null;
+  isStarred?: boolean;
+  lastActiveAt: string;
   createdAt: string;
   updatedAt: string;
-  isStarred?: boolean;
   _count: { messages: number };
 }
 
@@ -51,7 +58,8 @@ export interface ChatMessageData {
 }
 
 export interface SessionLimits {
-  maxSessions: number;
+  maxThreads: number;
+  maxVisible: number;
   maxStarred: number;
   currentTotal: number;
   currentStarred: number;
@@ -65,11 +73,15 @@ interface ChatStore {
   
   /* Active conversation */
   activeSessionId: string | null;
-  loadingSessionId: string | null;  // Shows loading state in sidebar
+  loadingSessionId: string | null;
   messages: ChatMessageData[];
   loading: boolean;
   loadingMessage: string;
   error: string | null;
+
+  /* Internal: prevent duplicate fetches */
+  _fetchingLock: boolean;
+  _deletingIds: Set<string>;
 
   /* Actions */
   fetchSessions: () => Promise<void>;
@@ -88,7 +100,6 @@ interface ChatStore {
   ) => Promise<string | null>;
   deleteSession: (sessionId: string) => Promise<void>;
   toggleStar: (sessionId: string, currentStatus: boolean) => Promise<void>;
-  refreshSessionInList: (sessionId: string) => Promise<void>;
 }
 
 export const useChatStore = create<ChatStore>((set, get) => ({
@@ -101,8 +112,14 @@ export const useChatStore = create<ChatStore>((set, get) => ({
   loading: false,
   loadingMessage: '',
   error: null,
+  _fetchingLock: false,
+  _deletingIds: new Set(),
 
   fetchSessions: async () => {
+    // Prevent duplicate concurrent fetches
+    if (get()._fetchingLock) return;
+    set({ _fetchingLock: true });
+
     try {
       const res = await fetch('/api/rag-sessions');
       if (!res.ok) return;
@@ -110,15 +127,22 @@ export const useChatStore = create<ChatStore>((set, get) => ({
       set({ 
         sessions: data.sessions || [], 
         limits: data.limits || null,
-        sessionsLoaded: true 
+        sessionsLoaded: true,
       });
     } catch {
       set({ sessionsLoaded: true });
+    } finally {
+      set({ _fetchingLock: false });
     }
   },
 
   loadSession: async (sessionId: string) => {
-    // Immediately set loading + active for instant visual feedback
+    // Guard: don't reload the same session
+    const { activeSessionId, loadingSessionId } = get();
+    if (loadingSessionId === sessionId) return;
+    if (activeSessionId === sessionId && get().messages.length > 0) return;
+
+    // Instant visual feedback
     set({ loadingSessionId: sessionId, activeSessionId: sessionId, messages: [], error: null });
 
     try {
@@ -143,20 +167,24 @@ export const useChatStore = create<ChatStore>((set, get) => ({
           metadata: m.role === 'assistant' && m.metadata
             ? (m.metadata as ChatMessageData['metadata'])
             : undefined,
-          imageUrls: m.role === 'user' && m.metadata && (m.metadata as any).imageUrls
-            ? (m.metadata as any).imageUrls
+          imageUrls: m.role === 'user' && m.metadata && (m.metadata as Record<string, unknown>).imageUrls
+            ? (m.metadata as Record<string, unknown>).imageUrls as string[]
             : undefined,
         })
       );
 
-      set({
-        activeSessionId: sessionId,
-        loadingSessionId: null,
-        messages,
-        error: null,
-      });
+      // Only update if this session is still the intended target
+      if (get().activeSessionId === sessionId) {
+        set({
+          loadingSessionId: null,
+          messages,
+          error: null,
+        });
+      }
     } catch {
-      set({ loadingSessionId: null });
+      if (get().activeSessionId === sessionId) {
+        set({ loadingSessionId: null });
+      }
     }
   },
 
@@ -199,9 +227,36 @@ export const useChatStore = create<ChatStore>((set, get) => ({
           const createData = await createRes.json();
           sessionId = createData.session.id;
           set({ activeSessionId: sessionId });
+
+          // Optimistic: add new session to top of list immediately
+          const newSession: SessionSummary = {
+            id: sessionId!,
+            title: customTitle || (question.length > 60 ? question.substring(0, 57) + '…' : question),
+            isStarred: false,
+            lastActiveAt: new Date().toISOString(),
+            createdAt: new Date().toISOString(),
+            updatedAt: new Date().toISOString(),
+            _count: { messages: 0 },
+          };
+          set((state) => ({
+            sessions: [newSession, ...state.sessions],
+            limits: state.limits ? {
+              ...state.limits,
+              currentTotal: state.limits.currentTotal + 1,
+            } : state.limits,
+          }));
         } else {
           return null;
         }
+      } else {
+        // Optimistic: move existing session to top of list
+        set((state) => ({
+          sessions: state.sessions.map(s =>
+            s.id === sessionId
+              ? { ...s, lastActiveAt: new Date().toISOString(), updatedAt: new Date().toISOString() }
+              : s
+          ),
+        }));
       }
 
       // Save messages
@@ -212,8 +267,8 @@ export const useChatStore = create<ChatStore>((set, get) => ({
           body: JSON.stringify({ question, answer, metadata, userMetadata }),
         });
 
-        // Refresh session list to show new/updated session
-        get().fetchSessions();
+        // Background sync to get accurate limits (no UI blocking)
+        setTimeout(() => get().fetchSessions(), 500);
       }
 
       return sessionId;
@@ -223,59 +278,97 @@ export const useChatStore = create<ChatStore>((set, get) => ({
   },
 
   deleteSession: async (sessionId: string) => {
+    // Prevent double-delete
+    const deleting = get()._deletingIds;
+    if (deleting.has(sessionId)) return;
+
+    // Optimistic: remove from sidebar instantly
+    const previousSessions = get().sessions;
+    const previousLimits = get().limits;
+    const wasActive = get().activeSessionId === sessionId;
+
+    set((state) => {
+      const newDeleting = new Set(state._deletingIds);
+      newDeleting.add(sessionId);
+      return {
+        _deletingIds: newDeleting,
+        sessions: state.sessions.filter((s) => s.id !== sessionId),
+        limits: state.limits ? {
+          ...state.limits,
+          currentTotal: Math.max(0, state.limits.currentTotal - 1),
+          currentStarred: previousSessions.find(s => s.id === sessionId)?.isStarred
+            ? Math.max(0, state.limits.currentStarred - 1)
+            : state.limits.currentStarred,
+        } : state.limits,
+        ...(wasActive ? { activeSessionId: null, messages: [] } : {}),
+      };
+    });
+
     try {
       const res = await fetch(`/api/rag-sessions/${sessionId}`, {
         method: 'DELETE',
       });
-      if (res.ok) {
-        const { activeSessionId } = get();
-        set((state) => ({
-          sessions: state.sessions.filter((s) => s.id !== sessionId),
-          ...(activeSessionId === sessionId
-            ? { activeSessionId: null, messages: [] }
-            : {}),
-        }));
-        get().fetchSessions();
+      if (!res.ok) {
+        // Rollback on failure
+        set({ sessions: previousSessions, limits: previousLimits });
+        if (wasActive) {
+          set({ activeSessionId: sessionId });
+        }
       }
     } catch {
-      // Silently fail
+      // Rollback on network error
+      set({ sessions: previousSessions, limits: previousLimits });
+      if (wasActive) {
+        set({ activeSessionId: sessionId });
+      }
+    } finally {
+      set((state) => {
+        const newDeleting = new Set(state._deletingIds);
+        newDeleting.delete(sessionId);
+        return { _deletingIds: newDeleting };
+      });
     }
   },
 
   toggleStar: async (sessionId: string, currentStatus: boolean) => {
-    // Optimistic update
+    // Optimistic update: toggle immediately
     const previousSessions = get().sessions;
+    const previousLimits = get().limits;
+
     set((state) => ({
       sessions: state.sessions.map(s => 
         s.id === sessionId ? { ...s, isStarred: !currentStatus } : s
-      )
+      ),
+      limits: state.limits ? {
+        ...state.limits,
+        currentStarred: currentStatus
+          ? Math.max(0, state.limits.currentStarred - 1)
+          : state.limits.currentStarred + 1,
+      } : state.limits,
     }));
 
     try {
       const res = await fetch(`/api/rag-sessions/${sessionId}`, {
         method: 'PATCH',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ isStarred: !currentStatus })
+        body: JSON.stringify({ isStarred: !currentStatus }),
       });
-      if (res.ok) {
-        // Fetch in background to update limits object
-        get().fetchSessions();
-      } else {
+      if (!res.ok) {
         // Revert on error
-        set({ sessions: previousSessions });
-        const data = await res.json();
+        set({ sessions: previousSessions, limits: previousLimits });
+        const data = await res.json().catch(() => ({}));
         if (data.error) {
-          get().setError(data.error);
+          set({ error: data.error });
+          // Auto-clear error after 3 seconds
+          setTimeout(() => {
+            if (get().error === data.error) set({ error: null });
+          }, 3000);
         }
       }
+      // No background fetchSessions — optimistic state is accurate enough
     } catch {
       // Revert on network error
-      set({ sessions: previousSessions });
+      set({ sessions: previousSessions, limits: previousLimits });
     }
-  },
-
-  refreshSessionInList: async (sessionId: string) => {
-    // Quick refresh of session list after update
-    get().fetchSessions();
   },
 }));

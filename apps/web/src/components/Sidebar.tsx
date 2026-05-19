@@ -4,7 +4,7 @@
 
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useState, useMemo, useCallback } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useSession, signOut } from 'next-auth/react';
@@ -40,23 +40,29 @@ export default function Sidebar() {
   const { data: session, status } = useSession();
   const user = useUser();
 
-  // Chat store
-  const {
-    sessions,
-    limits,
-    sessionsLoaded,
-    activeSessionId,
-    loadingSessionId,
-    fetchSessions,
-    loadSession,
-    startNewChat,
-    deleteSession,
-    toggleStar,
-  } = useChatStore();
+  // Chat store — select only what we need
+  const sessions = useChatStore(s => s.sessions);
+  const limits = useChatStore(s => s.limits);
+  const sessionsLoaded = useChatStore(s => s.sessionsLoaded);
+  const activeSessionId = useChatStore(s => s.activeSessionId);
+  const loadingSessionId = useChatStore(s => s.loadingSessionId);
+  const fetchSessions = useChatStore(s => s.fetchSessions);
+  const loadSession = useChatStore(s => s.loadSession);
+  const startNewChat = useChatStore(s => s.startNewChat);
+  const deleteSession = useChatStore(s => s.deleteSession);
+  const toggleStar = useChatStore(s => s.toggleStar);
 
   const [hoveredSession, setHoveredSession] = useState<string | null>(null);
 
   const isAskPage = pathname === '/ask';
+
+  // Memoized: split sessions into starred + visible recent
+  const starredChats = useMemo(() => sessions.filter(s => s.isStarred), [sessions]);
+  const recentChats = useMemo(() => {
+    const unstarred = sessions.filter(s => !s.isStarred);
+    const maxVisible = limits?.maxVisible ?? 5;
+    return unstarred.slice(0, maxVisible);
+  }, [sessions, limits?.maxVisible]);
 
   // Fetch sessions on mount if authenticated and on ask page
   useEffect(() => {
@@ -77,29 +83,29 @@ export default function Sidebar() {
     return () => window.removeEventListener('resize', checkMobile);
   }, [setMobile, setOpen]);
 
-  const handleLinkClick = () => {
+  const handleLinkClick = useCallback(() => {
     if (isMobile) setOpen(false);
-  };
+  }, [isMobile, setOpen]);
 
-  const handleChatClick = (sessionId: string) => {
+  const handleChatClick = useCallback((sessionId: string) => {
     loadSession(sessionId);
     if (isMobile) setOpen(false);
-  };
+  }, [loadSession, isMobile, setOpen]);
 
-  const handleDeleteChat = async (e: React.MouseEvent, sessionId: string) => {
+  const handleDeleteChat = useCallback((e: React.MouseEvent, sessionId: string) => {
     e.stopPropagation();
-    await deleteSession(sessionId);
-  };
+    deleteSession(sessionId);
+  }, [deleteSession]);
 
-  const handleStarToggle = async (e: React.MouseEvent, sessionId: string, currentStatus: boolean) => {
+  const handleStarToggle = useCallback((e: React.MouseEvent, sessionId: string, currentStatus: boolean) => {
     e.stopPropagation();
-    await toggleStar(sessionId, currentStatus);
-  };
+    toggleStar(sessionId, currentStatus);
+  }, [toggleStar]);
 
-  const handleNewChat = () => {
+  const handleNewChat = useCallback(() => {
     startNewChat();
     if (isMobile) setOpen(false);
-  };
+  }, [startNewChat, isMobile, setOpen]);
 
   return (
     <>
@@ -180,14 +186,9 @@ export default function Sidebar() {
               </div>
 
               {limits && (
-                <div style={{ fontSize: '0.75rem', color: 'var(--text-muted)', marginBottom: '8px', padding: '0 12px' }}>
-                  {limits.currentTotal}/{limits.maxSessions} chats 
-                  (★ {limits.currentStarred}/{limits.maxStarred})
-                  {limits.currentTotal >= limits.maxSessions && (
-                    <div style={{ color: 'var(--accent-amber)', marginTop: '4px' }}>
-                      ⚠️ Oldest unstarred chat will be replaced next
-                    </div>
-                  )}
+                <div style={{ fontSize: '0.72rem', color: 'var(--text-muted)', marginBottom: '6px', padding: '0 12px' }}>
+                  {limits.currentTotal}/{limits.maxThreads} chats
+                  {' · '}★ {limits.currentStarred}/{limits.maxStarred}
                 </div>
               )}
 
@@ -198,7 +199,11 @@ export default function Sidebar() {
               )}
 
               <div className={styles.chatList}>
-                {sessions.slice(0, 30).map((s) => (
+                {/* ── Starred Section ── */}
+                {starredChats.length > 0 && (
+                  <div className={styles.chatSectionHeader} style={{ color: '#fbbf24' }}>★ Starred</div>
+                )}
+                {starredChats.map((s) => (
                   <div
                     key={s.id}
                     className={`${styles.chatItem} ${
@@ -217,47 +222,59 @@ export default function Sidebar() {
                       <span className={styles.chatItemIcon}>💬</span>
                     )}
                     <div className={styles.chatItemContent} style={{ paddingRight: '45px' }}>
-                      <span className={styles.chatItemTitle}>
-                        {s.title || 'Untitled'}
-                      </span>
+                      <span className={styles.chatItemTitle}>{s.title || 'Untitled'}</span>
                       <span className={styles.chatItemTime}>
-                        {loadingSessionId === s.id
-                          ? 'Loading…'
-                          : formatRelativeTime(s.updatedAt)}
+                        {loadingSessionId === s.id ? 'Loading…' : formatRelativeTime(s.lastActiveAt || s.updatedAt)}
                       </span>
                     </div>
-
                     <button
                       className={styles.chatStarBtn}
-                      onClick={(e) => handleStarToggle(e, s.id, !!s.isStarred)}
-                      title={s.isStarred ? "Unstar chat" : "Star chat"}
-                      style={{ 
-                        opacity: s.isStarred ? 1 : (hoveredSession === s.id ? 0.5 : 0),
-                        background: 'none',
-                        border: 'none',
-                        cursor: 'pointer',
-                        color: s.isStarred ? '#fbbf24' : 'var(--text-muted)',
-                        padding: '0',
-                        fontSize: '1rem',
-                        position: 'absolute',
-                        right: (hoveredSession === s.id && loadingSessionId !== s.id) ? '32px' : '8px',
-                        top: '50%',
-                        transform: 'translateY(-50%)',
-                        transition: 'all 0.2s',
-                        zIndex: 2,
-                      }}
-                    >
-                      {s.isStarred ? '★' : '☆'}
-                    </button>
-
+                      onClick={(e) => handleStarToggle(e, s.id, true)}
+                      title="Unstar"
+                      style={{ opacity: 1, background: 'none', border: 'none', cursor: 'pointer', color: '#fbbf24', padding: '0', fontSize: '1rem', position: 'absolute', right: (hoveredSession === s.id && loadingSessionId !== s.id) ? '32px' : '8px', top: '50%', transform: 'translateY(-50%)', transition: 'all 0.15s', zIndex: 2 }}
+                    >★</button>
                     {hoveredSession === s.id && loadingSessionId !== s.id && (
-                      <button
-                        className={styles.chatDeleteBtn}
-                        onClick={(e) => handleDeleteChat(e, s.id)}
-                        title="Delete chat"
-                      >
-                        ×
-                      </button>
+                      <button className={styles.chatDeleteBtn} onClick={(e) => handleDeleteChat(e, s.id)} title="Delete">×</button>
+                    )}
+                  </div>
+                ))}
+
+                {/* ── Recent Section ── */}
+                {recentChats.length > 0 && starredChats.length > 0 && (
+                  <div className={styles.chatSectionHeader}>Recent</div>
+                )}
+                {recentChats.map((s) => (
+                  <div
+                    key={s.id}
+                    className={`${styles.chatItem} ${
+                      activeSessionId === s.id ? styles.chatItemActive : ''
+                    } ${loadingSessionId === s.id ? styles.chatItemLoading : ''}`}
+                    onClick={() => handleChatClick(s.id)}
+                    onMouseEnter={() => setHoveredSession(s.id)}
+                    onMouseLeave={() => setHoveredSession(null)}
+                    role="button"
+                    tabIndex={0}
+                    id={`chat-${s.id}`}
+                  >
+                    {loadingSessionId === s.id ? (
+                      <span className={styles.chatItemSpinner} />
+                    ) : (
+                      <span className={styles.chatItemIcon}>💬</span>
+                    )}
+                    <div className={styles.chatItemContent} style={{ paddingRight: '45px' }}>
+                      <span className={styles.chatItemTitle}>{s.title || 'Untitled'}</span>
+                      <span className={styles.chatItemTime}>
+                        {loadingSessionId === s.id ? 'Loading…' : formatRelativeTime(s.lastActiveAt || s.updatedAt)}
+                      </span>
+                    </div>
+                    <button
+                      className={styles.chatStarBtn}
+                      onClick={(e) => handleStarToggle(e, s.id, false)}
+                      title="Star"
+                      style={{ opacity: hoveredSession === s.id ? 0.5 : 0, background: 'none', border: 'none', cursor: 'pointer', color: 'var(--text-muted)', padding: '0', fontSize: '1rem', position: 'absolute', right: (hoveredSession === s.id && loadingSessionId !== s.id) ? '32px' : '8px', top: '50%', transform: 'translateY(-50%)', transition: 'all 0.15s', zIndex: 2 }}
+                    >☆</button>
+                    {hoveredSession === s.id && loadingSessionId !== s.id && (
+                      <button className={styles.chatDeleteBtn} onClick={(e) => handleDeleteChat(e, s.id)} title="Delete">×</button>
                     )}
                   </div>
                 ))}

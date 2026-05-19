@@ -1,12 +1,19 @@
 /* ═══════════════════════════════════════════════════════
-   RAG Session Detail API — Get messages & Delete session
+   RAG Session Detail API — Get, Delete, and Update session
    GET    /api/rag-sessions/:sessionId  → get session with messages
    DELETE /api/rag-sessions/:sessionId  → delete session
+   PATCH  /api/rag-sessions/:sessionId  → toggle star
    ═══════════════════════════════════════════════════════ */
 
 import { NextResponse } from 'next/server';
 import { auth } from '@/auth';
 import { prisma } from '@/lib/prisma';
+
+/** Starred chat limits per tier */
+const STAR_LIMITS = {
+  FREE: 3,
+  PRO: 10,
+} as const;
 
 export async function GET(
   _request: Request,
@@ -104,19 +111,21 @@ export async function PATCH(
       return NextResponse.json({ error: 'Session not found' }, { status: 404 });
     }
 
+    // Enforce star limits when starring
     if (isStarred) {
       const membership = await prisma.membership.findUnique({
         where: { userId: session.user.id },
       });
-      const maxStarred = membership?.tier === 'FREE' ? 5 : 15;
-      
+      const tier = membership?.tier || 'FREE';
+      const maxStarred = STAR_LIMITS[tier];
+
       const starredCount = await prisma.ragSession.count({
-        where: { userId: session.user.id, isStarred: true }
+        where: { userId: session.user.id, isStarred: true },
       });
 
       if (starredCount >= maxStarred) {
         return NextResponse.json(
-          { error: `You have reached the maximum of ${maxStarred} starred chats. Please unstar an old chat first.` },
+          { error: `You have reached the maximum of ${maxStarred} starred chats for your ${tier} plan. Please unstar an old chat first.` },
           { status: 429 }
         );
       }
@@ -133,4 +142,3 @@ export async function PATCH(
     return NextResponse.json({ error: 'Internal server error' }, { status: 500 });
   }
 }
-

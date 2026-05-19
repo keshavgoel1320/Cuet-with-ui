@@ -73,7 +73,6 @@ model VerificationToken {
 enum MembershipTier {
   FREE
   PRO
-  PREMIUM
 }
 
 model Membership {
@@ -81,7 +80,7 @@ model Membership {
   userId             String         @unique
   tier               MembershipTier @default(FREE)
   ragQueriesToday    Int            @default(0)
-  ragQueriesResetAt  DateTime       @default(now()) @db.Date
+  ragQueriesResetAt  DateTime       @default(now())
   razorpayCustomerId String?
   subscriptionId     String?
   subscriptionStatus String         @default("inactive")
@@ -96,13 +95,14 @@ model Membership {
 // ── RAG Sessions & Messages ────────────────────────────
 
 model RagSession {
-  id       String       @id @default(cuid())
-  userId   String
-  title    String?
-  summary  String?      @db.Text  // Compressed older conversation context
-  topic    String?               // Current topic for retrieval reuse
-  isStarred Boolean     @default(false)
-  messages RagMessage[]
+  id           String       @id @default(cuid())
+  userId       String
+  title        String?
+  summary      String?      @db.Text  // Compressed older conversation context
+  topic        String?               // Current topic for retrieval reuse
+  isStarred    Boolean      @default(false)
+  lastActiveAt DateTime     @default(now())
+  messages     RagMessage[]
 
   user User @relation(fields: [userId], references: [id], onDelete: Cascade)
 
@@ -110,6 +110,7 @@ model RagSession {
   updatedAt DateTime @updatedAt
 
   @@index([userId, updatedAt(sort: Desc)])
+  @@index([userId, isStarred, lastActiveAt(sort: Desc)])
 }
 
 model RagMessage {
@@ -151,16 +152,19 @@ model McqAttempt {
 // ── Usage Tracking ─────────────────────────────────────
 
 model UsageLog {
-  id     String  @id @default(cuid())
-  userId String?
-  action String // 'rag_query', 'test_started', 'login', etc.
-  metadata Json?
+  id         String  @id @default(cuid())
+  userId     String?
+  action     String // 'rag_query', 'test_started', 'login', etc.
+  metadata   Json?
+  ipAddress  String?
+  dateKeyIST String?   // "2026-05-19" — IST date for fast daily counting
 
   user User? @relation(fields: [userId], references: [id], onDelete: SetNull)
 
   createdAt DateTime @default(now())
 
   @@index([userId, createdAt(sort: Desc)])
+  @@index([userId, dateKeyIST])
 }
 
 // ── Developer Logs ─────────────────────────────────────

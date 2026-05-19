@@ -2,79 +2,87 @@
    Next.js API Route — Authenticated proxy to Python RAG
    POST /api/rag  →  Python FastAPI :8001/api/ask
 
-   Phase 2-3 updates:
-   - Extracts user identity from auth session
-   - Forwards user_id + tier to FastAPI for priority scheduling
-   - Enforces rate limits before proxying
-   - Returns usage info in response headers
-
-   Supports both formats:
-   - Simple:  { question: "..." }
-   - Full:    { query: "...", images: [{name, data, type}, ...] }
+   This is the SINGLE point of:
+   - Rate limit enforcement (IST-based daily limits)
+   - Usage counter increment (awaited, not fire-and-forget)
+   - Usage log creation (with IP address + IST date key)
    ═══════════════════════════════════════════════════════ */
 
 import { NextRequest, NextResponse } from 'next/server';
 import { auth } from '@/auth';
 import { prisma } from '@/lib/prisma';
+import { isNewDayIST, getISTDateKey, getISTMidnight } from '@/lib/ist-date';
 
 const RAG_API_URL = process.env.RAG_API_URL || 'http://127.0.0.1:8001';
 
 // Allow up to 120 seconds for RAG processing (OCR + multi-iteration)
 export const maxDuration = 120;
 
-/** Rate limits per tier (daily) */
-const RATE_LIMITS = {
+/** Daily question limits per tier */
+const DAILY_LIMITS = {
   FREE: 10,
-  PRO: 100,
-  PREMIUM: 999999,
+  PRO: 30,
 } as const;
+
+/** Extract client IP from request headers */
+function getClientIP(request: NextRequest): string {
+  return (
+    request.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ||
+    request.headers.get('x-real-ip') ||
+    'unknown'
+  );
+}
 
 export async function POST(request: NextRequest) {
   try {
     const body = await request.json();
+    const clientIP = getClientIP(request);
 
     // ── Auth: extract user identity ─────────────────────
     const session = await auth();
     const userId = session?.user?.id || 'anonymous';
-    let tier: 'FREE' | 'PRO' | 'PREMIUM' = 'FREE';
+    let tier: 'FREE' | 'PRO' = 'FREE';
     let currentQueries = 0;
 
     // ── Rate limiting: check before forwarding ──────────
     if (session?.user?.id) {
-      const membership = await prisma.membership.findUnique({
+      let membership = await prisma.membership.findUnique({
         where: { userId: session.user.id },
       });
 
-      if (membership) {
-        tier = membership.tier;
-        currentQueries = membership.ragQueriesToday;
+      if (!membership) {
+        // Auto-create if missing (safety net)
+        membership = await prisma.membership.create({
+          data: { userId: session.user.id },
+        });
+      }
 
-        // Reset counter if new day
-        const today = new Date();
-        today.setHours(0, 0, 0, 0);
-        const resetDate = new Date(membership.ragQueriesResetAt);
-        resetDate.setHours(0, 0, 0, 0);
+      tier = membership.tier;
+      currentQueries = membership.ragQueriesToday;
 
-        if (resetDate < today) {
-          currentQueries = 0;
-          // Fire-and-forget reset — don't block the request
-          prisma.membership.update({
-            where: { userId: session.user.id },
-            data: { ragQueriesToday: 0, ragQueriesResetAt: today },
-          }).catch(() => {});
-        } else {
-          const limit = RATE_LIMITS[tier];
-          if (membership.ragQueriesToday >= limit) {
-            return NextResponse.json(
-              {
-                error: 'Daily limit reached',
-                detail: `Your ${tier} plan allows ${limit} queries/day. Upgrade for more.`,
-                queriesToday: membership.ragQueriesToday,
-                dailyLimit: limit,
-              },
-              { status: 429 }
-            );
-          }
+      // Reset counter if new day in IST
+      if (isNewDayIST(membership.ragQueriesResetAt)) {
+        currentQueries = 0;
+        await prisma.membership.update({
+          where: { userId: session.user.id },
+          data: {
+            ragQueriesToday: 0,
+            ragQueriesResetAt: getISTMidnight(),
+          },
+        });
+      } else {
+        // Check rate limit
+        const limit = DAILY_LIMITS[tier];
+        if (currentQueries >= limit) {
+          return NextResponse.json(
+            {
+              error: 'Daily limit reached',
+              detail: `Your ${tier} plan allows ${limit} questions/day. Upgrade to PRO for more.`,
+              queriesToday: currentQueries,
+              dailyLimit: limit,
+            },
+            { status: 429 }
+          );
         }
       }
     }
@@ -144,35 +152,42 @@ export async function POST(request: NextRequest) {
 
       const data = await ragResponse.json();
 
-      // ── Post-success: return immediately, persist in background ──
+      // ── Post-success: increment usage + log (AWAITED) ──
       if (session?.user?.id) {
-        // Compute usage estimate from data we already have
+        const newCount = currentQueries + 1;
+        const dailyLimit = DAILY_LIMITS[tier];
+
+        // Attach usage info to response for frontend display
         data._usage = {
-          queriesToday: currentQueries + 1,
-          dailyLimit: RATE_LIMITS[tier],
-          remaining: Math.max(0, RATE_LIMITS[tier] - (currentQueries + 1)),
+          queriesToday: newCount,
+          dailyLimit,
+          remaining: Math.max(0, dailyLimit - newCount),
           tier,
         };
 
-        // Fire-and-forget: increment counter + log usage (don't block response)
-        prisma.membership.update({
-          where: { userId: session.user.id },
-          data: { ragQueriesToday: { increment: 1 } },
-        }).catch(() => {});
-
-        prisma.usageLog.create({
-          data: {
-            userId: session.user.id,
-            action: 'rag_query',
-            metadata: {
-              query: query.substring(0, 100),
-              confidence: data.confidence,
-              model: data.model,
-              input_type: data.input_type || 'text',
-              iterations: data.iterations_used,
+        // AWAIT both operations — no fire-and-forget!
+        const dateKeyIST = getISTDateKey();
+        await Promise.all([
+          prisma.membership.update({
+            where: { userId: session.user.id },
+            data: { ragQueriesToday: { increment: 1 } },
+          }),
+          prisma.usageLog.create({
+            data: {
+              userId: session.user.id,
+              action: 'rag_query',
+              ipAddress: clientIP,
+              dateKeyIST,
+              metadata: {
+                query: query.substring(0, 100),
+                confidence: data.confidence,
+                model: data.model,
+                input_type: data.input_type || 'text',
+                iterations: data.iterations_used,
+              },
             },
-          },
-        }).catch(() => {});
+          }),
+        ]);
       }
 
       return NextResponse.json(data);

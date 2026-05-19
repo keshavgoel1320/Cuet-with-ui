@@ -308,19 +308,13 @@ export default function AskPage() {
         payload.session_id = sessionId;
       }
 
-      // ── Call RAG API ──
-      const ragApiUrl = process.env.NEXT_PUBLIC_RAG_API_URL || '';
-      const isLocalAccess = typeof window !== 'undefined' &&
-        (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
-      const useDirectApi = isLocalAccess && ragApiUrl;
-
+      // ── Call RAG API (always through Next.js for usage tracking) ──
       let data: RAGResponse;
       const controller = new AbortController();
       const timeout = setTimeout(() => controller.abort(), 180_000);
 
       try {
-        const url = useDirectApi ? `${ragApiUrl}/api/ask` : '/api/rag';
-        const response = await fetch(url, {
+        const response = await fetch('/api/rag', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(payload),
@@ -409,26 +403,6 @@ export default function AskPage() {
           { imageUrls: imageDataUrls },
           sessionTitle
         );
-
-        // Track usage
-        fetch('/api/usage', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            action: 'rag_query',
-            metadata: {
-              query: trimmedQuery.substring(0, 100),
-              confidence: data.confidence,
-              model: data.model,
-              input_type: data.input_type || 'text',
-              iterations: data.iterations_used,
-            },
-          }),
-        }).then(res => res.ok ? res.json() : null).then(usageData => {
-          if (usageData?.queriesToday !== undefined) {
-            setUsageInfo(prev => prev ? { ...prev, queriesToday: usageData.queriesToday, remaining: usageData.remaining ?? prev.remaining } : prev);
-          }
-        }).catch(() => {});
       }
 
       images.forEach(img => URL.revokeObjectURL(img.preview));

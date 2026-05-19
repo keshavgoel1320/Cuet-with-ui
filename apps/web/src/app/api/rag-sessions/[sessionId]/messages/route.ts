@@ -88,10 +88,13 @@ export async function POST(
         });
       }
 
-      // Touch session updatedAt
+      // Touch session lastActiveAt + updatedAt
       await tx.ragSession.update({
         where: { id: sessionId },
-        data: { updatedAt: new Date() },
+        data: {
+          lastActiveAt: new Date(),
+          updatedAt: new Date(),
+        },
       });
 
       return created;

@@ -11,7 +11,7 @@ import { useSession } from 'next-auth/react';
 import { useState, useEffect, useCallback } from 'react';
 
 export interface MembershipInfo {
-  tier: 'FREE' | 'PRO' | 'PREMIUM';
+  tier: 'FREE' | 'PRO';
   queriesToday: number;
   dailyLimit: number;
   remaining: number;
