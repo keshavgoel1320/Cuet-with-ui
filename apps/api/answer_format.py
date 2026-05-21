@@ -227,8 +227,8 @@ def get_format_instructions(profile: QuestionProfile) -> str:
             # No existing line found — append before the last newline
             template = template.rstrip("\n") + "\n" + user_limit
 
-    # Append global mathematical rules universally to prevent markdown corruption and linear matrix flattening
-    # This ensures that even if a question is classified as "general" or "summary", math is strictly formatted.
+    # Always append math rules — the classifier can't reliably detect math
+    # from OCR text, and the token cost is minimal (~200 tokens)
     universal_math_rules = (
         "\n\n**UNIVERSAL MATH & ARITHMETIC RULES (APPLIES TO ALL ANSWERS):**\n"
         "- NEVER omit multiplication operators, even for variables.\n"

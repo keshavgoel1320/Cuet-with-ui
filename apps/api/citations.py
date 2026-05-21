@@ -64,10 +64,9 @@ def format_doc_for_context(doc) -> str:
     metadata = doc.metadata
     book_slug = metadata.get("book_slug") or metadata.get("book") or "Unknown"
     heading = _heading_label(metadata)
-    header = f"[{book_slug}, {_page_label(metadata)}"
-    if heading:
-        header += f" | {heading}"
-    header += f" | chunk {metadata.get('chunk_id', '?')}]"
+    page = _page_label(metadata)
+    chunk_id = metadata.get('chunk_id', '?')
+    header = f"[{book_slug}, {page} | {heading} | #{chunk_id}]" if heading else f"[{book_slug}, {page} | #{chunk_id}]"
 
     parts = [header, metadata.get("text") or doc.page_content]
     elements = metadata.get("elements") or []
@@ -77,9 +76,44 @@ def format_doc_for_context(doc) -> str:
     return "\n".join(part for part in parts if part)
 
 
-def build_cited_context(docs) -> str:
-    """Build answer context with source headers and resolved linked elements."""
-    return "\n\n".join(format_doc_for_context(doc) for doc in docs)
+def build_cited_context(docs, question_type: str = "general") -> str:
+    """Build answer context with source headers and resolved linked elements.
+
+    Deduplicates linked elements across chunks and optionally skips elements
+    for non-math/numerical question types to save tokens.
+    """
+    seen_elements: set[str] = set()
+    parts: list[str] = []
+
+    skip_elements = question_type not in (
+        "math", "numerical", "comparison", "summary", "mcq_generation",
+    )
+
+    for doc in docs:
+        metadata = doc.metadata
+        book_slug = metadata.get("book_slug") or metadata.get("book") or "Unknown"
+        heading = _heading_label(metadata)
+        page = _page_label(metadata)
+        chunk_id = metadata.get('chunk_id', '?')
+        header = f"[{book_slug}, {page} | {heading} | #{chunk_id}]" if heading else f"[{book_slug}, {page} | #{chunk_id}]"
+        
+        chunk_parts = [header, metadata.get("text") or doc.page_content]
+        
+        if not skip_elements:
+            elements = metadata.get("elements") or []
+            new_elements = []
+            for elem in elements:
+                elem_key = elem.get("elem_id", "") or str(elem.get("raw_content", ""))[:50]
+                if elem_key and elem_key not in seen_elements:
+                    seen_elements.add(elem_key)
+                    new_elements.append(elem)
+            if new_elements:
+                chunk_parts.append("Linked elements:")
+                chunk_parts.extend(_element_context(element) for element in new_elements)
+        
+        parts.append("\n".join(part for part in chunk_parts if part))
+    
+    return "\n\n".join(parts)
 
 
 def format_citations(docs) -> str:
