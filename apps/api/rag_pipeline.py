@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 from concurrent.futures import ThreadPoolExecutor
@@ -43,26 +44,6 @@ Rules:
 - If the answer depends on a table, formula, or figure, say so explicitly.
 - **Exception to word limits:** If a markdown table or journal entry is absolutely necessary to explain the answer (especially for Accountancy), you may include it and exceed the word target. Keep tables concise.
 - **Pedagogical Freedom:** You MUST ground the core concepts, facts, and formulas in the provided context. However, you have the liberty to "fill in the gaps" by explaining step-by-step logic, performing calculations, and demonstrating how to reach the solution for the specific question asked. You act as a tutor connecting the textbook theory to the student's exact problem.
-
-**Formatting rules for formulas, calculations, and journal entries:**
-- Wrap any formula in a fenced code block tagged `formula`. Example:
-  ```formula
-  Total = Number of Shares × Issue Price
-  ```
-- Wrap step-by-step calculations in a fenced code block tagged `calculation`. Example:
-  ```calculation
-  Issue Price = 10 + 2 = ₹12
-  1000 × 12 = ₹12,000
-  ```
-- Wrap journal entries in a fenced code block tagged `journal`. Use this EXACT alignment:
-  ```journal
-  Bank A/c                Dr.   ₹12,000
-      To Share Capital A/c           ₹10,000
-      To Securities Premium A/c       ₹2,000
-  ```
-  - Debit entries: Account name on the left, then Dr., then ₹Amount. NO indentation.
-  - Credit entries: Indented with 4 spaces, start with 'To', then account name, then ₹Amount.
-  - CRITICAL ACCOUNTING RULE: When a company RECEIVES money, Bank/Cash A/c is DEBITED. When it PAYS money, Bank/Cash A/c is CREDITED. Never reverse this.
 
 Context:
 {context}
@@ -107,49 +88,20 @@ New Question:
 """
 
 
-IMAGE_ANSWER_PROMPT = """
-You are a high-precision CUET exam preparation assistant for Class 11 and 12 NCERT subjects
-including Economics, Accountancy, Mathematics, and Business Studies.
-
+IMAGE_PREAMBLE = """
 A student has uploaded an image containing a problem. The text extracted from the
 image is shown below as "Problem Data". Use the retrieved textbook context to
 understand the METHOD and PROCEDURE, then SOLVE THE COMPLETE PROBLEM using the
 student's actual data.
 
-{format_instructions}
-
-Rules:
+Additional rules for image-based problems:
 - You MUST solve the problem COMPLETELY. Do NOT stop at listing the given data.
-- For numerical problems: show ALL intermediate calculations (totals, subtotals,
-  profit/loss, tax, ratios, etc.) — not just the line items given in the image.
-- For mathematical problems (matrices, calculus, etc.): use the textbook METHOD/FORMULA
-  from context, and COMPUTE the full solution using the student's specific values.
-- For comparative statements: compute EVERY row including Profit Before Tax,
-  Tax, Profit After Tax, absolute change AND percentage change.
-- For journal entries: write the COMPLETE set of entries, not just the first one.
-- Use the textbook context for the correct METHOD/FORMAT, but apply it to the
-  student's specific numbers.
-- **Pedagogical Freedom:** Show step-by-step working so the student learns HOW
-  to solve similar problems.
-- **Exception to word limits:** You may exceed word targets when tables,
-  calculations, or journal entries are needed.
-
-**Formatting rules for formulas, calculations, and journal entries:**
-- Wrap any formula in a fenced code block tagged `formula`.
-- Wrap step-by-step calculations in a fenced code block tagged `calculation`.
-- Wrap journal entries in a fenced code block tagged `journal`.
-  - Debit entries: Account name on the left, then Dr., then ₹Amount. NO indentation.
-  - Credit entries: Indented with 4 spaces, start with 'To', then account name, then ₹Amount.
-  - CRITICAL ACCOUNTING RULE: When a company RECEIVES money, Bank/Cash A/c is DEBITED. When it PAYS money, Bank/Cash A/c is CREDITED. Never reverse this.
-
-Textbook Context (for method/procedure reference):
-{context}
+- For numerical problems: show ALL intermediate calculations.
+- For comparative statements: compute EVERY row including totals, absolute change AND percentage change.
+- For journal entries: write the COMPLETE set of entries.
 
 Problem Data (from student's uploaded image):
 {image_data}
-
-Student's Question:
-{question}
 """
 
 
@@ -347,14 +299,21 @@ class RAGEngine:
         self.embeddings = create_embeddings()
         self.db = build_faiss_index(self.docs, self.embeddings)
         self.bm25, self.bm25_corpus = build_bm25_index(self.docs)
+        self._cached_llm = create_llm()
+        self._cached_router_llm = create_router_llm()
+        self._response_cache: dict[str, dict] = {}
+        self._cache_max_size = 500
 
     def _llm(self):
-        return create_llm()
+        return self._cached_llm
+
+    def _router_llm(self):
+        return self._cached_router_llm
 
     def rewrite_queries(self, question: str, conversation_context: str = "") -> list[str]:
         raw = safe_invoke_llm(
             REWRITE_PROMPT.format(question=question, conversation_context=conversation_context),
-            self._llm()
+            self._router_llm()
         )
         payload = _extract_json_object(raw) or {}
         rewrites = payload.get("rewrites") or []
@@ -380,7 +339,7 @@ class RAGEngine:
                 headings=heading_summary,
                 confidence=round(best_candidate.confidence, 3),
             ),
-            self._llm(),
+            self._router_llm(),
         )
         payload = _extract_json_object(raw) or {}
         rewrites = payload.get("rewrites") or []
@@ -466,32 +425,31 @@ class RAGEngine:
         image_data: str = "",
     ) -> CandidateResult:
         retrieved = self._hybrid_search(rewrite, k=k)
-        docs = [item[0] for item in retrieved[:MAX_CONTEXT_DOCS]]
+        # Dynamic doc reduction: if top result is very confident, use fewer chunks
+        effective_max = MAX_CONTEXT_DOCS
+        if retrieved and retrieved[0][3] > 0.80:
+            effective_max = min(7, MAX_CONTEXT_DOCS)
+        docs = [item[0] for item in retrieved[:effective_max]]
         chunks = [
             self._serialize_chunk(rank + 1, doc, semantic, lexical, combined)
-            for rank, (doc, semantic, lexical, combined) in enumerate(retrieved[:MAX_CONTEXT_DOCS])
+            for rank, (doc, semantic, lexical, combined) in enumerate(retrieved[:effective_max])
         ]
-        context = build_cited_context(docs)
 
-        # Classify question type and get format instructions (zero LLM calls)
-        # For image inputs, classify based on OCR text which has the actual problem
+        # Classify question type FIRST so we can use it for context building
         classify_text = image_data if image_data else question
         profile, format_instructions = classify_and_format(classify_text)
+        context = build_cited_context(docs, profile.question_type)
 
-        # Choose prompt: image-aware vs. standard
+        # Build the prompt: base ANSWER_PROMPT, with image preamble if needed
+        prompt_context = context[:12000]
         if image_data:
-            prompt = IMAGE_ANSWER_PROMPT.format(
-                context=context[:12000],
-                question=question,
-                image_data=image_data[:8000],
-                format_instructions=format_instructions,
-            )
-        else:
-            prompt = ANSWER_PROMPT.format(
-                context=context[:12000],
-                question=question,
-                format_instructions=format_instructions,
-            )
+            prompt_context = IMAGE_PREAMBLE.format(image_data=image_data[:8000]) + "\n\n" + prompt_context
+
+        prompt = ANSWER_PROMPT.format(
+            context=prompt_context,
+            question=question,
+            format_instructions=format_instructions,
+        )
 
         answer = safe_invoke_llm(prompt, self._llm()).strip()
         
@@ -565,7 +523,7 @@ class RAGEngine:
         """Use the LLM to extract a clean, focused retrieval query from raw OCR text."""
         raw = safe_invoke_llm(
             IMAGE_QUERY_EXTRACT_PROMPT.format(ocr_text=ocr_text[:3000]),
-            self._llm(),
+            self._router_llm(),
         ).strip()
         # Fallback: if the LLM returns something too short or empty
         if len(raw) < 5:
@@ -629,9 +587,8 @@ class RAGEngine:
             self._serialize_chunk(rank + 1, doc, semantic, lexical, combined)
             for rank, (doc, semantic, lexical, combined) in enumerate(retrieved)
         ]
-        context = build_cited_context(docs)
-
         profile, format_instructions = classify_and_format(question)
+        context = build_cited_context(docs, profile.question_type)
 
         prompt = SUMMARY_ANSWER_PROMPT.format(
             context=context[:24000],  # much larger context window for summaries
@@ -675,9 +632,8 @@ class RAGEngine:
             self._serialize_chunk(rank + 1, doc, semantic, lexical, combined)
             for rank, (doc, semantic, lexical, combined) in enumerate(retrieved)
         ]
-        context = build_cited_context(docs)
-
         profile, format_instructions = classify_and_format(question)
+        context = build_cited_context(docs, profile.question_type)
 
         prompt = MCQ_GENERATION_PROMPT.format(
             context=context[:24000],  # large context window to source good questions
@@ -714,14 +670,25 @@ class RAGEngine:
         image_data: str = "",
         conversation_context: str = "",
     ) -> dict[str, Any]:
-        # ── Check if this is a follow-up query ──
-        if conversation_context:
+        # Server-side context cap to control token usage
+        if conversation_context and len(conversation_context) > 2000:
+            conversation_context = conversation_context[:2000]
+
+        # Check response cache (only for standalone queries without conversation)
+        cache_key = hashlib.md5(f"{question}:{image_data[:100]}".encode()).hexdigest()
+        if not conversation_context and cache_key in self._response_cache:
+            return self._response_cache[cache_key].copy()
+
+        # ── Route: follow-up vs. new retrieval ──
+        # If there's image_data, always do fresh RAG — the image is new content
+        # that the router can't evaluate from conversation history alone.
+        if conversation_context and not image_data:
             route_decision = safe_invoke_llm(
                 ROUTER_PROMPT.format(
                     conversation_context=conversation_context,
                     question=question
                 ),
-                create_router_llm()
+                self._router_llm()
             ).strip().upper()
             
             if "ANSWER" in route_decision and "SEARCH" not in route_decision:
@@ -765,18 +732,26 @@ class RAGEngine:
         # ── For image inputs: extract a clean retrieval query ──
         if image_data:
             retrieval_query = self._extract_retrieval_query(image_data)
-            # If user also typed a question, use that for retrieval instead
-            if question and question != image_data:
+            # Only override with typed question if it's substantive (not generic
+            # instructions like "solve this", "do this", "help" etc.)
+            if question and question != image_data and len(question.split()) > 5:
                 retrieval_query = question
         else:
             retrieval_query = question
 
-        rewrites = self.rewrite_queries(retrieval_query, conversation_context)
+        # After SEARCH decision, context isn't needed for new topic retrieval
+        rewrites = self.rewrite_queries(retrieval_query, "")
         all_candidates: list[CandidateResult] = []
         best_candidate: CandidateResult | None = None
 
         # Build the full question for the LLM answer prompt
-        display_question = question if question else retrieval_query
+        # For image inputs with generic instructions ("solve this", "do this"),
+        # use the raw OCR text as the question — it contains what the student
+        # actually wants solved. The retrieval_query is only for vector search.
+        if image_data and (not question or len(question.split()) <= 5):
+            display_question = image_data
+        else:
+            display_question = question if question else retrieval_query
 
         for iteration in range(1, MAX_REFINEMENT_ROUNDS + 1):
             k = BASE_RETRIEVAL_K + (iteration - 1) * 2
@@ -810,7 +785,7 @@ class RAGEngine:
         classify_text = image_data if image_data else display_question
         profile = classify_and_format(classify_text)[0]
 
-        return {
+        result = {
             "query": display_question,
             "model": MODEL_NAME,
             "confidence_threshold": CONFIDENCE_THRESHOLD,
@@ -838,6 +813,15 @@ class RAGEngine:
             ],
             "sources": [asdict(chunk) for chunk in best_candidate.chunks],
         }
+
+        # Cache the result for identical future queries
+        if not conversation_context:
+            if len(self._response_cache) >= self._cache_max_size:
+                oldest_key = next(iter(self._response_cache))
+                del self._response_cache[oldest_key]
+            self._response_cache[cache_key] = result.copy()
+
+        return result
 
 
 @lru_cache(maxsize=1)

@@ -9,10 +9,10 @@
 import type { ChatMessageData } from './chat-store';
 
 /** Number of recent user+assistant exchange pairs to keep in context */
-const ROLLING_WINDOW_SIZE = 5;
+const ROLLING_WINDOW_SIZE = 3;
 
 /** Max characters per message to include in context (truncate long answers) */
-const MAX_CONTENT_LENGTH = 1500;
+const MAX_CONTENT_LENGTH = 1000;
 
 export interface ContextWindow {
   recentMessages: { role: string; content: string }[];
