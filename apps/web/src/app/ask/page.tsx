@@ -191,12 +191,13 @@ export default function AskPage() {
 
   useEffect(() => { scrollToBottom(); }, [messages, loading, scrollToBottom]);
 
-  /* ── Fetch sessions on mount ── */
+  /* ── Fetch sessions on mount (only if not already loaded) ── */
+  const sessionsLoaded = useChatStore(s => s.sessionsLoaded);
   useEffect(() => {
-    if (status === 'authenticated') {
+    if (status === 'authenticated' && !sessionsLoaded) {
       fetchSessions();
     }
-  }, [status, fetchSessions]);
+  }, [status, sessionsLoaded, fetchSessions]);
 
   /* ── Image handlers ── */
   const handleImageAdd = useCallback((e: React.ChangeEvent<HTMLInputElement>) => {
@@ -322,7 +323,29 @@ export default function AskPage() {
         });
         const responseData = await response.json();
         if (!response.ok) {
-          if (response.status === 429) throw new Error('Daily query limit reached. Please try again tomorrow.');
+          if (response.status === 429) {
+            const retryAfter = parseInt(response.headers.get('Retry-After') || responseData.retryAfter || '30', 10);
+            const errorMsg = responseData.detail || responseData.error || 'Rate limited';
+            
+            // Show countdown with auto-clear
+            let remaining = retryAfter;
+            setError(`${errorMsg} (retry in ${remaining}s)`);
+            setLoading(false);
+            clearInterval(stageTimer);
+
+            const countdownTimer = setInterval(() => {
+              remaining--;
+              if (remaining <= 0) {
+                clearInterval(countdownTimer);
+                setError(null);
+              } else {
+                setError(`${errorMsg} (retry in ${remaining}s)`);
+              }
+            }, 1000);
+
+            return; // Exit handleSubmit — user can manually retry after countdown
+          }
+          if (response.status === 403) throw new Error(responseData.error || 'Access denied. Suspicious activity detected.');
           throw new Error(responseData.detail || responseData.error || 'Request failed');
         }
         data = responseData;

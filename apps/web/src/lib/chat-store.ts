@@ -79,9 +79,10 @@ interface ChatStore {
   loadingMessage: string;
   error: string | null;
 
-  /* Internal: prevent duplicate fetches */
+  /* Internal: prevent duplicate fetches and protect optimistic state */
   _fetchingLock: boolean;
   _deletingIds: Set<string>;
+  _optimisticLock: number;  // >0 means optimistic updates are in-flight, block fetches
 
   /* Actions */
   fetchSessions: () => Promise<void>;
@@ -114,16 +115,22 @@ export const useChatStore = create<ChatStore>((set, get) => ({
   error: null,
   _fetchingLock: false,
   _deletingIds: new Set(),
+  _optimisticLock: 0,
 
   fetchSessions: async () => {
     // Prevent duplicate concurrent fetches
     if (get()._fetchingLock) return;
+    // Don't overwrite state while optimistic updates are in-flight
+    if (get()._optimisticLock > 0) return;
     set({ _fetchingLock: true });
 
     try {
       const res = await fetch('/api/rag-sessions');
       if (!res.ok) return;
+      // Re-check optimistic lock after await — an action might have started during the fetch
+      if (get()._optimisticLock > 0) return;
       const data = await res.json();
+      if (get()._optimisticLock > 0) return;
       set({ 
         sessions: data.sessions || [], 
         limits: data.limits || null,
@@ -267,8 +274,13 @@ export const useChatStore = create<ChatStore>((set, get) => ({
           body: JSON.stringify({ question, answer, metadata, userMetadata }),
         });
 
-        // Background sync to get accurate limits (no UI blocking)
-        setTimeout(() => get().fetchSessions(), 500);
+        // Background sync to get accurate limits
+        // Use a delay and respect the optimistic lock so star/unstar isn't overwritten
+        setTimeout(() => {
+          if (get()._optimisticLock === 0) {
+            get().fetchSessions();
+          }
+        }, 800);
       }
 
       return sessionId;
@@ -281,6 +293,9 @@ export const useChatStore = create<ChatStore>((set, get) => ({
     // Prevent double-delete
     const deleting = get()._deletingIds;
     if (deleting.has(sessionId)) return;
+
+    // Lock: prevent fetchSessions from overwriting our optimistic state
+    set((state) => ({ _optimisticLock: state._optimisticLock + 1 }));
 
     // Optimistic: remove from sidebar instantly
     const previousSessions = get().sessions;
@@ -325,12 +340,18 @@ export const useChatStore = create<ChatStore>((set, get) => ({
       set((state) => {
         const newDeleting = new Set(state._deletingIds);
         newDeleting.delete(sessionId);
-        return { _deletingIds: newDeleting };
+        return {
+          _deletingIds: newDeleting,
+          _optimisticLock: Math.max(0, state._optimisticLock - 1),
+        };
       });
     }
   },
 
   toggleStar: async (sessionId: string, currentStatus: boolean) => {
+    // Lock: prevent fetchSessions from overwriting our optimistic state
+    set((state) => ({ _optimisticLock: state._optimisticLock + 1 }));
+
     // Optimistic update: toggle immediately
     const previousSessions = get().sessions;
     const previousLimits = get().limits;
@@ -369,6 +390,12 @@ export const useChatStore = create<ChatStore>((set, get) => ({
     } catch {
       // Revert on network error
       set({ sessions: previousSessions, limits: previousLimits });
+    } finally {
+      // Release the lock after a short delay to protect against
+      // any fetchSessions that might fire right after this completes
+      setTimeout(() => {
+        set((state) => ({ _optimisticLock: Math.max(0, state._optimisticLock - 1) }));
+      }, 300);
     }
   },
 }));
