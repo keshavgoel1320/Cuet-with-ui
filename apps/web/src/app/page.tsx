@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
-import { ArrowRight, Bell, Target, TrendingUp, Zap, Award, Calendar, ChevronRight } from 'lucide-react';
+import { Bell, Target, TrendingUp, Zap, Award, ChevronRight } from 'lucide-react';
 import { SUBJECTS, EXAM_INFO } from '@/lib/constants';
 import styles from './page.module.css';
 
@@ -21,9 +21,9 @@ const fadeUp = {
 /* ── Subject card gradient map ──────────────────────────── */
 const SUBJECT_GRADIENTS: Record<string, string> = {
   economics: 'linear-gradient(135deg, #f59e0b 0%, #d97706 100%)',
-  english:   'linear-gradient(135deg, #3b82f6 0%, #2563eb 100%)',
+  maths:     'linear-gradient(135deg, #3b82f6 0%, #2563eb 100%)',
   bst:       'linear-gradient(135deg, #22c55e 0%, #16a34a 100%)',
-  gat:       'linear-gradient(135deg, #a855f7 0%, #7c3aed 100%)',
+  accounts:  'linear-gradient(135deg, #a855f7 0%, #7c3aed 100%)',
 };
 
 /* ── Quick stat data ────────────────────────────────────── */
@@ -34,12 +34,7 @@ const STATS = [
   { icon: <Award size={18} />,  value: '—',  label: 'Rank',            bg: 'var(--info-soft)',    color: 'var(--info)' },
 ];
 
-/* ── Upcoming events ────────────────────────────────────── */
-const EVENTS = [
-  { month: 'May', day: '15', title: 'CUET 2026 Registration Opens', desc: 'NTA portal opens for UG registration', badge: 'Upcoming' },
-  { month: 'Jul', day: '10', title: 'Admit Card Release', desc: 'Download from NTA official website', badge: 'Upcoming' },
-  { month: 'Aug', day: '01', title: 'CUET UG 2026 Exam', desc: 'Computer-based test across centres', badge: 'Exam Day' },
-];
+
 
 /* ── Goal milestones ────────────────────────────────────── */
 const MILESTONES = ['0', '10', '20', '30'];
@@ -145,99 +140,6 @@ export default function Home() {
         </div>
       </motion.section>
 
-      {/* ─── Continue Where You Left Off ──────────────── */}
-      <motion.section variants={fadeUp} initial="hidden" animate="show">
-        <div className={styles.sectionHeader}>
-          <h2 className={styles.sectionTitle}>Continue Where You Left Off</h2>
-        </div>
-
-        <div className={styles.continueCard} style={{ marginTop: 'var(--space-4)' }}>
-          <div className={styles.continueLeft}>
-            <div className={styles.continueIcon} style={{ background: 'var(--subject-economics-bg)', color: 'var(--subject-economics)' }}>
-              📊
-            </div>
-            <div className={styles.continueInfo}>
-              <h4>Indian Economy 1950-1990</h4>
-              <p>Economics • 0 questions completed</p>
-            </div>
-          </div>
-          <Link href="/practice/economics" className={styles.continueBtn}>
-            Resume <ArrowRight size={14} />
-          </Link>
-        </div>
-      </motion.section>
-
-      {/* ─── Promo Banner ─────────────────────────────── */}
-      <motion.section
-        className={styles.banner}
-        variants={fadeUp}
-        initial="hidden"
-        animate="show"
-      >
-        <div className={styles.bannerContent}>
-          <span className={styles.bannerTag}>🔥 New</span>
-          <h3 className={styles.bannerTitle}>CUET 2026 Test Series</h3>
-          <p className={styles.bannerDesc}>
-            Full-length mock tests with NTA-pattern questions, detailed analytics, and All India Rank.
-          </p>
-        </div>
-        <Link href="/tests" className={styles.bannerCta}>
-          Start Free Mock <ArrowRight size={14} />
-        </Link>
-      </motion.section>
-
-      {/* ─── Subject Resources ────────────────────────── */}
-      <motion.section variants={fadeUp} initial="hidden" animate="show">
-        <div className={styles.sectionHeader}>
-          <h2 className={styles.sectionTitle}>Subject-wise Resources</h2>
-          <Link href="/practice" className={styles.sectionLink}>
-            Browse All <ChevronRight size={14} />
-          </Link>
-        </div>
-
-        <div className={styles.scrollRow} style={{ marginTop: 'var(--space-4)' }}>
-          {SUBJECTS.map((subject) => (
-            <Link
-              key={`res-${subject.id}`}
-              href={`/practice/${subject.slug}`}
-              className={styles.subjectCard}
-              style={{
-                background: `${SUBJECT_GRADIENTS[subject.slug] || 'var(--accent-gradient)'}`,
-                opacity: 0.9,
-                minHeight: '150px',
-              }}
-              id={`home-resource-${subject.slug}`}
-            >
-              <span className={styles.subjectCardIcon}>{subject.icon}</span>
-              <span className={styles.subjectCardName}>{subject.name}</span>
-              <span className={styles.subjectCardMeta}>NCERT Notes & PYQs</span>
-            </Link>
-          ))}
-        </div>
-      </motion.section>
-
-      {/* ─── Upcoming Events ──────────────────────────── */}
-      <motion.section variants={fadeUp} initial="hidden" animate="show">
-        <div className={styles.sectionHeader}>
-          <h2 className={styles.sectionTitle}>Upcoming CUET Events</h2>
-        </div>
-
-        <div className={styles.eventsGrid} style={{ marginTop: 'var(--space-4)' }}>
-          {EVENTS.map((event, i) => (
-            <div key={i} className={styles.eventCard}>
-              <div className={styles.eventDate}>
-                <span className={styles.eventMonth}>{event.month}</span>
-                <span className={styles.eventDay}>{event.day}</span>
-              </div>
-              <div className={styles.eventInfo}>
-                <h4>{event.title}</h4>
-                <p>{event.desc}</p>
-                <span className={styles.eventBadge}>{event.badge}</span>
-              </div>
-            </div>
-          ))}
-        </div>
-      </motion.section>
     </div>
   );
 }

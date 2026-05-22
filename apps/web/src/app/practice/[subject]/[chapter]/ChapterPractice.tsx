@@ -1,14 +1,13 @@
 /* ═══════════════════════════════════════════════════════
    Chapter Question Practice Page (Client Component)
-   — with NCERT AI Explanation integration
+   — with Ask NCERT mini chat panel
    ═══════════════════════════════════════════════════════ */
 
 'use client';
 
-import { useState, useCallback } from 'react';
+import { useState, useCallback, useRef, useEffect } from 'react';
 import Link from 'next/link';
 import type { Subject, Chapter } from '@/lib/constants';
-import { askRAG, type RAGError } from '@/lib/rag-client';
 import styles from './chapter.module.css';
 
 /* ── Demo questions for the prototype ──────────────────── */
@@ -23,7 +22,7 @@ interface DemoQuestion {
 }
 
 function getDemoQuestions(subjectSlug: string, chapterSlug: string): DemoQuestion[] {
-  // In production, these come from Supabase
+  void subjectSlug; void chapterSlug;
   return [
     {
       id: '1',
@@ -70,17 +69,30 @@ function getDemoQuestions(subjectSlug: string, chapterSlug: string): DemoQuestio
   ];
 }
 
-/* ── AI Explanation types ──────────────────────────────── */
-interface AIExplanation {
-  answer_markdown: string;
-  confidence: number;
-  citations: string;
-  model: string;
-  sources: Array<{
-    book_slug: string;
-    page_label: string;
-    heading: string;
-  }>;
+/* ── Chat message type ─────────────────────────────────── */
+interface MiniChatMessage {
+  id: string;
+  role: 'user' | 'assistant';
+  content: string;
+}
+
+/* ── Simple markdown renderer ─────────────────────────── */
+function renderMarkdown(md: string): string {
+  return md
+    .replace(/^### (.+)$/gm, '<h4>$1</h4>')
+    .replace(/^## (.+)$/gm, '<h3>$1</h3>')
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/\*(.+?)\*/g, '<em>$1</em>')
+    .replace(/`([^`]+)`/g, '<code>$1</code>')
+    .replace(/```(\w+)?\n([\s\S]*?)```/g, (_m, _l, code) =>
+      `<pre style="background:rgba(0,0,0,.3);padding:12px;border-radius:8px;overflow-x:auto;font-size:0.85em;line-height:1.6">${code.trim()}</pre>`
+    )
+    .replace(/^- (.+)$/gm, '<li>$1</li>')
+    .replace(/(<li>.*<\/li>\n?)+/g, '<ul style="padding-left:20px;margin:8px 0">$&</ul>')
+    .replace(/\n\n/g, '</p><p>')
+    .replace(/\n/g, '<br>')
+    .replace(/^/, '<p>')
+    .replace(/$/, '</p>');
 }
 
 /* ── Component ─────────────────────────────────────────── */
@@ -96,13 +108,37 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
   const [isRevealed, setIsRevealed] = useState(false);
   const [score, setScore] = useState({ correct: 0, incorrect: 0, total: 0 });
 
-  // AI Explanation state
-  const [aiExplanation, setAiExplanation] = useState<AIExplanation | null>(null);
-  const [aiLoading, setAiLoading] = useState(false);
-  const [aiError, setAiError] = useState<string | null>(null);
+  // Mini chat state
+  const [chatOpen, setChatOpen] = useState(false);
+  const [chatMessages, setChatMessages] = useState<MiniChatMessage[]>([]);
+  const [chatInput, setChatInput] = useState('');
+  const [chatLoading, setChatLoading] = useState(false);
+  const [chatError, setChatError] = useState<string | null>(null);
+  const chatEndRef = useRef<HTMLDivElement>(null);
+  const chatInputRef = useRef<HTMLTextAreaElement>(null);
 
   const currentQ = questions[currentIdx];
   const OPTION_LABELS = ['A', 'B', 'C', 'D'];
+
+  // Auto-scroll chat to bottom
+  useEffect(() => {
+    chatEndRef.current?.scrollIntoView({ behavior: 'smooth' });
+  }, [chatMessages, chatLoading]);
+
+  // Focus input when chat opens
+  useEffect(() => {
+    if (chatOpen) {
+      setTimeout(() => chatInputRef.current?.focus(), 300);
+    }
+  }, [chatOpen]);
+
+  // Reset chat when question changes
+  useEffect(() => {
+    setChatMessages([]);
+    setChatError(null);
+    setChatLoading(false);
+    setChatInput('');
+  }, [currentIdx]);
 
   const handleSelect = useCallback((optionIdx: number) => {
     if (isRevealed) return;
@@ -125,8 +161,6 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
       setCurrentIdx((prev) => prev + 1);
       setSelectedOption(null);
       setIsRevealed(false);
-      setAiExplanation(null);
-      setAiError(null);
     }
   }, [currentIdx, questions.length]);
 
@@ -135,57 +169,90 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
       setCurrentIdx((prev) => prev - 1);
       setSelectedOption(null);
       setIsRevealed(false);
-      setAiExplanation(null);
-      setAiError(null);
     }
   }, [currentIdx]);
 
-  /* ── Explain with NCERT AI ───────────────────────────── */
-  const handleExplainNCERT = useCallback(async () => {
-    if (aiLoading) return;
-
-    setAiLoading(true);
-    setAiError(null);
-    setAiExplanation(null);
-
-    // Build a context-rich question for the RAG engine
-    const contextualQuestion = [
+  /* ── Build question context for the AI ──────────────── */
+  const buildQuestionContext = useCallback(() => {
+    return [
       `Subject: ${subject.name}, Chapter: ${chapter.name}`,
       `Question: ${currentQ.questionText}`,
       `Options:`,
       ...currentQ.options.map((opt, i) => `  ${OPTION_LABELS[i]}) ${opt}`),
       `Correct Answer: ${OPTION_LABELS[currentQ.correctOption]}`,
-      ``,
-      `Please explain WHY ${OPTION_LABELS[currentQ.correctOption]} is the correct answer using the NCERT textbook. Also explain why the other options are incorrect.`,
     ].join('\n');
+  }, [subject.name, chapter.name, currentQ, OPTION_LABELS]);
+
+  /* ── Send chat message ─────────────────────────────── */
+  const handleChatSubmit = useCallback(async (customMessage?: string) => {
+    const userText = customMessage || chatInput.trim();
+    if (!userText || chatLoading) return;
+
+    setChatInput('');
+    setChatError(null);
+
+    // Build the query — include question context on first message
+    let query = userText;
+    if (chatMessages.length === 0) {
+      query = `${buildQuestionContext()}\n\n${userText}`;
+    }
+
+    // Add user message to chat
+    const userMsg: MiniChatMessage = {
+      id: `user-${Date.now()}`,
+      role: 'user',
+      content: userText,
+    };
+    setChatMessages((prev) => [...prev, userMsg]);
+    setChatLoading(true);
 
     try {
-      const data = await askRAG(contextualQuestion);
-
-      setAiExplanation({
-        answer_markdown: data.answer_markdown,
-        confidence: data.confidence,
-        citations: data.citations,
-        model: data.model,
-        sources: (data.sources || []).slice(0, 3).map((s: any) => ({
-          book_slug: s.book_slug || '',
-          page_label: s.page_label || '',
-          heading: s.heading || '',
-        })),
-      });
-    } catch (err) {
-      const ragErr = err as RAGError;
-      if (ragErr.status === 503) {
-        setAiError(
-          ragErr.detail || ragErr.error
-        );
-      } else {
-        setAiError(ragErr.error || 'Failed to get explanation');
+      // Build conversation context from previous messages
+      let conversationContext = '';
+      if (chatMessages.length > 0) {
+        const recentPairs = chatMessages.slice(-6);
+        conversationContext = recentPairs
+          .map((m) => `${m.role === 'user' ? 'Student' : 'Assistant'}: ${m.content.substring(0, 500)}`)
+          .join('\n\n');
       }
+
+      const payload: Record<string, unknown> = { query };
+      if (conversationContext) {
+        payload.conversation_context = conversationContext;
+      }
+
+      const response = await fetch('/api/rag', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
+
+      if (!response.ok) {
+        const errData = await response.json().catch(() => ({}));
+        throw new Error(errData.error || errData.detail || `Error ${response.status}`);
+      }
+
+      const data = await response.json();
+
+      const assistantMsg: MiniChatMessage = {
+        id: `ai-${Date.now()}`,
+        role: 'assistant',
+        content: data.answer_markdown || data.answer || 'No response received.',
+      };
+      setChatMessages((prev) => [...prev, assistantMsg]);
+    } catch (err) {
+      setChatError((err as Error).message || 'Failed to get response');
     } finally {
-      setAiLoading(false);
+      setChatLoading(false);
     }
-  }, [aiLoading, subject.name, chapter.name, currentQ, OPTION_LABELS]);
+  }, [chatInput, chatLoading, chatMessages, buildQuestionContext]);
+
+  const handleChatKeyDown = useCallback((e: React.KeyboardEvent) => {
+    if (e.key === 'Enter' && !e.shiftKey) {
+      e.preventDefault();
+      handleChatSubmit();
+    }
+  }, [handleChatSubmit]);
 
   const getOptionClass = (idx: number) => {
     const classes = [styles.option];
@@ -207,45 +274,6 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
     medium: 'badge-warning',
     hard: 'badge-error',
   };
-
-  /* ── Simple markdown renderer ────────────────────────── */
-  function renderMarkdown(md: string): string {
-    return md
-      // Headers
-      .replace(/^### (.+)$/gm, '<h4 class="' + styles.aiH4 + '">$1</h4>')
-      .replace(/^## (.+)$/gm, '<h3 class="' + styles.aiH3 + '">$1</h3>')
-      // Bold
-      .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
-      // Italic
-      .replace(/\*(.+?)\*/g, '<em>$1</em>')
-      // Inline code
-      .replace(/`([^`]+)`/g, '<code class="' + styles.aiInlineCode + '">$1</code>')
-      // Code blocks (formula, calculation, journal, generic)
-      .replace(/```(\w+)?\n([\s\S]*?)```/g, (_match, lang, code) => {
-        const label = lang === 'formula' ? 'Formula' :
-                      lang === 'calculation' ? 'Calculation' :
-                      lang === 'journal' ? 'Journal Entry' :
-                      lang || 'Code';
-        return `<div class="${styles.aiCodeBlock}"><span class="${styles.aiCodeLabel}">${label}</span><pre>${code.trim()}</pre></div>`;
-      })
-      // Lists
-      .replace(/^- (.+)$/gm, '<li>$1</li>')
-      .replace(/(<li>.*<\/li>\n?)+/g, '<ul class="' + styles.aiList + '">$&</ul>')
-      // Paragraphs (double newlines)
-      .replace(/\n\n/g, '</p><p>')
-      // Single newlines in text → <br>
-      .replace(/\n/g, '<br>')
-      // Wrap in paragraph
-      .replace(/^/, '<p>')
-      .replace(/$/, '</p>');
-  }
-
-  /* ── Confidence indicator ────────────────────────────── */
-  function confidenceLabel(conf: number): { text: string; className: string } {
-    if (conf >= 0.8) return { text: 'High confidence', className: styles.confHigh };
-    if (conf >= 0.6) return { text: 'Medium confidence', className: styles.confMedium };
-    return { text: 'Low confidence', className: styles.confLow };
-  }
 
   return (
     <div className={styles.questionPage}>
@@ -363,80 +391,14 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
         </div>
         <div className={styles.actionBarRight}>
           <button
-            className={`btn btn-secondary btn-sm ${aiLoading ? styles.btnLoading : ''}`}
-            id="explain-ncert-btn"
-            onClick={handleExplainNCERT}
-            disabled={aiLoading}
+            className={`btn btn-secondary btn-sm ${chatOpen ? styles.askBtnActive : ''}`}
+            id="ask-ncert-btn"
+            onClick={() => setChatOpen((prev) => !prev)}
           >
-            {aiLoading ? (
-              <>
-                <span className={styles.spinner} />
-                Thinking…
-              </>
-            ) : (
-              '🤖 Explain with NCERT'
-            )}
+            🤖 Ask NCERT
           </button>
         </div>
       </div>
-
-      {/* ── AI Explanation Panel ───────────────────────── */}
-      {aiError && (
-        <div className={styles.aiErrorPanel} id="ai-error-panel">
-          <div className={styles.aiErrorIcon}>⚠️</div>
-          <div className={styles.aiErrorContent}>
-            <strong>AI Explanation Unavailable</strong>
-            <pre className={styles.aiErrorText}>{aiError}</pre>
-          </div>
-        </div>
-      )}
-
-      {aiExplanation && (
-        <div className={styles.aiPanel} id="ai-explanation-panel">
-          <div className={styles.aiPanelHeader}>
-            <div className={styles.aiPanelTitle}>
-              <span className={styles.aiPanelIcon}>🧠</span>
-              <span>NCERT AI Explanation</span>
-            </div>
-            <div className={styles.aiPanelMeta}>
-              <span className={`${styles.confBadge} ${confidenceLabel(aiExplanation.confidence).className}`}>
-                {confidenceLabel(aiExplanation.confidence).text}
-                {' · '}
-                {Math.round(aiExplanation.confidence * 100)}%
-              </span>
-              <span className={styles.aiModel}>{aiExplanation.model}</span>
-            </div>
-          </div>
-
-          <div
-            className={styles.aiAnswer}
-            dangerouslySetInnerHTML={{ __html: renderMarkdown(aiExplanation.answer_markdown) }}
-          />
-
-          {/* Source citations */}
-          {aiExplanation.sources.length > 0 && (
-            <div className={styles.aiSources}>
-              <div className={styles.aiSourcesTitle}>📚 Sources</div>
-              {aiExplanation.sources.map((src, i) => (
-                <div key={i} className={styles.aiSourceItem}>
-                  <span className={styles.aiSourceBook}>{src.book_slug}</span>
-                  <span className={styles.aiSourcePage}>{src.page_label}</span>
-                  {src.heading && (
-                    <span className={styles.aiSourceHeading}>{src.heading}</span>
-                  )}
-                </div>
-              ))}
-            </div>
-          )}
-
-          {aiExplanation.citations && (
-            <details className={styles.aiCitationsDetails}>
-              <summary>View full citation trail</summary>
-              <pre className={styles.aiCitationsText}>{aiExplanation.citations}</pre>
-            </details>
-          )}
-        </div>
-      )}
 
       {/* Progress section */}
       <div className={styles.progressSection} style={{ marginTop: '24px' }}>
@@ -466,6 +428,105 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
           <span className="text-error font-semibold">
             ✗ {score.incorrect} incorrect
           </span>
+        </div>
+      </div>
+
+      {/* ═══ Ask NCERT Mini Chat Panel ═══════════════════ */}
+      {chatOpen && (
+        <div className={styles.chatOverlay} onClick={() => setChatOpen(false)} />
+      )}
+
+      <div className={`${styles.chatPanel} ${chatOpen ? styles.chatPanelOpen : ''}`}>
+        {/* Chat header */}
+        <div className={styles.chatHeader}>
+          <div className={styles.chatHeaderTitle}>
+            <span>🤖</span>
+            <span>Ask NCERT</span>
+            <span className={styles.chatHeaderBadge}>AI</span>
+          </div>
+          <button
+            className={styles.chatCloseBtn}
+            onClick={() => setChatOpen(false)}
+            aria-label="Close chat"
+          >
+            ✕
+          </button>
+        </div>
+
+        {/* Chat messages */}
+        <div className={styles.chatMessages}>
+          {chatMessages.length === 0 && !chatLoading && (
+            <div className={styles.chatWelcome}>
+              <div className={styles.chatWelcomeIcon}>📚</div>
+              <p className={styles.chatWelcomeText}>
+                Ask me anything about this question!
+              </p>
+              <div className={styles.chatSuggestions}>
+                <button
+                  className={styles.chatSuggestion}
+                  onClick={() => handleChatSubmit('Explain why the correct answer is right and why the other options are wrong.')}
+                >
+                  Explain this answer
+                </button>
+              </div>
+            </div>
+          )}
+
+          {chatMessages.map((msg) => (
+            <div
+              key={msg.id}
+              className={`${styles.chatBubble} ${
+                msg.role === 'user' ? styles.chatBubbleUser : styles.chatBubbleAI
+              }`}
+            >
+              {msg.role === 'assistant' ? (
+                <div
+                  className={styles.chatBubbleContent}
+                  dangerouslySetInnerHTML={{ __html: renderMarkdown(msg.content) }}
+                />
+              ) : (
+                <div className={styles.chatBubbleContent}>{msg.content}</div>
+              )}
+            </div>
+          ))}
+
+          {chatLoading && (
+            <div className={`${styles.chatBubble} ${styles.chatBubbleAI}`}>
+              <div className={styles.chatTyping}>
+                <span /><span /><span />
+              </div>
+            </div>
+          )}
+
+          {chatError && (
+            <div className={styles.chatErrorMsg}>
+              ⚠️ {chatError}
+            </div>
+          )}
+
+          <div ref={chatEndRef} />
+        </div>
+
+        {/* Chat input */}
+        <div className={styles.chatInputArea}>
+          <textarea
+            ref={chatInputRef}
+            className={styles.chatTextarea}
+            placeholder="Ask about this question..."
+            value={chatInput}
+            onChange={(e) => setChatInput(e.target.value)}
+            onKeyDown={handleChatKeyDown}
+            rows={1}
+            disabled={chatLoading}
+          />
+          <button
+            className={styles.chatSendBtn}
+            onClick={() => handleChatSubmit()}
+            disabled={!chatInput.trim() || chatLoading}
+            aria-label="Send message"
+          >
+            ➤
+          </button>
         </div>
       </div>
     </div>

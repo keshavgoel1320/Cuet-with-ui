@@ -51,9 +51,9 @@ export default function AnalyticsPage() {
         <div className={styles.subjectBreakdown}>
           {[
             { name: 'Economics', icon: '📊', color: 'var(--subject-economics)', accuracy: 0, total: 0 },
-            { name: 'English', icon: '📖', color: 'var(--subject-english)', accuracy: 0, total: 0 },
+            { name: 'Maths', icon: '📐', color: 'var(--subject-english)', accuracy: 0, total: 0 },
             { name: 'Business Studies', icon: '💼', color: 'var(--subject-bst)', accuracy: 0, total: 0 },
-            { name: 'General Aptitude', icon: '🧠', color: 'var(--subject-gat)', accuracy: 0, total: 0 },
+            { name: 'Accounts', icon: '📒', color: 'var(--subject-gat)', accuracy: 0, total: 0 },
           ].map((s) => (
             <div key={s.name} className={styles.subjectRow}>
               <div className={styles.subjectLeft}>
