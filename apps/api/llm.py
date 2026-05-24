@@ -1,87 +1,351 @@
-# llm.py — LLM initialisation + safe invocation with retry
-# ─────────────────────────────────────────────────────────
-# • create_llm()        — from priority file
-# • safe_invoke_llm()   — ★ PULLED FROM SECONDARY FILE ★
-#                          (retry + exponential backoff)
+# llm.py — Provider-agnostic LLM client with latency tracking
+# ─────────────────────────────────────────────────────────────
+# • Warm singleton OpenAI client (connection-pooled via httpx)
+# • invoke_llm()  — unified call with retry, latency tracking
+# • Provider switching via LLM_PROVIDER env var
+# • Optimised for production low-latency inference
+#
+# Supports: SambaNova | Groq | any OpenAI-compatible endpoint
 
+from __future__ import annotations
+
+import random
+import re
 import time
-from langchain_groq import ChatGroq
-from config import GROQ_API_KEY, MODEL_NAME
+from typing import TYPE_CHECKING
+
+import asyncio
+import httpx
+from openai import OpenAI, AsyncOpenAI
+
+from config import (
+    FAST_MODEL,
+    LLM_API_KEY,
+    LLM_BASE_URL,
+    LLM_PROVIDER,
+    STRONG_MODEL,
+)
+
+if TYPE_CHECKING:
+    pass
+
+# Re-export for consumer modules
+__all__ = [
+    "invoke_llm",
+    "invoke_llm_stream",
+    "get_client",
+    "get_async_client",
+    "FAST_MODEL",
+    "STRONG_MODEL",
+    "warm_up",
+]
 
 
-def create_llm() -> ChatGroq:
+# ── Warm singleton client ───────────────────────────────
+# One client instance for the entire process lifetime.
+# httpx transport reuses TCP connections (keep-alive) across calls.
+_client: OpenAI | None = None
+
+
+def get_client() -> OpenAI:
+    """Return the shared, connection-pooled OpenAI client.
+
+    Lazily initialised on first call; reused thereafter.
+    The httpx transport is configured for production:
+      - 20 keep-alive connections (avoids TLS handshake per request)
+      - connect timeout 5s / read timeout 90s
+      - HTTP/2 disabled (more stable with most providers)
     """
-    Instantiate the Groq-hosted LLM.
+    global _client
+    if _client is not None:
+        return _client
 
-    Uses ChatGroq from langchain-groq.
-    ``safe_invoke_llm`` handles extracting the text content
-    from the response object.
-    """
-    if not GROQ_API_KEY:
+    if not LLM_API_KEY:
         raise ValueError(
-            "Missing GROQ_API_KEY. Set it in your environment before running CUET-RAG."
+            f"Missing API key for provider '{LLM_PROVIDER}'. "
+            f"Set LLM_API_KEY or the provider-specific env var in .env"
         )
 
-    return ChatGroq(
-        model=MODEL_NAME,
-        groq_api_key=GROQ_API_KEY,
-        temperature=0.1,
+    _client = OpenAI(
+        api_key=LLM_API_KEY,
+        base_url=LLM_BASE_URL,
+        timeout=httpx.Timeout(
+            connect=5.0,    # 5s to establish connection
+            read=30.0,      # 30s for generation (fail fast)
+            write=10.0,     # 10s to send request
+            pool=5.0,       # 5s waiting for a connection from pool
+        ),
+        max_retries=0,  # we handle retries ourselves with jitter
     )
+    return _client
 
 
-def create_router_llm() -> ChatGroq:
-    """Instantiate a small, fast model for routing decisions."""
-    if not GROQ_API_KEY:
-        raise ValueError("Missing GROQ_API_KEY.")
-    return ChatGroq(
-        model="llama-3.1-8b-instant",
-        groq_api_key=GROQ_API_KEY,
-        temperature=0.0,
+_async_client: AsyncOpenAI | None = None
+
+def get_async_client() -> AsyncOpenAI:
+    global _async_client
+    if _async_client is not None:
+        return _async_client
+
+    if not LLM_API_KEY:
+        raise ValueError(
+            f"Missing API key for provider '{LLM_PROVIDER}'. "
+            f"Set LLM_API_KEY or the provider-specific env var in .env"
+        )
+
+    _async_client = AsyncOpenAI(
+        api_key=LLM_API_KEY,
+        base_url=LLM_BASE_URL,
+        timeout=httpx.Timeout(connect=5.0, read=60.0, write=10.0, pool=5.0),
+        max_retries=0,
     )
+    return _async_client
 
-def safe_invoke_llm(prompt_text: str, llm, max_retries: int = 3) -> str:
-    """
-    Call the LLM with automatic retry and exponential back-off.
 
-    Handles common transient errors (rate-limits, timeouts, 5xx)
-    so that multi-step pipelines don't crash mid-way.
+# ── Latency tracking ────────────────────────────────────
+
+class _CallMetrics:
+    """Lightweight per-call latency metrics."""
+    __slots__ = ("model", "ttft", "total_ms", "output_tokens", "input_tokens", "tokens_per_sec")
+
+    def __init__(self):
+        self.model: str = ""
+        self.ttft: float = 0.0
+        self.total_ms: float = 0.0
+        self.output_tokens: int = 0
+        self.input_tokens: int = 0
+        self.tokens_per_sec: float = 0.0
+
+    def as_dict(self) -> dict:
+        return {
+            "model": self.model,
+            "ttft_ms": round(self.ttft, 1),
+            "total_ms": round(self.total_ms, 1),
+            "output_tokens": self.output_tokens,
+            "input_tokens": self.input_tokens,
+            "tokens_per_sec": round(self.tokens_per_sec, 1),
+        }
+
+
+# Rolling window of recent call metrics (for benchmarking / debugging)
+_recent_metrics: list[dict] = []
+_METRICS_WINDOW = 100
+
+
+def get_recent_metrics() -> list[dict]:
+    """Return the last N call metrics for latency debugging."""
+    return list(_recent_metrics)
+
+
+def _record_metrics(m: _CallMetrics) -> None:
+    _recent_metrics.append(m.as_dict())
+    if len(_recent_metrics) > _METRICS_WINDOW:
+        _recent_metrics.pop(0)
+
+
+# ── Core invocation ─────────────────────────────────────
+
+def invoke_llm(
+    prompt: str,
+    *,
+    model: str = "",
+    temperature: float = 0.1,
+    max_tokens: int = 1024,
+    max_retries: int = 3,
+    system_prompt: str | None = None,
+) -> str:
+    """Call the LLM and return the text response.
+
+    This is the ONLY function consumer code should use.
+    Handles:
+      - Retry with exponential backoff + jitter
+      - Latency tracking (TTFT, tokens/sec)
+      - <think> tag stripping
+      - Error recovery
 
     Parameters
     ----------
-    prompt_text : str
-        The prompt string to send.
-    llm : ChatGroq | Any
-        A LangChain-compatible LLM instance.
+    prompt : str
+        The user/task prompt.
+    model : str
+        Model ID. Defaults to FAST_MODEL if empty.
+    temperature : float
+        Sampling temperature (0.0-2.0).
+    max_tokens : int
+        Maximum output tokens. Use 256 for routing, 1024+ for answers.
     max_retries : int
-        Maximum number of attempts (default 3 — tuned for interactive
-        latency; use a higher value for batch/offline jobs).
-
-    Returns
-    -------
-    str
-        The text content of the LLM response.
+        Number of retry attempts.
+    system_prompt : str | None
+        Optional system message prepended to the conversation.
     """
+    if not model:
+        model = FAST_MODEL
+
+    client = get_client()
+    messages: list[dict] = []
+    if system_prompt:
+        messages.append({"role": "system", "content": system_prompt})
+    messages.append({"role": "user", "content": prompt})
+
+    metrics = _CallMetrics()
+    metrics.model = model
+
     for attempt in range(1, max_retries + 1):
+        t0 = time.perf_counter()
         try:
-            raw = llm.invoke(prompt_text)
-            # Handle both ChatGroq (AIMessage) and string outputs
-            import re
-            if hasattr(raw, "content"):
-                text = raw.content
-            elif hasattr(raw, "text"):
-                text = raw.text
-            else:
-                text = str(raw)
-            return re.sub(r"<think>.*?</think>", "", text, flags=re.DOTALL).strip()
+            response = client.chat.completions.create(
+                model=model,
+                messages=messages,
+                temperature=temperature,
+                max_tokens=max_tokens,
+            )
+
+            elapsed_ms = (time.perf_counter() - t0) * 1000
+            metrics.total_ms = elapsed_ms
+
+            # Extract text
+            text = response.choices[0].message.content or ""
+
+            # Token counts from response
+            usage = response.usage
+            if usage:
+                metrics.output_tokens = usage.completion_tokens or 0
+                metrics.input_tokens = usage.prompt_tokens or 0
+                if elapsed_ms > 0 and metrics.output_tokens > 0:
+                    metrics.tokens_per_sec = (metrics.output_tokens / elapsed_ms) * 1000
+
+            _record_metrics(metrics)
+
+            # Strip <think>...</think> tags (some models emit them)
+            text = re.sub(r"<think>.*?</think>", "", text, flags=re.DOTALL).strip()
+            return text
+
         except Exception as exc:
             err_name = type(exc).__name__
+            elapsed_ms = (time.perf_counter() - t0) * 1000
+
             if attempt < max_retries:
-                wait = 2 * (2 ** (attempt - 1))   # 2 s → 4 s → 8 s
-                msg = f"[WARN] {err_name} on attempt {attempt}/{max_retries}. Retrying in {wait}s ..."
-                print(msg.encode("ascii", "ignore").decode())
-                import time
+                # Exponential backoff with jitter: 2s, 4s, 8s + random 0-1s
+                base_wait = 2 * (2 ** (attempt - 1))
+                jitter = random.uniform(0, 1.0)
+                wait = base_wait + jitter
+                print(
+                    f"[LLM] {err_name} on attempt {attempt}/{max_retries} "
+                    f"({elapsed_ms:.0f}ms). Retrying in {wait:.1f}s ..."
+                )
                 time.sleep(wait)
             else:
-                msg = f"[FAIL] {err_name} after {max_retries} attempts."
-                print(msg.encode("ascii", "ignore").decode())
-                return f"**LLM Service Error:** The AI provider rejected the request after multiple attempts (Rate Limit or Server Error). Please wait a moment and try again."
+                print(
+                    f"[LLM] {err_name} after {max_retries} attempts "
+                    f"({elapsed_ms:.0f}ms). Giving up."
+                )
+                metrics.total_ms = elapsed_ms
+                _record_metrics(metrics)
+                return (
+                    "**LLM Service Error:** The AI provider rejected the request "
+                    "after multiple attempts (Rate Limit or Server Error). "
+                    "Please wait a moment and try again."
+                )
+
+    # Should never reach here, but satisfy type checker
+    return ""
+
+
+async def invoke_llm_stream(
+    prompt: str,
+    *,
+    model: str = "",
+    temperature: float = 0.1,
+    max_tokens: int = 2048,
+    system_prompt: str | None = None,
+):
+    """Call the LLM and yield tokens asynchronously as they are generated."""
+    if not model:
+        model = STRONG_MODEL
+
+    client = get_async_client()
+    messages: list[dict] = []
+    if system_prompt:
+        messages.append({"role": "system", "content": system_prompt})
+    messages.append({"role": "user", "content": prompt})
+
+    try:
+        response = await client.chat.completions.create(
+            model=model,
+            messages=messages,
+            temperature=temperature,
+            max_tokens=max_tokens,
+            stream=True
+        )
+        
+        async for chunk in response:
+            if chunk.choices and chunk.choices[0].delta.content:
+                yield chunk.choices[0].delta.content
+                
+    except asyncio.CancelledError:
+        print("[LLM] Stream cancelled by client disconnection.")
+        raise
+    except Exception as exc:
+        err_name = type(exc).__name__
+        print(f"[LLM] Stream error: {err_name} - {exc}")
+        yield f"\\n\\n**Error:** The AI service encountered an issue ({err_name})."
+
+
+
+# ── Warm-up ─────────────────────────────────────────────
+
+def warm_up() -> dict:
+    """Send a tiny request to warm up the connection + model.
+
+    Call this at server startup to eliminate cold-start latency
+    on the first real user request. Returns latency metrics.
+    """
+    t0 = time.perf_counter()
+    try:
+        text = invoke_llm(
+            "Hi",
+            model=FAST_MODEL,
+            max_tokens=4,
+            temperature=0.0,
+            max_retries=1,
+        )
+        elapsed = (time.perf_counter() - t0) * 1000
+        return {
+            "status": "ok",
+            "warm_up_ms": round(elapsed, 1),
+            "response": text[:50],
+            "provider": LLM_PROVIDER,
+            "fast_model": FAST_MODEL,
+            "strong_model": STRONG_MODEL,
+        }
+    except Exception as exc:
+        elapsed = (time.perf_counter() - t0) * 1000
+        return {
+            "status": "error",
+            "warm_up_ms": round(elapsed, 1),
+            "error": str(exc),
+            "provider": LLM_PROVIDER,
+        }
+
+
+# ── Legacy compatibility shims ──────────────────────────
+# These exist so old imports don't break during migration.
+# They will be removed in a future cleanup.
+
+def create_llm():
+    """DEPRECATED — use invoke_llm() directly."""
+    return get_client()
+
+
+def create_router_llm():
+    """DEPRECATED — use invoke_llm(model=FAST_MODEL) directly."""
+    return get_client()
+
+
+def safe_invoke_llm(prompt_text: str, llm=None, max_retries: int = 3) -> str:
+    """DEPRECATED — use invoke_llm() directly.
+
+    This shim exists for backward compatibility with code that still
+    passes an llm instance. The llm parameter is ignored.
+    """
+    return invoke_llm(prompt_text, model=STRONG_MODEL, max_retries=max_retries)

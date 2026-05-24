@@ -9,12 +9,45 @@ from dotenv import load_dotenv
 
 load_dotenv(override=True)
 
-# ── Groq API (main LLM) ────────────────────────────
-GROQ_API_KEY = os.environ.get(
-    "GROQ_API_KEY",
-    ""
+# ── LLM Provider (multi-provider abstraction) ──────────
+# Supported: "sambanova" | "groq" | "openai"
+LLM_PROVIDER = os.environ.get("LLM_PROVIDER", "sambanova")
+
+# Provider-specific defaults — auto-resolved below
+_PROVIDER_DEFAULTS = {
+    "sambanova": {
+        "base_url": "https://api.sambanova.ai/v1",
+        "api_key_env": "SAMBANOVA_API_KEY",
+        "strong_model": "Meta-Llama-3.3-70B-Instruct",
+        "fast_model": "Meta-Llama-3.3-70B-Instruct",
+    },
+    "groq": {
+        "base_url": "https://api.groq.com/openai/v1",
+        "api_key_env": "GROQ_API_KEY",
+        "strong_model": "llama-3.3-70b-versatile",
+        "fast_model": "llama-3.1-8b-instant",
+    },
+    "openai": {
+        "base_url": "https://api.openai.com/v1",
+        "api_key_env": "OPENAI_API_KEY",
+        "strong_model": "gpt-4o",
+        "fast_model": "gpt-4o-mini",
+    },
+}
+
+_defaults = _PROVIDER_DEFAULTS.get(LLM_PROVIDER, _PROVIDER_DEFAULTS["sambanova"])
+
+# Resolve API key: explicit LLM_API_KEY > provider-specific env var
+LLM_API_KEY = os.environ.get("LLM_API_KEY") or os.environ.get(
+    _defaults["api_key_env"], ""
 )
-MODEL_NAME = os.environ.get("GROQ_MODEL", "llama-3.3-70b-versatile")
+LLM_BASE_URL = os.environ.get("LLM_BASE_URL") or _defaults["base_url"]
+STRONG_MODEL = os.environ.get("LLM_STRONG_MODEL") or _defaults["strong_model"]
+FAST_MODEL = os.environ.get("LLM_FAST_MODEL") or _defaults["fast_model"]
+
+# ── Legacy aliases (for any old imports) ────────────────
+GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "")
+MODEL_NAME = STRONG_MODEL  # backward compat
 
 # ── OpenRouter API (OCR vision only) ───────────────────
 OPENROUTER_API_KEY = os.environ.get(

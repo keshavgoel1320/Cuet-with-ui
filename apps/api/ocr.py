@@ -3,8 +3,8 @@
 # • extract_text_from_image()  — bytes → cleaned text string
 # • extract_text_from_images() — multiple images → single merged text
 #
-# NOTE: OCR stays on OpenRouter because Cerebras does not offer vision
-# models.  The main LLM pipeline uses Cerebras (see llm.py / config.py).
+# NOTE: OCR stays on OpenRouter because SambaNova does not offer vision
+# models.  The main LLM pipeline uses SambaNova (see llm.py / config.py).
 # Zero local compute — all processing runs on OpenRouter's inference servers.
 
 from __future__ import annotations
@@ -18,7 +18,7 @@ from config import OPENROUTER_API_KEY
 
 
 # ── Vision model config ─────────────────────────────────
-VISION_MODEL = "meta-llama/llama-3.2-11b-vision-instruct"
+VISION_MODEL = "google/gemini-2.5-flash"
 MAX_IMAGE_SIZE_BYTES = 4 * 1024 * 1024  # OpenRouter base64 limit
 
 # Prompt designed to extract ALL text faithfully, preserving tables and

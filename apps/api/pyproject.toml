@@ -10,7 +10,6 @@ dependencies = [
     "langchain-community>=0.4.1",
     "langchain-core>=1.2.28",
     "langchain-openai>=0.0.8",
-    "langchain-cerebras>=0.1.0",
     "langchain-huggingface>=1.2.1",
     "matplotlib>=3.10.8",
     "numpy>=2.4.4",
@@ -24,6 +23,5 @@ dependencies = [
     "fastapi>=0.115.0",
     "uvicorn[standard]>=0.34.0",
     "python-dotenv>=1.0.0",
-    "langchain-groq>=1.1.2",
-    "groq>=0.37.1",
+    "httpx>=0.28.0",
 ]

@@ -90,6 +90,7 @@ interface ChatStore {
   startNewChat: () => void;
   setActiveSessionId: (id: string | null) => void;
   addMessage: (msg: ChatMessageData) => void;
+  updateMessage: (id: string, partial: Partial<ChatMessageData>) => void;
   setLoading: (loading: boolean, message?: string) => void;
   setError: (error: string | null) => void;
   persistMessages: (
@@ -208,6 +209,13 @@ export const useChatStore = create<ChatStore>((set, get) => ({
   
   addMessage: (msg) =>
     set((state) => ({ messages: [...state.messages, msg] })),
+
+  updateMessage: (id, partial) =>
+    set((state) => ({
+      messages: state.messages.map((m) =>
+        m.id === id ? { ...m, ...partial } : m
+      ),
+    })),
 
   setLoading: (loading, message) =>
     set({ loading, loadingMessage: message || '' }),

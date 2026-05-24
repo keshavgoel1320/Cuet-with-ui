@@ -2,7 +2,8 @@
 
 import re
 from typing import Optional
-from llm import safe_invoke_llm, create_llm, create_router_llm
+from llm import invoke_llm
+from config import STRONG_MODEL
 
 VALIDATOR_PROMPT = """
 You are a Strict Mathematics Verification Engine.
@@ -71,20 +72,14 @@ def detect_contradictions(operation: str, answer: str) -> Optional[str]:
     
     if operation in ("addition", "subtraction"):
         for block in matrix_blocks:
-            # If we see multiplication symbols inside a matrix during an addition/subtraction problem,
-            # it's highly likely the model accidentally applied dot-product row-column logic!
             if re.search(r'(\\times|\*|×)', block):
                 return "Contradiction: Found multiplication operations (\\times, ×, *) inside a matrix derivation for an addition/subtraction problem. Matrix addition/subtraction must be purely element-wise."
             
-            # Check for explicit row-column reasoning text
             if "row" in answer.lower() and "column" in answer.lower() and "multiply" in answer.lower():
                 return "Contradiction: Found row-column multiplication reasoning text for an addition/subtraction problem."
                 
     elif operation == "multiplication":
-        # Check if the model forgot to use \times or + inside the dot product derivation
         for block in matrix_blocks:
-            # A valid dot product matrix usually has multiple terms added together: a*b + c*d
-            # If we don't see any plus signs in a multi-element matrix derivation, it might just be element-wise
             pass
 
     return None
@@ -92,14 +87,14 @@ def detect_contradictions(operation: str, answer: str) -> Optional[str]:
 
 def detect_bad_latex(answer: str) -> bool:
     """Detect if the answer contains plaintext pseudo-math that needs formatting."""
-    # Check for un-braced exponents with parentheses: x^(n+1)
     if re.search(r'\^\(.*?\)', answer):
         return True
-    # Check for inline fractions with parentheses: (a+b)/(c+d)
     if re.search(r'\).*?/\(', answer) or re.search(r'\]/\[', answer):
         return True
-    # Check for raw integral symbols not in LaTeX form
     if '∫' in answer:
+        return True
+    # Catch plaintext matrix notation like [1, 2; 3, 4]
+    if re.search(r'\[.*?;.*?\]', answer):
         return True
     return False
 
@@ -117,25 +112,21 @@ def validate_and_correct_math(question: str, answer: str) -> str:
             error_reason = detect_contradictions(operation, answer)
             if error_reason:
                 print(f"[MATH VALIDATOR] Caught error: {error_reason}")
-                llm = create_llm()
                 prompt = VALIDATOR_PROMPT.format(
                     error_reason=error_reason,
                     question=question,
                     answer=answer
                 )
-                corrected = safe_invoke_llm(prompt, llm, max_retries=2).strip()
+                corrected = invoke_llm(prompt, model=STRONG_MODEL, max_tokens=1024, max_retries=2).strip()
                 if corrected:
                     answer = corrected
 
     # 2. Check for Plaintext Pseudo-Math / LaTeX Normalization
     if detect_bad_latex(answer):
         print("[MATH VALIDATOR] Formatting plaintext math into LaTeX...")
-        llm = create_llm()
         prompt = LATEX_FORMATTER_PROMPT.format(answer=answer)
-        formatted = safe_invoke_llm(prompt, llm, max_retries=2).strip()
+        formatted = invoke_llm(prompt, model=STRONG_MODEL, max_tokens=1024, max_retries=2).strip()
         if formatted:
             answer = formatted
             
     return answer
-
-

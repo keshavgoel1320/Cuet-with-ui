@@ -24,7 +24,8 @@ from pathlib import Path
 from typing import Any
 from uuid import uuid4
 
-from fastapi import FastAPI, HTTPException, Request, Header
+from fastapi import FastAPI, Request, HTTPException, status, Header
+from fastapi.responses import StreamingResponse
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from pydantic import BaseModel
@@ -32,6 +33,8 @@ import config
 from logger import setup_logging, get_logger
 from ocr import extract_text_from_images, extract_text_from_image
 from scheduler import FairScheduler, Priority, RateLimitExceeded
+from llm import warm_up as llm_warm_up, get_recent_metrics
+from config import LLM_PROVIDER, STRONG_MODEL, FAST_MODEL
 
 # ── Initialize structured logging ───────────────────────
 setup_logging(level="INFO", dev_mode=True)
@@ -143,6 +146,8 @@ class AskRequest(BaseModel):
     question: str = ""
     image_data: str = ""
     conversation_context: str = ""
+    user_id: str | None = None
+    tier: str = "FREE"
 
 
 # ── Engine — singleton, identical to webapp.py ──────────
@@ -169,6 +174,17 @@ async def _eager_load_engine():
     loop = asyncio.get_event_loop()
     await loop.run_in_executor(_rag_pool, _get_engine)
     log.info("Engine loaded and ready to serve requests")
+
+    # Warm up the LLM connection (eliminates cold-start on first real request)
+    log.info(f"Warming up LLM provider: {LLM_PROVIDER}")
+    try:
+        warmup_result = await loop.run_in_executor(_rag_pool, llm_warm_up)
+        log.info(
+            "LLM warm-up complete",
+            extra={"extra_data": warmup_result},
+        )
+    except Exception as exc:
+        log.warning(f"LLM warm-up failed (non-fatal): {exc}")
 
 
 def _run_ask(query: str, images: list[ImageData], image_data_raw: str, conversation_context: str = "") -> dict[str, Any]:
@@ -306,6 +322,31 @@ def health():
         "status": "ok",
         "engine_loaded": _engine is not None,
         "scheduler": scheduler.get_stats(),
+        "llm_provider": LLM_PROVIDER,
+        "strong_model": STRONG_MODEL,
+        "fast_model": FAST_MODEL,
+    }
+
+
+@app.get("/api/benchmark")
+async def run_benchmark():
+    """Run an on-demand LLM latency benchmark."""
+    from benchmarks import run_full_benchmark
+    loop = asyncio.get_event_loop()
+    result = await loop.run_in_executor(_rag_pool, run_full_benchmark)
+    return result
+
+
+@app.get("/api/llm-metrics")
+def llm_metrics():
+    """Return recent LLM call latency metrics for debugging."""
+    metrics = get_recent_metrics()
+    return {
+        "provider": LLM_PROVIDER,
+        "strong_model": STRONG_MODEL,
+        "fast_model": FAST_MODEL,
+        "recent_calls": len(metrics),
+        "metrics": metrics,
     }
 
 
@@ -334,6 +375,64 @@ async def serve_artifact(book_slug: str, file_path: str):
 def scheduler_stats():
     """Monitoring endpoint for the fair scheduler."""
     return scheduler.get_stats()
+
+
+@app.post("/api/ask/stream")
+async def ask_question_stream(req: AskRequest, request: Request):
+    try:
+        
+        async def _run_ask_stream_gen():
+            loop = asyncio.get_running_loop()
+            
+            # OCR is blocking, run in executor
+            def _do_ocr():
+                ocr_text = ""
+                if req.images:
+                    image_bytes_list = []
+                    for img_obj in req.images:
+                        try:
+                            image_bytes_list.append(base64.b64decode(img_obj.data))
+                        except:
+                            pass
+                    if image_bytes_list:
+                        from ocr import extract_text_from_images
+                        ocr_text = extract_text_from_images(image_bytes_list)
+                elif req.image_data.strip():
+                    raw = req.image_data.strip()
+                    if "," in raw and raw.startswith("data:"):
+                        raw = raw.split(",", 1)[1]
+                    try:
+                        from ocr import extract_text_from_image
+                        ocr_text = extract_text_from_image(base64.b64decode(raw))
+                    except:
+                        pass
+                return ocr_text
+                
+            ocr_text = await loop.run_in_executor(_rag_pool, _do_ocr)
+            
+            engine = _get_engine()
+            async for chunk in engine.answer_question_stream(
+                question=req.query, 
+                image_data=ocr_text, 
+                conversation_context=req.conversation_context
+            ):
+                yield chunk
+                
+        return StreamingResponse(
+            _run_ask_stream_gen(),
+            media_type="text/event-stream"
+        )
+    except RateLimitExceeded as e:
+        raise HTTPException(
+            status_code=status.HTTP_429_TOO_MANY_REQUESTS,
+            detail=str(e),
+        )
+    except Exception as e:
+        log.error(f"Streaming API Error: {e}", exc_info=True)
+        raise HTTPException(
+            status_code=status.HTTP_500_INTERNAL_SERVER_ERROR,
+            detail=str(e),
+        )
 
 
 @app.post("/api/ask")

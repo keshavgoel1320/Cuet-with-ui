@@ -168,6 +168,7 @@ export default function AskPage() {
     setError,
     persistMessages,
     startNewChat,
+    updateMessage,
   } = useChatStore();
 
   /* ── Local state ── */
@@ -309,30 +310,67 @@ export default function AskPage() {
         payload.session_id = sessionId;
       }
 
-      // ── Call RAG API (always through Next.js for usage tracking) ──
-      let data: RAGResponse;
+      // ── Call RAG API Stream ──
       const controller = new AbortController();
       const timeout = setTimeout(() => controller.abort(), 180_000);
 
+      const assistantId = `assistant-${Date.now()}`;
+      const assistantMessage: ChatMessageData = {
+        id: assistantId,
+        role: 'assistant',
+        content: '',
+        timestamp: new Date(),
+      };
+      addMessage(assistantMessage);
+
+      let fullAnswer = '';
+      let displayAnswer = '';
+      let metadataObj: any = null;
+      let typingInterval: NodeJS.Timeout | null = null;
+      let isStreamComplete = false;
+
+      const startTyping = () => {
+        if (typingInterval) return;
+        typingInterval = setInterval(() => {
+          if (displayAnswer.length < fullAnswer.length) {
+            const diff = fullAnswer.length - displayAnswer.length;
+            // Adaptive speed: faster if we are falling behind
+            const step = Math.max(1, Math.ceil(diff / 5));
+            displayAnswer += fullAnswer.substring(displayAnswer.length, displayAnswer.length + step);
+            
+            // Auto-close LaTeX block math to prevent alignment jumps while streaming
+            let renderText = displayAnswer;
+            const dollarsCount = (renderText.match(/\$\$/g) || []).length;
+            if (dollarsCount % 2 !== 0) {
+                renderText += '\n$$';
+            }
+            
+            updateMessage(assistantId, { content: renderText });
+          } else if (isStreamComplete) {
+            updateMessage(assistantId, { content: fullAnswer });
+            if (typingInterval) clearInterval(typingInterval);
+            typingInterval = null;
+          }
+        }, 30);
+      };
+
       try {
-        const response = await fetch('/api/rag', {
+        const response = await fetch('/api/rag/stream', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(payload),
           signal: controller.signal,
         });
-        const responseData = await response.json();
+        
         if (!response.ok) {
+          const responseData = await response.json().catch(() => ({}));
           if (response.status === 429) {
             const retryAfter = parseInt(response.headers.get('Retry-After') || responseData.retryAfter || '30', 10);
             const errorMsg = responseData.detail || responseData.error || 'Rate limited';
-            
-            // Show countdown with auto-clear
             let remaining = retryAfter;
             setError(`${errorMsg} (retry in ${remaining}s)`);
             setLoading(false);
             clearInterval(stageTimer);
-
             const countdownTimer = setInterval(() => {
               remaining--;
               if (remaining <= 0) {
@@ -342,13 +380,73 @@ export default function AskPage() {
                 setError(`${errorMsg} (retry in ${remaining}s)`);
               }
             }, 1000);
-
-            return; // Exit handleSubmit — user can manually retry after countdown
+            return;
           }
           if (response.status === 403) throw new Error(responseData.error || 'Access denied. Suspicious activity detected.');
           throw new Error(responseData.detail || responseData.error || 'Request failed');
         }
-        data = responseData;
+
+        if (response.body) {
+          const reader = response.body.getReader();
+          const decoder = new TextDecoder();
+          let done = false;
+          let buffer = '';
+
+          while (!done) {
+            const { value, done: doneReading } = await reader.read();
+            done = doneReading;
+            if (value) {
+              buffer += decoder.decode(value, { stream: true });
+              const lines = buffer.split('\n\n');
+              buffer = lines.pop() || '';
+              
+              for (const line of lines) {
+                if (line.startsWith('data: ')) {
+                  const dataStr = line.substring(6);
+                  if (dataStr === '[DONE]') break;
+                  
+                  try {
+                    const parsed = JSON.parse(dataStr);
+                    if (parsed.type === 'metadata') {
+                      metadataObj = parsed.data;
+                      updateMessage(assistantId, {
+                        metadata: {
+                          confidence: metadataObj.confidence,
+                          model: metadataObj.model,
+                          question_type_label: metadataObj.question_type_label,
+                          input_type: metadataObj.input_type,
+                          iterations_used: metadataObj.iterations_used,
+                          retrieval_confidence: metadataObj.retrieval_confidence,
+                          answer_support_confidence: metadataObj.answer_support_confidence,
+                          word_target: metadataObj.word_target,
+                          selected_rewrite: metadataObj.selected_rewrite,
+                        },
+                        sources: metadataObj.sources,
+                        citations: metadataObj.citations,
+                        rewrites_considered: metadataObj.rewrites_considered,
+                        ocr_extracted_text: metadataObj.ocr_extracted_text,
+                      });
+                      
+                      // Clear loading when metadata arrives
+                      setLoading(false);
+                      clearInterval(stageTimer);
+                    } else if (parsed.type === 'token') {
+                      fullAnswer += parsed.content;
+                      startTyping();
+                    }
+                  } catch (e) {
+                    console.error('Failed to parse SSE', e);
+                  }
+                }
+              }
+            }
+          }
+          isStreamComplete = true;
+          // Ensure final state if loop didn't catch it
+          if (!typingInterval) {
+             updateMessage(assistantId, { content: fullAnswer });
+          }
+        }
       } catch (fetchErr) {
         clearTimeout(timeout);
         if (fetchErr instanceof DOMException && fetchErr.name === 'AbortError')
@@ -361,52 +459,15 @@ export default function AskPage() {
       }
 
       clearInterval(stageTimer);
-
-      // 3. Add assistant message to store
-      const assistantMessage: ChatMessageData = {
-        id: `assistant-${Date.now()}`,
-        role: 'assistant',
-        content: data.answer_markdown,
-        timestamp: new Date(),
-        metadata: {
-          confidence: data.confidence,
-          model: data.model,
-          question_type_label: data.question_type_label,
-          input_type: data.input_type,
-          iterations_used: data.iterations_used,
-          retrieval_confidence: data.retrieval_confidence,
-          answer_support_confidence: data.answer_support_confidence,
-          word_target: data.word_target,
-          selected_rewrite: data.selected_rewrite,
-        },
-        sources: data.sources,
-        citations: data.citations,
-        rewrites_considered: data.rewrites_considered,
-        ocr_extracted_text: data.ocr_extracted_text,
-      };
-      addMessage(assistantMessage);
       setLoading(false);
 
-      if (data._usage) setUsageInfo(data._usage);
-
-      // 4. Persist to database (fire-and-forget)
       if (status === 'authenticated') {
-        // Derive a meaningful title with smart fallback chain:
-        // 1. User's query text (if substantial)
-        // 2. AI's rewrite of the query (selected_rewrite — best for image queries)
-        // 3. First line from OCR text
-        // 4. "Uploaded image" fallback
         let sessionTitle = displayContent;
-
         if (!sessionTitle || sessionTitle.length < 4) {
-          // No/short query — use AI's interpretation
-          if (data.selected_rewrite && data.selected_rewrite.length > 4) {
-            sessionTitle = data.selected_rewrite;
-          } else if (data.ocr_extracted_text) {
-            const ocrLines = data.ocr_extracted_text
-              .split('\n')
-              .map((l: string) => l.trim())
-              .filter((l: string) => l.length > 5);
+          if (metadataObj?.selected_rewrite && metadataObj.selected_rewrite.length >= 4 && !metadataObj.selected_rewrite.includes('LLM Service Error')) {
+            sessionTitle = metadataObj.selected_rewrite;
+          } else if (metadataObj?.ocr_extracted_text && !metadataObj.ocr_extracted_text.includes('LLM Service Error')) {
+            const ocrLines = metadataObj.ocr_extracted_text.split('\n').map((l: any) => l.trim()).filter((l: any) => l.length >= 4);
             sessionTitle = ocrLines.length > 0 ? ocrLines[0] : 'Image query';
           } else {
             sessionTitle = 'Image query';
@@ -414,15 +475,24 @@ export default function AskPage() {
           sessionTitle = '📷 ' + sessionTitle;
         }
 
-        // Truncate long titles
         if (sessionTitle.length > 65) {
           sessionTitle = sessionTitle.substring(0, 62) + '…';
         }
 
         persistMessages(
           trimmedQuery,
-          data.answer_markdown,
-          assistantMessage.metadata,
+          fullAnswer,
+          metadataObj ? {
+            confidence: metadataObj.confidence,
+            model: metadataObj.model,
+            question_type_label: metadataObj.question_type_label,
+            input_type: metadataObj.input_type,
+            iterations_used: metadataObj.iterations_used,
+            retrieval_confidence: metadataObj.retrieval_confidence,
+            answer_support_confidence: metadataObj.answer_support_confidence,
+            word_target: metadataObj.word_target,
+            selected_rewrite: metadataObj.selected_rewrite,
+          } : undefined,
           { imageUrls: imageDataUrls },
           sessionTitle
         );

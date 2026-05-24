@@ -6,7 +6,8 @@ import re
 import numpy as np
 import matplotlib.pyplot as plt
 from tabulate import tabulate
-from llm import safe_invoke_llm
+from llm import invoke_llm
+from config import FAST_MODEL, STRONG_MODEL
 
 
 # ── Text Cleaning ───────────────────────────────────────
@@ -112,7 +113,7 @@ def evaluate_answer_quality(
 
 # ── Entity Graph Building ───────────────────────────────
 
-def build_entity_graph(docs: list, llm) -> dict:
+def build_entity_graph(docs: list) -> dict:
     """
     Extract an entity-relationship graph from the retrieved documents.
 
@@ -126,7 +127,7 @@ def build_entity_graph(docs: list, llm) -> dict:
     Text:
     {all_text}
     """
-    result = safe_invoke_llm(prompt, llm)
+    result = invoke_llm(prompt, model=FAST_MODEL, max_tokens=512)
     graph: dict[str, list[str]] = {}
 
     for line in result.split("\n"):
@@ -146,7 +147,7 @@ def build_entity_graph(docs: list, llm) -> dict:
 
 # ── Hierarchical Summarisation ──────────────────────────
 
-def hierarchical_summarize(docs: list, llm) -> str:
+def hierarchical_summarize(docs: list) -> str:
     """
     Multi-level summarisation:
     1. Summarise each document individually.
@@ -155,15 +156,18 @@ def hierarchical_summarize(docs: list, llm) -> str:
     # Level 1 — per-document summaries
     level1: list[str] = []
     for i, doc in enumerate(docs[:5]):
-        summary = safe_invoke_llm(
-            f"Summarize this in 2-3 sentences:\n{doc.page_content}", llm
+        summary = invoke_llm(
+            f"Summarize this in 2-3 sentences:\n{doc.page_content}",
+            model=FAST_MODEL,
+            max_tokens=256,
         )
         level1.append(summary)
 
     # Level 2 — combined summary
     combined = "\n\n".join(level1)
-    final_summary = safe_invoke_llm(
+    final_summary = invoke_llm(
         f"Combine these summaries into one coherent paragraph:\n{combined}",
-        llm,
+        model=FAST_MODEL,
+        max_tokens=512,
     )
     return final_summary

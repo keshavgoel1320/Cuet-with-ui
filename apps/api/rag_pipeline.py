@@ -17,12 +17,13 @@ from citations import build_cited_context, format_citations
 from config import (
     BASE_RETRIEVAL_K,
     CONFIDENCE_THRESHOLD,
+    FAST_MODEL,
     MAX_CONTEXT_DOCS,
     MAX_REFINEMENT_ROUNDS,
-    MODEL_NAME,
+    STRONG_MODEL,
     QUERY_REWRITE_COUNT,
 )
-from llm import create_llm, create_router_llm, safe_invoke_llm
+from llm import invoke_llm
 from loader import load_and_split
 from vectorstore import build_bm25_index, build_faiss_index, create_embeddings
 from math_validator import validate_and_correct_math
@@ -299,21 +300,14 @@ class RAGEngine:
         self.embeddings = create_embeddings()
         self.db = build_faiss_index(self.docs, self.embeddings)
         self.bm25, self.bm25_corpus = build_bm25_index(self.docs)
-        self._cached_llm = create_llm()
-        self._cached_router_llm = create_router_llm()
         self._response_cache: dict[str, dict] = {}
         self._cache_max_size = 500
 
-    def _llm(self):
-        return self._cached_llm
-
-    def _router_llm(self):
-        return self._cached_router_llm
-
     def rewrite_queries(self, question: str, conversation_context: str = "") -> list[str]:
-        raw = safe_invoke_llm(
+        raw = invoke_llm(
             REWRITE_PROMPT.format(question=question, conversation_context=conversation_context),
-            self._router_llm()
+            model=FAST_MODEL,
+            max_tokens=256,
         )
         payload = _extract_json_object(raw) or {}
         rewrites = payload.get("rewrites") or []
@@ -332,14 +326,15 @@ class RAGEngine:
         best_candidate: CandidateResult,
     ) -> list[str]:
         heading_summary = [chunk.heading for chunk in best_candidate.chunks[:3] if chunk.heading]
-        raw = safe_invoke_llm(
+        raw = invoke_llm(
             REFINEMENT_PROMPT.format(
                 question=question,
                 previous_rewrites=previous_rewrites,
                 headings=heading_summary,
                 confidence=round(best_candidate.confidence, 3),
             ),
-            self._router_llm(),
+            model=FAST_MODEL,
+            max_tokens=256,
         )
         payload = _extract_json_object(raw) or {}
         rewrites = payload.get("rewrites") or []
@@ -451,7 +446,7 @@ class RAGEngine:
             format_instructions=format_instructions,
         )
 
-        answer = safe_invoke_llm(prompt, self._llm()).strip()
+        answer = invoke_llm(prompt, model=STRONG_MODEL, max_tokens=1024).strip()
         
         # ── Symbolic Math Validation Layer ──
         # Detects if the model incorrectly used multiplication dot-products for an addition problem, etc.
@@ -521,9 +516,10 @@ class RAGEngine:
 
     def _extract_retrieval_query(self, ocr_text: str) -> str:
         """Use the LLM to extract a clean, focused retrieval query from raw OCR text."""
-        raw = safe_invoke_llm(
+        raw = invoke_llm(
             IMAGE_QUERY_EXTRACT_PROMPT.format(ocr_text=ocr_text[:3000]),
-            self._router_llm(),
+            model=FAST_MODEL,
+            max_tokens=128,
         ).strip()
         # Fallback: if the LLM returns something too short or empty
         if len(raw) < 5:
@@ -596,14 +592,14 @@ class RAGEngine:
             format_instructions=format_instructions,
         )
 
-        answer = safe_invoke_llm(prompt, self._llm()).strip()
+        answer = invoke_llm(prompt, model=STRONG_MODEL, max_tokens=2048).strip()
 
         # Simplified confidence for summaries (coverage-based)
         confidence = min(0.95, 0.5 + len(docs) * 0.025)
 
         return {
             "query": question,
-            "model": MODEL_NAME,
+            "model": STRONG_MODEL,
             "confidence_threshold": CONFIDENCE_THRESHOLD,
             "question_type": profile.question_type,
             "question_type_label": profile.label,
@@ -641,7 +637,7 @@ class RAGEngine:
             format_instructions=format_instructions,
         )
 
-        answer = safe_invoke_llm(prompt, self._llm()).strip()
+        answer = invoke_llm(prompt, model=STRONG_MODEL, max_tokens=2048).strip()
 
         # Simplified confidence for generation tasks
         confidence = min(0.95, 0.5 + len(docs) * 0.025)
@@ -683,29 +679,31 @@ class RAGEngine:
         # If there's image_data, always do fresh RAG — the image is new content
         # that the router can't evaluate from conversation history alone.
         if conversation_context and not image_data:
-            route_decision = safe_invoke_llm(
+            route_decision = invoke_llm(
                 ROUTER_PROMPT.format(
                     conversation_context=conversation_context,
                     question=question
                 ),
-                self._router_llm()
+                model=FAST_MODEL,
+                max_tokens=16,
             ).strip().upper()
             
             if "ANSWER" in route_decision and "SEARCH" not in route_decision:
                 # Direct follow-up answer
-                follow_up_answer = safe_invoke_llm(
+                follow_up_answer = invoke_llm(
                     FOLLOW_UP_ANSWER_PROMPT.format(
                         conversation_context=conversation_context,
                         question=question
                     ),
-                    self._llm()
+                    model=STRONG_MODEL,
+                    max_tokens=1024,
                 ).strip()
                 
                 profile = classify_and_format(question)[0]
                 
                 return {
                     "query": question,
-                    "model": MODEL_NAME,
+                    "model": STRONG_MODEL,
                     "confidence_threshold": CONFIDENCE_THRESHOLD,
                     "question_type": profile.question_type,
                     "question_type_label": profile.label,
@@ -731,16 +729,18 @@ class RAGEngine:
 
         # ── For image inputs: extract a clean retrieval query ──
         if image_data:
-            retrieval_query = self._extract_retrieval_query(image_data)
             # Only override with typed question if it's substantive (not generic
             # instructions like "solve this", "do this", "help" etc.)
             if question and question != image_data and len(question.split()) > 5:
                 retrieval_query = question
+            else:
+                retrieval_query = self._extract_retrieval_query(image_data)
         else:
             retrieval_query = question
 
-        # After SEARCH decision, context isn't needed for new topic retrieval
-        rewrites = self.rewrite_queries(retrieval_query, "")
+        # Initial iteration uses just the base query.
+        # If confidence is low, we generate rewrites and loop.
+        rewrites = [retrieval_query]
         all_candidates: list[CandidateResult] = []
         best_candidate: CandidateResult | None = None
 
@@ -755,6 +755,7 @@ class RAGEngine:
 
         for iteration in range(1, MAX_REFINEMENT_ROUNDS + 1):
             k = BASE_RETRIEVAL_K + (iteration - 1) * 2
+            
             with ThreadPoolExecutor(max_workers=QUERY_REWRITE_COUNT) as executor:
                 futures = [
                     executor.submit(
@@ -777,7 +778,10 @@ class RAGEngine:
             if best_candidate.confidence >= CONFIDENCE_THRESHOLD:
                 break
 
-            rewrites = self.refine_queries(retrieval_query, rewrites, best_candidate)
+            # If we didn't meet the threshold and have more iterations, 
+            # now we generate rewrites for the next pass
+            if iteration < MAX_REFINEMENT_ROUNDS:
+                rewrites = self.refine_queries(retrieval_query, rewrites, best_candidate)
 
         assert best_candidate is not None
 
@@ -787,7 +791,7 @@ class RAGEngine:
 
         result = {
             "query": display_question,
-            "model": MODEL_NAME,
+            "model": STRONG_MODEL,
             "confidence_threshold": CONFIDENCE_THRESHOLD,
             "question_type": profile.question_type,
             "question_type_label": profile.label,
@@ -822,6 +826,81 @@ class RAGEngine:
             self._response_cache[cache_key] = result.copy()
 
         return result
+
+    async def answer_question_stream(
+        self,
+        question: str,
+        image_data: str = "",
+        conversation_context: str = "",
+    ):
+        """
+        True real-time streaming path. Bypasses the multi-iteration loop to flush
+        tokens to the client immediately.
+        """
+        import json
+        from llm import invoke_llm_stream, STRONG_MODEL
+        
+        # 1. Query Extraction (for images)
+        if image_data:
+            if question and question != image_data and len(question.split()) > 5:
+                retrieval_query = question
+            else:
+                retrieval_query = self._extract_retrieval_query(image_data)
+        else:
+            retrieval_query = question
+            
+        if image_data and (not question or len(question.split()) <= 5):
+            display_question = image_data
+        else:
+            display_question = question if question else retrieval_query
+            
+        # 2. Retrieval
+        retrieved = self._hybrid_search(retrieval_query, k=BASE_RETRIEVAL_K)
+        docs = [item[0] for item in retrieved]
+        chunks = [
+            self._serialize_chunk(rank + 1, doc, semantic, lexical, combined)
+            for rank, (doc, semantic, lexical, combined) in enumerate(retrieved)
+        ]
+        
+        # 3. Classify
+        classify_text = image_data if image_data else display_question
+        profile, format_instructions = classify_and_format(classify_text)
+        
+        # 4. Prompt construction
+        context = build_cited_context(docs, profile.question_type)
+        prompt = ANSWER_PROMPT.format(
+            context=context,
+            question=display_question,
+            format_instructions=format_instructions,
+            conversation_context=conversation_context,
+        )
+        
+        # 5. Send initial metadata event (so UI can render sources immediately)
+        metadata = {
+            "type": "metadata",
+            "data": {
+                "query": display_question,
+                "model": STRONG_MODEL,
+                "question_type": profile.question_type,
+                "question_type_label": profile.label,
+                "word_target": profile.word_target,
+                "selected_rewrite": retrieval_query,
+                "confidence": 0.9, 
+                "retrieval_confidence": 0.9,
+                "answer_support_confidence": 0.9,
+                "iterations_used": 1,
+                "citations": format_citations(docs),
+                "sources": [asdict(chunk) for chunk in chunks],
+                "rewrites_considered": [],
+                "ocr_extracted_text": image_data
+            }
+        }
+        yield f"data: {json.dumps(metadata)}\n\n"
+        
+        # 6. Stream LLM tokens incrementally
+        async for token in invoke_llm_stream(prompt, model=STRONG_MODEL, max_tokens=2048):
+            token_data = {"type": "token", "content": token}
+            yield f"data: {json.dumps(token_data)}\n\n"
 
 
 @lru_cache(maxsize=1)

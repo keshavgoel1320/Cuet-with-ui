@@ -128,13 +128,7 @@ export default function ChatMessage({ message, renderMarkdown }: ChatMessageProp
           </div>
         )}
 
-        {/* OCR block */}
-        {message.ocr_extracted_text && (
-          <details className={styles.ocrBlock}>
-            <summary>🔍 OCR Extracted Text</summary>
-            <pre className={styles.ocrText}>{message.ocr_extracted_text}</pre>
-          </details>
-        )}
+
 
         {/* Rendered markdown body or Interactive MCQ */}
         {meta?.question_type_label === 'MCQ Generation' ? (
