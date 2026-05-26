@@ -140,7 +140,7 @@ export default function Sidebar() {
           <div className={styles.brandLogo}>🎓</div>
           <div className={styles.brandText}>
             <span className={styles.brandName}>CUET Prep</span>
-            <span className={styles.brandSub}>PYQ • AI • Analytics</span>
+            <span className={styles.brandSub}>Practice • AI • Analytics</span>
           </div>
           <span className={styles.examTag}>UG 2026</span>
         </div>

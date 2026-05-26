@@ -45,6 +45,7 @@ Rules:
 - If the answer depends on a table, formula, or figure, say so explicitly.
 - **Exception to word limits:** If a markdown table or journal entry is absolutely necessary to explain the answer (especially for Accountancy), you may include it and exceed the word target. Keep tables concise.
 - **Pedagogical Freedom:** You MUST ground the core concepts, facts, and formulas in the provided context. However, you have the liberty to "fill in the gaps" by explaining step-by-step logic, performing calculations, and demonstrating how to reach the solution for the specific question asked. You act as a tutor connecting the textbook theory to the student's exact problem.
+- **Sources Tag:** You MUST include a `<sources>` block at the very end of your response containing the exact `chunk_id` of the sources you used to construct the answer (e.g. `<sources>chunk123, chunk456</sources>`).
 
 Context:
 {context}
@@ -597,6 +598,16 @@ class RAGEngine:
         # Simplified confidence for summaries (coverage-based)
         confidence = min(0.95, 0.5 + len(docs) * 0.025)
 
+        # Optionally append figures found in the chunks
+        added_images = set()
+        for chunk in chunks:
+            for el in chunk.elements:
+                if el.get('type') in ('image', 'figure'):
+                    img_path = el.get('relative_file_path') or el.get('file_path')
+                    if img_path and img_path not in added_images:
+                        answer += f"\n\n![Figure](/artifact/{chunk.book_slug}/{img_path})\n\n"
+                        added_images.add(img_path)
+
         return {
             "query": question,
             "model": STRONG_MODEL,
@@ -621,6 +632,21 @@ class RAGEngine:
         and generates high-quality MCQ(s).
         """
         search_query = question if question else image_data
+        
+        # Domain expansion for short queries to improve BM25 / Vector hits
+        import re
+        expansion_map = {
+            r'\bintegration\b|\bintegrals?\b': " integrals integral calculus indefinite definite mathematics",
+            r'\bmatrices\b|\bmatrix\b': " matrix operations determinants multiplication mathematics",
+            r'\bderivatives?\b|\bdifferentiation\b': " application of derivatives calculus mathematics",
+            r'\bprobability\b': " probability bayes theorem random variable mathematics",
+            r'\bpartnership\b': " partnership accounts admission retirement death accountancy",
+        }
+        for pattern, expansion in expansion_map.items():
+            if re.search(pattern, search_query, re.IGNORECASE):
+                search_query += expansion
+                break
+
         # Use gather_chapter_chunks to get a broad context base for generating questions
         retrieved = self._gather_chapter_chunks(search_query)
         docs = [item[0] for item in retrieved]
@@ -641,6 +667,16 @@ class RAGEngine:
 
         # Simplified confidence for generation tasks
         confidence = min(0.95, 0.5 + len(docs) * 0.025)
+
+        # Optionally append figures found in the chunks
+        added_images = set()
+        for chunk in chunks:
+            for el in chunk.elements:
+                if el.get('type') in ('image', 'figure'):
+                    img_path = el.get('relative_file_path') or el.get('file_path')
+                    if img_path and img_path not in added_images:
+                        answer += f"\n\n![Figure](/artifact/{chunk.book_slug}/{img_path})\n\n"
+                        added_images.add(img_path)
 
         return {
             "query": question,
@@ -854,6 +890,59 @@ class RAGEngine:
         else:
             display_question = question if question else retrieval_query
             
+        # ── Route: follow-up vs. new retrieval ──
+        if conversation_context and not image_data:
+            from llm import invoke_llm, FAST_MODEL
+            import asyncio
+            
+            loop = asyncio.get_running_loop()
+            route_decision = await loop.run_in_executor(
+                None,
+                lambda: invoke_llm(
+                    ROUTER_PROMPT.format(
+                        conversation_context=conversation_context,
+                        question=question
+                    ),
+                    model=FAST_MODEL,
+                    max_tokens=16,
+                ).strip().upper()
+            )
+            
+            if "ANSWER" in route_decision and "SEARCH" not in route_decision:
+                # Direct follow-up answer (no retrieval)
+                profile, format_instructions = classify_and_format(display_question)
+                metadata = {
+                    "type": "metadata",
+                    "data": {
+                        "query": display_question,
+                        "model": STRONG_MODEL,
+                        "question_type": profile.question_type,
+                        "question_type_label": profile.label,
+                        "word_target": profile.word_target,
+                        "selected_rewrite": display_question,
+                        "confidence": 0.99,
+                        "retrieval_confidence": 0.99,
+                        "answer_support_confidence": 0.99,
+                        "iterations_used": 1,
+                        "citations": "",
+                        "rewrites_considered": [],
+                        "sources": [],
+                        "input_type": "text",
+                    }
+                }
+                yield f"data: {json.dumps(metadata)}\n\n"
+                
+                prompt = FOLLOW_UP_ANSWER_PROMPT.format(
+                    conversation_context=conversation_context,
+                    question=question
+                )
+                
+                # Stream the follow-up answer directly
+                from llm import invoke_llm_stream
+                async for token in invoke_llm_stream(prompt, model=STRONG_MODEL, max_tokens=1024):
+                    yield f"data: {json.dumps({'type': 'token', 'content': token})}\n\n"
+                return
+
         # 2. Retrieval
         retrieved = self._hybrid_search(retrieval_query, k=BASE_RETRIEVAL_K)
         docs = [item[0] for item in retrieved]
@@ -897,10 +986,48 @@ class RAGEngine:
         }
         yield f"data: {json.dumps(metadata)}\n\n"
         
-        # 6. Stream LLM tokens incrementally
+        # 6. Stream LLM tokens incrementally, intercepting the <sources> tag
+        buffer = ""
+        in_sources_tag = False
+        sources_text = ""
+
         async for token in invoke_llm_stream(prompt, model=STRONG_MODEL, max_tokens=2048):
-            token_data = {"type": "token", "content": token}
-            yield f"data: {json.dumps(token_data)}\n\n"
+            if in_sources_tag:
+                sources_text += token
+                continue
+
+            buffer += token
+
+            if "<sources>" in buffer:
+                pre, post = buffer.split("<sources>", 1)
+                if pre:
+                    yield f"data: {json.dumps({'type': 'token', 'content': pre})}\n\n"
+                in_sources_tag = True
+                sources_text = post
+                buffer = ""
+                continue
+                
+            # Hold the buffer if we might be in the middle of writing "<sources>"
+            if any(buffer.endswith("<sources>"[:i]) for i in range(1, 10)):
+                continue
+            else:
+                if buffer:
+                    yield f"data: {json.dumps({'type': 'token', 'content': buffer})}\n\n"
+                    buffer = ""
+                    
+        if buffer and not in_sources_tag:
+            yield f"data: {json.dumps({'type': 'token', 'content': buffer})}\n\n"
+            
+        if sources_text:
+            # Robust parsing: simply check if the chunk ID is present anywhere in the sources_text tag
+            for chunk in chunks:
+                if chunk.chunk_id and chunk.chunk_id in sources_text:
+                    for el in chunk.elements:
+                        if el.get('type') in ('image', 'figure'):
+                            img_path = el.get('relative_file_path') or el.get('file_path')
+                            if img_path:
+                                img_token = f"\n\n![Figure](/artifact/{chunk.book_slug}/{img_path})\n\n"
+                                yield f"data: {json.dumps({'type': 'token', 'content': img_token})}\n\n"
 
 
 @lru_cache(maxsize=1)

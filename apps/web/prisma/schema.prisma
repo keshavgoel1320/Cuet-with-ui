@@ -28,6 +28,8 @@ model User {
   ragSessions RagSession[]
   usageLogs   UsageLog[]
   mcqAttempts McqAttempt[]
+  questionAttempts QuestionAttempt[]
+  bookmarks   Bookmark[]
 
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
@@ -147,6 +149,39 @@ model McqAttempt {
 
   @@index([userId, createdAt(sort: Desc)])
   @@index([userId, topic])
+}
+
+model QuestionAttempt {
+  id             String   @id @default(cuid())
+  userId         String
+  questionId     String
+  subjectSlug    String
+  chapterSlug    String
+  isCorrect      Boolean
+  selectedOption Int
+  createdAt      DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  
+  @@index([userId, subjectSlug, chapterSlug])
+}
+
+model Bookmark {
+  id             String   @id @default(cuid())
+  userId         String
+  questionId     String?  // Optional: references static practice question
+  questionText   String   @db.Text
+  options        Json     // Array of strings
+  correctOption  Int
+  solutionText   String?  @db.Text
+  source         String?  // 'practice' or 'ai-generated'
+  subjectSlug    String?
+  chapterSlug    String?
+  createdAt      DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt(sort: Desc)])
 }
 
 // ── Usage Tracking ─────────────────────────────────────

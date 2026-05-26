@@ -98,6 +98,37 @@ export function InteractiveMcq({ content, renderMarkdown }: InteractiveMcqProps)
 function McqCard({ mcq, index, renderMarkdown }: { mcq: ParsedMcq; index: number; renderMarkdown: (text: string) => string }) {
   const [selectedLabel, setSelectedLabel] = useState<string | null>(null);
   const [isChecked, setIsChecked] = useState(false);
+  const [isBookmarked, setIsBookmarked] = useState(false);
+  const [bookmarkLoading, setBookmarkLoading] = useState(false);
+
+  const handleBookmark = async () => {
+    if (bookmarkLoading) return;
+    setBookmarkLoading(true);
+    try {
+      // Find the index of the correct option to pass to the API
+      const correctIndex = mcq.options.findIndex(opt => opt.label === mcq.correctLabel);
+      
+      const response = await fetch('/api/bookmarks', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          questionText: mcq.question,
+          options: mcq.options.map(opt => opt.text),
+          correctOption: correctIndex !== -1 ? correctIndex : 0,
+          solutionText: mcq.explanation,
+          source: 'AI Generated',
+        }),
+      });
+      if (response.ok) {
+        const data = await response.json();
+        setIsBookmarked(data.bookmarked);
+      }
+    } catch (err) {
+      console.error(err);
+    } finally {
+      setBookmarkLoading(false);
+    }
+  };
 
   const handleCheck = () => {
     if (selectedLabel && !isChecked) {
@@ -161,20 +192,42 @@ function McqCard({ mcq, index, renderMarkdown }: { mcq: ParsedMcq; index: number
       </div>
 
       {/* Actions */}
-      <div className={styles.mcqActions}>
-        {!isChecked ? (
-          <button 
-            className={`${styles.mcqBtnCheck} ${selectedLabel ? styles.mcqBtnActive : ''}`}
-            onClick={handleCheck}
-            disabled={!selectedLabel}
-          >
-            Check Answer
-          </button>
-        ) : (
-          <button className={styles.mcqBtnReset} onClick={handleReset}>
-            Solve again
-          </button>
-        )}
+      <div className={styles.mcqActions} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+        <div>
+          {!isChecked ? (
+            <button 
+              className={`${styles.mcqBtnCheck} ${selectedLabel ? styles.mcqBtnActive : ''}`}
+              onClick={handleCheck}
+              disabled={!selectedLabel}
+            >
+              Check Answer
+            </button>
+          ) : (
+            <button className={styles.mcqBtnReset} onClick={handleReset}>
+              Solve again
+            </button>
+          )}
+        </div>
+        <button 
+          onClick={handleBookmark}
+          disabled={bookmarkLoading}
+          style={{ 
+            background: 'none', 
+            border: 'none', 
+            cursor: 'pointer',
+            padding: '8px 16px',
+            borderRadius: '6px',
+            fontSize: '0.9rem',
+            color: isBookmarked ? 'var(--primary)' : 'var(--text-secondary)',
+            opacity: bookmarkLoading ? 0.7 : 1,
+            display: 'flex',
+            alignItems: 'center',
+            gap: '6px',
+            backgroundColor: isBookmarked ? 'var(--primary-soft)' : 'transparent'
+          }}
+        >
+          {isBookmarked ? '📑 Saved' : '🔖 Save for Later'}
+        </button>
       </div>
 
       {/* Explanation */}

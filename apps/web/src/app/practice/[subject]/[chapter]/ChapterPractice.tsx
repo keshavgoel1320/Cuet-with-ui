@@ -10,64 +10,7 @@ import Link from 'next/link';
 import type { Subject, Chapter } from '@/lib/constants';
 import styles from './chapter.module.css';
 
-/* ── Demo questions for the prototype ──────────────────── */
-interface DemoQuestion {
-  id: string;
-  questionText: string;
-  options: string[];
-  correctOption: number;
-  solutionText: string;
-  source: string;
-  difficulty: 'easy' | 'medium' | 'hard';
-}
-
-function getDemoQuestions(subjectSlug: string, chapterSlug: string): DemoQuestion[] {
-  void subjectSlug; void chapterSlug;
-  return [
-    {
-      id: '1',
-      questionText: 'Which of the following is the correct definition according to the NCERT textbook for this chapter? Select the most appropriate option.',
-      options: [
-        'Option A — The first possible answer to this question',
-        'Option B — The second possible answer to this question',
-        'Option C — The third possible answer, which is the correct one',
-        'Option D — The fourth possible answer to this question',
-      ],
-      correctOption: 3,
-      solutionText: 'The correct answer is Option C. According to the NCERT textbook, this concept is defined in Chapter 1 of the Class 12 textbook. The key distinction is that this definition specifically addresses the core principle as stated in the prescribed curriculum.',
-      source: 'CUET UG 2025 — May Session',
-      difficulty: 'medium',
-    },
-    {
-      id: '2',
-      questionText: 'Consider the following statements:\n(I) Statement one about the topic\n(II) Statement two about the topic\nWhich of the above is/are correct?',
-      options: [
-        'Only (I)',
-        'Only (II)',
-        'Both (I) and (II)',
-        'Neither (I) nor (II)',
-      ],
-      correctOption: 3,
-      solutionText: 'Both statements are correct. Statement (I) is supported by the textbook on page 45, and Statement (II) is verified from the diagram on page 47.',
-      source: 'CUET UG 2025 — May Session',
-      difficulty: 'hard',
-    },
-    {
-      id: '3',
-      questionText: 'What is the primary objective described in this chapter of the NCERT textbook?',
-      options: [
-        'To increase production efficiency',
-        'To ensure equitable distribution',
-        'To promote sustainable development',
-        'To maximize profit margins',
-      ],
-      correctOption: 2,
-      solutionText: 'The textbook explicitly states that equitable distribution is the primary objective discussed in this chapter. Refer to NCERT Class 12, page 23.',
-      source: 'CUET UG 2024',
-      difficulty: 'easy',
-    },
-  ];
-}
+import { getQuestionsByChapter } from '@/lib/mcq-questions-data';
 
 /* ── Chat message type ─────────────────────────────────── */
 interface MiniChatMessage {
@@ -102,11 +45,25 @@ interface ChapterPracticeProps {
 }
 
 export default function ChapterPractice({ subject, chapter }: ChapterPracticeProps) {
-  const questions = getDemoQuestions(subject.slug, chapter.slug);
+  const allQuestions = getQuestionsByChapter(subject.slug, chapter.slug);
+  // Ensure we have at least one question so UI doesn't crash if empty
+  const questions = allQuestions.length > 0 ? allQuestions : [{
+    id: 'empty',
+    questionText: 'No practice questions are available for this chapter yet. Please check back later.',
+    options: ['Option A'],
+    correctOption: 0,
+    solutionText: 'N/A',
+    source: 'N/A',
+    difficulty: 'easy' as const
+  }];
   const [currentIdx, setCurrentIdx] = useState(0);
   const [selectedOption, setSelectedOption] = useState<number | null>(null);
   const [isRevealed, setIsRevealed] = useState(false);
   const [score, setScore] = useState({ correct: 0, incorrect: 0, total: 0 });
+  const [aiExplanation, setAiExplanation] = useState<string | null>(null);
+  const [aiExplainLoading, setAiExplainLoading] = useState(false);
+  const [isBookmarked, setIsBookmarked] = useState(false);
+  const [bookmarkLoading, setBookmarkLoading] = useState(false);
 
   // Mini chat state
   const [chatOpen, setChatOpen] = useState(false);
@@ -145,6 +102,42 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
     setSelectedOption(optionIdx);
   }, [isRevealed]);
 
+  // Reset bookmark state when changing questions
+  useEffect(() => {
+    setIsBookmarked(false);
+    // Ideally, we would fetch the bookmark status for this specific question here.
+    // For now, we assume false until checked.
+  }, [currentQ.id]);
+
+  const handleBookmark = useCallback(async () => {
+    if (bookmarkLoading) return;
+    setBookmarkLoading(true);
+    try {
+      const response = await fetch('/api/bookmarks', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          questionId: currentQ.id,
+          questionText: currentQ.questionText,
+          options: currentQ.options,
+          correctOption: currentQ.correctOption,
+          solutionText: currentQ.solutionText,
+          source: currentQ.source || 'Practice',
+          subjectSlug: subject.slug,
+          chapterSlug: chapter.slug,
+        }),
+      });
+      if (response.ok) {
+        const data = await response.json();
+        setIsBookmarked(data.bookmarked);
+      }
+    } catch (err) {
+      console.error(err);
+    } finally {
+      setBookmarkLoading(false);
+    }
+  }, [currentQ, subject.slug, chapter.slug, bookmarkLoading]);
+
   const handleCheck = useCallback(() => {
     if (selectedOption === null) return;
     setIsRevealed(true);
@@ -154,13 +147,27 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
       incorrect: prev.incorrect + (isCorrect ? 0 : 1),
       total: prev.total + 1,
     }));
-  }, [selectedOption, currentQ.correctOption]);
+    
+    // Save to database
+    fetch('/api/progress', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        questionId: currentQ.id,
+        subjectSlug: subject.slug,
+        chapterSlug: chapter.slug,
+        selectedOption: selectedOption,
+        isCorrect,
+      }),
+    }).catch(console.error);
+  }, [selectedOption, currentQ, subject.slug, chapter.slug]);
 
   const handleNext = useCallback(() => {
     if (currentIdx < questions.length - 1) {
       setCurrentIdx((prev) => prev + 1);
       setSelectedOption(null);
       setIsRevealed(false);
+      setAiExplanation(null);
     }
   }, [currentIdx, questions.length]);
 
@@ -169,8 +176,38 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
       setCurrentIdx((prev) => prev - 1);
       setSelectedOption(null);
       setIsRevealed(false);
+      setAiExplanation(null);
     }
   }, [currentIdx]);
+
+  /* ── Fetch Inline AI Explanation ───────────────────────── */
+  const fetchAiExplanation = useCallback(async () => {
+    if (selectedOption === null || aiExplainLoading) return;
+    setAiExplainLoading(true);
+    setAiExplanation(null);
+    
+    try {
+      const response = await fetch('/api/explain', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          question: currentQ.questionText,
+          correctAnswer: OPTION_LABELS[currentQ.correctOption],
+          studentAnswer: OPTION_LABELS[selectedOption],
+          reasoning: currentQ.solutionText,
+        }),
+      });
+
+      if (!response.ok) throw new Error('Failed to fetch explanation');
+      
+      const data = await response.json();
+      setAiExplanation(data.explanation);
+    } catch (err) {
+      setAiExplanation('Failed to load AI explanation. Please check the official reasoning above.');
+    } finally {
+      setAiExplainLoading(false);
+    }
+  }, [currentQ, selectedOption, aiExplainLoading, OPTION_LABELS]);
 
   /* ── Build question context for the AI ──────────────── */
   const buildQuestionContext = useCallback(() => {
@@ -359,6 +396,25 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
               </span>
             </div>
             <p className={styles.solutionText}>{currentQ.solutionText}</p>
+            <div style={{ marginTop: 'var(--space-4)' }}>
+              {!aiExplanation && (
+                <button 
+                  className={`btn btn-secondary btn-sm ${aiExplainLoading ? 'loading' : ''}`}
+                  onClick={fetchAiExplanation}
+                  disabled={aiExplainLoading}
+                >
+                  {aiExplainLoading ? 'Thinking...' : '🤖 Explain with AI'}
+                </button>
+              )}
+              {aiExplanation && (
+                <div style={{ marginTop: 'var(--space-3)', padding: 'var(--space-4)', background: 'var(--bg-tertiary)', borderRadius: 'var(--radius-md)', borderLeft: '3px solid var(--accent)' }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '8px', fontWeight: 'bold', color: 'var(--accent)' }}>
+                    <span>🤖</span> AI Tutor
+                  </div>
+                  <div className="markdown-body" dangerouslySetInnerHTML={{ __html: renderMarkdown(aiExplanation) }} />
+                </div>
+              )}
+            </div>
           </div>
         )}
       </div>
@@ -385,8 +441,13 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
               Next Question →
             </button>
           )}
-          <button className="btn btn-ghost" id="bookmark-btn">
-            🔖 Bookmark
+          <button 
+            className={`btn btn-ghost ${bookmarkLoading ? 'loading' : ''} ${isBookmarked ? 'text-primary' : ''}`} 
+            id="bookmark-btn"
+            onClick={handleBookmark}
+            disabled={bookmarkLoading}
+          >
+            {isBookmarked ? '📑 Bookmarked' : '🔖 Bookmark'}
           </button>
         </div>
         <div className={styles.actionBarRight}>

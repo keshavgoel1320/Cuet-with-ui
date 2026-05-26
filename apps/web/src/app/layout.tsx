@@ -5,15 +5,15 @@ import ThemeProvider from '@/components/ThemeProvider';
 import AuthProvider from '@/components/AuthProvider';
 
 export const metadata: Metadata = {
-  title: 'CUET Prep — PYQ Practice & AI Study',
+  title: 'CUET Prep — Practice Questions & AI Study',
   description:
-    'Chapter-wise PYQ practice, AI-powered NCERT explanations, and analytics for CUET UG entrance exam preparation. Free, fast, and built for serious aspirants.',
+    'Chapter-wise practice questions, AI-powered NCERT explanations, and analytics for CUET UG entrance exam preparation. Free, fast, and built for serious aspirants.',
   manifest: '/manifest.json',
   keywords: [
     'CUET',
     'CUET UG',
     'CUET preparation',
-    'CUET PYQ',
+    'CUET Practice Questions',
     'Previous Year Questions',
     'NCERT',
     'entrance exam',

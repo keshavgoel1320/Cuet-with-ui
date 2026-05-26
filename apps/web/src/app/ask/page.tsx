@@ -182,15 +182,25 @@ export default function AskPage() {
 
   /* ── Refs ── */
   const messagesEndRef = useRef<HTMLDivElement>(null);
+  const userScrolledUp = useRef(false);
+
+  const handleScroll = useCallback((e: React.UIEvent<HTMLDivElement>) => {
+    const target = e.target as HTMLDivElement;
+    // Check if user is near the bottom (within 100px)
+    const isAtBottom = target.scrollHeight - target.scrollTop - target.clientHeight < 100;
+    userScrolledUp.current = !isAtBottom;
+  }, []);
 
   /* ── Auto-scroll to bottom ── */
-  const scrollToBottom = useCallback(() => {
+  const scrollToBottom = useCallback((force = false) => {
+    if (!force && userScrolledUp.current) return;
     requestAnimationFrame(() => {
       messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' });
     });
   }, []);
 
-  useEffect(() => { scrollToBottom(); }, [messages, loading, scrollToBottom]);
+  // Only auto-scroll when explicitly called, NOT on every message update
+  // useEffect(() => { scrollToBottom(); }, [messages, loading, scrollToBottom]);
 
   /* ── Fetch sessions on mount (only if not already loaded) ── */
   const sessionsLoaded = useChatStore(s => s.sessionsLoaded);
@@ -262,6 +272,7 @@ export default function AskPage() {
     };
     addMessage(userMessage);
     setQuery('');
+    scrollToBottom(true);
 
     // 2. Start loading
     setLoading(true, hasImages ? '🔍 Extracting text from images via OCR…' : STAGE_SEQUENCE[0]);
@@ -346,6 +357,7 @@ export default function AskPage() {
             }
             
             updateMessage(assistantId, { content: renderText });
+            scrollToBottom();
           } else if (isStreamComplete) {
             updateMessage(assistantId, { content: fullAnswer });
             if (typingInterval) clearInterval(typingInterval);
@@ -563,7 +575,7 @@ export default function AskPage() {
       </div>
 
       {/* Messages area */}
-      <div className={styles.messagesContainer}>
+      <div className={styles.messagesContainer} onScroll={handleScroll}>
         {loadingSessionId ? (
           <div className={styles.welcomeContainer}>
             <div className={styles.welcomeInner}>

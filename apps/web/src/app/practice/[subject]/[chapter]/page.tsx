@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: PageProps) {
   const chapter = subject?.chapters.find((c) => c.slug === chapterSlug);
   if (!subject || !chapter) return { title: 'Not Found — CUET Prep' };
   return {
-    title: `${chapter.name} — ${subject.name} PYQs — CUET Prep`,
+    title: `${chapter.name} — ${subject.name} Practice Questions — CUET Prep`,
     description: `Practice ${chapter.name} questions from ${subject.name} for CUET UG.`,
   };
 }

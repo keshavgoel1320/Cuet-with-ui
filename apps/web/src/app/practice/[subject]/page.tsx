@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: PageProps) {
   const subject = SUBJECTS.find((s) => s.slug === subjectSlug);
   if (!subject) return { title: 'Not Found — CUET Prep' };
   return {
-    title: `${subject.name} PYQs — CUET Prep`,
+    title: `${subject.name} Practice Questions — CUET Prep`,
     description: `Practice ${subject.name} chapter-wise previous year questions for CUET UG exam preparation.`,
   };
 }
@@ -42,6 +42,49 @@ export default async function SubjectPage({ params }: PageProps) {
       '2024': Math.floor(Math.random() * 6) + 1,
     };
   });
+
+  if (subjectSlug === 'maths') {
+    return (
+      <div className={styles.chapterPage}>
+        <div className={styles.subjectSidebar}>
+          <div className={styles.subjectSidebarHeader}>
+            <h3>CUET UG</h3>
+            <p>{SUBJECTS.length} Subjects</p>
+          </div>
+          {SUBJECTS.map((s) => (
+            <Link
+              key={s.slug}
+              href={`/practice/${s.slug}`}
+              className={`${styles.subjectTab} ${
+                s.slug === subjectSlug ? styles.subjectTabActive : ''
+              }`}
+            >
+              <span
+                className={styles.subjectTabDot}
+                style={{ background: s.color }}
+              />
+              {s.name}
+              <span className={styles.subjectTabChevron}>›</span>
+            </Link>
+          ))}
+        </div>
+        
+        <div className={styles.chapterContent} style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', textAlign: 'center', minHeight: '60vh', background: 'var(--bg-secondary)', borderRadius: 'var(--radius-xl)', padding: 'var(--space-8)' }}>
+          <div style={{ fontSize: '4rem', marginBottom: 'var(--space-4)' }}>{subject.icon}</div>
+          <h1 style={{ fontSize: '2rem', marginBottom: 'var(--space-3)' }}>Mathematics</h1>
+          <div style={{ padding: 'var(--space-2) var(--space-4)', background: 'var(--accent-soft)', color: 'var(--accent)', borderRadius: 'var(--radius-full)', fontWeight: 'bold', letterSpacing: '0.05em', marginBottom: 'var(--space-6)' }}>
+            COMING SOON
+          </div>
+          <p style={{ color: 'var(--text-secondary)', maxWidth: '400px', lineHeight: 1.6, marginBottom: 'var(--space-6)' }}>
+            We are currently working hard to compile and format the best practice questions for Mathematics. Stay tuned for updates!
+          </p>
+          <Link href="/practice" className="btn btn-primary">
+            Explore Other Subjects
+          </Link>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className={styles.chapterPage}>
@@ -86,14 +129,14 @@ export default async function SubjectPage({ params }: PageProps) {
             >
               {subject.icon}
             </div>
-            <h1>{subject.name} PYQs</h1>
+            <h1>{subject.name} Practice Questions</h1>
           </div>
           <div className={styles.chapterMeta}>
             <span>CUET UG</span>
             <span className={styles.chapterMetaDot} />
             <span>{totalChapters} Chapters</span>
             <span className={styles.chapterMetaDot} />
-            <span>PYQ Collection</span>
+            <span>Practice Collection</span>
           </div>
         </div>
 

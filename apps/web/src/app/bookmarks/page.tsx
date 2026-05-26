@@ -1,40 +1,28 @@
-import styles from './bookmarks.module.css';
+import { auth } from '@/auth';
+import { prisma } from '@/lib/prisma';
+import BookmarksClient from './BookmarksClient';
 
 export const metadata = {
   title: 'Bookmarks — CUET Prep',
-  description: 'View your saved questions and custom notebooks.',
+  description: 'Review your saved practice questions and AI-generated questions.',
 };
 
-export default function BookmarksPage() {
-  return (
-    <div className={styles.page}>
-      <div className={styles.header}>
-        <h1>Bookmarks</h1>
-        <p>Your saved questions and custom notebooks for revision</p>
-      </div>
+export default async function BookmarksPage() {
+  const session = await auth();
 
-      {/* Notebook tabs */}
-      <div className={styles.tabs}>
-        <button className={`${styles.tab} ${styles.tabActive}`} id="tab-all">
-          All Bookmarks
-        </button>
-        <button className={styles.tab} id="tab-default">
-          📁 Default
-        </button>
-        <button className={styles.tabAdd} id="tab-add">
-          + New Notebook
-        </button>
+  if (!session?.user?.id) {
+    return (
+      <div style={{ padding: 'var(--space-8)', textAlign: 'center' }}>
+        <h1>Please log in to view bookmarks</h1>
       </div>
+    );
+  }
 
-      {/* Empty state */}
-      <div className={styles.emptyState}>
-        <span className={styles.emptyIcon}>🔖</span>
-        <h3>No Bookmarks Yet</h3>
-        <p>
-          Bookmark questions while practicing to save them here for revision.
-          Use the 🔖 button on any question.
-        </p>
-      </div>
-    </div>
-  );
+  // Fetch bookmarks from database
+  const bookmarks = await prisma.bookmark.findMany({
+    where: { userId: session.user.id },
+    orderBy: { createdAt: 'desc' },
+  });
+
+  return <BookmarksClient initialBookmarks={bookmarks} />;
 }

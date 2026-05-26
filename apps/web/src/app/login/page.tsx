@@ -55,7 +55,7 @@ function LoginContent() {
               <div className={styles.feature}>
                 <span className={styles.featureIcon}>📝</span>
                 <div>
-                  <strong>PYQ Practice</strong>
+                  <strong>Practice Questions</strong>
                   <p>Chapter-wise previous year questions</p>
                 </div>
               </div>
@@ -82,7 +82,7 @@ function LoginContent() {
               </div>
               <div className={styles.stat}>
                 <span className={styles.statNum}>500+</span>
-                <span className={styles.statLabel}>PYQs</span>
+                <span className={styles.statLabel}>Questions</span>
               </div>
               <div className={styles.stat}>
                 <span className={styles.statNum}>AI</span>
@@ -116,7 +116,7 @@ function LoginContent() {
 
             <ul className={styles.perks}>
               <li>✓ 10 AI queries per day</li>
-              <li>✓ All PYQ practice questions</li>
+              <li>✓ All practice questions</li>
               <li>✓ Progress tracking & analytics</li>
               <li>✓ Works offline as a PWA</li>
             </ul>

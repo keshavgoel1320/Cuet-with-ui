@@ -29,7 +29,7 @@ export interface Question {
   subjectId: string;
   chapterId: string;
   topicId?: string;
-  sourceType: 'pyq' | 'ncert_exercise' | 'custom' | 'nta_mock';
+  sourceType: 'practice' | 'ncert_exercise' | 'custom' | 'nta_mock';
   sourceExam?: string;
   sourceYear?: number;
   sourceShift?: string;
@@ -199,4 +199,5 @@ export const NAV_ITEMS = [
   { label: 'Practice', href: '/practice', icon: '📝' },
   { label: 'Ask NCERT', href: '/ask', icon: '🤖' },
   { label: 'Bookmarks', href: '/bookmarks', icon: '🔖' },
+  { label: 'Performance', href: '/performance', icon: '📊' },
 ];

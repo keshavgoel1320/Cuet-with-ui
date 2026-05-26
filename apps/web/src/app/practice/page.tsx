@@ -11,7 +11,7 @@ export default function PracticePage() {
   return (
     <div className={styles.practice}>
       <div className={styles.header}>
-        <h1>Practice PYQs</h1>
+        <h1>Practice Questions</h1>
         <p>Select a subject to start chapter-wise practice</p>
       </div>
 
