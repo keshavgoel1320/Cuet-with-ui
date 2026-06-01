@@ -85,7 +85,9 @@ def build_cited_context(docs, question_type: str = "general") -> str:
     seen_elements: set[str] = set()
     parts: list[str] = []
 
-    skip_elements = question_type not in (
+    # For non-math types we skip heavy table/formula elements to save tokens,
+    # but we ALWAYS include figure references so the LLM can cite chunks with diagrams.
+    skip_tables_formulas = question_type not in (
         "math", "numerical", "comparison", "summary", "mcq_generation",
     )
 
@@ -99,17 +101,20 @@ def build_cited_context(docs, question_type: str = "general") -> str:
         
         chunk_parts = [header, metadata.get("text") or doc.page_content]
         
-        if not skip_elements:
-            elements = metadata.get("elements") or []
-            new_elements = []
-            for elem in elements:
-                elem_key = elem.get("elem_id", "") or str(elem.get("raw_content", ""))[:50]
-                if elem_key and elem_key not in seen_elements:
-                    seen_elements.add(elem_key)
-                    new_elements.append(elem)
-            if new_elements:
-                chunk_parts.append("Linked elements:")
-                chunk_parts.extend(_element_context(element) for element in new_elements)
+        elements = metadata.get("elements") or []
+        new_elements = []
+        for elem in elements:
+            elem_type = elem.get("type", "")
+            # Skip tables/formulas for non-math types, but always keep figures
+            if skip_tables_formulas and elem_type in ("table", "formula"):
+                continue
+            elem_key = elem.get("elem_id", "") or str(elem.get("raw_content", ""))[:50]
+            if elem_key and elem_key not in seen_elements:
+                seen_elements.add(elem_key)
+                new_elements.append(elem)
+        if new_elements:
+            chunk_parts.append("Linked elements:")
+            chunk_parts.extend(_element_context(element) for element in new_elements)
         
         parts.append("\n".join(part for part in chunk_parts if part))
     

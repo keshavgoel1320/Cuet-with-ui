@@ -45,7 +45,7 @@ Rules:
 - If the answer depends on a table, formula, or figure, say so explicitly.
 - **Exception to word limits:** If a markdown table or journal entry is absolutely necessary to explain the answer (especially for Accountancy), you may include it and exceed the word target. Keep tables concise.
 - **Pedagogical Freedom:** You MUST ground the core concepts, facts, and formulas in the provided context. However, you have the liberty to "fill in the gaps" by explaining step-by-step logic, performing calculations, and demonstrating how to reach the solution for the specific question asked. You act as a tutor connecting the textbook theory to the student's exact problem.
-- **Sources Tag:** You MUST include a `<sources>` block at the very end of your response containing the exact `chunk_id` of the sources you used to construct the answer (e.g. `<sources>chunk123, chunk456</sources>`).
+- **Sources Tag (MANDATORY):** After your answer, you MUST output a `<sources>` block listing the exact `chunk_id` values (from the `#chunk_id` in each context header) that you actually used to construct the answer. Format: `<sources>chunk_id_1, chunk_id_2</sources>`. This tag MUST appear at the very end of your response. Do NOT skip this tag.
 
 Context:
 {context}
@@ -821,6 +821,43 @@ class RAGEngine:
 
         assert best_candidate is not None
 
+        # ── Strip <sources> tag and resolve figures ──
+        answer_text = best_candidate.answer_markdown
+        cited_chunk_ids: set[str] = set()
+
+        # Parse and remove <sources>...</sources> from answer
+        sources_match = re.search(r'<sources>(.*?)</sources>', answer_text, re.DOTALL)
+        if sources_match:
+            sources_content = sources_match.group(1)
+            answer_text = answer_text[:sources_match.start()].rstrip()
+            for chunk in best_candidate.chunks:
+                if chunk.chunk_id and chunk.chunk_id in sources_content:
+                    cited_chunk_ids.add(chunk.chunk_id)
+
+        # Fallback: if no sources tag or no chunk_ids matched, use top 3 chunks
+        if not cited_chunk_ids:
+            for chunk in best_candidate.chunks[:3]:
+                cited_chunk_ids.add(chunk.chunk_id)
+
+        # Collect and deduplicate figures from cited chunks
+        seen_figures: set[str] = set()
+        for chunk in best_candidate.chunks:
+            if chunk.chunk_id not in cited_chunk_ids:
+                continue
+            for el in chunk.elements:
+                if el.get('type') not in ('image', 'figure'):
+                    continue
+                elem_id = el.get('elem_id', '')
+                if elem_id in seen_figures:
+                    continue
+                seen_figures.add(elem_id)
+                img_path = el.get('relative_file_path') or el.get('file_path')
+                if img_path:
+                    caption = el.get('caption', '').strip() or 'Figure'
+                    answer_text += f"\n\n![{caption}](/artifact/{chunk.book_slug}/{img_path})"
+
+        best_candidate.answer_markdown = answer_text
+
         # Classify question type for metadata (reuses cached result if same question)
         classify_text = image_data if image_data else display_question
         profile = classify_and_format(classify_text)[0]
@@ -1018,16 +1055,41 @@ class RAGEngine:
         if buffer and not in_sources_tag:
             yield f"data: {json.dumps({'type': 'token', 'content': buffer})}\n\n"
             
+        # ── Resolve figures from cited chunks (or fall back to top chunks) ──
+        cited_chunk_ids: set[str] = set()
         if sources_text:
-            # Robust parsing: simply check if the chunk ID is present anywhere in the sources_text tag
+            # Extract chunk_ids the LLM cited in <sources>...</sources>
             for chunk in chunks:
                 if chunk.chunk_id and chunk.chunk_id in sources_text:
-                    for el in chunk.elements:
-                        if el.get('type') in ('image', 'figure'):
-                            img_path = el.get('relative_file_path') or el.get('file_path')
-                            if img_path:
-                                img_token = f"\n\n![Figure](/artifact/{chunk.book_slug}/{img_path})\n\n"
-                                yield f"data: {json.dumps({'type': 'token', 'content': img_token})}\n\n"
+                    cited_chunk_ids.add(chunk.chunk_id)
+
+        # Fallback: if no sources tag or no chunk_ids matched, use top 3 chunks
+        if not cited_chunk_ids:
+            for chunk in chunks[:3]:
+                cited_chunk_ids.add(chunk.chunk_id)
+
+        # Collect and deduplicate figures from the cited chunks
+        seen_figures: set[str] = set()
+        figure_tokens: list[str] = []
+        for chunk in chunks:
+            if chunk.chunk_id not in cited_chunk_ids:
+                continue
+            for el in chunk.elements:
+                if el.get('type') not in ('image', 'figure'):
+                    continue
+                elem_id = el.get('elem_id', '')
+                if elem_id in seen_figures:
+                    continue
+                seen_figures.add(elem_id)
+                img_path = el.get('relative_file_path') or el.get('file_path')
+                if img_path:
+                    caption = el.get('caption', '').strip() or 'Figure'
+                    img_token = f"\n\n![{caption}](/artifact/{chunk.book_slug}/{img_path})\n\n"
+                    figure_tokens.append(img_token)
+
+        # Stream figure tokens after the text answer
+        for img_token in figure_tokens:
+            yield f"data: {json.dumps({'type': 'token', 'content': img_token})}\n\n"
 
 
 @lru_cache(maxsize=1)

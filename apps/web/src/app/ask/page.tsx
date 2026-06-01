@@ -80,6 +80,13 @@ function renderMarkdown(md: string): string {
   html = html.replace(/\*(.+?)\*/g, '<em>$1</em>');
   html = html.replace(/`([^`]+)`/g, '<code class="' + styles.aiInlineCode + '">$1</code>');
 
+  // Markdown images: ![alt](url)
+  html = html.replace(/!\[([^\]]*)\]\(([^)]+)\)/g, (_match, alt: string, url: string) => {
+    const hostname = typeof window !== 'undefined' ? window.location.hostname : 'localhost';
+    const fullUrl = url.startsWith('/') ? `http://${hostname}:8001${url}` : url;
+    return `<img src="${fullUrl}" alt="${escapeHtml(alt || 'Figure')}" class="${styles.elementImage}" style="max-width:100%;border-radius:8px;margin:12px 0;display:block;" />`;
+  });
+
   html = html.replace(/^(\|.+\|)\n(\|[-:| ]+\|)\n((?:\|.+\|\n?)+)/gm, (_match, header: string, _sep: string, body: string) => {
     const headerCells = header.split('|').filter((c: string) => c.trim());
     const rows = body.trim().split('\n');
