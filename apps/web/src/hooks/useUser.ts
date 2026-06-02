@@ -65,6 +65,7 @@ export function useUser(): UserInfo {
   }, [session?.user?.id]);
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     fetchMembership();
   }, [fetchMembership]);
 

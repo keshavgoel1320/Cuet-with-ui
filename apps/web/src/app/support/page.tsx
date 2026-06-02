@@ -13,7 +13,7 @@ export default function SupportPage() {
       <div className={styles.header}>
         <h1 className={styles.title}>How can we help?</h1>
         <p className={styles.subtitle}>
-          Whether you found a bug, have a suggestion, or just need some help with the platform, we'd love to hear from you.
+          Whether you found a bug, have a suggestion, or just need some help with the platform, we&apos;d love to hear from you.
         </p>
       </div>
       

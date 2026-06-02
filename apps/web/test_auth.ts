@@ -1,7 +1,4 @@
 import { encode } from 'next-auth/jwt';
-import { PrismaClient } from '@prisma/client';
-
-const prisma = new PrismaClient();
 const secret = process.env.NEXTAUTH_SECRET || "your-secret-here";
 
 async function main() {

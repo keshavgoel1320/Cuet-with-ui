@@ -232,14 +232,10 @@ export async function POST(request: NextRequest) {
     let currentQueries = 0;
 
     if (!userId) {
-      const anonCheck = anonLimiter.check(`anon:${clientIP}`);
-      if (!anonCheck.allowed) {
-        return rateLimitResponse(
-          'Please sign in to continue asking questions.',
-          anonCheck.retryAfterMs
-        );
-      }
-      anonLimiter.consume(`anon:${clientIP}`);
+      return NextResponse.json(
+        { error: 'Please sign in to use Ask NCERT and study features.' },
+        { status: 401 }
+      );
     }
 
     // ═══ LAYERS 3-5: User checks (mostly in-memory) ══════════════

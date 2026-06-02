@@ -1,3 +1,4 @@
+import { Suspense } from 'react';
 import { notFound } from 'next/navigation';
 import { SUBJECTS } from '@/lib/constants';
 import ChapterPractice from './ChapterPractice';
@@ -34,5 +35,9 @@ export default async function ChapterPage({ params }: PageProps) {
   const chapter = subject.chapters.find((c) => c.slug === chapterSlug);
   if (!chapter) notFound();
 
-  return <ChapterPractice subject={subject} chapter={chapter} />;
+  return (
+    <Suspense fallback={<div style={{ padding: '2rem', textAlign: 'center' }}>Loading practice...</div>}>
+      <ChapterPractice subject={subject} chapter={chapter} />
+    </Suspense>
+  );
 }

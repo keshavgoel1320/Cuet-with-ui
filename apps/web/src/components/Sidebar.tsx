@@ -7,7 +7,7 @@
 import { useEffect, useState, useMemo, useCallback } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { useSession, signOut } from 'next-auth/react';
+import { useSession } from 'next-auth/react';
 import { NAV_ITEMS, SUBJECTS } from '@/lib/constants';
 import { useSidebarStore, useThemeStore } from '@/lib/store';
 import { useChatStore } from '@/lib/chat-store';
@@ -307,22 +307,7 @@ export default function Sidebar() {
             ))}
           </div>
 
-          {/* Install App */}
-          <div className={styles.navSection}>
-            <button
-              className={styles.navLink}
-              onClick={() => {
-                if ('serviceWorker' in navigator && 'BeforeInstallPromptEvent' in window) {
-                  // PWA install prompt handled by browser
-                }
-              }}
-              id="nav-install-app"
-            >
-              <span className={styles.navIcon}>📲</span>
-              Install App
-              <span className={styles.installArrow}>↗</span>
-            </button>
-          </div>
+
         </nav>
 
         {/* Bottom: user + theme toggle */}
@@ -353,14 +338,14 @@ export default function Sidebar() {
                   </span>
                 </div>
               </div>
-              <button
+              <Link
+                href="/profile"
                 className={styles.signOutBtn}
-                onClick={() => signOut({ callbackUrl: '/login' })}
-                title="Sign out"
-                id="sign-out-btn"
+                title="Profile Settings"
+                id="profile-btn"
               >
-                ↗
-              </button>
+                ⚙️
+              </Link>
             </div>
           ) : status === 'unauthenticated' ? (
             <Link href="/login" className={styles.loginBtn} id="sidebar-login-btn">

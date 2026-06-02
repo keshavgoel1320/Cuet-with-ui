@@ -22,6 +22,8 @@ model User {
   image         String?
   accounts      Account[]
   sessions      Session[]
+  dob           DateTime?
+  cuetTargetYear Int?      @default(2025)
 
   // Custom relations
   membership  Membership?

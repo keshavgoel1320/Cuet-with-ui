@@ -114,6 +114,7 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
   // Automatically open modal if ?study=true is in URL
   useEffect(() => {
     if (searchParams.get('study') === 'true') {
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setStudyModalOpen(true);
       // Remove study param from URL so it doesn't re-trigger on refresh
       router.replace(pathname, { scroll: false });
@@ -134,6 +135,7 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
 
   // Reset chat when question changes
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setChatMessages([]);
     setChatError(null);
     setChatLoading(false);
@@ -147,6 +149,7 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
 
   // Reset bookmark state when changing questions
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setIsBookmarked(false);
     // Ideally, we would fetch the bookmark status for this specific question here.
     // For now, we assume false until checked.
@@ -245,7 +248,7 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
       
       const data = await response.json();
       setAiExplanation(data.explanation);
-    } catch (err) {
+    } catch {
       setAiExplanation('Failed to load AI explanation. Please check the official reasoning above.');
     } finally {
       setAiExplainLoading(false);
