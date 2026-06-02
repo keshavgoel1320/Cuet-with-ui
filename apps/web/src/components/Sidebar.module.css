@@ -27,6 +27,8 @@
   padding: var(--space-5) var(--space-5);
   border-bottom: 1px solid var(--border-secondary);
   min-height: var(--header-height);
+  text-decoration: none;
+  cursor: pointer;
 }
 
 .brandLogo {

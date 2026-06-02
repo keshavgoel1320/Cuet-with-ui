@@ -75,30 +75,22 @@ export default function BookmarksClient({ initialBookmarks }: { initialBookmarks
         <p>Review your saved practice questions</p>
       </div>
 
-      <div style={{ display: 'flex', gap: 'var(--space-2)', marginBottom: 'var(--space-6)', borderBottom: '1px solid var(--border-primary)', paddingBottom: 'var(--space-2)' }}>
+      <div className={styles.tabs}>
         <button 
           onClick={() => setActiveTab('practice')}
-          style={{ 
-            background: 'none', border: 'none', padding: 'var(--space-2) var(--space-4)', cursor: 'pointer',
-            fontSize: '1.05rem', fontWeight: 600,
-            color: activeTab === 'practice' ? 'var(--primary)' : 'var(--text-secondary)',
-            borderBottom: activeTab === 'practice' ? '2px solid var(--primary)' : '2px solid transparent',
-            marginBottom: '-calc(var(--space-2) + 1px)'
-          }}
+          className={`${styles.tab} ${activeTab === 'practice' ? styles.tabActive : ''}`}
         >
-          Practice Questions ({practiceBookmarks.length})
+          <span className={styles.tabIconPractice} />
+          Practice Questions
+          <span className={styles.tabCount}>{practiceBookmarks.length}</span>
         </button>
         <button 
           onClick={() => setActiveTab('ai')}
-          style={{ 
-            background: 'none', border: 'none', padding: 'var(--space-2) var(--space-4)', cursor: 'pointer',
-            fontSize: '1.05rem', fontWeight: 600,
-            color: activeTab === 'ai' ? 'var(--primary)' : 'var(--text-secondary)',
-            borderBottom: activeTab === 'ai' ? '2px solid var(--primary)' : '2px solid transparent',
-            marginBottom: '-calc(var(--space-2) + 1px)'
-          }}
+          className={`${styles.tab} ${activeTab === 'ai' ? styles.tabActive : ''}`}
         >
-          AI Generated ({aiBookmarks.length})
+          <span className={styles.tabIconAi} />
+          AI Generated
+          <span className={styles.tabCount}>{aiBookmarks.length}</span>
         </button>
       </div>
 
@@ -108,10 +100,14 @@ export default function BookmarksClient({ initialBookmarks }: { initialBookmarks
         </div>
       ) : (
         <div className={styles.list}>
-          {displayedBookmarks.map((b) => (
-          <div key={b.id} className={styles.card}>
+          {displayedBookmarks.map((b) => {
+          const isAi = b.source === 'AI Generated';
+          return (
+          <div key={b.id} className={`${styles.card} ${isAi ? styles.cardAi : styles.cardPractice}`}>
             <div className={styles.cardHeader}>
-              <span className={styles.sourceTag}>{b.source || 'Practice'}</span>
+              <span className={`${styles.sourceTag} ${isAi ? styles.sourceTagAi : styles.sourceTagPractice}`}>
+                {isAi ? '✨ AI Generated' : '📝 Practice'}
+              </span>
               <button 
                 className={`btn btn-ghost btn-sm ${removingId === b.id ? 'loading' : ''}`}
                 onClick={() => handleRemove(b.id, b.questionId, b.questionText)}
@@ -154,7 +150,8 @@ export default function BookmarksClient({ initialBookmarks }: { initialBookmarks
               </div>
             )}
           </div>
-        ))}
+          );
+        })}
         </div>
       )}
     </div>

@@ -136,14 +136,14 @@ export default function Sidebar() {
         id="main-sidebar"
       >
         {/* Brand */}
-        <div className={styles.brand}>
+        <Link href="/" className={styles.brand} onClick={handleLinkClick}>
           <div className={styles.brandLogo}>🎓</div>
           <div className={styles.brandText}>
             <span className={styles.brandName}>CUET Prep</span>
             <span className={styles.brandSub}>Practice • AI • Analytics</span>
           </div>
           <span className={styles.examTag}>UG 2026</span>
-        </div>
+        </Link>
 
         {/* Navigation */}
         <nav className={styles.nav}>
@@ -285,7 +285,7 @@ export default function Sidebar() {
           {/* Subject quick-links */}
           <div className={styles.navSection}>
             <div className={styles.navSectionLabel}>Subjects</div>
-            {SUBJECTS.map((subject) => (
+            {[...SUBJECTS].sort((a, b) => a.name.localeCompare(b.name)).map((subject) => (
               <Link
                 key={subject.slug}
                 href={`/practice/${subject.slug}`}

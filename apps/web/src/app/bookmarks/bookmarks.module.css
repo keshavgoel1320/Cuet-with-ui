@@ -31,6 +31,73 @@
   margin-bottom: var(--space-4);
 }
 
+/* ── Tabs ── */
+.tabs {
+  display: flex;
+  gap: var(--space-1);
+  margin-bottom: var(--space-6);
+  border-bottom: 2px solid var(--border-primary);
+}
+
+.tab {
+  background: none;
+  border: none;
+  padding: var(--space-3) var(--space-5);
+  cursor: pointer;
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+  transition: all var(--transition-fast);
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.tab:hover {
+  color: var(--text-primary);
+}
+
+.tabActive {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.tabCount {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 1px 8px;
+  border-radius: var(--radius-full);
+  background: var(--bg-tertiary);
+  color: var(--text-muted);
+}
+
+.tabActive .tabCount {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+/* ── Practice tab icon ── */
+.tabIconPractice {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #3b82f6;
+  flex-shrink: 0;
+}
+
+/* ── AI tab icon ── */
+.tabIconAi {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #a855f7;
+  flex-shrink: 0;
+}
+
+/* ── Card list ── */
 .list {
   display: flex;
   flex-direction: column;
@@ -45,31 +112,82 @@
   display: flex;
   flex-direction: column;
   gap: var(--space-4);
+  position: relative;
+  overflow: hidden;
+  transition: all var(--transition-base);
+}
+
+.card:hover {
+  box-shadow: var(--shadow-md);
+  border-color: var(--border-active);
+}
+
+/* Left accent stripe for visual differentiation */
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+}
+
+/* Practice card: blue stripe */
+.cardPractice::before {
+  background: linear-gradient(180deg, #3b82f6, #2563eb);
+}
+
+/* AI Generated card: purple stripe */
+.cardAi::before {
+  background: linear-gradient(180deg, #a855f7, #7c3aed);
 }
 
 .cardHeader {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  padding-left: var(--space-3);
 }
 
+/* ── Source tags ── */
 .sourceTag {
-  background: var(--bg-tertiary);
-  color: var(--text-secondary);
-  padding: 4px 8px;
-  border-radius: 4px;
-  font-size: 0.8rem;
-  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  font-size: 0.72rem;
+  font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.06em;
+}
+
+.sourceTagPractice {
+  background: rgba(59, 130, 246, 0.12);
+  color: #3b82f6;
+}
+
+:global([data-theme="light"]) .sourceTagPractice {
+  background: rgba(59, 130, 246, 0.1);
+  color: #2563eb;
+}
+
+.sourceTagAi {
+  background: rgba(168, 85, 247, 0.12);
+  color: #a855f7;
+}
+
+:global([data-theme="light"]) .sourceTagAi {
+  background: rgba(168, 85, 247, 0.1);
+  color: #7c3aed;
 }
 
 .questionText {
   font-size: 1.1rem;
   font-weight: 500;
   color: var(--text-primary);
+  padding-left: var(--space-3);
+  line-height: 1.6;
 }
 
+/* ── Options ── */
 .options {
   display: flex;
   flex-direction: column;
@@ -84,37 +202,53 @@
   border: 1px solid var(--border-secondary);
   border-radius: var(--radius-md);
   background: var(--bg-secondary);
+  transition: all var(--transition-fast);
 }
 
+/* Correct option: always green, works in both themes */
 .correctOption {
-  background: var(--success-soft);
-  border-color: var(--success);
-  color: var(--success);
+  background: rgba(34, 197, 94, 0.1);
+  border-color: rgba(34, 197, 94, 0.4);
+}
+
+:global([data-theme="light"]) .correctOption {
+  background: rgba(22, 163, 74, 0.08);
+  border-color: rgba(22, 163, 74, 0.35);
+  color: #15803d;
 }
 
 .optionLabel {
   font-weight: bold;
-  width: 24px;
-  height: 24px;
+  width: 28px;
+  height: 28px;
   display: flex;
   align-items: center;
   justify-content: center;
   background: var(--bg-tertiary);
   border-radius: 50%;
   font-size: 0.8rem;
+  flex-shrink: 0;
 }
 
 .correctOption .optionLabel {
-  background: var(--success);
+  background: #22c55e;
   color: white;
 }
 
+:global([data-theme="light"]) .correctOption .optionLabel {
+  background: #16a34a;
+  color: white;
+}
+
+/* ── Solution ── */
 .solution {
   background: var(--bg-tertiary);
   padding: var(--space-4);
   border-radius: var(--radius-md);
   font-size: 0.95rem;
   color: var(--text-secondary);
+  line-height: 1.7;
+  border-left: 3px solid var(--accent);
 }
 
 .solutionHeader {
@@ -123,6 +257,7 @@
   color: var(--text-primary);
 }
 
+/* ── Footer ── */
 .footerLinks {
   margin-top: var(--space-2);
   display: flex;
@@ -130,12 +265,34 @@
 }
 
 .link {
-  color: var(--primary);
+  color: var(--accent);
   font-weight: 500;
   font-size: 0.9rem;
   text-decoration: none;
+  transition: color var(--transition-fast);
 }
 
 .link:hover {
   text-decoration: underline;
+  color: var(--accent-hover);
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .page {
+    padding: var(--space-4);
+  }
+
+  .header h1 {
+    font-size: 1.4rem;
+  }
+
+  .tab {
+    padding: var(--space-2) var(--space-3);
+    font-size: 0.85rem;
+  }
+
+  .questionText {
+    font-size: 1rem;
+  }
 }

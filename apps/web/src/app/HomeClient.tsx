@@ -1,5 +1,6 @@
 'use client';
 
+import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { Bell, Target, TrendingUp, Zap, ChevronRight } from 'lucide-react';
@@ -20,8 +21,31 @@ const fadeUp = {
 /* ── Goal milestones ────────────────────────────────────── */
 const MILESTONES = ['0', '10', '20', '30'];
 
+/* ── CUET Exam countdown target ─────────────────────── */
+const CUET_EXAM_DATE = new Date('2027-05-15T09:00:00+05:30');
+
+function getCountdown() {
+  const now = new Date();
+  const diff = CUET_EXAM_DATE.getTime() - now.getTime();
+  if (diff <= 0) return { months: 0, days: 0, hours: 0, minutes: 0, totalDays: 0 };
+
+  const totalDays = Math.floor(diff / (1000 * 60 * 60 * 24));
+  const months = Math.floor(totalDays / 30);
+  const days = totalDays % 30;
+  const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+  const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+  return { months, days, hours, minutes, totalDays };
+}
+
 export default function HomeClient({ stats, isLoggedIn }: { stats: any, isLoggedIn: boolean }) {
   const percent = Math.min(Math.round((stats.dailyProgress / 30) * 100), 100);
+
+  /* ── Live countdown state ── */
+  const [countdown, setCountdown] = useState(getCountdown);
+  useEffect(() => {
+    const timer = setInterval(() => setCountdown(getCountdown()), 60_000);
+    return () => clearInterval(timer);
+  }, []);
 
   const STATS = [
     { icon: <Target size={18} />, value: stats.questionsSolved.toString(), label: 'Questions Solved', bg: 'var(--accent-soft)', color: 'var(--accent)' },
@@ -31,6 +55,33 @@ export default function HomeClient({ stats, isLoggedIn }: { stats: any, isLogged
 
   return (
     <div className={styles.dashboard}>
+      {/* ─── CUET Countdown Bar ───────────────────────── */}
+      <motion.div
+        className={styles.countdownBar}
+        initial={{ opacity: 0, y: -20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
+      >
+        <div className={styles.countdownGlow} />
+        <div className={styles.countdownContent}>
+          <span className={styles.countdownLabel}>⏳ CUET 2027 Exam Countdown</span>
+          <div className={styles.countdownCenter}>
+            <span className={styles.countdownValue}>{countdown.months}</span>
+            <span className={styles.countdownUnitLabel}>months left</span>
+          </div>
+          <div className={styles.countdownTrack}>
+            <div
+              className={styles.countdownFill}
+              style={{ width: `${Math.min(100, Math.max(2, ((12 - countdown.months) / 12) * 100))}%` }}
+            />
+          </div>
+          <div className={styles.countdownRange}>
+            <span>Jun 2026</span>
+            <span>May 2027</span>
+          </div>
+        </div>
+      </motion.div>
+
       {/* ─── Greeting ─────────────────────────────────── */}
       <motion.section
         className={styles.greeting}

@@ -18,11 +18,15 @@
   justify-content: space-between;
   padding: var(--space-3) var(--space-5);
   border-bottom: 1px solid var(--border-primary);
-  background: rgba(11, 13, 20, 0.8);
+  background: var(--bg-secondary);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   flex-shrink: 0;
   z-index: 10;
+}
+
+:global([data-theme="dark"]) .chatHeader {
+  background: rgba(11, 13, 20, 0.8);
 }
 
 .headerLeft {
@@ -310,6 +314,118 @@
 
 .assistantFooter {
   border-top: 1px solid var(--border-secondary);
+}
+
+/* ── Subtle Feedback Buttons ── */
+.feedbackRow {
+  display: flex;
+  justify-content: flex-end;
+  gap: 2px;
+}
+
+.feedbackWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--space-1);
+  padding: 0 var(--space-4) var(--space-2);
+  opacity: 0.35;
+  transition: opacity 0.2s ease;
+}
+
+.assistantBubble:hover .feedbackWrap {
+  opacity: 1;
+}
+
+.feedbackBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-md);
+  border: none;
+  background: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all 0.15s ease;
+  padding: 0;
+}
+
+.feedbackBtn:hover {
+  background: var(--bg-tertiary);
+  color: var(--text-secondary);
+}
+
+.feedbackBtnActive {
+  color: hsl(145, 55%, 50%) !important;
+  opacity: 1;
+}
+
+.feedbackBtnActiveDown {
+  color: hsl(0, 60%, 55%) !important;
+  opacity: 1;
+}
+
+.feedbackConfirm {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--success);
+  animation: fadeIn 0.2s ease-out;
+  white-space: nowrap;
+  margin-left: var(--space-1);
+}
+
+
+.feedbackNote {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  animation: fadeIn 0.15s ease-out;
+}
+
+.feedbackNoteInput {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-full);
+  background: var(--bg-input);
+  color: var(--text-primary);
+  outline: none;
+  width: 200px;
+  transition: all var(--transition-fast);
+}
+
+.feedbackNoteInput:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent-soft);
+}
+
+.feedbackNoteInput::placeholder {
+  color: var(--text-muted);
+}
+
+.feedbackNoteSend {
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border: none;
+  border-radius: var(--radius-full);
+  background: var(--accent);
+  color: white;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+}
+
+.feedbackNoteSend:hover:not(:disabled) {
+  background: var(--accent-hover);
+}
+
+.feedbackNoteSend:disabled {
+  opacity: 0.5;
 }
 
 /* ── Typing indicator ── */

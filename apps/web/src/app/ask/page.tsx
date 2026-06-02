@@ -594,8 +594,8 @@ export default function AskPage() {
           <ChatWelcome onSuggestionClick={handleSuggestionClick} />
         ) : (
           <div className={styles.messagesInner}>
-            {messages.map(msg => (
-              <ChatMessage key={msg.id} message={msg} renderMarkdown={renderMarkdown} />
+            {messages.map((msg, idx) => (
+              <ChatMessage key={msg.id} message={msg} renderMarkdown={renderMarkdown} allMessages={messages} messageIndex={idx} />
             ))}
 
             {error && !loading && (

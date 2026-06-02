@@ -16,7 +16,7 @@ export default function PracticePage() {
       </div>
 
       <div className={styles.subjectList}>
-        {SUBJECTS.map((subject) => (
+        {[...SUBJECTS].sort((a, b) => a.name.localeCompare(b.name)).map((subject) => (
           <Link
             key={subject.slug}
             href={`/practice/${subject.slug}`}

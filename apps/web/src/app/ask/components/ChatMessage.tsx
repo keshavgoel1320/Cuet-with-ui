@@ -46,9 +46,11 @@ interface RewriteTrace {
 interface ChatMessageProps {
   message: ChatMessageData;
   renderMarkdown: (md: string) => string;
+  allMessages?: ChatMessageData[];
+  messageIndex?: number;
 }
 
-export default function ChatMessage({ message, renderMarkdown }: ChatMessageProps) {
+export default function ChatMessage({ message, renderMarkdown, allMessages, messageIndex }: ChatMessageProps) {
   const [expandedSections, setExpandedSections] = useState<Record<string, boolean>>({});
 
   // Cast store's unknown[] to local detailed types for rendering
@@ -137,6 +139,19 @@ export default function ChatMessage({ message, renderMarkdown }: ChatMessageProp
           <div
             className={styles.responseBody}
             dangerouslySetInnerHTML={{ __html: renderMarkdown(message.content) }}
+          />
+        )}
+
+        {/* Subtle feedback thumbs */}
+        {message.content && (
+          <FeedbackButtons
+            messageId={message.id}
+            answerText={message.content}
+            questionText={
+              allMessages && messageIndex !== undefined && messageIndex > 0
+                ? allMessages[messageIndex - 1]?.content || ''
+                : ''
+            }
           />
         )}
 
@@ -323,6 +338,125 @@ export default function ChatMessage({ message, renderMarkdown }: ChatMessageProp
           )}
         </div>
       </div>
+    </div>
+  );
+}
+
+/* ── Subtle Feedback Buttons ── */
+function FeedbackButtons({ messageId, questionText, answerText }: {
+  messageId: string;
+  questionText: string;
+  answerText: string;
+}) {
+  const [feedback, setFeedback] = useState<'up' | 'down' | null>(null);
+  const [showNote, setShowNote] = useState(false);
+  const [note, setNote] = useState('');
+  const [saving, setSaving] = useState(false);
+  const [submitted, setSubmitted] = useState(false);
+
+  const showConfirmation = () => {
+    setSubmitted(true);
+    setTimeout(() => setSubmitted(false), 3000);
+  };
+
+  const submitFeedback = async (vote: 'up' | 'down', feedbackNote?: string) => {
+    setSaving(true);
+    try {
+      await fetch('/api/feedback', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          messageId,
+          vote,
+          note: feedbackNote || null,
+          questionText: questionText.slice(0, 2000),
+          answerText: answerText.slice(0, 5000),
+        }),
+      });
+    } catch { /* silent fail */ }
+    setSaving(false);
+  };
+
+  const handleVote = async (vote: 'up' | 'down') => {
+    if (feedback === vote) {
+      setFeedback(null);
+      setShowNote(false);
+      setNote('');
+      setSubmitted(false);
+      await submitFeedback(vote);
+      return;
+    }
+    setFeedback(vote);
+    if (vote === 'down') {
+      setShowNote(true);
+      setSubmitted(false);
+    } else {
+      setShowNote(false);
+      setNote('');
+      await submitFeedback(vote);
+      showConfirmation();
+    }
+  };
+
+  const handleNoteSubmit = async () => {
+    await submitFeedback('down', note);
+    setShowNote(false);
+    showConfirmation();
+  };
+
+  return (
+    <div className={styles.feedbackWrap}>
+      <div className={styles.feedbackRow}>
+        <button
+          className={`${styles.feedbackBtn} ${feedback === 'up' ? styles.feedbackBtnActive : ''}`}
+          onClick={() => handleVote('up')}
+          disabled={saving}
+          title="Helpful"
+          aria-label="Thumbs up"
+          id={`feedback-up-${messageId}`}
+        >
+          <svg width="14" height="14" viewBox="0 0 24 24" fill={feedback === 'up' ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M7 10v12" /><path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2h0a3.13 3.13 0 0 1 3 3.88Z" />
+          </svg>
+        </button>
+        <button
+          className={`${styles.feedbackBtn} ${feedback === 'down' ? styles.feedbackBtnActiveDown : ''}`}
+          onClick={() => handleVote('down')}
+          disabled={saving}
+          title="Not helpful"
+          aria-label="Thumbs down"
+          id={`feedback-down-${messageId}`}
+        >
+          <svg width="14" height="14" viewBox="0 0 24 24" fill={feedback === 'down' ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M17 14V2" /><path d="M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22h0a3.13 3.13 0 0 1-3-3.88Z" />
+          </svg>
+        </button>
+        {/* Confirmation message */}
+        {submitted && (
+          <span className={styles.feedbackConfirm}>✓ Thanks for your feedback!</span>
+        )}
+      </div>
+      {/* Note input for thumbs-down */}
+      {showNote && feedback === 'down' && (
+        <div className={styles.feedbackNote}>
+          <input
+            type="text"
+            placeholder="What went wrong? (optional)"
+            value={note}
+            onChange={e => setNote(e.target.value)}
+            onKeyDown={e => e.key === 'Enter' && handleNoteSubmit()}
+            className={styles.feedbackNoteInput}
+            autoFocus
+          />
+          <button
+            className={styles.feedbackNoteSend}
+            onClick={handleNoteSubmit}
+            disabled={saving}
+          >
+            Send
+          </button>
+        </div>
+      )}
     </div>
   );
 }
