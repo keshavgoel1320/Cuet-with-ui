@@ -162,33 +162,52 @@ export default async function SubjectPage({ params }: PageProps) {
             const counts = mockYearCounts[chapter.id] || {};
             const totalQ = Object.values(counts).reduce((a, b) => a + b, 0);
             return (
-              <Link
+              <div
                 key={chapter.id}
-                href={`/practice/${subjectSlug}/${chapter.slug}`}
                 className={styles.chapterRow}
                 id={`chapter-row-${chapter.slug}`}
+                style={{ paddingRight: '16px', paddingLeft: 0, paddingBottom: 0, paddingTop: 0, overflow: 'hidden' }}
               >
-                <div
-                  className={styles.chapterRowIcon}
-                  style={{ background: subject.bgColor }}
+                <Link
+                  href={`/practice/${subjectSlug}/${chapter.slug}`}
+                  style={{ display: 'flex', alignItems: 'center', flex: 1, minWidth: 0, textDecoration: 'none', color: 'inherit', padding: 'var(--space-4) var(--space-4)', gap: 'var(--space-4)' }}
                 >
-                  {CHAPTER_ICONS[idx % CHAPTER_ICONS.length]}
-                </div>
-                <span className={styles.chapterRowName}>{chapter.name}</span>
-                <div className={styles.chapterRowStats}>
-                  {Object.entries(counts).map(([year, count]) => (
-                    <span key={year} className={styles.chapterRowStat}>
-                      <span className={styles.chapterRowStatYear}>{year}:</span>{' '}
-                      <span className={styles.chapterRowStatCount}>{count} Qs</span>
-                      <span className={styles.chapterRowStatSep}>|</span>
-                    </span>
-                  ))}
-                </div>
-                <span className={styles.chapterRowTotal}>
-                  &gt;{totalQ} Qs
-                </span>
-                <span className={styles.chapterRowArrow}>›</span>
-              </Link>
+                  <div
+                    className={styles.chapterRowIcon}
+                    style={{ background: subject.bgColor }}
+                  >
+                    {CHAPTER_ICONS[idx % CHAPTER_ICONS.length]}
+                  </div>
+                  <span className={styles.chapterRowName}>{chapter.name}</span>
+                  <div className={styles.chapterRowStats}>
+                    {Object.entries(counts).map(([year, count]) => (
+                      <span key={year} className={styles.chapterRowStat}>
+                        <span className={styles.chapterRowStatYear}>{year}:</span>{' '}
+                        <span className={styles.chapterRowStatCount}>{count} Qs</span>
+                        <span className={styles.chapterRowStatSep}>|</span>
+                      </span>
+                    ))}
+                  </div>
+                  <span className={styles.chapterRowTotal}>
+                    &gt;{totalQ} Qs
+                  </span>
+                </Link>
+                <Link
+                  href={`/practice/${subjectSlug}/${chapter.slug}?study=true`}
+                  className="btn btn-secondary btn-sm"
+                  style={{ flexShrink: 0, marginLeft: '8px', marginRight: '16px', zIndex: 2, whiteSpace: 'nowrap' }}
+                  title="Study with AI before practicing"
+                >
+                  📚 Study with AI
+                </Link>
+                <Link
+                  href={`/practice/${subjectSlug}/${chapter.slug}`}
+                  className={styles.chapterRowArrow}
+                  style={{ textDecoration: 'none', flexShrink: 0 }}
+                >
+                  ›
+                </Link>
+              </div>
             );
           })}
         </div>
