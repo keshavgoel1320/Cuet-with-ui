@@ -10,6 +10,8 @@ import Link from 'next/link';
 import { useSearchParams, useRouter, usePathname } from 'next/navigation';
 import type { Subject, Chapter } from '@/lib/constants';
 import styles from './chapter.module.css';
+import katex from 'katex';
+import 'katex/dist/katex.min.css';
 
 import { getQuestionsByChapter } from '@/lib/mcq-questions-data';
 
@@ -21,8 +23,29 @@ interface MiniChatMessage {
 }
 
 /* ── Simple markdown renderer ─────────────────────────── */
+function renderInlineMarkdown(md: string): string {
+  let html = md.replace(/\$\$([\s\S]+?)\$\$/g, (_m, math) => {
+    try { return katex.renderToString(math, { displayMode: true, throwOnError: false }); } catch (e) { return `$$${math}$$`; }
+  });
+  html = html.replace(/\$([^$\n]+?)\$/g, (_m, math) => {
+    try { return katex.renderToString(math, { displayMode: false, throwOnError: false }); } catch (e) { return `$${math}$`; }
+  });
+
+  return html
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/\*(.+?)\*/g, '<em>$1</em>')
+    .replace(/`([^`]+)`/g, '<code>$1</code>');
+}
+
 function renderMarkdown(md: string): string {
-  return md
+  let html = md.replace(/\$\$([\s\S]+?)\$\$/g, (_m, math) => {
+    try { return katex.renderToString(math, { displayMode: true, throwOnError: false }); } catch (e) { return `$$${math}$$`; }
+  });
+  html = html.replace(/\$([^$\n]+?)\$/g, (_m, math) => {
+    try { return katex.renderToString(math, { displayMode: false, throwOnError: false }); } catch (e) { return `$${math}$`; }
+  });
+
+  return html
     .replace(/^### (.+)$/gm, '<h4>$1</h4>')
     .replace(/^## (.+)$/gm, '<h3>$1</h3>')
     .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
@@ -489,7 +512,10 @@ Format EACH question EXACTLY like this:
               ? `AI Question ${currentIdx - allQuestions.length + 1} of ${questions.length - allQuestions.length}`
               : `Q${currentIdx + 1} of ${allQuestions.length}`}
           </div>
-          <div className={styles.questionText}>{currentQ.questionText}</div>
+          <div 
+            className={styles.questionText} 
+            dangerouslySetInnerHTML={{ __html: renderMarkdown(currentQ.questionText) }} 
+          />
 
           {/* Options */}
           <div className={styles.options} id="options-list">
@@ -505,7 +531,10 @@ Format EACH question EXACTLY like this:
                    isRevealed && selectedOption === idx ? '✗' :
                    OPTION_LABELS[idx]}
                 </span>
-                <span className={styles.optionText}>{option}</span>
+                <span 
+                  className={styles.optionText} 
+                  dangerouslySetInnerHTML={{ __html: renderInlineMarkdown(option) }} 
+                />
               </button>
             ))}
           </div>

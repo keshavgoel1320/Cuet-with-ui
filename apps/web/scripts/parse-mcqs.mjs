@@ -11,7 +11,13 @@ const OUT_FILE = path.join(__dirname, '../src/lib/mcq-questions-data.ts');
 const SUBJECT_FILES = [
   { slug: 'accounts', file: 'Accounts.md' },
   { slug: 'economics', file: 'eco.md' },
-  { slug: 'bst', file: 'bst .md' }
+  { slug: 'bst', file: 'bst .md' },
+  { slug: 'maths', file: 'maths/Chapter1_Algebra.md' },
+  { slug: 'maths', file: 'maths/Chapter2_Calculus.md' },
+  { slug: 'maths', file: 'maths/Chapter3_Integration.md' },
+  { slug: 'maths', file: 'maths/Chapter4_DifferentialEquations.md' },
+  { slug: 'maths', file: 'maths/Chapter5_Probability.md' },
+  { slug: 'maths', file: 'maths/Chapter6_LinearProgramming.md' }
 ];
 
 // Keywords to map questions to chapters roughly
@@ -59,14 +65,76 @@ const CHAPTER_KEYWORDS = {
     'financial-markets': ['financial market', 'money market', 'capital market', 'primary market', 'secondary market', 'sebi', 'stock exchange'],
     'marketing-management': ['marketing', 'marketing mix', 'product', 'price', 'place', 'promotion', 'branding', 'packaging', 'advertising', 'sales promotion', 'personal selling'],
     'consumer-protection': ['consumer', 'cpa', 'consumer protection', 'redressal', 'district forum', 'state commission', 'national commission', 'rights of consumer']
+  },
+  maths: {
+    'relations-functions': ['relation', 'function', 'domain', 'range', 'equivalence', 'injective', 'surjective'],
+    'inverse-trig': ['inverse trigonometric', 'arcsin', 'arccos', 'arctan', 'principal value'],
+    'matrices': ['matrix', 'matrices', 'transpose', 'symmetric', 'skew-symmetric', 'order of a matrix', 'singular'],
+    'determinants': ['determinant', 'adjoint', 'inverse of a matrix', 'system of linear equations', 'singular', 'cramer'],
+    'continuity-differentiability': ['continuous', 'continuity', 'differentiable', 'differentiability', 'derivative', 'chain rule', 'rolle', 'mean value theorem', 'limit'],
+    'application-derivatives': ['tangent', 'normal', 'increasing function', 'decreasing function', 'maxima', 'minima', 'rate of change', 'optimization'],
+    'integrals': ['integral', 'integrate', 'indefinite integral', 'definite integral', 'substitution', 'partial fractions', 'by parts'],
+    'application-integrals': ['area under the curve', 'area bounded', 'area between two curves'],
+    'differential-equations': ['differential equation', 'order', 'degree', 'variable separable', 'homogeneous differential', 'linear differential', 'integrating factor'],
+    'linear-programming': ['linear programming', 'objective function', 'feasible region', 'corner point', 'optimal solution', 'constraints', 'maximize', 'minimize'],
+    'probability': ['probability', 'conditional probability', 'bayes', 'independent events', 'random variable', 'probability distribution', 'binomial distribution', 'mutually exclusive']
   }
 };
 
-function parseMarkdown(content) {
+function parseMarkdown(content, subjectSlug) {
   const questions = [];
-  const segments = content.split(/## Q\d+/i).filter(s => s.trim());
+  const segments = content.split(/## Q\.?\d+/i).filter(s => s.trim());
 
   for (const segment of segments) {
+    if (subjectSlug === 'maths') {
+      const parts = segment.split(/\*\*Correct Answer:\*\*/i);
+      if (parts.length < 2) continue;
+      
+      const qAndOptions = parts[0].trim();
+      const answerAndSolution = parts[1].split(/\*\*Solution:\*\*/i);
+      if (answerAndSolution.length < 2) continue;
+      
+      const correctStr = answerAndSolution[0].trim();
+      const solutionText = answerAndSolution[1].trim();
+      
+      const optionsMatch = qAndOptions.match(/\n\s*-\s*\([a-z]\)/i) || qAndOptions.match(/\n\s*-\s*/i);
+      if (!optionsMatch) continue;
+      
+      const optionsIndex = qAndOptions.indexOf(optionsMatch[0]);
+      let questionText = qAndOptions.substring(0, optionsIndex).trim();
+      
+      if (questionText.startsWith('**') && questionText.endsWith('**')) {
+        questionText = questionText.substring(2, questionText.length - 2).trim();
+      }
+      
+      const optionsText = qAndOptions.substring(optionsIndex).trim();
+      const optionsLines = optionsText.split('\n').filter(l => l.trim().length > 0);
+      const options = optionsLines.map(line => line.replace(/^-\s*\([a-z]\)\s*/i, '').replace(/^-\s*/, '').trim());
+      
+      if (options.length < 2) continue;
+      
+      let correctOptionIdx = 0;
+      let match = correctStr.match(/^\(([a-d])\)/i);
+      if (match) {
+        correctOptionIdx = match[1].toLowerCase().charCodeAt(0) - 97;
+      } else {
+        const cleanedCorrectStr = correctStr.replace(/^\(([a-d])\)\s*/i, '').trim().toLowerCase();
+        const idx = options.findIndex(o => o.toLowerCase().includes(cleanedCorrectStr) || cleanedCorrectStr.includes(o.toLowerCase()));
+        if (idx !== -1) correctOptionIdx = idx;
+      }
+      
+      questions.push({
+        id: Math.random().toString(36).substring(2, 10),
+        questionText,
+        options,
+        correctOption: correctOptionIdx,
+        solutionText,
+        source: 'Practice Questions',
+        difficulty: 'medium',
+      });
+      continue;
+    }
+
     const qMatch = segment.match(/\*\*Question:\*\*\s*([\s\S]*?)(?=\*\*Options:\*\*)/i);
     const oMatch = segment.match(/\*\*Options:\*\*\s*([\s\S]*?)(?=\*\*Correct Option:\*\*)/i);
     const cMatch = segment.match(/\*\*Correct Option:\*\*\s*([\s\S]*?)(?=\*\*Reasoning:\*\*)/i);
@@ -160,18 +228,24 @@ async function main() {
       if (fs.existsSync(filePath)) {
         console.log(`Parsing ${file}...`);
         const content = fs.readFileSync(filePath, 'utf-8');
-        const questions = parseMarkdown(content);
+        const questions = parseMarkdown(content, slug);
         console.log(`Found ${questions.length} valid questions for ${slug}`);
         
         const grouped = assignToChapters(questions, slug);
-        result[slug] = grouped;
+        if (!result[slug]) {
+          result[slug] = {};
+        }
+        for (const [chap, qs] of Object.entries(grouped)) {
+          if (!result[slug][chap]) result[slug][chap] = [];
+          result[slug][chap].push(...qs);
+        }
       } else {
         console.log(`File not found: ${filePath}`);
-        result[slug] = {};
+        if (!result[slug]) result[slug] = {};
       }
     } catch (e) {
       console.error(`Error parsing ${file}:`, e);
-      result[slug] = {};
+      if (!result[slug]) result[slug] = {};
     }
   }
 
