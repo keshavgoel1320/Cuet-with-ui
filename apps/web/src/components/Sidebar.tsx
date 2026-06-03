@@ -12,6 +12,7 @@ import { NAV_ITEMS, SUBJECTS } from '@/lib/constants';
 import { useSidebarStore, useThemeStore } from '@/lib/store';
 import { useChatStore } from '@/lib/chat-store';
 import { useUser } from '@/hooks/useUser';
+import Image from 'next/image';
 import styles from './Sidebar.module.css';
 
 /** Format relative time like "2h ago", "Yesterday", etc. */
@@ -119,7 +120,7 @@ export default function Sidebar() {
         >
           ☰
         </button>
-        <span className={styles.mobileTitle}>CUET Prep</span>
+        <span className={styles.mobileTitle}>Book Buddy</span>
       </div>
 
       {/* Overlay for mobile */}
@@ -137,12 +138,13 @@ export default function Sidebar() {
       >
         {/* Brand */}
         <Link href="/" className={styles.brand} onClick={handleLinkClick}>
-          <div className={styles.brandLogo}>🎓</div>
-          <div className={styles.brandText}>
-            <span className={styles.brandName}>CUET Prep</span>
-            <span className={styles.brandSub}>Practice • AI • Analytics</span>
+          <div className={styles.brandLogo}>
+            <Image src="/icons/book-buddy-logo.png" alt="Book Buddy" width={36} height={36} style={{ borderRadius: 'var(--radius-md)' }} />
           </div>
-          <span className={styles.examTag}>UG 2026</span>
+          <div className={styles.brandText}>
+            <span className={styles.brandName}>Book Buddy</span>
+            <span className={styles.brandSub}>Practice with AI</span>
+          </div>
         </Link>
 
         {/* Navigation */}

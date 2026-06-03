@@ -62,7 +62,7 @@ export default function HomeClient({ stats, isLoggedIn, targetYear }: { stats: a
       >
         <div className={styles.countdownGlow} />
         <div className={styles.countdownContent}>
-          <span className={styles.countdownLabel}>⏳ CUET {targetYear} Exam Countdown</span>
+          <span className={styles.countdownLabel}>⏳ {targetYear} Exam Countdown</span>
           <div className={styles.countdownCenter}>
             <span className={styles.countdownValue}>{countdown.months}</span>
             <span className={styles.countdownUnitLabel}>months left</span>
@@ -89,12 +89,12 @@ export default function HomeClient({ stats, isLoggedIn, targetYear }: { stats: a
       >
         <motion.div className={styles.greetingLeft} variants={fadeUp}>
           <h1 className={styles.greetingTitle}>Hey, Student! 👋</h1>
-          <p className={styles.greetingSubtitle}>Let&apos;s crush your CUET prep today</p>
+          <p className={styles.greetingSubtitle}>Let&apos;s crush your prep today</p>
         </motion.div>
 
         <motion.div className={styles.greetingRight} variants={fadeUp}>
           <span className={styles.examBadge}>
-            🎓 {EXAM_INFO.name} {targetYear}
+            🎓 Book Buddy
           </span>
         </motion.div>
       </motion.section>

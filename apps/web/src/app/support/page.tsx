@@ -3,8 +3,8 @@ import SupportForm from './SupportForm';
 import styles from './support.module.css';
 
 export const metadata: Metadata = {
-  title: 'Support & Feedback | CUET Prep',
-  description: 'Need help or want to share feedback? Contact the CUET Prep team.',
+  title: 'Support & Feedback | Book Buddy',
+  description: 'Need help or want to share feedback? Contact the Book Buddy team.',
 };
 
 export default function SupportPage() {

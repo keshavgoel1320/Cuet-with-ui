@@ -8,8 +8,8 @@ services:
     build:
       context: ./apps/web
       dockerfile: Dockerfile
-    ports:
-      - "3000:3000"
+    expose:
+      - "3000"
     env_file:
       - ./apps/web/.env
     environment:
@@ -24,8 +24,8 @@ services:
     build:
       context: ./apps/api
       dockerfile: Dockerfile
-    ports:
-      - "8001:8001"
+    expose:
+      - "8001"
     env_file:
       - ./apps/api/.env
     volumes:

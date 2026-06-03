@@ -1,7 +1,7 @@
 import styles from './analytics.module.css';
 
 export const metadata = {
-  title: 'Analytics — CUET Prep',
+  title: 'Analytics — Book Buddy',
   description: 'Track your preparation progress, accuracy, and identify weak areas.',
 };
 

@@ -20,10 +20,10 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps) {
   const { subject: subjectSlug } = await params;
   const subject = SUBJECTS.find((s) => s.slug === subjectSlug);
-  if (!subject) return { title: 'Not Found — CUET Prep' };
+  if (!subject) return { title: 'Not Found — Book Buddy' };
   return {
-    title: `${subject.name} Practice Questions — CUET Prep`,
-    description: `Practice ${subject.name} chapter-wise previous year questions for CUET UG exam preparation.`,
+    title: `${subject.name} Practice Questions — Book Buddy`,
+    description: `Practice ${subject.name} chapter-wise previous year questions for exam preparation.`,
   };
 }
 

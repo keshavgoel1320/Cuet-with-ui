@@ -3,8 +3,8 @@ import { SUBJECTS } from '@/lib/constants';
 import styles from './practice.module.css';
 
 export const metadata = {
-  title: 'Practice — CUET Prep',
-  description: 'Browse CUET subjects and chapters to practice previous year questions.',
+  title: 'Practice — Book Buddy',
+  description: 'Browse subjects and chapters to practice previous year questions.',
 };
 
 export default function PracticePage() {

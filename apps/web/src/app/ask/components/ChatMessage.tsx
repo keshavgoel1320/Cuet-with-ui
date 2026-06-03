@@ -102,7 +102,7 @@ export default function ChatMessage({ message, renderMarkdown, allMessages, mess
 
   // Strip the trailing "Sources: #uuid, #uuid, ..." line the LLM appends
   const cleanContent = (text: string) =>
-    text.replace(/\n*\*{0,2}Sources:?\*{0,2}\s*#.*/si, '').trimEnd();
+    text.replace(/\n*\*{0,2}Sources:?\*{0,2}\s*#[\s\S]*/i, '').trimEnd();
 
   return (
     <div className={`${styles.messageRow} ${styles.messageRowAssistant}`} id={`msg-${message.id}`}>

@@ -29,6 +29,19 @@ from vectorstore import build_bm25_index, build_faiss_index, create_embeddings
 from math_validator import validate_and_correct_math
 
 
+def _is_ncert_source(book_slug: str) -> bool:
+    """Return True if the book_slug belongs to an NCERT textbook artifact.
+
+    NCERT artifacts have slugs like 'economics_ncert__leec101',
+    'accounts_ncert__leac201', 'bst_ncert__lebs103', etc.
+    Notes artifacts start with '11th_' or '12th_'.
+
+    Images from NCERT sources are decorative/page-furniture and should
+    NOT be shown alongside answers.
+    """
+    return "_ncert__" in book_slug
+
+
 ANSWER_PROMPT = """
 You are a high-precision CUET exam preparation assistant for Class 11 and 12 NCERT subjects
 including Economics, Accountancy, Mathematics, and Business Studies.
@@ -598,9 +611,11 @@ class RAGEngine:
         # Simplified confidence for summaries (coverage-based)
         confidence = min(0.95, 0.5 + len(docs) * 0.025)
 
-        # Optionally append figures found in the chunks
+        # Optionally append figures found in the chunks (skip NCERT sources)
         added_images = set()
         for chunk in chunks:
+            if _is_ncert_source(chunk.book_slug):
+                continue
             for el in chunk.elements:
                 if el.get('type') in ('image', 'figure'):
                     img_path = el.get('relative_file_path') or el.get('file_path')
@@ -668,9 +683,11 @@ class RAGEngine:
         # Simplified confidence for generation tasks
         confidence = min(0.95, 0.5 + len(docs) * 0.025)
 
-        # Optionally append figures found in the chunks
+        # Optionally append figures found in the chunks (skip NCERT sources)
         added_images = set()
         for chunk in chunks:
+            if _is_ncert_source(chunk.book_slug):
+                continue
             for el in chunk.elements:
                 if el.get('type') in ('image', 'figure'):
                     img_path = el.get('relative_file_path') or el.get('file_path')
@@ -839,10 +856,12 @@ class RAGEngine:
             for chunk in best_candidate.chunks[:3]:
                 cited_chunk_ids.add(chunk.chunk_id)
 
-        # Collect and deduplicate figures from cited chunks
+        # Collect and deduplicate figures from cited chunks (skip NCERT sources)
         seen_figures: set[str] = set()
         for chunk in best_candidate.chunks:
             if chunk.chunk_id not in cited_chunk_ids:
+                continue
+            if _is_ncert_source(chunk.book_slug):
                 continue
             for el in chunk.elements:
                 if el.get('type') not in ('image', 'figure'):
@@ -1073,6 +1092,8 @@ class RAGEngine:
         figure_tokens: list[str] = []
         for chunk in chunks:
             if chunk.chunk_id not in cited_chunk_ids:
+                continue
+            if _is_ncert_source(chunk.book_slug):
                 continue
             for el in chunk.elements:
                 if el.get('type') not in ('image', 'figure'):
