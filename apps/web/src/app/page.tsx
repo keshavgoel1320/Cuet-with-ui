@@ -11,7 +11,8 @@ export default async function HomePage() {
     dailyProgress: 0, // questions solved today
   };
 
-  let targetYear = 2026;
+  const now = new Date();
+  let targetYear = now.getMonth() >= 4 ? now.getFullYear() + 1 : now.getFullYear(); // After May → next year
 
   if (session?.user?.id) {
     const user = await prisma.user.findUnique({
