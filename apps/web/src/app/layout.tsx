@@ -5,6 +5,7 @@ import ThemeProvider from '@/components/ThemeProvider';
 import AuthProvider from '@/components/AuthProvider';
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://bookbuddy.pepperlabsai.com'),
   title: 'Book Buddy — Practice with AI',
   description:
     'Chapter-wise practice questions, AI-powered NCERT explanations, and analytics for entrance exam preparation. Free, fast, and built for serious aspirants.',
