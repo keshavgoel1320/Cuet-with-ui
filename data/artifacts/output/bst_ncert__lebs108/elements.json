@@ -1,0 +1,134 @@
+{
+  "figure_fbe8094f": {
+    "elem_id": "figure_fbe8094f",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_fbe8094f.png"
+  },
+  "figure_80b401a4": {
+    "elem_id": "figure_80b401a4",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**CONTROLLING**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_80b401a4.png"
+  },
+  "figure_4fb23ad9": {
+    "elem_id": "figure_4fb23ad9",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**CONTROLLING**",
+    "section": null,
+    "subsection": "**Meaning of Controlling**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_4fb23ad9.png"
+  },
+  "table_09580341": {
+    "elem_id": "table_09580341",
+    "type": "table",
+    "page": 1,
+    "chapter": "**CONTROLLING**",
+    "section": null,
+    "subsection": "**Meaning of Controlling**",
+    "raw_content": "| Production     | Marketing                     | Human Resource<br>Management | Finance and<br>Accounting |\n|----------------|-------------------------------|------------------------------|---------------------------|\n| Quantity       | Sales volume                  | Labour relations             | Capital expenditures      |\n| Quality        | Sales expense                 | Labour turnover              | Inventories               |\n| Cost           | Advertising<br>expenditures   | Labour absenteeism           | Flow of capital           |\n| Individual job | Individual                    |                              | Liquidity                 |\n| Performance    | Sales-person's<br>performance |                              |                           |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_7e0c5d76": {
+    "elem_id": "figure_7e0c5d76",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**CONTROLLING**",
+    "section": null,
+    "subsection": "**Meaning of Controlling**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_7e0c5d76.png"
+  },
+  "figure_2ee83939": {
+    "elem_id": "figure_2ee83939",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**CONTROLLING**",
+    "section": null,
+    "subsection": "**Meaning of Controlling**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_2ee83939.png"
+  },
+  "table_eb4b8ab0": {
+    "elem_id": "table_eb4b8ab0",
+    "type": "table",
+    "page": 1,
+    "chapter": "**CONTROLLING**",
+    "section": null,
+    "subsection": "**Meaning of Controlling**",
+    "raw_content": "| Causes of deviation                         | Corrective action to be taken                                                  |\n|---------------------------------------------|--------------------------------------------------------------------------------|\n| 1. Defective material                       | Change the quality specification for the material<br>used                      |\n| 2. Defective machinery                      | Repair the existing machine or replace the machine if<br>it cannot be repaired |\n| 3. Obsolete machinery                       | Undertake technological upgradation of machinery                               |\n| 4. Defective process                        | Modify the existing process                                                    |\n| 5. Defective physical<br>conditions of work | Improve the physical conditions of work                                        |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_75d5765d": {
+    "elem_id": "figure_75d5765d",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Techniques of**",
+    "section": null,
+    "subsection": "**Traditional Techniques**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_75d5765d.png"
+  },
+  "formula_19bac777": {
+    "elem_id": "formula_19bac777",
+    "type": "formula",
+    "page": 1,
+    "chapter": "**Techniques of**",
+    "section": null,
+    "subsection": "**Modern Techniques**",
+    "raw_content": "$$RoI = \\frac{Net Income}{Sales} \\frac{Sales}{Total Investment}$$",
+    "caption": null,
+    "file_path": null
+  },
+  "table_a5dd1a94": {
+    "elem_id": "table_a5dd1a94",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Techniques of**",
+    "section": null,
+    "subsection": "**Responsibility Accounting**",
+    "raw_content": "| Type of Ratio | Examples                   |  |\n|---------------|----------------------------|--|\n| Liquidity     | Current Ratio              |  |\n|               | Quick Ratio                |  |\n| Solvency      | Debt-Equity Ratio          |  |\n|               | Proprietary Ratio          |  |\n|               | Interest Coverage Ratio    |  |\n| Profitability | Gross Profit Ratio         |  |\n|               | Net Profit Ratio           |  |\n|               | Return on Capital Employed |  |\n| Turnover      | Inventory Turnover Ratio   |  |\n|               | Stock Turnover Ratio       |  |\n|               | Debtors Turnover Ratio     |  |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_54e8db6f": {
+    "elem_id": "figure_54e8db6f",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Notes**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_54e8db6f.png"
+  },
+  "figure_38515f32": {
+    "elem_id": "figure_38515f32",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Notes**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_38515f32.png"
+  }
+}

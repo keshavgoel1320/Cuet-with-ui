@@ -1,0 +1,2503 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Chapter 2",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          44.15625,
+          63.66650390625
+        ],
+        [
+          159.5955047607422,
+          63.66650390625
+        ],
+        [
+          159.5955047607422,
+          103.676513671875
+        ],
+        [
+          44.15625,
+          103.676513671875
+        ]
+      ]
+    },
+    {
+      "title": "Theory of\nConsumer Behaviour",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          198.0,
+          109.6240234375
+        ],
+        [
+          434.3238525390625,
+          109.6240234375
+        ],
+        [
+          434.3238525390625,
+          170.9521484375
+        ],
+        [
+          198.0,
+          170.9521484375
+        ]
+      ]
+    },
+    {
+      "title": "Preliminary Notations and Assumptions",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          205.875,
+          377.55126953125
+        ],
+        [
+          425.0411682128906,
+          377.55126953125
+        ],
+        [
+          425.0411682128906,
+          390.4431457519531
+        ],
+        [
+          205.875,
+          390.4431457519531
+        ]
+      ]
+    },
+    {
+      "title": "2.1 UTILITY",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          207.6001739501953,
+          557.70263671875
+        ],
+        [
+          274.32366943359375,
+          557.70263671875
+        ],
+        [
+          274.32366943359375,
+          571.7926330566406
+        ],
+        [
+          207.6001739501953,
+          571.7926330566406
+        ]
+      ]
+    },
+    {
+      "title": "2.1.1 Cardinal Utility Analysis",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          39.9375,
+          135.6884765625
+        ],
+        [
+          206.87911987304688,
+          135.6884765625
+        ],
+        [
+          206.87911987304688,
+          148.0426025390625
+        ],
+        [
+          39.9375,
+          148.0426025390625
+        ]
+      ]
+    },
+    {
+      "title": "Measures of Utility",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          40.21875,
+          207.7490234375
+        ],
+        [
+          146.87977600097656,
+          207.7490234375
+        ],
+        [
+          146.87977600097656,
+          219.692626953125
+        ],
+        [
+          40.21875,
+          219.692626953125
+        ]
+      ]
+    },
+    {
+      "title": "Derivation of Demand Curve in the Case of a Single Commodity (Law of\nDiminishing Marginal Utility)",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          136.125,
+          335.0048828125
+        ],
+        [
+          534.375,
+          335.0048828125
+        ],
+        [
+          534.375,
+          358.89251708984375
+        ],
+        [
+          136.125,
+          358.89251708984375
+        ]
+      ]
+    },
+    {
+      "title": "2.1.2 Ordinal Utility Analysis",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          41.0625,
+          147.9541015625
+        ],
+        [
+          202.08114624023438,
+          147.9541015625
+        ],
+        [
+          202.08114624023438,
+          160.7625732421875
+        ],
+        [
+          41.0625,
+          160.7625732421875
+        ]
+      ]
+    },
+    {
+      "title": "Shape of an Indifference Curve",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          137.25,
+          325.8056640625
+        ],
+        [
+          315.0,
+          325.8056640625
+        ],
+        [
+          315.0,
+          337.5336608886719
+        ],
+        [
+          137.25,
+          337.5336608886719
+        ]
+      ]
+    },
+    {
+      "title": "Monotonic Preferences",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          59.90625,
+          77.04345703125
+        ],
+        [
+          175.4540252685547,
+          77.04345703125
+        ],
+        [
+          175.4540252685547,
+          87.71441650390625
+        ],
+        [
+          59.90625,
+          87.71441650390625
+        ]
+      ]
+    },
+    {
+      "title": "Indifference Map",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          41.0625,
+          319.28955078125
+        ],
+        [
+          137.8125,
+          319.28955078125
+        ],
+        [
+          137.8125,
+          330.8138732910156
+        ],
+        [
+          41.0625,
+          330.8138732910156
+        ]
+      ]
+    },
+    {
+      "title": "Features of Indifference Curve",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          41.0625,
+          492.15399169921875
+        ],
+        [
+          213.83978271484375,
+          492.15399169921875
+        ],
+        [
+          213.83978271484375,
+          502.65399169921875
+        ],
+        [
+          41.0625,
+          502.65399169921875
+        ]
+      ]
+    },
+    {
+      "title": "1. Indifference curve slopes\ndownwards from left to right:",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          39.375,
+          506.7236328125
+        ],
+        [
+          244.56021118164062,
+          506.7236328125
+        ],
+        [
+          244.56021118164062,
+          531.0838012695312
+        ],
+        [
+          39.375,
+          531.0838012695312
+        ]
+      ]
+    },
+    {
+      "title": "2.Higher indifference curve gives greater level of utility:",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          137.25,
+          64.77783203125
+        ],
+        [
+          443.27960205078125,
+          64.77783203125
+        ],
+        [
+          443.27960205078125,
+          76.042724609375
+        ],
+        [
+          137.25,
+          76.042724609375
+        ]
+      ]
+    },
+    {
+      "title": "3.Two indifference curves never intersect each other:",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          138.0,
+          504.80712890625
+        ],
+        [
+          429.8399353027344,
+          504.80712890625
+        ],
+        [
+          429.8399353027344,
+          515.4826354980469
+        ],
+        [
+          138.0,
+          515.4826354980469
+        ]
+      ]
+    },
+    {
+      "title": "2.2 THE CONSUMER'S BUDGET",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          41.0625,
+          154.0869140625
+        ],
+        [
+          210.4827880859375,
+          154.0869140625
+        ],
+        [
+          210.4827880859375,
+          168.1121826171875
+        ],
+        [
+          41.0625,
+          168.1121826171875
+        ]
+      ]
+    },
+    {
+      "title": "2.2.1 Budget Set and Budget Line",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          40.5,
+          276.7431640625
+        ],
+        [
+          225.36080932617188,
+          276.7431640625
+        ],
+        [
+          225.36080932617188,
+          289.40283203125
+        ],
+        [
+          40.5,
+          289.40283203125
+        ]
+      ]
+    },
+    {
+      "title": "EXAMPLE 2.1",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          42.1875,
+          526.27197265625
+        ],
+        [
+          193.20008850097656,
+          526.27197265625
+        ],
+        [
+          193.20008850097656,
+          538.2836608886719
+        ],
+        [
+          42.1875,
+          538.2836608886719
+        ]
+      ]
+    },
+    {
+      "title": "Price Ratio and the Slope of the Budget Line",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          138.0,
+          452.67822265625
+        ],
+        [
+          387.8398132324219,
+          452.67822265625
+        ],
+        [
+          387.8398132324219,
+          464.2538757324219
+        ],
+        [
+          138.0,
+          464.2538757324219
+        ]
+      ]
+    },
+    {
+      "title": "Derivation of the Slope of the\nBudget Line",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          50.625,
+          80.10986328125
+        ],
+        [
+          228.375,
+          80.10986328125
+        ],
+        [
+          228.375,
+          105.80267333984375
+        ],
+        [
+          50.625,
+          105.80267333984375
+        ]
+      ]
+    },
+    {
+      "title": "2.2.2 Changes in the Budget Set",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          40.5,
+          468.01025390625
+        ],
+        [
+          218.1600341796875,
+          468.01025390625
+        ],
+        [
+          218.1600341796875,
+          479.4836730957031
+        ],
+        [
+          40.5,
+          479.4836730957031
+        ]
+      ]
+    },
+    {
+      "title": "2.3 OPTIMAL CHOICE OF THE CONSUMER",
+      "heading_level": null,
+      "page_id": 11,
+      "polygon": [
+        [
+          40.5,
+          266.0107421875
+        ],
+        [
+          266.8833923339844,
+          266.0107421875
+        ],
+        [
+          266.8833923339844,
+          279.95306396484375
+        ],
+        [
+          40.5,
+          279.95306396484375
+        ]
+      ]
+    },
+    {
+      "title": "Equality of the Marginal Rate of Substitution and the Ratio of\nthe Prices",
+      "heading_level": null,
+      "page_id": 11,
+      "polygon": [
+        [
+          50.625,
+          436.57958984375
+        ],
+        [
+          397.125,
+          436.57958984375
+        ],
+        [
+          397.125,
+          461.4836730957031
+        ],
+        [
+          50.625,
+          461.4836730957031
+        ]
+      ]
+    },
+    {
+      "title": "2.4 DEMAND",
+      "heading_level": null,
+      "page_id": 13,
+      "polygon": [
+        [
+          41.0625,
+          64.77783203125
+        ],
+        [
+          112.56280517578125,
+          64.77783203125
+        ],
+        [
+          112.56280517578125,
+          78.59210205078125
+        ],
+        [
+          41.0625,
+          78.59210205078125
+        ]
+      ]
+    },
+    {
+      "title": "2.4.1 Demand Curve and the Law of\nDemand",
+      "heading_level": null,
+      "page_id": 13,
+      "polygon": [
+        [
+          39.9375,
+          271.376953125
+        ],
+        [
+          240.1875,
+          271.376953125
+        ],
+        [
+          240.1875,
+          295.642333984375
+        ],
+        [
+          39.9375,
+          295.642333984375
+        ]
+      ]
+    },
+    {
+      "title": "Functions",
+      "heading_level": null,
+      "page_id": 13,
+      "polygon": [
+        [
+          55.40625,
+          455.74462890625
+        ],
+        [
+          111.84001159667969,
+          455.74462890625
+        ],
+        [
+          111.84001159667969,
+          467.7236633300781
+        ],
+        [
+          55.40625,
+          467.7236633300781
+        ]
+      ]
+    },
+    {
+      "title": "EXAMPLE 1",
+      "heading_level": null,
+      "page_id": 13,
+      "polygon": [
+        [
+          54.84375,
+          578.40087890625
+        ],
+        [
+          196.79998779296875,
+          578.40087890625
+        ],
+        [
+          196.79998779296875,
+          589.6437072753906
+        ],
+        [
+          54.84375,
+          589.6437072753906
+        ]
+      ]
+    },
+    {
+      "title": "EXAMPLE 2",
+      "heading_level": null,
+      "page_id": 13,
+      "polygon": [
+        [
+          56.40000915527344,
+          667.32666015625
+        ],
+        [
+          196.79998779296875,
+          667.32666015625
+        ],
+        [
+          196.79998779296875,
+          678.4436569213867
+        ],
+        [
+          56.40000915527344,
+          678.4436569213867
+        ]
+      ]
+    },
+    {
+      "title": "Graphical Representation of a Function",
+      "heading_level": null,
+      "page_id": 14,
+      "polygon": [
+        [
+          147.375,
+          236.8798828125
+        ],
+        [
+          366.4795227050781,
+          236.8798828125
+        ],
+        [
+          366.4795227050781,
+          248.363525390625
+        ],
+        [
+          147.375,
+          248.363525390625
+        ]
+      ]
+    },
+    {
+      "title": "2.4.2 Deriving a Demand Curve from Indifference Curves and Budget\nConstraints",
+      "heading_level": null,
+      "page_id": 15,
+      "polygon": [
+        [
+          39.375,
+          215.79833984375
+        ],
+        [
+          437.9980163574219,
+          215.79833984375
+        ],
+        [
+          437.9980163574219,
+          240.2025146484375
+        ],
+        [
+          39.375,
+          240.2025146484375
+        ]
+      ]
+    },
+    {
+      "title": "Linear Demand",
+      "heading_level": null,
+      "page_id": 16,
+      "polygon": [
+        [
+          137.25,
+          170.9521484375
+        ],
+        [
+          225.0,
+          170.9521484375
+        ],
+        [
+          225.0,
+          182.49267578125
+        ],
+        [
+          137.25,
+          182.49267578125
+        ]
+      ]
+    },
+    {
+      "title": "2.4.3 Normal and Inferior Goods",
+      "heading_level": null,
+      "page_id": 16,
+      "polygon": [
+        [
+          137.8125,
+          391.35009765625
+        ],
+        [
+          315.1199645996094,
+          391.35009765625
+        ],
+        [
+          315.1199645996094,
+          404.84368896484375
+        ],
+        [
+          137.8125,
+          404.84368896484375
+        ]
+      ]
+    },
+    {
+      "title": "2.4.4 Substitutes and Complements",
+      "heading_level": null,
+      "page_id": 17,
+      "polygon": [
+        [
+          39.9375,
+          160.986328125
+        ],
+        [
+          236.15936279296875,
+          160.986328125
+        ],
+        [
+          236.15936279296875,
+          173.2425537109375
+        ],
+        [
+          39.9375,
+          173.2425537109375
+        ]
+      ]
+    },
+    {
+      "title": "2.4.5 Shifts in the Demand Curve",
+      "heading_level": null,
+      "page_id": 17,
+      "polygon": [
+        [
+          39.9375,
+          412.81494140625
+        ],
+        [
+          224.8805694580078,
+          412.81494140625
+        ],
+        [
+          224.8805694580078,
+          424.5223693847656
+        ],
+        [
+          39.9375,
+          424.5223693847656
+        ]
+      ]
+    },
+    {
+      "title": "2.4.6 Movements along the Demand Curve and Shifts in the\nDemand Curve",
+      "heading_level": null,
+      "page_id": 18,
+      "polygon": [
+        [
+          137.25,
+          303.86358642578125
+        ],
+        [
+          470.8810119628906,
+          303.86358642578125
+        ],
+        [
+          470.8810119628906,
+          327.0835876464844
+        ],
+        [
+          137.25,
+          327.0835876464844
+        ]
+      ]
+    },
+    {
+      "title": "2.5 MARKET DEMAND",
+      "heading_level": null,
+      "page_id": 18,
+      "polygon": [
+        [
+          138.0,
+          665.8330993652344
+        ],
+        [
+          258.7228088378906,
+          665.8330993652344
+        ],
+        [
+          258.7228088378906,
+          678.8330917358398
+        ],
+        [
+          138.0,
+          678.8330917358398
+        ]
+      ]
+    },
+    {
+      "title": "Adding up Two Linear Demand Curves",
+      "heading_level": null,
+      "page_id": 19,
+      "polygon": [
+        [
+          39.9375,
+          458.427734375
+        ],
+        [
+          260.3996276855469,
+          458.427734375
+        ],
+        [
+          260.3996276855469,
+          469.5338439941406
+        ],
+        [
+          39.9375,
+          469.5338439941406
+        ]
+      ]
+    },
+    {
+      "title": "2.6 ELASTICITY OF DEMAND",
+      "heading_level": null,
+      "page_id": 19,
+      "polygon": [
+        [
+          41.0625,
+          630.146484375
+        ],
+        [
+          195.12278747558594,
+          630.146484375
+        ],
+        [
+          195.12278747558594,
+          644.0331115722656
+        ],
+        [
+          41.0625,
+          644.0331115722656
+        ]
+      ]
+    },
+    {
+      "title": "EXAMPLE 2.2",
+      "heading_level": null,
+      "page_id": 20,
+      "polygon": [
+        [
+          136.6875,
+          300.12451171875
+        ],
+        [
+          288.7200927734375,
+          300.12451171875
+        ],
+        [
+          288.7200927734375,
+          312.44366455078125
+        ],
+        [
+          136.6875,
+          312.44366455078125
+        ]
+      ]
+    },
+    {
+      "title": "2.6.1 Elasticity along a Linear Demand Curve",
+      "heading_level": null,
+      "page_id": 21,
+      "polygon": [
+        [
+          40.5,
+          343.82080078125
+        ],
+        [
+          290.1608581542969,
+          343.82080078125
+        ],
+        [
+          290.1608581542969,
+          356.84368896484375
+        ],
+        [
+          40.5,
+          356.84368896484375
+        ]
+      ]
+    },
+    {
+      "title": "Geometric Measure of Elasticity along a Linear Demand Curve",
+      "heading_level": null,
+      "page_id": 22,
+      "polygon": [
+        [
+          148.5,
+          75.126953125
+        ],
+        [
+          474.0255432128906,
+          75.126953125
+        ],
+        [
+          474.0255432128906,
+          85.859375
+        ],
+        [
+          148.5,
+          85.859375
+        ]
+      ]
+    },
+    {
+      "title": "Constant Elasticity Demand Curve",
+      "heading_level": null,
+      "page_id": 22,
+      "polygon": [
+        [
+          136.6875,
+          546.97021484375
+        ],
+        [
+          332.16015625,
+          546.97021484375
+        ],
+        [
+          332.16015625,
+          557.8538513183594
+        ],
+        [
+          136.6875,
+          557.8538513183594
+        ]
+      ]
+    },
+    {
+      "title": "2.6.2 Factors Determining Price Elasticity of Demand for a Good",
+      "heading_level": null,
+      "page_id": 23,
+      "polygon": [
+        [
+          40.5,
+          347.2705078125
+        ],
+        [
+          396.0,
+          347.2705078125
+        ],
+        [
+          396.0,
+          358.0029296875
+        ],
+        [
+          40.5,
+          358.0029296875
+        ]
+      ]
+    },
+    {
+      "title": "2.6.3 Elasticity and Expenditure",
+      "heading_level": null,
+      "page_id": 23,
+      "polygon": [
+        [
+          39.375,
+          547.353515625
+        ],
+        [
+          218.87905883789062,
+          547.353515625
+        ],
+        [
+          218.87905883789062,
+          558.6838226318359
+        ],
+        [
+          39.375,
+          558.6838226318359
+        ]
+      ]
+    },
+    {
+      "title": "Rectangular Hyperbola",
+      "heading_level": null,
+      "page_id": 24,
+      "polygon": [
+        [
+          150.0,
+          517.07275390625
+        ],
+        [
+          269.2900085449219,
+          517.07275390625
+        ],
+        [
+          269.2900085449219,
+          527.4718933105469
+        ],
+        [
+          150.0,
+          527.4718933105469
+        ]
+      ]
+    },
+    {
+      "title": "Relationship between Elasticity and change in Expenditure on a Good",
+      "heading_level": null,
+      "page_id": 25,
+      "polygon": [
+        [
+          52.875,
+          75.8935546875
+        ],
+        [
+          426.375,
+          75.8935546875
+        ],
+        [
+          426.375,
+          88.522705078125
+        ],
+        [
+          52.875,
+          88.522705078125
+        ]
+      ]
+    },
+    {
+      "title": "Key Concepts",
+      "heading_level": null,
+      "page_id": 26,
+      "polygon": [
+        [
+          101.62809753417969,
+          158.30322265625
+        ],
+        [
+          119.25,
+          158.30322265625
+        ],
+        [
+          119.25,
+          242.89361572265625
+        ],
+        [
+          101.62809753417969,
+          242.89361572265625
+        ]
+      ]
+    },
+    {
+      "title": "Exercises ExercisesExercises",
+      "heading_level": null,
+      "page_id": 26,
+      "polygon": [
+        [
+          99.0,
+          312.16290283203125
+        ],
+        [
+          114.4801025390625,
+          312.16290283203125
+        ],
+        [
+          114.4801025390625,
+          367.1972961425781
+        ],
+        [
+          99.0,
+          367.1972961425781
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          134
+        ],
+        [
+          "Line",
+          53
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "Footnote",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          177
+        ],
+        [
+          "Line",
+          62
+        ],
+        [
+          "TableCell",
+          21
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Equation",
+          2
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          145
+        ],
+        [
+          "Line",
+          64
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "Figure",
+          2
+        ],
+        [
+          "Caption",
+          2
+        ],
+        [
+          "FigureGroup",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          160
+        ],
+        [
+          "Line",
+          58
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "Footnote",
+          3
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          98
+        ],
+        [
+          "Line",
+          46
+        ],
+        [
+          "TableCell",
+          44
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "Caption",
+          2
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "TableGroup",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Footnote",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          193
+        ],
+        [
+          "Line",
+          79
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "Figure",
+          3
+        ],
+        [
+          "Caption",
+          3
+        ],
+        [
+          "FigureGroup",
+          3
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          132
+        ],
+        [
+          "Line",
+          64
+        ],
+        [
+          "TableCell",
+          15
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "Caption",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Figure",
+          2
+        ],
+        [
+          "FigureGroup",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          205
+        ],
+        [
+          "Line",
+          70
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Equation",
+          1
+        ],
+        [
+          "Footnote",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          262
+        ],
+        [
+          "Line",
+          100
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "Equation",
+          2
+        ],
+        [
+          "Footnote",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 9,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          314
+        ],
+        [
+          "Line",
+          96
+        ],
+        [
+          "Text",
+          12
+        ],
+        [
+          "Equation",
+          5
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Footnote",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 10,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          177
+        ],
+        [
+          "Line",
+          66
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "Equation",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 11,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          92
+        ],
+        [
+          "Line",
+          42
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 12,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          165
+        ],
+        [
+          "Line",
+          67
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Footnote",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 13,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          181
+        ],
+        [
+          "Line",
+          57
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Equation",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 14,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          122
+        ],
+        [
+          "Line",
+          28
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Equation",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 15,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          183
+        ],
+        [
+          "Line",
+          59
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "Equation",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 16,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          185
+        ],
+        [
+          "Line",
+          78
+        ],
+        [
+          "Text",
+          11
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Equation",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 17,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          107
+        ],
+        [
+          "Line",
+          53
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 18,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          59
+        ],
+        [
+          "Line",
+          26
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "Figure",
+          2
+        ],
+        [
+          "Caption",
+          2
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "FigureGroup",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 19,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          163
+        ],
+        [
+          "Line",
+          47
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Equation",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 20,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          220
+        ],
+        [
+          "Line",
+          81
+        ],
+        [
+          "TableCell",
+          6
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "Equation",
+          4
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 21,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          186
+        ],
+        [
+          "Line",
+          71
+        ],
+        [
+          "Text",
+          11
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Equation",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 22,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          332
+        ],
+        [
+          "Line",
+          131
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "Equation",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 23,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          93
+        ],
+        [
+          "Line",
+          42
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 24,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          176
+        ],
+        [
+          "Line",
+          53
+        ],
+        [
+          "TableCell",
+          51
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Equation",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 25,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          323
+        ],
+        [
+          "Line",
+          63
+        ],
+        [
+          "ListItem",
+          16
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "Equation",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 26,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          168
+        ],
+        [
+          "Line",
+          53
+        ],
+        [
+          "ListItem",
+          21
+        ],
+        [
+          "Text",
+          11
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 27,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          221
+        ],
+        [
+          "Line",
+          61
+        ],
+        [
+          "TableCell",
+          21
+        ],
+        [
+          "ListItem",
+          12
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/economics_ncert__leec202"
+}

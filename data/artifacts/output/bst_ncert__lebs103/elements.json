@@ -1,0 +1,79 @@
+{
+  "figure_2b384e3e": {
+    "elem_id": "figure_2b384e3e",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_2b384e3e.png"
+  },
+  "figure_be1b2984": {
+    "elem_id": "figure_be1b2984",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**CHAPTER** 3",
+    "section": "**Dimensions of Business Environment**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_be1b2984.png"
+  },
+  "figure_8df27b85": {
+    "elem_id": "figure_8df27b85",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**CHAPTER** 3",
+    "section": "**Dimensions of Business Environment**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_8df27b85.png"
+  },
+  "figure_8483f10b": {
+    "elem_id": "figure_8483f10b",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**CHAPTER** 3",
+    "section": "**Dimensions of Business Environment**",
+    "subsection": "**Indian Railway Catering and Tourism Corporation ltd.**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_8483f10b.png"
+  },
+  "figure_b0693c64": {
+    "elem_id": "figure_b0693c64",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**CHAPTER** 3",
+    "section": "**Dimensions of Business Environment**",
+    "subsection": "**Indian Railway Catering and Tourism Corporation ltd.**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_b0693c64.png"
+  },
+  "figure_69862f62": {
+    "elem_id": "figure_69862f62",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**CHAPTER** 3",
+    "section": "**Dimensions of Business Environment**",
+    "subsection": "**Indian Railway Catering and Tourism Corporation ltd.**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_69862f62.png"
+  },
+  "table_5b7e459f": {
+    "elem_id": "table_5b7e459f",
+    "type": "table",
+    "page": 1,
+    "chapter": "**CHAPTER** 3",
+    "section": "**Economic Environment in India**",
+    "subsection": null,
+    "raw_content": "| 1. | Money/Interest<br>rates | i.<br>Decline in cash transactions<br>ii. Bank deposits increased<br>iii. Increase in financial savings |\n|----|-------------------------|---------------------------------------------------------------------------------------------------------|\n| 2. | Private wealth          | Declined since some high demonetised notes were not returned<br>and real estate prices fell             |\n| 3. | Public sector<br>wealth | No effect                                                                                               |\n| 4. | Digitisation            | Digital transactions amongst new users (RuPay/AEPS) increased                                           |\n| 5. | Real estate             | Prices declined                                                                                         |\n| 6. | Tax collection          | Rise in income tax collection because of increased disclosure                                           |",
+    "caption": null,
+    "file_path": null
+  }
+}

@@ -1,0 +1,283 @@
+[
+  {
+    "chunk_id": "bc055807-5c70-4046-b19a-bfab19e85942",
+    "text": "You have learnt about the financial statements (Income Statement and Balance Sheet) of companies. Basically, these are summarised financial reports which provide the operating results and financial position of companies, and the detailed information contained therein is useful for assessing the operational efficiency and financial soundness of a company. This requires proper analysis and interpretation of such information for which a number of techniques (tools) have been developed by financial experts. In this chapter we will have an overview of these techniques.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Analysis of Financial Statements 4**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chapter provides an overview of techniques used for analyzing and interpreting financial statements like the Income Statement and Balance Sheet to assess a company's operational efficiency and financial soundness. What are the main financial statements of companies? What is the purpose of financial statements like the Income Statement and Balance Sheet? What is required to assess a company's operational efficiency and financial soundness using its financial reports?"
+  },
+  {
+    "chunk_id": "b3385564-bb2f-4a2c-b4dc-693481b5b3b8",
+    "text": "*After studying this chapter, you will be able to :* - *explain the nature and significance of financial analysis;* - *identify the objectives of financial analysis;* - *describe the various tools of financial analysis;* - *state the limitations of financial analysis;* - *prepare comparative and common size statements and interpret the data given therein; and* - *calculate the trend percentages and interpret them.*",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Analysis of Financial Statements 4**",
+    "section": "**LEARNING OBJECTIVES**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chapter will enable students to understand the nature, significance, objectives, tools, and limitations of financial analysis, including the preparation and interpretation of comparative statements, common size statements, and trend percentages. What are the key learning outcomes after studying this chapter on financial analysis? What specific financial statements and calculations will students be able to prepare and interpret? What aspects of financial analysis, including its purpose and drawbacks, will be covered in this chapter?"
+  },
+  {
+    "chunk_id": "67f765df-aa65-49c6-967a-5b0556dbde06",
+    "text": "The process of critical evaluation of the financial information contained in the financial statements in order to understand and make decisions regarding the operations of the firm is called 'Financial Statement Analysis'. It is basically a study of relationship among various financial facts and figures as given in a set of financial statements, and the interpretation thereof to gain an insight into the profitability and operational efficiency of the firm to assess its financial health and future prospects. The term 'financial analysis' includes both 'analysis and interpretation'. The term analysis means simplification of financial data by methodical classification given in the financial statements. Interpretation means explaining the meaning and significance of the data. These two are complimentary to each other. Analysis is useless without interpretation, and interpretation without analysis is difficult or even impossible. Financial statement analysis is a judgemental process which aims to estimate current and past financial positions and the results of the operation of an enterprise, with primary objective of determining the best possible estimates and predictions about the future conditions. It essentially involves regrouping and analysis of information provided by financial statements to establish relationships and throw light on the points of strengths and weaknesses of a business enterprise, which can be useful in decision-making involving comparison with other firms (cross sectional analysis) and with firms' own performance, over a time period (time series analysis).",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**4.1 Meaning of Analysis of Financial Statements**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk defines financial statement analysis as the critical evaluation of financial information to understand a firm's operations, profitability, and financial health, involving both analysis (simplification of data) and interpretation (explaining meaning and significance) to aid in decision-making and predictions about the future. What is financial statement analysis? What are the two main components of financial analysis, and how do they relate to each other? What are the primary objectives and methods of financial statement analysis?"
+  },
+  {
+    "chunk_id": "c4fb94d8-7f25-4d42-9457-540cc77980ee",
+    "text": "Financial analysis is the process of identifying the financial strengths and weaknesses of the firm by properly establishing relationships between the various items of the balance sheet and the statement of profit and loss. Financial analysis can be undertaken by management of the firm, or by parties outside the firm, viz., owners, trade creditors, lenders, investors, labour unions, analysts and others. The nature of analysis will differ depending on the purpose of the analyst. A technique frequently used by an analyst need not necessarily serve the purpose of other analysts because of the difference in the interests of the analysts. Financial analysis is useful and significant to different users in the following ways: - (a) *Finance manager:* Financial analysis focusses on the facts and relationships related to managerial performance, corporate efficiency, financial strengths and weaknesses and creditworthiness of the company. A finance manager must be well-equipped with the different tools of analysis to make rational decisions for the firm. The tools for analysis help in studying accounting data so as to determine the continuity of the operating policies, investment value of the business, credit ratings and testing the efficiency of operations. The techniques are equally important in the area of financial control, enabling the finance manager to make constant reviews of the actual financial operations of the firm to analyse the causes of major deviations, which may help in corrective action wherever indicated. - (b) *Top management:* The importance of financial analysis is not limited to the finance manager alone. It has a broad scope which includes top management in general and other functional managers. Management of the firm would be interested in every aspect of the financial analysis. It is their overall responsibility to see that the resources of the firm are - used most efficiently and that the firm's financial condition is sound. Financial analysis helps the management in measuring the success of the company's operations, appraising the individual's performance and evaluating the system of internal control. - (c) *Trade payables:* Trade payables, through an analysis of financial statements, appraises not only the ability of the company to meet its short-term obligations, but also judges the probability of its continued ability to meet all its financial obligations in future. Trade payables are particularly interested in the firm's ability to meet their claims over a very short period of time. Their analysis will, therefore, evaluate the firm's liquidity position.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**4.1 Meaning of Analysis of Financial Statements**",
+    "section": "**4.2 Significance of Analysis of Financial Statements**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk explains financial analysis as a process to identify a firm's financial strengths and weaknesses by examining relationships within financial statements, and details its importance to various users like finance managers, top management, and trade payables. What is financial analysis and what does it aim to achieve? Who are the different users of financial analysis and why does the nature of their analysis differ? How is financial analysis useful to a finance manager, top management, and trade payables?"
+  },
+  {
+    "chunk_id": "a2179efe-7e34-438a-9f65-777115c6aea4",
+    "text": "meet its short-term obligations, but also judges the probability of its continued ability to meet all its financial obligations in future. Trade payables are particularly interested in the firm's ability to meet their claims over a very short period of time. Their analysis will, therefore, evaluate the firm's liquidity position. - (d) *Lenders:* Suppliers of long-term debt are concerned with the firm's longterm solvency and survival. They analyse the firm's profitability over a period of time, its ability to generate cash, to be able to pay interest and repay the principal and the relationship between various sources of funds (capital structure relationships). Long-term lenders analyse the historical financial statements to assess its future solvency and profitability. - (e) *Investors:* Investors, who have invested their money in the firm's shares, are interested about the firm's earnings. As such, they concentrate on the analysis of the firm's present and future profitability. They are also interested in the firm's capital structure to ascertain its influences on firm's earning and risk. They also evaluate the efficiency of the management and determine whether a change is needed or not. However, in some large companies, the shareholders' interest is limited to decide whether to buy, sell or hold the shares. - (f) *Labour unions:* Labour unions analyse the financial statements to assess whether it can presently afford a wage increase and whether it can absorb a wage increase through increased productivity or by raising the prices. - (g) *Others:* The economists, researchers, etc., analyse the financial statements to study the present business and economic conditions. The government agencies need it for price regulations, taxation and other similar purposes.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**4.1 Meaning of Analysis of Financial Statements**",
+    "section": "**4.2 Significance of Analysis of Financial Statements**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk details the interests of various stakeholders, including trade payables, lenders, investors, labor unions, and others, in analyzing a firm's financial statements to assess its liquidity, solvency, profitability, and overall performance. What specific aspect of a firm's financial health are trade payables primarily interested in? What are long-term lenders concerned with when analyzing a firm's financial statements? How do investors use financial statements to make decisions about their investments?"
+  },
+  {
+    "chunk_id": "145e531d-8cc8-4cca-8293-dcf224fc503b",
+    "text": "Analysis of financial statements reveals important facts concerning managerial performance and the efficiency of the firm. Broadly speaking, the objectives of the analysis are to apprehend the information contained in financial statements with a view to know the weaknesses and strengths of the firm and to make a forecast about the future prospects of the firm thereby, enabling the analysts to take decisions regarding the operation of, and further investment in the firm. To be more specific, the analysis is undertaken to serve the following purposes (objectives): - to assess the current profitability and operational efficiency of the firm as a whole as well as its different departments so as to judge the financial health of the firm. - to ascertain the relative importance of different components of the financial position of the firm. - to identify the reasons for change in the profitability/financial position of the firm. - to judge the ability of the firm to repay its debt and assessing the short-term as well as the long-term liquidity position of the firm. Through the analysis of financial statements of various firms, an economist can judge the extent of concentration of economic power and pitfalls in the financial policies pursued. The analysis also provides the basis for many governmental actions relating to licensing, controls, fixing of prices, ceiling on profits, dividend freeze, tax subsidy and other concessions to the corporate sector. #### **4.4 Tools of Analysis of Financial Statements** The most commonly used techniques of financial analysis are as follows: - 1. *Comparative Statements:* These are the statements showing the profitability and financial position of a firm for different periods of time in a comparative form to give an idea about the position of two or more periods. It usually applies to the two important financial statements, namely, balance sheet and statement of profit and loss prepared in a comparative form. The financial data will be comparative only when same accounting principles are used in preparing these statements. If this is not the case, the deviation in the use of accounting principles should be mentioned as a footnote. Comparative figures indicate the trend and direction of financial position and operating results. This analysis is also known as 'horizontal analysis'. - 2. *Common Size Statements:* These are the statements which indicate the relationship of different items of a financial statement with a common item by expressing each item as a",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**4.3 Objectives of Analysis of Financial Statements**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk explains the objectives of financial statement analysis, which include assessing profitability, operational efficiency, financial health, debt repayment ability, and liquidity, as well as identifying reasons for changes and forecasting future prospects. It also introduces two tools for analysis: Comparative Statements (horizontal analysis) and Common Size Statements. What are the broad objectives of financial statement analysis? What are the specific purposes for which financial statement analysis is undertaken? What are comparative statements and how do they aid in financial analysis?"
+  },
+  {
+    "chunk_id": "56de9bab-c253-4dd7-a260-4aed9e3c1241",
+    "text": "figures indicate the trend and direction of financial position and operating results. This analysis is also known as 'horizontal analysis'. - 2. *Common Size Statements:* These are the statements which indicate the relationship of different items of a financial statement with a common item by expressing each item as a percentage of that common item. The percentage thus calculated can be easily compared with the results of corresponding percentages of the previous year or of some other firms, as the numbers are brought to common base. Such statements also allow an analyst to compare the operating and financing characteristics of two companies of different sizes in the same industry. Thus, common size statements are useful, both, in intra-firm comparisons over different years and also in making inter-firm comparisons for the same year or for several years. This analysis is also known as 'Vertical analysis'. - 3. *Trend Analysis:* It is a technique of studying the operational results and financial position over a series of years. Using the previous years' data of a business enterprise, trend analysis can be done to observe the percentage changes over time in the selected data. The trend percentage is the percentage relationship, in which each item of different years bear to the same item in the base year. Trend analysis is important because, with its long run view, it may point to basic changes in the nature of the business. By looking at a trend in a particular ratio, one may find whether the ratio is falling, rising or remaining relatively constant. From this observation, a problem is detected or the sign of good or poor management is detected. - 4. *Ratio Analysis:* It describes the significant relationship which exists between various items of a balance sheet and a statement of profit and loss of a firm. As a technique of financial analysis, accounting ratios measure the comparative significance of the individual items of the income and position statements. It is possible to assess the profitability, solvency and efficiency of an enterprise through the technique of ratio analysis. - 5. *Cash Flow Analysis:* It refers to the analysis of actual movement of cash into and out of an organisation. The flow of cash into the business is called as cash inflow or positive cash flow and the flow of cash out of the firm is called as cash outflow or a negative cash flow. The",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**4.3 Objectives of Analysis of Financial Statements**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk describes five techniques of financial statement analysis: horizontal analysis (trend analysis), common size statements (vertical analysis), trend analysis, ratio analysis, and cash flow analysis. What is another name for horizontal analysis? What is the purpose of common size statements in financial analysis? How does ratio analysis help in assessing an enterprise's performance?"
+  },
+  {
+    "chunk_id": "55014b30-c304-44c3-8dad-75539962a873",
+    "text": "to the analysis of actual movement of cash into and out of an organisation. The flow of cash into the business is called as cash inflow or positive cash flow and the flow of cash out of the firm is called as cash outflow or a negative cash flow. The difference between the inflow and outflow of cash is the net cash flow. Cash flow statement is prepared to project the manner in which the cash has been received and has been utilised during an accounting year as it shows the sources of cash receipts and also the purposes for which payments are made. Thus, it summarises the causes for the changes in cash position of a business enterprise between dates of two balance sheets. In this chapter, we shall have a brief idea about the first three techniques, viz., comparative statements, common size statements and trend analysis. The ratio analysis and cash flow analysis is covered in detail in Chapters 5 and 6 respectively.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**4.3 Objectives of Analysis of Financial Statements**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk defines cash flow, cash inflow, cash outflow, and net cash flow, and introduces the purpose of a cash flow statement in analyzing an organization's financial movements and changes in cash position over an accounting year, also mentioning upcoming topics like comparative statements, common size statements, and trend analysis. What is meant by cash inflow and cash outflow? What is the difference between cash inflow and cash outflow called? What is the purpose of preparing a cash flow statement?"
+  },
+  {
+    "chunk_id": "eff884e1-05db-4154-902c-2b40ee7e42fc",
+    "text": "Fill in the blanks with appropriate word(s): - 1. Analysis simply means—————data. - 2. Interpretation means —————data. - 3. Comparative analysis is also known as ———————— analysis. - 4. Common size analysis is also known as ———————— analysis. - 5. The analysis of actual movement of money inflow and outflow in an organisation is called——————— analysis.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**4.3 Objectives of Analysis of Financial Statements**",
+    "section": "**Test your Understanding – I**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk defines key terms in financial analysis, including analysis, interpretation, comparative analysis, common size analysis, and cash flow analysis. What is the meaning of analysis in the context of data? What does interpretation mean when referring to data? What is another name for comparative analysis?"
+  },
+  {
+    "chunk_id": "aae04e85-3477-4bd1-98e8-0d6c8f95d289",
+    "text": "As stated earlier, these statements refer to the statement of profit and loss and the balance sheet prepared by providing columns for the figures for both the current year as well as for the previous year and for the changes during the year, both in absolute and relative terms. As a result, it is possible to find out not only the balances of accounts as on different dates and summaries of different operational activities of different periods, but also the extent of their increase or decrease between these dates. The figures in the comparative statements can be used for identifying the direction of changes and also the trends in different indicators of performance of an organisation. The following steps may be followed to prepare the comparative statements: *Step 1 :* List out absolute figures in rupees relating to two points of time (as shown in columns 2 and 3 of Exhibit 4.1). *Step 2 :* Find out change in absolute figures by subtracting the first year (Col.2) from the second year (Col.3) and indicate the change as increase (+) or decrease (–) and put it in column 4. *Step 3 :* Preferably, also calculate the percentage change as follows and put it in column 5. Absolute Increase or Decrease (Col.4) \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ × 100 First year absolute figure (Col.2) **Exhibit. 4.1** #### *Illustration 1* Convert the following statement of profit and loss of BCR Co. Ltd. into the comparative statement of profit and loss of BCR Co. Ltd.: Comparative statement of profit and loss of BCR Co. Ltd. for the year ended March 31, 2016 and 2017: #### *Illustration 2* From the following statement of profit and loss of Madhu Co. Ltd., prepare comparative statement of profit and loss for the year ended March 31, 2016 and 2017:",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**4.5 Comparative Statements**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "table_35cc040e",
+      "table_47648263",
+      "table_ddf8b9f7",
+      "table_6bf81294"
+    ],
+    "enriched_text": "This section outlines the steps and purpose of preparing comparative financial statements, which involve comparing figures from two different periods to identify changes and trends. What is the primary purpose of comparative financial statements? What are the three main steps involved in preparing a comparative statement? How is the percentage change calculated in a comparative statement?"
+  },
+  {
+    "chunk_id": "787c9ace-1b41-464c-aaee-a9314cff5446",
+    "text": "From the following particulars, prepare comparative statement of profit and loss of Narang Colours Ltd. for the year ended March 31, 2016 and 2017: #### Notes to Accounts",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Comparative statement of profit and loss of Madhu Co. Limited for the year ended March 31, 2016 and 2017:**",
+    "section": "*Do it yourself*",
+    "subsection": null,
+    "associated_elements": [
+      "table_970618a8",
+      "table_4e36bb26"
+    ],
+    "enriched_text": "This chunk is an introduction to preparing a comparative statement of profit and loss for Narang Colours Ltd. for the years ended March 31, 2016 and 2017, with a note about accompanying notes to accounts. What is the purpose of the provided information? For which company is the comparative statement of profit and loss to be prepared? What are the relevant financial years for the comparative statement?"
+  },
+  {
+    "chunk_id": "272f438e-68bf-4947-bd6f-2aaf6209fd2f",
+    "text": "The following are the Balance Sheets of J. Ltd. as at March 31, 2016 and 2017. Prepare a Comparative balance sheet. *(Rs. in Lakhs)* #### *Illustration 4* From the following Balance Sheets of Amrit Limited as at March 31, 2016 and 2017, prepare a comparative balance sheet:",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Illustration 3*",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "table_3d09d673",
+      "table_2c8a1d65",
+      "table_6486c6eb",
+      "table_18066ae7"
+    ],
+    "enriched_text": "This section provides an illustration for preparing a comparative balance sheet for Amrit Limited using its balance sheets from March 31, 2016, and March 31, 2017. What is the purpose of preparing a comparative balance sheet? What financial data is needed to prepare a comparative balance sheet? What are the time periods covered by the comparative balance sheet in Illustration 4?"
+  },
+  {
+    "chunk_id": "f1c4b105-0cc8-47c7-a86c-02e851f0612d",
+    "text": "From the Balance Sheets for the year ended March 31, 2016 and 2017, prepare the comparative Balance Sheet of Omega Chemicals Ltd.: #### **4.6 Common Size Statement** Common Size Statement, also known as component percentage statement, is a financial tool for studying the key changes and trends in the financial position and operational result of a company. Here, each item in the statement is stated as a percentage of the aggregate, or revenue from operations of which that item is a part. For example, a common size balance sheet shows the percentage of each asset to the total assets, and that of each liability to the total liabilities. Similarly, in the common size statement of profit and loss, the items of expenditure are shown as a percentage of the revenue from operations. If such a statement is prepared for successive periods, it shows the changes of the respective percentages over a period of time. Common size analysis is of immense use for comparing enterprises which differ substantially in size as it provides an insight into the structure of financial statements. Inter-firm comparison or comparison of the company's position with the related industry as a whole is possible with the help of common size statement analysis. The following procedure may be adopted for preparing the common size statements. - 1. List out absolute figures in rupees at two points of time, say year 1, and year 2 (Column 2 & 4 of Exhibit 4.2). - 2. Choose a common base (as 100). For example, revenue from operations may be taken as base (100) in case of statement of profit and loss and total assets or total liabilities (100) in case of balance sheet. - 3. For all items of Col. 2 and 3 work out the percentage of that total. Column 4 and 5 shows these percentages in Exhibit 4.2. **Exhibit 4.2**",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Do it yourself*",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "table_b4c95b37",
+      "table_9f9b5b71",
+      "table_36619d29",
+      "table_b2d81242"
+    ],
+    "enriched_text": "This section explains the concept and procedure of preparing a Common Size Statement, which expresses financial statement items as percentages of a base figure to analyze trends and compare companies of different sizes. What is a Common Size Statement also known as? What is the base used for calculating percentages in a common size balance sheet? What is the primary use of common size analysis for comparing enterprises?"
+  },
+  {
+    "chunk_id": "c6106b94-ba3c-4a0a-9310-bde0e7036f29",
+    "text": "From the following information, prepare a Common size Income Statement for the year ended March 31, 2016 and March 31, 2017:",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Do it yourself*",
+    "section": "*Illustration 5*",
+    "subsection": null,
+    "associated_elements": [
+      "table_8709d7a1"
+    ],
+    "enriched_text": "This section provides the necessary data to construct a common-size income statement for the fiscal years ending March 31, 2016, and March 31, 2017. What is a common-size income statement? What are the key components of an income statement? How is a common-size income statement calculated?"
+  },
+  {
+    "chunk_id": "b9196a3e-1184-4a22-8fd0-1faf90951842",
+    "text": "<sup>\\*</sup> Wages is the part of cost of goods sold; #### *Illustration 6* From the following information, prepare Common size statement of profit and loss for the year ended March 31, 2016 and March 31, 2017: <sup>\\*\\*</sup> Depreciation is the part of operating expenses. #### *Illustration 7* Prepare common size Balance Sheet of XRI Ltd. from the following information:",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Common Size Income Statement for the year ended March 31, 2016 and March 31, 2017**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "table_d5a54fe3",
+      "table_0c28b793",
+      "table_16288f50",
+      "table_6a79e8d8",
+      "table_16cdcb7f"
+    ],
+    "enriched_text": "This chunk provides illustrations for preparing a common size statement of profit and loss and a common size Balance Sheet. What is Illustration 6 asking to prepare? What information is needed to prepare a common size statement of profit and loss? What is Illustration 7 asking to prepare?"
+  },
+  {
+    "chunk_id": "2127382c-41c5-46d8-8865-e9fbb7bd7ad3",
+    "text": "#### *Do it yourself* Prepare common size balance sheet of Raj Co. Ltd. as at March 31, 2016 and March 31, 2017 from the given information: #### **Test your Understanding – II** #### **Choose the right answer :** - 1. The financial statements of a business enterprise include: - (a) Balance sheet - (b) Statement of Profit and loss account - (c) Cash flow statement - (d) All the above - 2. The most commonly used tools for financial analysis are: - (a) Horizontal analysis - (b) Vertical analysis - (c) Ratio analysis - (d) All the above - 3. An Annual Report is issued by a company to its: - (a) Directors - (b) Auditors - (c) Shareholders - (d) Management - 4. Balance Sheet provides information about financial position of the enterprise: - (a) At a point in time - (b) Over a period of time - (c) For a period of time - (d) None of the above - 5. Comparative statements are also known as: - (a) Dynamic analysis - (b) Horizontal analysis - (c) Vertical analysis - (d) External analysis #### **Test your Understanding – III** State whether each of the following is True or False : - (a) The financial statements of a business enterprise include cash flow statement. - (b) Comparative statements are the form of horizontal analysis. - (c) Common size statements and financial ratios are the two tools employed in vertical analysis. - (d) Ratio analysis establishes relationship between two financial statements. - (e) Ratio analysis is a tool for analysing the financial statements of any enterprise. - (f) Financial analysis is used only by the creditors. - (g) Statement of profit and loss account shows the operating performance of an enterprise for a period of time. - (h) Financial analysis helps an analyst to arrive at a decision. - (i) Cash Flow Statement is a tool of financial statement analysis. - (j) In a Common size statement each item is expressed as a percentage of some common base.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Common size Balace Sheet of XRI Co. Ltd. as at March 31, 2016 and March 31, 2017:**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "table_11afb815",
+      "table_dd478b03",
+      "table_5a739cf3"
+    ],
+    "enriched_text": "This section presents multiple-choice and true/false questions related to financial statement analysis, covering topics like the components of financial statements, tools of analysis (horizontal, vertical, ratio), the purpose of an annual report, and the nature of balance sheets and comparative statements. What are the components included in the financial statements of a business enterprise? Which of the following are considered the most commonly used tools for financial analysis? What type of information does a Balance Sheet provide about an enterprise's financial position?"
+  },
+  {
+    "chunk_id": "cf870a40-4bae-490f-8b7b-a2cc5cfdd21e",
+    "text": "Though financial analysis is quite helpful in determining financial strengths and weaknesses of a firm, it is based on the information available in financial statements. As such, the financial analysis also suffers from various limitations of financial statements. Hence, the analyst must be conscious of the impact of price level changes, window dressing of financial statements, changes in accounting policies of a firm, accounting concepts and conventions, personal judgement, etc. Some other limitations of financial analysis are: - 1. Financial analysis does not consider price level changes. - 2. Financial analysis may be misleading without the knowledge of the changes in accounting procedure followed by a firm. - 3. Financial analysis is just a study of reports of the company. - 4. Monetary information alone is considered in financial analysis while non-monetary aspects are ignored. - 5. The financial statements are prepared on the basis of accounting concept, as such, it does not reflect the current position. #### *Terms Introduced in the Chapter* - 1. Financial Analysis 2. Common Size Statements 3. Comparative Statements 4. Trend Analysis 5. Ratio Analysis 6. Cash Flow Statement 7. Intra Firm Comparison 8. Inter Firm Comparison - 9. Horizontal Analysis 10. Vertical Analysis",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**4.7 Limitations of Financial Analysis**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk outlines the limitations of financial analysis, emphasizing that it is based on financial statements and thus inherits their drawbacks, such as ignoring price level changes, potential misleading information due to accounting procedure changes, reliance solely on monetary data, and not reflecting the current position. What are some of the limitations of financial analysis? Why might financial analysis be misleading regarding changes in accounting procedures? What type of information is considered in financial analysis, and what is ignored?"
+  },
+  {
+    "chunk_id": "caa24516-de27-43a7-a730-82ce5d9b524c",
+    "text": "#### *Major Parts of an Annual Report* An annual report contains basic financial statements, viz., Balance Sheet, Statement of Profit and Loss and Cash Flow Statement. It also carries management's discussion of corporate performance of the year under review for futuristic prospects. #### *Tools of Financial Analysis* Commonly used tools of financial analysis are: Comparative statements, Common size statement, trend analysis, ratio analysis, and cash flow analysis. #### *Comparative Statement* Comparative statement shows changes in all items of financial statements in absolute and percentage terms over a period of time for a firm or between two firms. #### *Common Size Statement* Common size statement expresses all items of a financial statement as a percentage of some common base such as revenue from operations for statement of profit and loss and total assets for balance sheet.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**4.7 Limitations of Financial Analysis**",
+    "section": "*Summary*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk outlines the major components of an annual report, introduces common tools for financial analysis, and explains the concepts of comparative and common size statements. What are the basic financial statements included in an annual report? What are some commonly used tools for financial analysis? How does a common size statement express the items of a financial statement?"
+  },
+  {
+    "chunk_id": "c8fe0b2a-1f20-4374-9b04-41fb01b5ce99",
+    "text": "#### **Short Answer Questions** - 1. List the techniques of Financial Statement Analysis. - 2. Distinguish between Vertical and Horizontal Analysis of financial data. - 3. State the meaning of Analysis and Interpretation. - 4. State the importance of Financial Analysis? - 5. What are Comparative Financial Statements? - 6. What do you mean by Common Size Statements? #### **Long Answer Questions** - 1. Describe the different techniques of financial analysis and explain the limitations of financial analysis. - 2. Explain the usefulness of trend percentages in interpretation of financial performance of a company. - 3. What is the importance of comparative statements? Illustrate your answer with particular reference to comparative income statement. - 4. What do you understand by analysis and interpretation of financial statements? Discuss its importance. - 5. Explain how common size statements are prepared giving an example.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Questions for Practice*",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk covers various techniques and aspects of financial statement analysis, including its importance, methods like vertical and horizontal analysis, comparative statements, common size statements, and the process of analysis and interpretation. What are the different techniques used in the analysis of financial statements? How are comparative financial statements and common size statements prepared and what is their significance? What is the importance and meaning of analysis and interpretation of financial statements?"
+  },
+  {
+    "chunk_id": "38990bc5-54f2-418f-bc9f-d863c5800106",
+    "text": "Following are the balance sheets of Alpha Ltd., as at March 31, 2016 and 2017. You are required to prepare Comparative Balance Sheet. 2. Following are the Balance Sheets of Beta Ltd., as at March 31, 2016 and 2017. Prepare comparative Balance Sheet.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Questions for Practice*",
+    "section": "*Numerical Questions*",
+    "subsection": null,
+    "associated_elements": [
+      "table_e8f58aeb",
+      "table_d97af1cc",
+      "table_91c1420c"
+    ],
+    "enriched_text": "This section provides two examples of preparing a comparative balance sheet for companies Alpha Ltd. and Beta Ltd. for the years ending March 31, 2016 and 2017. What is a comparative balance sheet? How do you prepare a comparative balance sheet for Alpha Ltd. for the years ending March 31, 2016 and 2017? How do you prepare a comparative balance sheet for Beta Ltd. for the years ending March 31, 2016 and 2017?"
+  },
+  {
+    "chunk_id": "44d1ce2b-3472-4b9d-8cc2-3a98c62d78b7",
+    "text": "5. Prepare a Common size statement of profit and loss of Shefali Ltd. with the help of following information: 6. Prepare a Common Size balance sheet from the following balance sheet of Aditya Ltd., and Anjali Ltd.:",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Questions for Practice*",
+    "section": "4. Prepare Comparative Statement of Profit and Loss from the following information:",
+    "subsection": null,
+    "associated_elements": [
+      "table_1663fe42",
+      "table_6d4f7a01",
+      "table_4a67d0b3",
+      "table_09e0c589"
+    ],
+    "enriched_text": "This chunk presents two problems related to financial statement analysis: preparing a common-size statement of profit and loss for Shefali Ltd. and a common-size balance sheet for Aditya Ltd. and Anjali Ltd. How do you prepare a common-size statement of profit and loss for a company like Shefali Ltd.? What information is needed to create a common-size statement of profit and loss? What are the steps involved in preparing a common-size balance sheet for companies like Aditya Ltd. and Anjali Ltd.?"
+  },
+  {
+    "chunk_id": "e8fcd976-e95d-4f55-a005-d93f13d82fdb",
+    "text": "**Test your Understanding – I** 1. Simplifying 2. explaining the impact of 3. horizontal 4. vertical 5. cash flow. **Test your Understanding – II** 1 (d) 2 (d) 3 (c) 4 (a) 5 (b) **Test your Understanding – III** (a) True (b) True (c) True (d) True (e) True (f) False (g) True (h) True (i) True (j) True",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Answers to Test your Understanding**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk contains review questions and answers for a chapter, including multiple-choice, true/false, and short-answer type questions. What are the types of questions presented in 'Test your Understanding – I'? What are the answers to the multiple-choice questions in 'Test your Understanding – II'? What is the truth value for statement (f) in 'Test your Understanding – III'?"
+  }
+]

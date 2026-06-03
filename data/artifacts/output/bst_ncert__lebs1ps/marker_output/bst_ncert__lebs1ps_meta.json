@@ -1,0 +1,828 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Business Studies",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          116.410400390625,
+          169.12835693359375
+        ],
+        [
+          432.9091796875,
+          169.12835693359375
+        ],
+        [
+          432.9091796875,
+          212.12835693359375
+        ],
+        [
+          116.410400390625,
+          212.12835693359375
+        ]
+      ]
+    },
+    {
+      "title": "Part I",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          249.5625,
+          222.72433471679688
+        ],
+        [
+          299.5530090332031,
+          222.72433471679688
+        ],
+        [
+          299.5530090332031,
+          240.72433471679688
+        ],
+        [
+          249.5625,
+          240.72433471679688
+        ]
+      ]
+    },
+    {
+      "title": "Principles and Functions\nof Management",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          161.90625,
+          250.271484375
+        ],
+        [
+          386.71875,
+          250.271484375
+        ],
+        [
+          386.71875,
+          301.2206726074219
+        ],
+        [
+          161.90625,
+          301.2206726074219
+        ]
+      ]
+    },
+    {
+      "title": "First Edition",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          80.75999450683594,
+          136.125
+        ],
+        [
+          137.40000915527344,
+          136.125
+        ],
+        [
+          137.40000915527344,
+          146.2359619140625
+        ],
+        [
+          80.75999450683594,
+          146.2359619140625
+        ]
+      ]
+    },
+    {
+      "title": "Reprinted",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          80.4375,
+          162.7119140625
+        ],
+        [
+          122.71875,
+          162.7119140625
+        ],
+        [
+          122.71875,
+          171.4359130859375
+        ],
+        [
+          80.4375,
+          171.4359130859375
+        ]
+      ]
+    },
+    {
+      "title": "PD 300T BS",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          80.1796875,
+          298.482421875
+        ],
+        [
+          130.1999969482422,
+          298.482421875
+        ],
+        [
+          130.1999969482422,
+          307.8216552734375
+        ],
+        [
+          80.1796875,
+          307.8216552734375
+        ]
+      ]
+    },
+    {
+      "title": "ISBN 81-7450-697-7",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          335.25970458984375,
+          125.735595703125
+        ],
+        [
+          427.1953125,
+          125.735595703125
+        ],
+        [
+          427.1953125,
+          134.735595703125
+        ],
+        [
+          335.25970458984375,
+          134.735595703125
+        ]
+      ]
+    },
+    {
+      "title": "ALL RIGHTS RESERVED",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          304.734375,
+          147.8232421875
+        ],
+        [
+          388.265625,
+          147.8232421875
+        ],
+        [
+          388.265625,
+          156.7562255859375
+        ],
+        [
+          304.734375,
+          156.7562255859375
+        ]
+      ]
+    },
+    {
+      "title": "OFFICES OF THE PUBLICATION",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          253.4296875,
+          262.6787109375
+        ],
+        [
+          347.9407043457031,
+          262.6787109375
+        ],
+        [
+          347.9407043457031,
+          273.3134765625
+        ],
+        [
+          253.4296875,
+          273.3134765625
+        ]
+      ]
+    },
+    {
+      "title": "DIVISION, NCERT",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          252.65625,
+          272.6044921875
+        ],
+        [
+          304.7226867675781,
+          272.6044921875
+        ],
+        [
+          304.7226867675781,
+          280.41522216796875
+        ],
+        [
+          252.65625,
+          280.41522216796875
+        ]
+      ]
+    },
+    {
+      "title": "Publication Team",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          243.6328125,
+          453.86968994140625
+        ],
+        [
+          326.9097900390625,
+          453.86968994140625
+        ],
+        [
+          326.9097900390625,
+          463.3212890625
+        ],
+        [
+          243.6328125,
+          463.3212890625
+        ]
+      ]
+    },
+    {
+      "title": "Cover",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          325.359375,
+          585.6900787353516
+        ],
+        [
+          363.515625,
+          585.6900787353516
+        ],
+        [
+          363.515625,
+          596.6103515625
+        ],
+        [
+          325.359375,
+          596.6103515625
+        ]
+      ]
+    },
+    {
+      "title": "Foreword",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          236.4140625,
+          172.55279541015625
+        ],
+        [
+          312.5740966796875,
+          172.55279541015625
+        ],
+        [
+          312.5740966796875,
+          188.55279541015625
+        ],
+        [
+          236.4140625,
+          188.55279541015625
+        ]
+      ]
+    },
+    {
+      "title": "Textbook Development Committee",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          142.3125,
+          172.65045166015625
+        ],
+        [
+          404.7173156738281,
+          172.65045166015625
+        ],
+        [
+          404.7173156738281,
+          188.65045166015625
+        ],
+        [
+          142.3125,
+          188.65045166015625
+        ]
+      ]
+    },
+    {
+      "title": "Chief Advisor",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          87.140625,
+          272.6044921875
+        ],
+        [
+          159.04550170898438,
+          272.6044921875
+        ],
+        [
+          159.04550170898438,
+          283.4795837402344
+        ],
+        [
+          87.140625,
+          283.4795837402344
+        ]
+      ]
+    },
+    {
+      "title": "Advisor",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          86.8828125,
+          325.7781066894531
+        ],
+        [
+          127.52479553222656,
+          325.7781066894531
+        ],
+        [
+          127.52479553222656,
+          336.2781066894531
+        ],
+        [
+          86.8828125,
+          336.2781066894531
+        ]
+      ]
+    },
+    {
+      "title": "Members",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          87.140625,
+          359.9781188964844
+        ],
+        [
+          133.4259033203125,
+          359.9781188964844
+        ],
+        [
+          133.4259033203125,
+          370.4781188964844
+        ],
+        [
+          87.140625,
+          370.4781188964844
+        ]
+      ]
+    },
+    {
+      "title": "Member Coordinator",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          87.3984375,
+          590.9795684814453
+        ],
+        [
+          194.78749084472656,
+          590.9795684814453
+        ],
+        [
+          194.78749084472656,
+          601.4795684814453
+        ],
+        [
+          87.3984375,
+          601.4795684814453
+        ]
+      ]
+    },
+    {
+      "title": "Note to the Teacher",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          173.25,
+          179.73406982421875
+        ],
+        [
+          333.0893859863281,
+          179.73406982421875
+        ],
+        [
+          333.0893859863281,
+          195.73406982421875
+        ],
+        [
+          173.25,
+          195.73406982421875
+        ]
+      ]
+    },
+    {
+      "title": "Acknowledgements",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          180.46875,
+          406.95703125
+        ],
+        [
+          325.5224914550781,
+          406.95703125
+        ],
+        [
+          325.5224914550781,
+          423.134033203125
+        ],
+        [
+          180.46875,
+          423.134033203125
+        ]
+      ]
+    },
+    {
+      "title": "Contents",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          239.25,
+          183.0140380859375
+        ],
+        [
+          309.90240478515625,
+          183.0140380859375
+        ],
+        [
+          309.90240478515625,
+          199.0140380859375
+        ],
+        [
+          239.25,
+          199.0140380859375
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          142.3125,
+          167.6748046875
+        ],
+        [
+          363.0,
+          167.6748046875
+        ],
+        [
+          363.0,
+          200.9970703125
+        ],
+        [
+          142.3125,
+          200.9970703125
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          202.8984375,
+          214.11328125
+        ],
+        [
+          300.3515625,
+          214.11328125
+        ],
+        [
+          300.3515625,
+          225.45703125
+        ],
+        [
+          202.8984375,
+          225.45703125
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          21
+        ],
+        [
+          "Line",
+          7
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "PageFooter",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          185
+        ],
+        [
+          "Line",
+          75
+        ],
+        [
+          "Text",
+          27
+        ],
+        [
+          "SectionHeader",
+          9
+        ],
+        [
+          "ListItem",
+          3
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          77
+        ],
+        [
+          "Line",
+          38
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          49
+        ],
+        [
+          "Line",
+          22
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          122
+        ],
+        [
+          "Line",
+          30
+        ],
+        [
+          "Text",
+          15
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "PageFooter",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          90
+        ],
+        [
+          "Line",
+          33
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageFooter",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          64
+        ],
+        [
+          "TableCell",
+          27
+        ],
+        [
+          "Line",
+          12
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "TableOfContents",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Text",
+          6
+        ],
+        [
+          "Span",
+          5
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Footnote",
+          2
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "Line",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/bst_ncert__lebs1ps"
+}

@@ -1,0 +1,595 @@
+[
+  {
+    "chunk_id": "7b93f055-3336-4651-9b6f-4d6a38df9eae",
+    "text": "**LEARNING OBJECTIVES** *After studying this chapter, you will be able to :* - *explain the meaning, objectives and limitations of accounting ratios;* - *identify the various types of ratios commonly used ;* - *calculate various ratios to assess solvency, liquidity, efficiency and profitability of the firm;* - *interpret the various ratios calculated for intra-firm and interfirm comparisons.* Financial statements aim at providing financial information about a business enterprise to meet the information needs of the decision-makers. Financial statements prepared by a business enterprise in the corporate sector are published and are available to the decision-makers. These statements provide financial data which require analysis, comparison and interpretation for taking decision by the external as well as internal users of accounting information. This act is termed as financial statement analysis. It is regarded as an integral and important part of accounting. As indicated in the previous chapter, the most commonly used techniques of financial statements analysis are comparative statements, common size statements, trend analysis, accounting ratios and cash flow analysis. The first three have been discussed in detail in the previous chapter. This chapter covers the technique of accounting ratios for analysing the information contained in financial statements for assessing the solvency, efficiency and profitability of the enterprises.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": null,
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chapter introduces accounting ratios as a technique for financial statement analysis, focusing on their meaning, objectives, limitations, and application in assessing a firm's solvency, liquidity, efficiency, and profitability. What is financial statement analysis? What are the commonly used techniques of financial statement analysis? What aspects of a firm's performance can be assessed using accounting ratios?"
+  },
+  {
+    "chunk_id": "109de659-e443-4508-8d9d-182b537e7bb5",
+    "text": "As stated earlier, accounting ratios are an important tool of financial statements analysis. A ratio is a mathematical number calculated as a reference to relationship of two or more numbers and can be expressed as a fraction, proportion, percentage and a number of times. When the number is calculated by referring to two accounting numbers derived from the financial statements, it is termed as accounting ratio. For example, if the gross profit of the business is Rs. 10,000 and the 'Revenue from Operations' are Rs. 1,00,000, it can be said that the gross profit is of the 'Revenue from Operations'. This ratio is termed as gross profit ratio. Similarly, inventory turnover ratio may be 6 which implies that inventory turns into 'Revenue from Operations' six times in a year. It needs to be observed that accounting ratios exhibit relationship, if any, between accounting numbers extracted from financial statements. Ratios are essentially derived numbers and their efficacy depends a great deal upon the basic numbers from which they are calculated. Hence, if the financial statements contain some errors, the derived numbers in terms of ratio analysis would also present an erroneous scenario. Further, a ratio must be calculated using numbers which are meaningfully correlated. A ratio calculated by using two unrelated numbers would hardly serve any purpose. For example, the furniture of the business is Rs. 1,00,000 and Purchases are Rs. 3,00,000. The ratio of purchases to furniture is 3 (3,00,000/1,00,000) but it hardly has any relevance. The reason is that there is no relationship between these two aspects.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**5.1 Meaning of Accounting Ratios**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "formula_55ae3e6c"
+    ],
+    "enriched_text": "This section defines accounting ratios as mathematical relationships between two or more accounting numbers derived from financial statements, emphasizing the importance of meaningful correlation and accuracy in their calculation for effective financial analysis. What is an accounting ratio? What are the different ways a ratio can be expressed? Why is it important for accounting numbers used in ratio calculation to be meaningfully correlated?"
+  },
+  {
+    "chunk_id": "ba3b988b-1a46-44af-8407-d8b5a8bc53b9",
+    "text": "Ratio analysis is indispensable part of interpretation of results revealed by the financial statements. It provides users with crucial financial information and points out the areas which require investigation. Ratio analysis is a technique which involves regrouping of data by application of arithmetical relationships, though its interpretation is a complex matter. It requires a fine understanding of the way and the rules used for preparing financial statements. Once done effectively, it provides a lot of information which helps the analyst: - 1. To know the areas of the business which need more attention; - 2. To know about the potential areas which can be improved with the effort in the desired direction; - 3. To provide a deeper analysis of the profitability, liquidity, solvency and efficiency levels in the business; - 4. To provide information for making cross-sectional analysis by comparing the performance with the best industry standards; and - 5. To provide information derived from financial statements useful for making projections and estimates for the future.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**5.2 Objectives of Ratio Analysis**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk explains the importance and applications of ratio analysis in interpreting financial statements, highlighting its role in identifying areas for attention, improvement, deeper analysis of business performance, cross-sectional comparisons, and future projections. What is ratio analysis and why is it indispensable in financial statement interpretation? What are the key benefits or information provided by effective ratio analysis for a business analyst? What understanding is required to effectively interpret ratio analysis?"
+  },
+  {
+    "chunk_id": "0e6929dc-d243-4cf7-956c-5899f148eb83",
+    "text": "The ratio analysis if properly done improves the user's understanding of the efficiency with which the business is being conducted. The numerical relationships throw light on many latent aspects of the business. If properly analysed, the ratios make us understand various problem areas as well as the bright spots of the business. The knowledge of problem areas help management take care of them in future. The knowledge of areas which are working better helps you improve the situation further. It must be emphasised that ratios are means to an end rather than the end in themselves. Their role is essentially indicative and that of a whistle blower. There are many advantages derived from ratio analysis. These are summarised as follows: - 1. *Helps to understand efficacy of decisions:* The ratio analysis helps you to understand whether the business firm has taken the right kind of operating, investing and financing decisions. It indicates how far they have helped in improving the performance. - 2. *Simplify complex figures and establish relationships:* Ratios help in simplifying the complex accounting figures and bring out their relationships. They help summarise the financial information effectively and assess the managerial efficiency, firm's credit worthiness, earning capacity, etc. - 3. *Helpful in comparative analysis:* The ratios are not be calculated for one year only. When many year figures are kept side by side, they help a great deal in exploring the trends visible in the business. The knowledge of trend helps in making projections about the business which is a very useful feature. - 4. *Identification of problem areas:* Ratios help business in identifying the problem areas as well as the bright areas of the business. Problem areas would need more attention and bright areas will need polishing to have still better results. - 5. *Enables SWOT analysis:* Ratios help a great deal in explaining the changes occurring in the business. The information of change helps the management a great deal in understanding the current threats and opportunities and allows business to do its own SWOT (Strength-Weakness-Opportunity-Threat) analysis. - 6. *Various comparisons:* Ratios help comparisons with certain bench marks to assess as to whether firm's performance is better or otherwise. For this purpose, the profitability, liquidity, solvency, etc., of a business, may be compared: (i) over a number of accounting periods with itself (Intra-firm Comparison/Time Series Analysis), (ii) with other business enterprises (Inter-firm Comparison/Cross-sectional Analysis) and (iii) with",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**5.2 Objectives of Ratio Analysis**",
+    "section": "**5.3 Advantages of Ratio Analysis**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "Ratio analysis is a tool that enhances understanding of business efficiency, identifies strengths and weaknesses, and aids in decision-making and comparative analysis. How does ratio analysis improve a user's understanding of a business's efficiency? What are the key advantages of performing ratio analysis for a business? What are the different types of comparisons that can be made using ratio analysis?"
+  },
+  {
+    "chunk_id": "be3a3bac-70d9-43b5-b6a6-37457dde2c35",
+    "text": "marks to assess as to whether firm's performance is better or otherwise. For this purpose, the profitability, liquidity, solvency, etc., of a business, may be compared: (i) over a number of accounting periods with itself (Intra-firm Comparison/Time Series Analysis), (ii) with other business enterprises (Inter-firm Comparison/Cross-sectional Analysis) and (iii) with standards set for that firm/industry (comparison with standard (or industry expectations).",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**5.2 Objectives of Ratio Analysis**",
+    "section": "**5.3 Advantages of Ratio Analysis**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk outlines three methods for assessing a firm's performance: comparing its financial metrics over time, comparing them with other businesses, and comparing them against industry standards. What are the three main ways to compare a firm's performance? What is meant by 'Intra-firm Comparison/Time Series Analysis'? What is 'Inter-firm Comparison/Cross-sectional Analysis'?"
+  },
+  {
+    "chunk_id": "b65caa11-09ab-4d6a-a564-0363b34f042c",
+    "text": "Since the ratios are derived from the financial statements, any weakness in the original financial statements will also creep in the derived analysis in the form of ratio analysis. Thus, the limitations of financial statements also form the limitations of the ratio analysis. Hence, to interpret the ratios, the user should be aware of the rules followed in the preparation of financial statements and also their nature and limitations. The limitations of ratio analysis which arise primarily from the nature of financial statements are as under: - 1. *Limitations of Accounting Data:* Accounting data give an unwarranted impression of precision and finality. In fact, accounting data \"reflect a combination of recorded facts, accounting conventions and personal judgements which affect them materially. For example, profit of the business is not a precise and final figure. It is merely an opinion of the accountant based on application of accounting policies. The soundness of the judgement necessarily depends on the competence and integrity of those who make them and on their adherence to Generally Accepted Accounting Principles and Conventions\". Thus, the financial statements may not reveal the true state of affairs of the enterprises and so the ratios will also not give the true picture. - 2. *Ignores Price-level Changes:* The financial accounting is based on stable money measurement principle. It implicitly assumes that price level changes are either non-existent or minimal. But the truth is otherwise. We are normally living in inflationary economies where the power of money declines constantly. A change in the price-level makes analysis of financial statement of different accounting years meaningless because accounting records ignore changes in value of money. - 3. *Ignore Qualitative or Non-monetary Aspects:* Accounting provides information about quantitative (or monetary) aspects of business. Hence, the ratios also reflect only the monetary aspects, ignoring completely the non-monetary (qualitative) factors. - 4. *Variations in Accounting Practices:* There are differing accounting policies for valuation of inventory, calculation of depreciation, treatment of intangibles Assets definition of certain financial variables etc., available for various aspects of business transactions. These variations leave a big question mark on the cross-sectional analysis. As there are variations in accounting practices followed by different business enterprises, a valid comparison of their financial statements is not possible. - 5. *Forecasting:* Forecasting of future trends based only on historical analysis is not feasible. Proper forecasting requires consideration of non-financial factors as well. Now let us talk",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**5.2 Objectives of Ratio Analysis**",
+    "section": "**5.3 Advantages of Ratio Analysis**",
+    "subsection": "**5.4 Limitations of Ratio Analysis**",
+    "associated_elements": [],
+    "enriched_text": "This chunk outlines the limitations of ratio analysis, stemming from the inherent limitations of accounting data, the neglect of price-level changes and qualitative aspects, variations in accounting practices, and the unreliability of forecasting solely based on historical data. How do the limitations of financial statements affect ratio analysis? Why is accounting data considered to have an unwarranted impression of precision and finality? How do price-level changes impact the meaningfulness of financial statement analysis over different accounting years?"
+  },
+  {
+    "chunk_id": "3a045911-f4a7-4dca-a61a-fe8d2e984934",
+    "text": "As there are variations in accounting practices followed by different business enterprises, a valid comparison of their financial statements is not possible. - 5. *Forecasting:* Forecasting of future trends based only on historical analysis is not feasible. Proper forecasting requires consideration of non-financial factors as well. Now let us talk about the limitations of the ratios. The various limitations are: - 1. *Means and not the End:* Ratios are means to an end rather than the end by itself. - 2. *Lack of ability to resolve problems:* Their role is essentially indicative and of whistle blowing and not providing a solution to the problem. - 3. *Lack of standardised definitions:* There is a lack of standardised definitions of various concepts used in ratio analysis. For example, there is no standard definition of liquid liabilities. Normally, it includes all current liabilities, but sometimes it refers to current liabilities less bank overdraft. - 4. *Lack of universally accepted standard levels:* There is no universal yardstick which specifies the level of ideal ratios. There is no standard list of the levels universally acceptable, and, in India, the industry averages are also not available. - 5. *Ratios based on unrelated figures:* A ratio calculated for unrelated figures would essentially be a meaningless exercise. For example, creditors of Rs. 1,00,000 and furniture of Rs. 1,00,000 represent a ratio of 1:1. But it has no relevance to assess efficiency or solvency. Hence, ratios should be used with due consciousness of their limitations while evaluating the performance of an organisation and planning the future strategies for its improvement. #### *Test your Understanding – I* #### *1. State which of the following statements are True or False.* - (a) The only purpose of financial reporting is to keep the managers informed about the progress of operations. - (b) Analysis of data provided in the financial statements is termed as financial analysis. - (c) Long-term borrowings are concerned about the ability of a firm to discharge its obligations to pay interest and repay the principal amount. - (d) A ratio is always expressed as a quotient of one number divided by another. - (e) Ratios help in comparisons of a firm's results over a number of accounting periods as well as with other business enterprises. - (f) A ratio reflects quantitative and qualitative aspects of results.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**5.2 Objectives of Ratio Analysis**",
+    "section": "**5.3 Advantages of Ratio Analysis**",
+    "subsection": "**5.4 Limitations of Ratio Analysis**",
+    "associated_elements": [],
+    "enriched_text": "This chunk discusses the limitations of ratio analysis in financial statements, including issues with standardization, comparability, and the interpretation of ratios. What is a limitation of ratio analysis related to standardized definitions? Why is it difficult to establish universally accepted standard levels for ratios? In what way can ratios be considered 'means to an end' rather than the end itself?"
+  },
+  {
+    "chunk_id": "041c95ad-6404-4a8d-b31e-66679f1f996a",
+    "text": "There is a two way classification of ratios: (1) traditional classification, and (2) functional classification. The traditional classification has been on the basis of financial statements to which the determinants of ratios belong. On this basis the ratios are classified as follows: 1. *'Statement of Profit and Loss Ratios:* A ratio of two variables from the statement of profit and loss is known as statement of profit and loss ratio. For example, ratio of gross profit to revenue from operations is known as gross profit ratio. It is calculated using both figures from the statement of profit and loss. - 2. *Balance Sheet Ratios:* In case both variables are from the balance sheet, it is classified as balance sheet ratios. For example, ratio of current assets to current liabilities known as current ratio. It is calculated using both figures from balance sheet. - 3. *Composite Ratios:* If a ratio is computed with one variable from the statement of profit and loss and another variable from the balance sheet, it is called composite ratio. For example, ratio of credit revenue from operations to trade receivables (known as trade receivables turnover ratio) is calculated using one figure from the statement of profit and loss (credit revenue from operations) and another figure (trade receivables) from the balance sheet. Although accounting ratios are calculated by taking data from financial statements but classification of ratios on the basis of financial statements is rarely used in practice. It must be recalled that basic purpose of accounting is to throw light on the financial performance (profitability) and financial position (its capacity to raise money and invest them wisely) as well as changes occurring in financial position (possible explanation of changes in the activity level). As such, the alternative classification (functional classification) based on the purpose for which a ratio is computed, is the most commonly used classification which is as follows: - *1. Liquidity Ratios:* To meet its commitments, business needs liquid funds. The ability of the business to pay the amount due to stakeholders as and when it is due is known as liquidity, and the ratios calculated to measure it are known as 'Liquidity Ratios'. These are essentially short-term in nature. - *2. Solvency Ratios:* Solvency of business is determined by its ability to meet its contractual obligations towards stakeholders, particularly towards external stakeholders, and the ratios calculated to measure solvency position are known as",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**5.2 Objectives of Ratio Analysis**",
+    "section": "**5.3 Advantages of Ratio Analysis**",
+    "subsection": "*5.5 Types of Ratios*",
+    "associated_elements": [],
+    "enriched_text": "This chunk classifies accounting ratios into traditional (Statement of Profit and Loss, Balance Sheet, Composite) and functional (Liquidity, Solvency) categories, explaining the basis and examples for each. What are the two main ways accounting ratios are classified? What is the difference between Statement of Profit and Loss Ratios, Balance Sheet Ratios, and Composite Ratios? What do Liquidity Ratios measure, and what is their time frame?"
+  },
+  {
+    "chunk_id": "65cb9368-92a8-422a-be76-c1cc5223dcfa",
+    "text": "ratios calculated to measure it are known as 'Liquidity Ratios'. These are essentially short-term in nature. - *2. Solvency Ratios:* Solvency of business is determined by its ability to meet its contractual obligations towards stakeholders, particularly towards external stakeholders, and the ratios calculated to measure solvency position are known as 'Solvency Ratios'. These are essentially long-term in nature. - *3. Activity (or Turnover) Ratios:* This refers to the ratios that are calculated for measuring the efficiency of operations of business based on effective utilisation of resources. Hence, these are also known as 'Efficiency Ratios'. - *4. Profitability Ratios:* It refers to the analysis of profits in relation to revenue from operations or funds (or assets) employed in the business and the ratios calculated to meet this objective are known as 'Profitability Ratios'. #### *5.6 Liquidity Ratios* Liquidity ratios are calculated to measure the short-term solvency of the business, i.e. the firm's ability to meet its current obligations. These are analysed by looking at the amounts of current assets and current liabilities in the balance sheet. The two ratios included in this category are current ratio and liquidity ratio. #### *5.6.1 Current Ratio* *Current ratio is the proportion of current assets to current liabilities. It is expressed as follows:* Current Ratio = Current Assets : Current Liabilities or Current Assets Current Liabilities Current assets include current investments, inventories, trade receivables (debtors and bills receivables), cash and cash equivalents, short-term loans and advances and other current assets such as prepaid expenses, advance tax and accrued income, etc. Current liabilities include short-term borrowings, trade payables (creditors and bills payables), other current liabilities and short-term provisions.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**5.2 Objectives of Ratio Analysis**",
+    "section": "**5.3 Advantages of Ratio Analysis**",
+    "subsection": "*5.5 Types of Ratios*",
+    "associated_elements": [],
+    "enriched_text": "This section defines and categorizes financial ratios, including liquidity, solvency, activity, and profitability ratios, and then elaborates on liquidity ratios, specifically the current ratio, detailing its formula and components. What are the four main categories of financial ratios discussed? What is the primary purpose of liquidity ratios? How is the current ratio calculated and what does it represent?"
+  },
+  {
+    "chunk_id": "cd178e46-f2b6-4bf0-a4f3-29e324c50c47",
+    "text": "Calulate Current Ratio from the following information: *Significance:* It provides a measure of degree to which current assets cover current liabilities. The excess of current assets over current liabilities provides a measure of safety margin available against uncertainty in realisation of current assets and flow of funds. The ratio should be reasonable. It should neither be very high or very low. Both the situations have their inherent disadvantages. A very high current ratio implies heavy investment in current assets which is not a good sign as it reflects under utilisation or improper utilisation of resources. A low ratio endangers the business and puts it at risk of facing a situation where it will not be able to pay its short-term debt on time. If this problem persists, it may affect firm's credit worthiness adversely. Normally, it is safe to have this ratio within the range of 2:1. It is the ratio of quick (or liquid) asset to current liabilities. It is expressed as Quick ratio = Quick Assets : Current Liabilities or The quick assets are defined as those assets which are quickly convertible into cash. While calculating quick assets we exclude the inventories at the end and other current assets such as prepaid expenses, advance tax, etc., from the current assets. Because of exclusion of non-liquid current assets it is considered better than current ratio as a measure of liquidity position of the business. It is calculated to serve as a supplementary check on liquidity position of the business and is therefore, also known as 'Acid-Test Ratio'. #### *Illustration 2* Calculate quick ratio from the information given in illustration 1. *Significance:* The ratio provides a measure of the capacity of the business to meet its short-term obligations without any flaw. Normally, it is advocated to be safe to have a ratio of 1:1 as unnecessarily low ratio will be very risky and a high ratio suggests unnecessarily deployment of resources in otherwise less profitable short-term investments. Calculate 'Liquid Ratio' from the following information: Current liabilities = Rs. 50,000 Current assets = Rs. 80,000 Inventories = Rs. 20,000 Advance tax = Rs. 5,000 Prepaid expenses = Rs. 5,000 #### *Solution* Liquid Ratio = Liquid Assets Current Liabilities Liquid Assets = Current assets – (Inventories + Prepaid expenses + Advance tax) = Rs. 80,000 – (Rs. 20,000 + Rs. 5,000 + Rs. 5,000) = Rs. 50,000 Liquid Ratio = Rs. 50,000",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Illustration 1*",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "table_fe7dca1e",
+      "table_43990824",
+      "formula_f55e8a25",
+      "formula_5b28d204"
+    ],
+    "enriched_text": "This section explains the significance and calculation of the Current Ratio and the Quick Ratio (also known as the Acid-Test Ratio), including an illustration of how to calculate the Liquid Ratio. What is the significance of the Current Ratio? What is the formula for calculating the Quick Ratio and what is its significance? How is the Liquid Ratio calculated and what is its significance?"
+  },
+  {
+    "chunk_id": "e1067826-d25a-46b1-80b3-d36581dc344e",
+    "text": "= Rs. 5,000 Prepaid expenses = Rs. 5,000 #### *Solution* Liquid Ratio = Liquid Assets Current Liabilities Liquid Assets = Current assets – (Inventories + Prepaid expenses + Advance tax) = Rs. 80,000 – (Rs. 20,000 + Rs. 5,000 + Rs. 5,000) = Rs. 50,000 Liquid Ratio = Rs. 50,000 =1:1 Rs. 50,000 #### *Illustration 4* X Ltd., has a current ratio of 3.5:1 and quick ratio of 2:1. If excess of current assets over quick assets represented by inventories is Rs. 24,000, calculate current assets and current liabilities.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Illustration 1*",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "table_fe7dca1e",
+      "table_43990824",
+      "formula_f55e8a25",
+      "formula_5b28d204"
+    ],
+    "enriched_text": "This section explains how to calculate the liquid ratio using liquid assets and current liabilities, and provides an illustration for calculating current assets and current liabilities given the current and quick ratios and the value of inventories. How is the liquid ratio calculated? What is the formula for calculating liquid assets? How can current assets and current liabilities be calculated if the current ratio, quick ratio, and inventory value are known?"
+  },
+  {
+    "chunk_id": "63a2ac5e-9143-4af3-ab68-eeeb156ff2e3",
+    "text": "Current Ratio = 3.5:1 Quick Ratio = 2:1 Let Current liabilities = x Current assets = 3.5x and Quick assets = 2x Inventories = Current assets – Quick assets 24,000 = 3.5x – 2x 24,000 = 1.5x x = Rs.16,000 Current Liabilities = Rs.16,000 Current Assets = 3.5x = 3.5 × Rs. 16,000 = Rs. 56,000. *Verification :* Current Ratio = Current assets : Current liabilities = Rs. 56,000 : Rs. 16,000 = 3.5 : 1 Quick Ratio = Quick assets : Current liabilities = Rs. 32,000 : Rs. 16,000 = 2 : 1",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Illustration 1*",
+    "section": "*Solution:*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk demonstrates how to calculate current liabilities and current assets using the current ratio, quick ratio, and the value of inventories. If the current ratio is 3.5:1 and the quick ratio is 2:1, and inventories are Rs. 24,000, what are the current liabilities? Given a current ratio of 3.5:1 and a quick ratio of 2:1, with current liabilities of Rs. 16,000, what are the current assets? How can you verify the current ratio and quick ratio if current assets are Rs. 56,000, quick assets are Rs. 32,000, and current liabilities are Rs. 16,000?"
+  },
+  {
+    "chunk_id": "4a97572d-e752-44b3-9065-1a567d27cf50",
+    "text": "Calculate the current ratio from the following information: Total assets = Rs. 3,00,000 Non-current liabilities = Rs. 80,000 Shareholders' Funds = Rs. 2,00,000 *Non-Current Assets:* Fixed assets = Rs. 1,60,000 Non-current Investments = Rs. 1,00,000 #### *Solution:* Total assets = Non-current assets + Current assets Rs. 3,00,000 = Rs. 2,60,000 + Current assets Current assets = Rs. 3,00,000 – Rs. 2,60,000 = Rs. 40,000 Total assets = Equity and Liabilities = Shareholders' Funds + Non-current liabilities + Current liabilities Rs. 3,00,000 = Rs. 2,00,000 + Rs. 80,000 + Current Liabilities Current liabilities = Rs. 3,00,000 – Rs. 2,80,000 = Rs. 20,000 Current Ratio = Current Assets Current Liabilities = Rs. 40,000 = 2:1 Rs. 20,000 #### **Do it Yourself** - 1. Current liabilities of a company are Rs. 5,60,000, current ratio is 2.5:1 and quick ratio is 2:1. Find the value of the Inventories. - 2. Current ratio = 4.5:1, quick ratio = 3:1.Inventory is Rs. 36,000. Calculate the current assets and current liabilities. - 3. Current assets of a company are Rs. 5,00,000. Current ratio is 2.5:1 and Liquid ratio is 1:1. Calculate the value of current liabilities, liquid assets and inventories. The current ratio is 2 : 1. State giving reasons which of the following transactions would improve, reduce and not change the current ratio: - (a) Payment of current liability; - (b) Purchased goods on credit; - (c) Sale of a Computer (Book value: Rs. 4,000) for Rs. 3,000 only; - (d) Sale of merchandise (goods) costing Rs. 10,000 for Rs. 11,000; - (e) Payment of unclaimed dividend.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Illustration 1*",
+    "section": "*Illustration 5*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This section explains how to calculate the current ratio using total assets, non-current liabilities, and shareholders' funds, and then presents three practice problems related to current ratio, quick ratio, and inventory calculations, followed by an analysis of how various transactions affect the current ratio. How is the current ratio calculated using the provided financial information? What are the steps to determine current assets and current liabilities when calculating the current ratio? How do transactions like paying a current liability, purchasing goods on credit, or selling assets impact the current ratio?"
+  },
+  {
+    "chunk_id": "986064ae-c68e-46a2-aedc-7cb0dc8e7306",
+    "text": "The given current ratio is 2 : 1. Let us assume that current assets are Rs. 50,000 and current liabilities are Rs. 25,000; Thus, the current ratio is 2 : 1. Now we will analyse the effect of given transactions on current ratio. - (a) Assume that Rs. 10,000 of creditors is paid by cheque. This will reduce the current assets to Rs. 40,000 and current liabilities to Rs. 15,000. The new ratio will be 2.67 : 1 (Rs. 40,000/Rs.15,000). Hence, it has *improved*. - (b) Assume that goods of Rs. 10,000 are purchased on credit. This will increase the current assets to Rs. 60,000 and current liabilities to Rs. 35,000. The new ratio will be 1.7:1 (Rs. 60,000/Rs. 35,000). Hence, it has *reduced*. - (c) Due to sale of a computer (a fixed asset) the current assets will increase to Rs. 53,000 without any change in the current liabilities. The new ratio will be 2.12 : 1 (Rs. 53,000/Rs. 25,000). Hence, it has *improved*. - (d) This transaction will decrease the inventories by Rs. 10,000 and increase the cash by Rs. 11,000 thereby increasing the current assets by Rs. 1,000 without any change in the current liabilities. The new ratio will be 2.04 : 1 (Rs. 51,000/Rs. 25,000). Hence, it has *improved*. - (e) Assume that `5,000 is given by way of unclaimed dividend. It will reduce the current assets to `45,000 and unclaimed current liabilities by `5,000. The new ratio will be 2:25:1 (`45,000/`20,000). Hence, it has improved.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Illustration 1*",
+    "section": "*Solution:*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk explains how various transactions affect the current ratio, providing examples of payments, credit purchases, fixed asset sales, inventory changes, and dividend payments, and their impact on the ratio. How does paying creditors by cheque affect the current ratio? What is the impact of purchasing goods on credit on the current ratio? How does the sale of a fixed asset influence the current ratio?"
+  },
+  {
+    "chunk_id": "1926d852-630e-4997-ad96-f43cabd7a9ce",
+    "text": "The persons who have advanced money to the business on long-term basis are interested in safety of their periodic payment of interest as well as the repayment of principal amount at the end of the loan period. Solvency ratios are calculated to determine the ability of the business to service its debt in the long run. The following ratios are normally computed for evaluating solvency of the business. - 1. Debt-Equity Ratio; - 2. Debt to Capital Employed Ratio; - 3. Proprietary Ratio; - 4. Total Assets to Debt Ratio; - 5. Interest Coverage Ratio.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**5.7 Solvency Ratios**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk explains that long-term lenders are concerned with the safety of their interest payments and principal repayment, and introduces solvency ratios as a measure of a business's long-term debt servicing ability, listing five common solvency ratios. What are the primary concerns of individuals who provide long-term financing to a business? What is the purpose of calculating solvency ratios? What are five common ratios used to evaluate a business's solvency?"
+  },
+  {
+    "chunk_id": "110e2deb-a92e-4977-9dbe-c781b9cafa65",
+    "text": "Debt-Equity Ratio measures the relationship between long-term debt and equity. If debt component of the total long-term funds employed is small, outsiders feel more secure. From security point of view, capital structure with less debt and more equity is considered favourable as it reduces the chances of bankruptcy. Normally, it is considered to be safe if debt equity ratio is 2 : 1. However, it may vary from industry to industry. It is computed as follows: Debt-Equity Ratio = Long − term Debts Shareholders' Funds where: Shareholders' Funds (Equity) = Share capital + Reserves and Surplus + Money received against share warrants + Share application money pending allotment Share Capital = Equity share capital + Preference share capital or Shareholders' Funds (Equity) = Non-current sssets + Working capital – Non-current liabilities Working Capital = Current Assets – Current Liabilities *Significance:* This ratio measures the degree of indebtedness of an enterprise and gives an idea to the long-term lender regarding extent of security of the debt. As indicated earlier, a low debt equity ratio reflects more security. A high ratio, on the other hand, is considered risky as it may put the firm into difficulty in meeting its obligations to outsiders. However, from the perspective of the owners, greater use of debt (trading on equity) may help in ensuring higher returns for them if the rate of earnings on capital employed is higher than the rate of interest payable. #### *Illustration 7* From the following balance sheet of ABC Co. Ltd. as on March 31, 2015. Calculate debt equity ratio: **ABC Co. Ltd. Balance Sheet as at 31 March, 2017** = Rs. 12,00,000 + Rs. 2,00,000 + Rs. 1,00,000 = Rs. 15,00,000 Alternatively, Equity = Non-current assets + Working capital – Non-current liabilities = Rs. 18,00,000 + Rs. 2,00,000 – Rs. 5,00,000 = Rs. 15,00,000 Working Capital = Current assets – Current liabilities = Rs. 7,00,000 –Rs. 5,00,000 = Rs. 2,00,000 Debt Equity Ratio = 50,0000 = 0.33 : 1 1,50,0000",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**5.7 Solvency Ratios**",
+    "section": null,
+    "subsection": "*5.7.1 Debt-Equity Ratio*",
+    "associated_elements": [
+      "table_efbf4363",
+      "table_be627cf7"
+    ],
+    "enriched_text": "The Debt-Equity Ratio assesses a company's financial leverage by comparing its long-term debt to its shareholders' equity, indicating the extent of security for lenders and potential returns for owners. How is the Debt-Equity Ratio calculated? What are the components that constitute Shareholders' Funds (Equity) when calculating the Debt-Equity Ratio? What does a low Debt-Equity Ratio signify for lenders and owners, and what are the implications of a high ratio?"
+  },
+  {
+    "chunk_id": "4c43d1bb-906d-4452-be39-a2734a537998",
+    "text": "Debt-Equity Ratio = Long - term Debts Equity (Shareholders' Funds) Long-term Debts = Long-term Borrowings = Rs. 1,50,000 Equity = Share capital + Reserves and surplus+ Share application money pending allotment = Rs. 8,00,000 + Rs. 1,00,000 + Rs. 2,00,000 = Rs. 11,00,000 Debt Equity Ratio = 1,50,000 11,00,000 = 0.136 : 1",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**5.7 Solvency Ratios**",
+    "section": "**Balance Sheet**",
+    "subsection": "*Solution:*",
+    "associated_elements": [],
+    "enriched_text": "This chunk explains how to calculate the Debt-Equity Ratio using the provided figures for long-term debts and equity components. What is the formula for the Debt-Equity Ratio? How is 'Equity' calculated in the context of the Debt-Equity Ratio? What is the calculated Debt-Equity Ratio given the provided long-term debts and equity values?"
+  },
+  {
+    "chunk_id": "b32e81b8-2f09-47db-8f39-feb84cc87ec7",
+    "text": "The Debt to capital employed ratio refers to the ratio of long-term debt to the total of external and internal funds (capital employed or net assets). It is computed as follows: Debt to Capital Employed Ratio = Long-term Debt/Capital Employed (or Net Assets) Capital employed is equal to the long-term debt + shareholders' funds. Alternatively, it may be taken as net assets which are equal to the total assets – current liabilities taking the data of Illustration 7, capital employed shall work out to Rs. 5,00,000 + Rs. 15,00,000 = Rs. 20,00,000. Similarly, Net Assets as Rs. 25,00,000 – Rs. 5,00,000 = Rs. 20,00,000 and the Debt to capital employed ratio as Rs. 5,00,000/Rs. 20,00,000 = 0.25:1. *Significance:* Like debt-equity ratio, it shows proportion of long-term debts in capital employed. Low ratio provides security to lenders and high ratio helps management in trading on equity. In the above case, the debt to Capital Employed ratio is less than half which indicates reasonable funding by debt and adequate security of debt. It may be noted that Debt to Capital Employed Ratio can also be computed in relation to total assets. In that case, it usually refers to the ratio of total debts (long-term debts + current liabilities) to total assets, i.e., total of noncurrent and current assets (or shareholders', funds + long-term debts + current liabilities), and is expressed as Debt to Capital Employed Ratio =",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**5.7 Solvency Ratios**",
+    "section": "*5.7.2 Debt to Capital Employed Ratio*",
+    "subsection": null,
+    "associated_elements": [
+      "formula_72784f4a"
+    ],
+    "enriched_text": "This section explains the Debt to Capital Employed ratio, its calculation using different methods, its significance for lenders and management, and provides an example calculation. How is the Debt to Capital Employed ratio calculated? What are the two alternative ways to calculate Capital Employed? What does a low Debt to Capital Employed ratio signify for lenders?"
+  },
+  {
+    "chunk_id": "8a6253c5-5b6b-4213-b705-792bb1281208",
+    "text": "Proprietary ratio expresses relationship of proprietor's (shareholders) funds to net assets and is calculated as follows : Proprietary Ratio = Shareholders', Funds/Capital employed (or net assets) Based on data of Illustration 7, it shall be worked out as follows: ``` Rs. 15,00,000/Rs. 20,00,000 = 0.75 : 1 ``` *Significance:* Higher proportion of shareholders funds in financing the assets is a positive feature as it provides security to creditors. This ratio can also be computed in relation to total assets instead of net assets (capital employed). It may be noted that the total of debt to capital employed ratio and proprietory ratio is equal to 1. Take these ratios worked out on the basis of data of Illustration 7, the debt to Capital Employed ratio is 0.25 : 1 and the Proprietory Ratio 0.75 : 1 the total is 0.25 + 0.75 = 1. In terms of percentage it can be stated that the 25% of the capital employed is funded by debts and 75% by owners' funds.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**5.7 Solvency Ratios**",
+    "section": "*5.7.2 Debt to Capital Employed Ratio*",
+    "subsection": "*5.7.3 Proprietary Ratio*",
+    "associated_elements": [],
+    "enriched_text": "This section explains the proprietary ratio, its calculation, significance, and its relationship with the debt to capital employed ratio. How is the proprietary ratio calculated? What is the significance of a higher proprietary ratio? How does the proprietary ratio relate to the debt to capital employed ratio?"
+  },
+  {
+    "chunk_id": "72db09cd-af19-48df-9c4a-29e85b6a2100",
+    "text": "This ratio measures the extent of the coverage of long-term debts by assets. It is calculated as Total assets to Debt Ratio = Total assets/Long-term debts Taking the data of Illustration 8, this ratio will be worked out as follows: Rs. 14,00,000/Rs. 1,50,000 = 9.33 : 1 The higher ratio indicates that assets have been mainly financed by owners funds and the long-term loans is adequately covered by assets. It is better to take the net assets (capital employed) instead of total assets for computing this ratio also. It is observed that in that case, the ratio is the reciprocal of the debt to capital employed ratio. *Significance:* This ratio primarily indicates the rate of external funds in financing the assets and the extent of coverage of their debts are covered by assets. #### *Illustration 9* From the following information, calculate Debt Equity Ratio, Total Assets to Debt Ratio, Proprietory Ratio, and Debt to Capital Employed Ratio: **Balance Sheet as at March 31, 2017** i) Debt-Equity Ratio = Debt = Long-term borrowings = Rs. 1,50,000 Equity = Share capital + Reserves and surplus = Rs. 4,00,000 + Rs. 1,00,000 = Rs. 5,00,000 Debt-Equity Ratio = \\nii) Total Assets to Debt Ratio = Total Assets = Fixed assets + Non-current investments + Current assets = Rs. 4,00,000 + Rs. 1,00,000 + Rs. 2,00,000 = Rs. 7,00,000 Long-term Debt = Rs. 1,50,000 Total Asset to Debt Ratio = iii) Proprietary Ratio = \\niv) Debt to Capital Employed Ratio = Capital Employed = Shareholders' Funds + Long-term borrowings = Rs. $5,00,000 + \\text{Rs.} 1,50,000$ = Rs. $6,50,000$ Debt to Capital Employed Ratio = #### *Illustration 10* The debt equity ratio of X Ltd. is 0.5 : 1. Which of the following would increase/decrease or not change the debt equity ratio? - (i) Further issue of equity shares - (ii) Cash received from debtors - (iii) Sale of goods on cash basis - (iv) Redemption of debentures - (v) Purchase of goods on credit.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**5.7 Solvency Ratios**",
+    "section": "*5.7.2 Debt to Capital Employed Ratio*",
+    "subsection": "*5.7.4 Total Assets to Debt Ratio*",
+    "associated_elements": [
+      "table_c5d41325",
+      "formula_c8676dc1",
+      "formula_ec1821af",
+      "formula_743e8aab",
+      "formula_50638c3f",
+      "formula_7539f4e7",
+      "formula_f7e02a18",
+      "formula_ba190108",
+      "formula_c8b31df1",
+      "formula_d9b1ab73"
+    ],
+    "enriched_text": "This section explains the Total Assets to Debt Ratio, its calculation, significance, and provides illustrations for calculating various financial ratios including Debt-Equity Ratio, Total Assets to Debt Ratio, Proprietary Ratio, and Debt to Capital Employed Ratio, along with an analysis of factors affecting the Debt-Equity Ratio. How is the Total Assets to Debt Ratio calculated and what does a higher ratio indicate? What is the formula for the Debt to Capital Employed Ratio and how is Capital Employed determined? Which of the given transactions would increase, decrease, or not change the debt equity ratio of X Ltd. if its current debt equity ratio is 0.5 : 1?"
+  },
+  {
+    "chunk_id": "a6beb92d-5936-4320-b0c9-97239235ca38",
+    "text": "The change in the ratio depends upon the original ratio. Let us assume that external funds are Rs. 5,00,000 and internal funds are Rs. 10,00,000. Now we will analyse the effect of given transactions on debt equity ratio. - (i) Assume that Rs. 1,00,000 worth of equity shares are issued. This will increase the internal funds to Rs. 11,00,000. The new ratio will be 0.45 : 1 (5,00,000/11,00,000). Thus, it is clear that further issue of equity shares decreases the debt-equity ratio. - (ii) Cash received from debtors will leave the internal and external funds unchanged as this will only affect the composition of current assets. Hence, the debt-equity ratio will remain unchanged. - (iii) This will also leave the ratio *unchanged* as sale of goods on cash basis neither affect Debt nor equity. - (iv) Assume that Rs. 1,00,000 debentures are redeemed. This will decrease the long-term debt to Rs. 4,00,000. The new ratio will be 0.4 : 1 (4,00,000/10,00,000). Redemption of debentures will decrease the debit-equity ratio. - (v) This will also leave the ratio *unchanged* as purchase of goods on credit neither affect Debt nor equity. #### *5.7.5 Interest Coverage Ratio* It is a ratio which deals with the servicing of interest on loan. It is a measure of security of interest payable on long-term debts. It expresses the relationship between profits available for payment of interest and the amount of interest payable. It is calculated as follows: ``` Interest Coverage Ratio = Net Profit before Interest and Tax Interest on long-term debts ``` *Significance:* It reveals the number of times interest on long-term debts is covered by the profits available for interest. A higher ratio ensures safety of interest on debts. From the following details, calculate interest coverage ratio: Net Profit after tax Rs. 60,000; 15% Long-term debt 10,00,000; and Tax rate 40%. #### *Solution:* Net Profit after Tax = Rs. 60,000 Tax Rate = 40% Net Profit before tax = Net profit after tax × 100/(100 – Tax rate) = Rs. 60,000 × 100/(100 – 40) = Rs. 1,00,000 Interest on Long-term Debt = 15% of Rs. 10,00,000 = Rs. 1,50,000 Net profit before interest and tax = Net profit before tax + Interest = Rs. 1,00,000 + Rs. 1,50,000 = Rs. 2,50,000 Interest Coverage Ratio = Net Profit before Interest and Tax/Interest on long-term debt = Rs. 2,50,000/Rs. 1,50,000 = 1.67 times.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**5.7 Solvency Ratios**",
+    "section": "*5.7.2 Debt to Capital Employed Ratio*",
+    "subsection": "*Solution:*",
+    "associated_elements": [],
+    "enriched_text": "This section explains how various transactions affect the debt-equity ratio and introduces the interest coverage ratio, including its calculation and significance with an example. How does issuing equity shares affect the debt-equity ratio? What is the formula for calculating the Interest Coverage Ratio? How is Net Profit before Interest and Tax calculated for the Interest Coverage Ratio?"
+  },
+  {
+    "chunk_id": "c1a39fbf-577d-4501-9eb1-874450b5a803",
+    "text": "These ratios indicate the speed at which, activities of the business are being performed. The activity ratios express the number of times assets employed, or, for that matter, any constituent of assets, is turned into sales during an accounting period. Higher turnover ratio means better utilisation of assets and signifies improved efficiency and profitability, and as such are known as efficiency ratios. The important activity ratios calculated under this category are - 1. Inventory Turnover; - 2. Trade receivable Turnover; - 3. Trade payable Turnover; - 4. Investment (Net assets) Turnover - 5. Fixed assets Turnover; and - 6. Working capital Turnover.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**5.7 Solvency Ratios**",
+    "section": "**5.8 Activity (or Turnover) Ratio**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This section introduces activity ratios, also known as efficiency ratios, which measure how quickly a business's assets are converted into sales, indicating operational speed and asset utilization. What do activity ratios indicate about a business? What does a higher turnover ratio signify for a business? What are the six important activity ratios mentioned in the text?"
+  },
+  {
+    "chunk_id": "ca0fddd5-df03-4bfe-b670-89a9831f5ebf",
+    "text": "It determines the number of times inventory is converted into revenue from operations during the accounting period under consideration. It expresses the relationship between the cost of revenue from operations and average inventory. The formula for its calculation is as follows: Inventory Turnover Ratio = Cost of Revenue from Operations / Average Inventory Where average inventory refers to arithmetic average of opening and closing inventory, and the cost of revenue from operations means revenue from operations less gross profit. *Significance :* It studies the frequency of conversion of inventory of finished goods into revenue from operations. It is also a measure of liquidity. It determines how many times inventory is purchased or replaced during a year. Low turnover of inventory may be due to bad buying, obsolete inventory, etc., and is a danger signal. High turnover is good but it must be carefully interpreted as it may be due to buying in small lots or selling quickly at low margin to realise cash. Thus, it throws light on utilisation of inventory of goods. #### *Illustration 13* From the following information, calculate inventory turnover ratio: Revenue from operations = Rs. 4,00,000 Gross Profit = 10% of Rs. 4,00,000 = Rs. 40,000 Cost of Revenue from operations = Revenue from operations – Gross Profit = Rs. 4,00,000 – Rs. 40,000 = Rs. 3,60,000 Inventory Turnover Ratio = #### *Illustration 14* A trader carries an average inventory of Rs. 40,000. His inventory turnover ratio is 8 times. If he sells goods at a profit of 20% on Revenue from operations, find out the gross profit. Inventory Turnover Ratio = Gross Profit = Revenue from operations - Cost of Revenue from operations = Rs. $4,00,000 - \\text{Rs. } 3,20,000 = \\text{Rs. } 80,000$",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**5.7 Solvency Ratios**",
+    "section": "*5.8.1 Inventory Turnover Ratio*",
+    "subsection": null,
+    "associated_elements": [
+      "table_3198ac3a",
+      "table_fe983bf0",
+      "table_b2a20cb1",
+      "formula_bffb20b3",
+      "formula_41a800c1",
+      "formula_af6bec28",
+      "formula_e476c4eb",
+      "formula_9471be20",
+      "formula_21d2b12f",
+      "formula_88c2134e",
+      "formula_68a828cb",
+      "formula_673c560c",
+      "formula_38938993"
+    ],
+    "enriched_text": "This section explains the Inventory Turnover Ratio, its formula, significance, and provides two illustrations for its calculation and application. What does the Inventory Turnover Ratio measure? How is the Inventory Turnover Ratio calculated? What are the potential implications of a low or high Inventory Turnover Ratio?"
+  },
+  {
+    "chunk_id": "bd078cf5-7a4e-4a1d-a3fb-e0956e334f67",
+    "text": "It expresses the relationship between credit revenue from operations and trade receivable. It is calculated as follows : Trade Receivable Turnover ratio = Net Credit Revenue from Operations/Average Trade Receivable Where Average Trade Receivable = (Opening Debtors and Bills Receivable + Closing Debtors and Bills Receivable)/2 It needs to be noted that debtors should be taken before making any provision for doubtful debts. *Significance:* The liquidity position of the firm depends upon the speed with which trade receivables are realised. This ratio indicates the number of times the receivables are turned over and converted into cash in an accounting period. Higher turnover means speedy collection from trade receivable. This ratio also helps in working out the average collection period. The ratio is calculated by dividing the days or months in a year by trade receivables turnover ratio. i.e.,",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Do it Yourself** 1. Calculate the amount of gross profit: Average inventory = Rs. 80,000 Inventory turnover ratio = 6 times Selling price = 25% above cost 2. Calculate Inventory Turnover Ratio: Annual Revenue from operations = Rs. 2,00,000 Gross Profit = 20% on cost of Revenue from operations Inventory in the beginning = Rs. 38,500 Inventory at the end = Rs. 41,500",
+    "section": null,
+    "subsection": "*5.8.2 Trade Receivables Turnover Ratio*",
+    "associated_elements": [
+      "formula_0fd3f398"
+    ],
+    "enriched_text": "This chunk explains the Trade Receivable Turnover Ratio, its calculation, and its significance in assessing a firm's liquidity and collection efficiency. How is the Trade Receivable Turnover Ratio calculated? What is the formula for calculating Average Trade Receivable? What does a higher Trade Receivable Turnover Ratio indicate about a firm's collection efficiency?"
+  },
+  {
+    "chunk_id": "18bd5f5a-7aee-40b4-a87b-9b5e0b9d4883",
+    "text": "Trade payables turnover ratio indicates the pattern of payment of trade payable. As trade payable arise on account of credit purchases, it expresses relationship between credit purchases and trade payable. It is calculated as follows: *Significance :* It reveals average payment period. Lower ratio means credit allowed by the supplier is for a long period or it may reflect delayed payment to suppliers which is not a very good policy as it may affect the reputation of the business. The average period of payment can be worked out by days/ months in a year by the Trade Payable Turnover Ratio. #### *Illustration 16* Calculate the Trade payables turnover ratio from the following figures: Trade Payables Turnover Ratio = Creditors in the beginning + Bills payables in the beginning + Creditors at the end + Bills payables at the end Average Trade Payables = 2 = = $\\text{Rs.} 3,00,000$ ∴ Trade Payables Turnover Ratio = = 4 times #### *Illustration 17* From the following information, calculate – - (i) Trade receivables turnover ratio - (ii) Average collection period - (iii) Trade rayable turnover ratio - (iv) Average payment period (i) Trade Receivables Turnover Ratio = <sup>\\*</sup> This figure has not been divided by 2, in order to calculate average Trade Receivables as the figures of debtors and bills receivables in the beginning of the year are not available. So when only year-end figures are available use the same as it is. <sup>\\*</sup>Since no information regarding credit purchase is given, hence it will be related as net purchases. It reflects relationship between revenue from operations and net assets (capital employed) in the business. Higher turnover means better activity and profitability. It is calculated as follows : Net Assets or Capital Employed Turnover ratio $\\frac{\\text{Revenue from Operation}}{\\text{Capital Employed}}$ Capital employed turnover ratio which studies turnover of capital employed (or Net Assets) is analysed further by following two turnover ratios : *(a) Fixed Assets Turnover Ratio :* It is computed as follows: Fixed asset turnover Ratio *(b) Working Capital Turnover* Ratio : It is calculated as follows : Working Capital Turnover Ratio *Significance* : High turnover of capital employed, working capital and fixed assets is a good sign and implies efficient utilisation of resources. Utilisation of capital employed or, for that matter, any of its components is revealed by the turnover ratios. Higher turnover reflects efficient utilisation resulting in higher liquidity and profitability in",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*5.8.3 Trade Payable Turnover Ratio*",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "table_701fabee",
+      "table_bd2cdbea",
+      "formula_d38e5bb3",
+      "formula_0226fbd7",
+      "formula_518d9e6f",
+      "table_b06c9ee1",
+      "formula_0b49f1e1",
+      "formula_43328280",
+      "formula_abf259c8",
+      "table_4f3ef65a",
+      "formula_704baea2",
+      "formula_641d4377",
+      "formula_9c817196"
+    ],
+    "enriched_text": "This chunk explains the Trade Payables Turnover Ratio, its significance in revealing payment patterns and average payment periods, and provides illustrations for its calculation, along with introducing Capital Employed Turnover Ratio and its components like Fixed Assets Turnover Ratio and Working Capital Turnover Ratio. What does the Trade Payables Turnover Ratio indicate about a business's payment patterns? How is the Trade Payables Turnover Ratio calculated, and what does a lower ratio signify? What is the significance of the Capital Employed Turnover Ratio, and what are its two main components?"
+  },
+  {
+    "chunk_id": "d86e5022-f3a8-4bb1-a287-83fc87135fe2",
+    "text": "High turnover of capital employed, working capital and fixed assets is a good sign and implies efficient utilisation of resources. Utilisation of capital employed or, for that matter, any of its components is revealed by the turnover ratios. Higher turnover reflects efficient utilisation resulting in higher liquidity and profitability in the business.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*5.8.3 Trade Payable Turnover Ratio*",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "table_701fabee",
+      "table_bd2cdbea",
+      "formula_d38e5bb3",
+      "formula_0226fbd7",
+      "formula_518d9e6f",
+      "table_b06c9ee1",
+      "formula_0b49f1e1",
+      "formula_43328280",
+      "formula_abf259c8",
+      "table_4f3ef65a",
+      "formula_704baea2",
+      "formula_641d4377",
+      "formula_9c817196"
+    ],
+    "enriched_text": "This chunk explains that high turnover of capital employed, working capital, and fixed assets indicates efficient resource utilization, leading to increased liquidity and profitability. What does a high turnover of capital employed signify for a business? How do turnover ratios reveal the utilization of capital employed? What are the implications of higher turnover for a business's liquidity and profitability?"
+  },
+  {
+    "chunk_id": "48febcfa-d558-4ce2-84b5-836db29b1826",
+    "text": "From the following information, calculate (i) Net assets turnover, (ii) Fixed assets turnover, and (iii) Working capital turnover ratios : Revenue from operations for the year 2016-17 were Rs. 30,00,000 Net Assets Turnover Ratio = Rs.30,00,000/Rs.18,00,000 = 1.67 times Fixed Assets Turnover Ratio = Rs.30,00,000/Rs.16,00,000 = 1.88 times Working Capital Turnover Ratio = Rs.30,00,000/Rs.2,00,000 = 15 times. The profitability or financial performance is mainly summarised in the statement of profit and loss. Profitability ratios are calculated to analyse the earning capacity of the business which is the outcome of utilisation of resources employed in the business. There is a close relationship between the profit and the efficiency with which the resources employed in the business are utilised. The various ratios which are commonly used to analyse the profitability of the business are: - 1. Gross profit ratio - 2. Operating ratio - 3. Operating profit ratio - 4. Net profit ratio - 5. Return on Investment (ROI) or Return on Capital Employed (ROCE) - 6. Return on Net Worth (RONW) - 7. Earnings per share - 8. Book value per share - 9. Dividend payout ratio - 10. Price earning ratio. Gross profit ratio as a percentage of revenue from operations is computed to have an idea about gross margin. It is computed as follows: Gross Profit Ratio = Gross Profit/Net Revenue of Operations × 100 *Significance:* It indicates gross margin on products sold. It also indicates the margin available to cover operating expenses, non-operating expenses, etc. Change in gross profit ratio may be due to change in selling price or cost of revenue from operations or a combination of both. A low ratio may indicate unfavourable purchase and sales policy. Higher gross profit ratio is always a good sign.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*5.8.4 Net Assets or Capital Employed Turnover Ratio*",
+    "section": "*Illustration 18*",
+    "subsection": null,
+    "associated_elements": [
+      "table_5b14198c",
+      "table_15a6d545",
+      "table_072e741b"
+    ],
+    "enriched_text": "This chunk explains profitability ratios, their significance in analyzing a business's earning capacity and resource utilization, and details the calculation and significance of the Gross Profit Ratio. What is the purpose of profitability ratios in business analysis? How is the Gross Profit Ratio calculated? What does a change in the Gross Profit Ratio indicate about a business's purchasing and sales policies?"
+  },
+  {
+    "chunk_id": "6c506576-525a-4f36-ac93-dc447de6dded",
+    "text": "Following information is available for the year 2016-17, calculate gross profit ratio: #### *Solution:* It is computed to analyse cost of operation in relation to revenue from operations. It is calculated as follows: ``` Operating Ratio = (Cost of Revenue from Operations + Operating Expenses)/ Net Revenue from Operations ×100 ``` Operating expenses include office expenses, administrative expenses, selling expenses, distribution expenses, depreciation and employee benefit expenses etc. Cost of operation is determined by excluding non-operating incomes and expenses such as loss on sale of assets, interest paid, dividend received, loss by fire, speculation gain and so on. It is calculated to reveal operating margin. It may be computed directly or as a residual of operating ratio. ``` Operating Profit Ratio = 100 – Operating Ratio ``` Alternatively, it is calculated as under: Operating Profit Ratio = Operating Profit/ Revenue from Operations × 100 Where Operating Profit = Revenue from Operations – Operating Cost *Significance:* Operating ratio is computed to express cost of operations excluding financial charges in relation to revenue from operations. A corollary of it is 'Operating Profit Ratio'. It helps to analyse the performance of business and throws light on the operational efficiency of the business. It is very useful for inter-firm as well as intra-firm comparisons. Lower operating ratio is a very healthy sign.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Illustration 19*",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "table_da55e29c",
+      "table_56970fdc",
+      "table_247e75b7"
+    ],
+    "enriched_text": "This chunk explains the calculation and significance of the Operating Ratio and Operating Profit Ratio, which are used to analyze a business's operational efficiency and profitability. How is the Operating Ratio calculated? What is the formula for calculating the Operating Profit Ratio directly? What does a lower operating ratio indicate about a business's health?"
+  },
+  {
+    "chunk_id": "fa0d05c5-60aa-4263-a525-5a6b29ab34c9",
+    "text": "Given the following information: Rs. Revenue from Operations 3,40,000 Cost of Revenue from Operations 1,20,000 Selling expenses 80,000 Administrative Expenses 40,000 Calculate Gross profit ratio and Operating ratio. #### *5.9.4 Net Profit Ratio* Net profit ratio is based on all inclusive concept of profit. It relates revenue from operations to net profit after operational as well as non-operational expenses and incomes. It is calculated as under: ``` Net Profit Ratio = Net profit/Revenue from Operations × 100 Generally, net profit refers to profit after tax (PAT). ``` *Significance:* It is a measure of net profit margin in relation to revenue from operations. Besides revealing profitability, it is the main variable in computation of Return on Investment. It reflects the overall efficiency of the business, assumes great significance from the point of view of investors. #### *Illustration 21* Gross profit ratio of a company was 25%. Its credit revenue from operations was Rs. 20,00,000 and its cash revenue from operations was 10% of the total revenue from operations. If the indirect expenses of the company were Rs. 50,000, calculate its net profit ratio.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Illustration 20*",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "table_8e2a8bbe"
+    ],
+    "enriched_text": "This section defines the Net Profit Ratio, explains its significance, and provides an illustration for its calculation. What is the Net Profit Ratio? What is the significance of the Net Profit Ratio? How is the Net Profit Ratio calculated?"
+  },
+  {
+    "chunk_id": "ff93e53f-a024-4439-bf8a-d8504fc46674",
+    "text": "It explains the overall utilisation of funds by a business enterprise. Capital employed means the long-term funds employed in the business and includes shareholders' funds, debentures and long-term loans. Alternatively, capital employed may be taken as the total of non-current assets and working capital. Profit refers to the Profit Before Interest and Tax (PBIT) for computation of this ratio. Thus, it is computed as follows: ``` Return on Investment (or Capital Employed) = Profit before Interest and Tax/ Capital Employed × 100 ``` *Significance:* It measures return on capital employed in the business. It reveals the efficiency of the business in utilisation of funds entrusted to it by shareholders, debenture-holders and long-term loans. For inter-firm comparison, return on capital employed funds is considered a good measure of profitability. It also helps in assessing whether the firm is earning a higher return on capital employed as compared to the interest rate paid.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*5.9.5 Return on Capital Employed or Investment*",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This section defines and explains the calculation and significance of the Return on Capital Employed ratio, which measures a business's efficiency in utilizing its long-term funds. What is meant by capital employed in the context of business funds? How is the Return on Investment (or Capital Employed) ratio calculated? What is the primary significance of the Return on Capital Employed ratio for a business?"
+  },
+  {
+    "chunk_id": "73ff8f4d-819f-4478-8e94-416f9699e017",
+    "text": "This ratio is very important from shareholders' point of view in assessing whether their investment in the firm generates a reasonable return or not. It should be higher than the return on investment otherwise it would imply that company's funds have not been employed profitably. A better measure of profitability from shareholders point of view is obtained by determining return on total shareholders' funds, it is also termed as Return on Net Worth (RONW) and is calculated as under : Return on Shareholders' Fund = 100 #### *5.9.7 Earnings per Share* The ratio is computed as: EPS = Profit available for equity shareholders/Number of Equity Shares In this context, earnings refer to profit available for equity shareholders which is worked out as Profit after Tax – Dividend on Preference Shares. This ratio is very important from equity shareholders point of view and also for the share price in the stock market. This also helps comparison with other to ascertain its reasonableness and capacity to pay dividend. This ratio is calculated as : Book Value per share = Equity shareholders' funds/Number of Equity Shares Equity shareholder fund refers to Shareholders' Funds – Preference Share Capital. This ratio is again very important from equity shareholders point of view as it gives an idea about the value of their holding and affects market price of the shares. #### *5.9.9 Dividend Payout Ratio* This refers to the proportion of earning that are distributed to the shareholders. It is calculated as – Dividend Payout Ratio = This reflects company's dividend policy and growth in owner's equity. The ratio is computed as – P/E Ratio = Market Price of a share/earnings per share For example, if the EPS of X Ltd. is Rs. 10 and market price is Rs. 100, the price earning ratio will be 10 (100/10). It reflects investors expectation about the growth in the firm's earnings and reasonableness of the market price of its shares. P/E Ratio vary from industy to industry and company to company in the same industry depending upon investors perception of their future.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*5.9.5 Return on Capital Employed or Investment*",
+    "section": "*5.9.6 Return on Shareholders' Funds*",
+    "subsection": null,
+    "associated_elements": [
+      "formula_afc60c0f",
+      "formula_92fa5d82"
+    ],
+    "enriched_text": "This chunk explains key profitability ratios from a shareholder's perspective, including Return on Shareholders' Funds, Earnings Per Share (EPS), Book Value Per Share, Dividend Payout Ratio, and Price/Earnings (P/E) Ratio, detailing their calculation and significance for investors. How is Return on Net Worth (RONW) calculated and why is it important for shareholders? What is Earnings Per Share (EPS), how is it computed, and what does it signify for equity shareholders? How is the Price/Earnings (P/E) Ratio calculated and what does it indicate about investor expectations and share price reasonableness?"
+  },
+  {
+    "chunk_id": "4ec04af1-5d74-4dea-a22f-8642821b4604",
+    "text": "From the following details, calculate Return on Investment: Also calculate Return on Shareholders' Funds, EPS, Book value per share and P/E ratio if the market price of the share is Rs. 34 and the net profit after tax was Rs. 1,50,000, and the tax had amounted to Rs. 50,000. Preference Share Dividend = Rate of Dividend × Prefence Share Capital = 12% of Rs. 1,00,000 = Rs. 12,000 Profit available to equity = Profit after Tax – Preference dividend on Shareholders preference shares where, Dividend on Prefrence = Rate of Dividend × Preference Share Capital shares = 12% of Rs. 1,00,000 = Rs.12,000 = Rs. 1,50,000 – Rs. 12,000 = Rs. 1,38,000 P/E Ratio = Market price of a share/ Earnings per share = 34/3.45 = 9.86 Times Book Value per share = Equity Shareholders' fund/No. of equity shares where, Number of Equity Shares = Equity share capital Face value per share > <sup>=</sup> Rs. 4,00,000 Rs.10 = 40,000 shares Hence, Book value per share = Rs. 5,84,000/40,000 shares = Rs. 14.60 It may be noted that various ratios are related with each other. Sometimes, the combined information regarding two or more ratios is given and missing figures may need to be calculated. In such a situation, the formula of the ratio will help in working out the missing figures (See Illsuatration 23 and 24). #### *Illustration 23* Calculate current assets of a company from the following information: Inventory turnover ratio = 4 times Inventory at the end is Rs. 20,000 more than the inventory in the beginning. Revenue from Operations Rs. 3,00,000 and gross profit ratio is 20% of revenue from operations. Current liabilities = Rs. 40,000 Quick ratio = 0.75 : 1 #### *Solution:* Cost of Revenue from Operations = Revenue from Operations – Gross Profit = Rs. 3,00,000 – (Rs. 3,00,000 × 20%) = Rs. 3,00,000 – Rs. 60,000 = Rs. 2,40,000 Inventory Turnover Ratio = Cost of Revenue from Operations/ Average Inventory Average Inventory = Cost of Revenue from Operations/4 = Rs. 2,40,000/4 = Rs. 60,000 Average Inventory = (Opening inventory + Closing inventory)/2 Rs. 60,000 = Opening inventory + (Opening inventory +Rs.20,000)/2 Rs. 60,000 = Opening inventory + Rs. 10,000 Opening Inventory = Rs. 50,000 Closing Inventory = Rs. 70,000 Liquid Ratio = Liquid assets/current liabilities 0.75 = Liquid assets/Rs. 40,000 Liquid Assets = Rs. 40,000 × 0.75 = Rs. 30,000 Current Assets = Liquid",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Illustration 22*",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "table_00a89598",
+      "table_7f371582",
+      "table_7a72813c",
+      "formula_35ecc32c",
+      "formula_f630f0bb",
+      "formula_c1eb6ff1",
+      "formula_f84c07d5",
+      "formula_b1e5a644",
+      "formula_13f56d09",
+      "formula_09a9dd64",
+      "formula_12d8cefa",
+      "formula_f8e1e815",
+      "formula_9d173a87",
+      "formula_7399f4eb",
+      "table_edec9286",
+      "figure_82ad8f44"
+    ],
+    "enriched_text": "This chunk explains how to calculate various financial ratios like Return on Investment, Return on Shareholders' Funds, EPS, Book value per share, and P/E ratio, and demonstrates how to calculate current assets using given financial information and ratios. How is the profit available to equity calculated? What is the formula for the P/E Ratio and how is it calculated in the example? How can current assets be calculated using the inventory turnover ratio, revenue from operations, gross profit ratio, current liabilities, and quick ratio?"
+  },
+  {
+    "chunk_id": "b5a9b309-d5a5-452e-b0a4-ad6f52a2f304",
+    "text": "= Opening inventory + (Opening inventory +Rs.20,000)/2 Rs. 60,000 = Opening inventory + Rs. 10,000 Opening Inventory = Rs. 50,000 Closing Inventory = Rs. 70,000 Liquid Ratio = Liquid assets/current liabilities 0.75 = Liquid assets/Rs. 40,000 Liquid Assets = Rs. 40,000 × 0.75 = Rs. 30,000 Current Assets = Liquid assets + Closing inventory = Rs. 30,000 + Rs. 70,000 = Rs. 1,00,000 The current ratio is 2.5 : 1. Current assets are Rs. 50,000 and current liabilities are Rs. 20,000. How much must be the decline in the current assets to bring the ratio to 2 : 1 #### *Solution:* Current liabilities = Rs. 20,000 For a ratio of 2 : 1, the current assets must be 2 × 20,000 = Rs. 40,000 Present level of current assets = Rs. 50,000 Necessary decline = Rs. 50,000 – Rs. 40,000 = Rs. 10,000 Following information is given by a company from its books of accounts as on March 31, 2017: #### Calculate: - i) Current Ratio - ii) Liquid Ratio - iii) Debt Equity Ratio - iv) Interest Coverage Ratio - v) Inventory Turnover Ratio i) Current Ratio \\nii) Liquid Assets \\niii) Debt-Equity Ratio \\niv) Net Profit before Interest v) Inventory Turnover Ratio Note: In absence of information regarding 'Inventory in the beginning' and 'Inventory at the end', the 'Inventory' is treated as Average Inventory. #### *Illustration 26* From the following information calculate (i) Earning per share (ii) Book value per share (iii) Dividend payout ratio (iv) Price earning ratio 1. Ratio Analysis 8. Shareholders' Funds (Equity) 2. Liquidity Ratios 9. Return on Net Worth 3. Solvency Ratios 10. Average Collection Period 4. Activity Ratios 11. Trade Receivables 5. Profitability Ratios 12. Turnover Ratios 6. Return on Investment (ROI) 13. Efficiency Ratios 7. Quick Assets 14. Dividend Payout",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Illustration 22*",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "table_00a89598",
+      "table_7f371582",
+      "table_7a72813c",
+      "formula_35ecc32c",
+      "formula_f630f0bb",
+      "formula_c1eb6ff1",
+      "formula_f84c07d5",
+      "formula_b1e5a644",
+      "formula_13f56d09",
+      "formula_09a9dd64",
+      "formula_12d8cefa",
+      "formula_f8e1e815",
+      "formula_9d173a87",
+      "formula_7399f4eb",
+      "table_edec9286",
+      "figure_82ad8f44"
+    ],
+    "enriched_text": "This chunk provides examples and outlines for calculating various financial ratios including current ratio, liquid ratio, debt-equity ratio, interest coverage ratio, inventory turnover ratio, earning per share, book value per share, dividend payout ratio, and price earning ratio. How is the opening inventory calculated when the average inventory is given as Rs. 60,000 and the closing inventory is Rs. 70,000? If current assets are Rs. 50,000 and current liabilities are Rs. 20,000, what is the necessary decline in current assets to bring the current ratio to 2:1? What are the different categories of financial ratios that can be calculated from a company's books of accounts?"
+  },
+  {
+    "chunk_id": "7752a8b6-57cc-4cef-8ce4-8678ff0327f3",
+    "text": "*Ratio Analysis:* An important tool of financial statement analysis is ratio analysis. Accounting ratios represent relationship between two accounting numbers. *Objective of Ratio Analysis:* The objective of ratio analysis is to provide a deeper analysis of the profitability, liquidity, solvency and activity levels in the business. It is also to identify the problem areas as well as the strong areas of the business. *Advantages of Ratio Analysis:* Ratio analysis offers many advantages including enabling financial statement analysis, helping understand efficacy of decisions, simplifying complex figures and establish relationships, being helpful in comparative analysis, identification of problem areas, enables SWOT analysis, and allows various comparisons. *Limitations of Ratio Analysis:* There are many limitations of ratio analysis. Few are based because of the basic limitations of the accounting data on which it is based. In the first set are included factors like Historical Analysis, Ignores Price-level Changes, Ignore Qualitative or Non-monetary Aspects, Limitations of Accounting Data, Variations in Accounting Practices, and Forecasting. In the second set are included factor like means and not the end, lack of ability to resolve problems, lack of standardised definitions, lack of universally accepted standard levels, and ratios based on unrelated figures. *Types of Ratios*: There are many types of ratios, viz., liquidity, solvency, activity and profitability ratios. The liquidity ratios include current ratio and acid test ratio. Solvency ratios are calculated to determine the ability of the business to service its debt in the long run instead of in the short run. They include debt equity ratio, total assets to debt ratio, proprietary ratio and interest coverage ratio. The turnover ratios basically exhibit the activity levels characterised by the capacity of the business to make more sales or turnover and include Inventory Turnover, Trade Receivables Turnover, Trade Payables Turnover, Working Capital Turnover, Fixed Assets Turnover and Current assets Turnover. Profitability ratios are calculated to analyse the earning capacity of the business which is the outcome of utilisation of resources employed in the business. The ratios include Gross Profit ratio, Operating ratio, Net Profit Ratio, Return on investment (Capital employed), Earnings per Share, Book Value per Share, Dividend per Share and Price/Earning ratio. #### *Questions for Practice* #### **Short Answer Questions** - 1. What do you mean by Ratio Analysis? - 2. What are various types of ratios? - 3. What relationships will be established to study: - a. Inventory turnover - b. Trade receivables turnover -",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Illustration 22*",
+    "section": "*Summary*",
+    "subsection": null,
+    "associated_elements": [
+      "table_b90b9393",
+      "table_1b5158aa",
+      "table_54a85817",
+      "table_a73273ca",
+      "table_cbc86089",
+      "table_770e84d2",
+      "table_735bd91f",
+      "table_c54dc254",
+      "table_636094f0",
+      "table_57ca1541",
+      "table_dcef0dae",
+      "table_455fca69",
+      "table_13f46ccd"
+    ],
+    "enriched_text": "This chunk explains ratio analysis, its objectives, advantages, limitations, and categorizes the different types of financial ratios. What is the primary objective of ratio analysis in financial statement analysis? What are the main categories of limitations associated with ratio analysis? What are the four main types of financial ratios discussed, and what do solvency ratios specifically measure?"
+  },
+  {
+    "chunk_id": "2e13d17b-a3e1-4cf1-b9d0-881bccea8a04",
+    "text": "Dividend per Share and Price/Earning ratio. #### *Questions for Practice* #### **Short Answer Questions** - 1. What do you mean by Ratio Analysis? - 2. What are various types of ratios? - 3. What relationships will be established to study: - a. Inventory turnover - b. Trade receivables turnover - c. Trade payables turnover - d. Working capital turnover - 4. The liquidity of a business firm is measured by its ability to satisfy its long-term obligations as they become due. What are the ratios used for this purpose? - 5. The average age of inventory is viewed as the average length of time inventory is held by the firm for which explain with reasons. #### **Long Answer Questions** - 1. What are liquidity ratios? Discuss the importance of current and liquid ratio. - 2. How would you study the Solvency position of the firm? - 3. What are various profitability ratios? How are these worked out? - 4. The current ratio provides a better measure of overall liquidity only when a firm's inventory cannot easily be converted into cash. If inventory is liquid, the quick ratio is a preferred measure of overall liquidity. Explain. #### **Numerical Questions** 1. Following is the Balance Sheet of Raj Oil Mills Limited as at March 31, 2017. Calculate current ratio. (**Ans**: Current Ratio 2:1) 2. Following is the Balance Sheet of Title Machine Ltd. as at March 31, 2017. Calculate Current Ratio and Liquid Ratio. (**Ans:** Current Ratio 0.8 : 1, Liquid Ratio 0.4 : 1) 3. Current Ratio is 3.5 : 1. Working Capital is Rs. 90,000. Calculate the amount of Current Assets and Current Liabilities. (**Ans:** Current Assets Rs. 1,26,000 and Current Liabilities Rs. 36,000) 4. Shine Limited has a current ratio 4.5 : 1 and quick ratio 3 : 1; if the inventory is 36,000, calculate Current Liabilities and Current Assets. (**Ans:** Current Assets Rs. 1,08,000, Current Liabilities Rs. 24,000) - 5. Current Liabilities of a company are Rs. 75,000. If current ratio is 4:1 and Liquid Ratio is 1 : 1, calculate value of Current Assets, Liquid Assets and Inventory. (**Ans:** Current Assets Rs. 3,00,000, Liquid Assets Rs. 75,000 and Inventory Rs. 2,25,000) - 6. Handa Ltd. has inventory of Rs. 20,000. Total liquid assets are Rs. 1,00,000 and quick ratio is 2 : 1. Calculate current ratio. (**Ans:** Current Ratio 2.4 : 1) 7. Calculate debt-equity ratio from",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Illustration 22*",
+    "section": "*Summary*",
+    "subsection": null,
+    "associated_elements": [
+      "table_b90b9393",
+      "table_1b5158aa",
+      "table_54a85817",
+      "table_a73273ca",
+      "table_cbc86089",
+      "table_770e84d2",
+      "table_735bd91f",
+      "table_c54dc254",
+      "table_636094f0",
+      "table_57ca1541",
+      "table_dcef0dae",
+      "table_455fca69",
+      "table_13f46ccd"
+    ],
+    "enriched_text": "This chunk provides practice questions for ratio analysis, covering short answer, long answer, and numerical problems related to liquidity, solvency, and profitability ratios, with specific numerical examples for calculating current and liquid ratios. What is Ratio Analysis and what are its different types? How are liquidity ratios used to measure the ability of a business firm to satisfy its long-term obligations? Calculate the current ratio, liquid ratio, current assets, current liabilities, liquid assets, and inventory given various financial data points."
+  },
+  {
+    "chunk_id": "be996250-9f12-4b35-b451-d70e816c9efb",
+    "text": "Inventory. (**Ans:** Current Assets Rs. 3,00,000, Liquid Assets Rs. 75,000 and Inventory Rs. 2,25,000) - 6. Handa Ltd. has inventory of Rs. 20,000. Total liquid assets are Rs. 1,00,000 and quick ratio is 2 : 1. Calculate current ratio. (**Ans:** Current Ratio 2.4 : 1) 7. Calculate debt-equity ratio from the following information: Total Assets Rs. 15,00,000 Current Liabilities Rs. 6,00,000 Total Debts Rs. 12,00,000 (**Ans:** Debt-Equity Ratio 2 : 1.) 8. Calculate Current Ratio if: Inventory is Rs. 6,00,000; Liquid Assets Rs. 24,00,000; Quick Ratio 2 : 1. (**Ans:** Current Ratio 2.5 : 1) 9. Compute Inventory Turnover Ratio from the following information: Revenue from Operations Rs. 2,00,000 Gross Profit Rs. 50,000 Inventory at the end Rs. 60,000 Excess of inventory at the end over inventory in the beginning Rs. 20,000 (**Ans:** Inventory Turnover Ratio 3 times) - 10. Calculate following ratios from the following information: - (i) Current ratio (ii) Liquid ratio (iii) Operating Ratio (iv) Gross profit ratio (**Ans:** Current Ratio 2 : 1; Liquid Ratio 1.14 : 1; Operating Ratio 83.3%; Gross Profit Ratio 50%) - 11. From the following information calculate: - (i) Gross Profit Ratio (ii) Inventory Turnover Ratio (iii) Current Ratio (iv) Liquid Ratio (v) Net Profit Ratio (vi) Working Capital Ratio: (**Ans:** Gross Profit Ratio 23.81%; Inventory Turnover Ratio 2.4 times; Current Ratio 2.6 : 1; Liquid Ratio 1.27 : 1; Net Profit Ratio 14.29%; Working Capital Ratio 2.625 times) 12. Compute Working Capital Turnover Ratio, Debt Equity Ratio and Proprietary Ratio from the following information: (**Ans:** Working Capital Ratio 8.33 times; Debt–Equity Ratio 0.4 : 1; Proprietary Ratio 0.71 : 1) 13. Calculate Inventory Turnover Ratio if: Inventory in the beginning is Rs. 76,250, Inventory at the end is Rs. 98,500, Sales is Rs. 5,20,000, Sales Return is Rs. 20,000, Purchases is Rs. 3,22,250. (**Ans:** Inventory Turnover Ratio 3.43 times) 14. Calculate Inventory Turnover Ratio from the data given below: (**Ans:** Inventory Turnover Ratio 4.33 times) 15. A trading firm's average inventory is Rs. 20,000 (cost). If the inventory turnover ratio is 8 times and the firm sells goods at a gross profit of 20% on sales, ascertain the gross profit of the firm. (**Ans:** Gross Profit Rs. 40,000) Calculate Inventory Turnover Ratio and Trade Receivables Turnover Ratio (**Ans:** 2015-16: Inventory Turnover Ratio 2.67 times, Trade Receivables Turnover Ratio 4.41 times), 2016-17: Inventory Turnover Ratio 2.13 times Trade Receivable Turn over",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Illustration 22*",
+    "section": "*Summary*",
+    "subsection": null,
+    "associated_elements": [
+      "table_b90b9393",
+      "table_1b5158aa",
+      "table_54a85817",
+      "table_a73273ca",
+      "table_cbc86089",
+      "table_770e84d2",
+      "table_735bd91f",
+      "table_c54dc254",
+      "table_636094f0",
+      "table_57ca1541",
+      "table_dcef0dae",
+      "table_455fca69",
+      "table_13f46ccd"
+    ],
+    "enriched_text": "This chunk provides practice problems for calculating various financial ratios including inventory turnover, current ratio, quick ratio, debt-equity ratio, operating ratio, gross profit ratio, net profit ratio, and working capital ratio. How is the current ratio calculated when inventory, liquid assets, and quick ratio are known? What is the formula to calculate the debt-equity ratio given total assets, current liabilities, and total debts? How can the inventory turnover ratio be computed using revenue from operations, gross profit, and inventory data?"
+  },
+  {
+    "chunk_id": "058399e8-63a1-4b91-9c77-3c777bc9be6d",
+    "text": "gross profit of 20% on sales, ascertain the gross profit of the firm. (**Ans:** Gross Profit Rs. 40,000) Calculate Inventory Turnover Ratio and Trade Receivables Turnover Ratio (**Ans:** 2015-16: Inventory Turnover Ratio 2.67 times, Trade Receivables Turnover Ratio 4.41 times), 2016-17: Inventory Turnover Ratio 2.13 times Trade Receivable Turn over Ratio 4.53 times. - 17. From the following Balance Sheet and other information, calculate following ratios: - (i) Debt-Equity Ratio (ii) Working Capital Turnover Ratio (iii) Trade Receivables Turnover Ratio *Balance Sheet as at March 31, 2017* Additional Information: Revenue from Operations Rs. 18,00,000 **(Ans:** Debt-Equity Ratio 0.63 : 1; Working Capital Turnover Ratio 1.38 times; Trade Receivables Turnover Ratio 2 times) - 18. From the following information, calculate the following ratios: - i) Liquid Ratio - ii) Inventory turnover ratio - iii) Return on investment (**Ans:** Liquid Ratio 0.54 : 1; Inventory Turnover Ratio 3.75 times; Return on Investment 41.17%) 19. From the following, calculate (a) Debt-Equity Ratio (b) Total Assets to Debt Ratio (c) Proprietary Ratio. (**Ans:** Debt-Equity Ratio 0.43 : 1; Total Assets to Debt Ratio 4 : 1; Proprietary Ratio 0.58 : 1) 20. Cost of Revenue from Operations is Rs. 1,50,000. Operating expenses are Rs. 60,000. Revenue from Operations is Rs. 2,50,000. Calculate Operating Ratio. (**Ans:** Operating Ratio 84%) - 21. Calculate the following ratio on the basis of following information: - (i) Gross Profit Ratio (ii) Current Ratio (iii) Acid Test Ratio (iv) Inventory Turnover Ratio (v) Fixed Assets Turnover Ratio (**Ans:** (i) Gross Profit Ratio 50%; (ii) Current Ratio 1.5:1; (iii) Liquid Ratio 1.125 : 1, Inventory Turnover Ratio 3.33 times; (iv) Fixed Assets Turnover Ratio 1 : 1) 22. From the following information calculate Gross Profit Ratio, Inventory Turnover Ratio and Trade Receivable Turnover Ratio. (**Ans:** Gross Profit Ratio 20%; Inventory Turnover Ratio 4 times; Trade Receivables Turnover Ratio 9.375 times)",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Illustration 22*",
+    "section": "*Summary*",
+    "subsection": null,
+    "associated_elements": [
+      "table_b90b9393",
+      "table_1b5158aa",
+      "table_54a85817",
+      "table_a73273ca",
+      "table_cbc86089",
+      "table_770e84d2",
+      "table_735bd91f",
+      "table_c54dc254",
+      "table_636094f0",
+      "table_57ca1541",
+      "table_dcef0dae",
+      "table_455fca69",
+      "table_13f46ccd"
+    ],
+    "enriched_text": "This chunk provides practice problems for calculating various financial ratios, including Gross Profit Ratio, Inventory Turnover Ratio, Trade Receivables Turnover Ratio, Debt-Equity Ratio, Working Capital Turnover Ratio, Liquid Ratio, Return on Investment, Total Assets to Debt Ratio, Proprietary Ratio, and Operating Ratio. How is the Inventory Turnover Ratio calculated? What is the formula for the Debt-Equity Ratio? How can the Gross Profit Ratio be determined from given information?"
+  },
+  {
+    "chunk_id": "4004c5d9-3208-42e3-8ea6-e575b2beeb52",
+    "text": "#### **Test your Understanding – I** (a) F, (b) T, (c) T, (d) F, (e) T, (F) F #### **Test your Understanding – II** (i) D, (ii) D, (iii) B, (iv) A, (v) B, (vi) D #### **Test your Understanding – III** (i) C, (ii) B, (iii) B, (iv) C, (v) C, (vi) C",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Answers to Test your Understanding**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk provides answers to three different sets of multiple-choice questions, labeled Test your Understanding – I, II, and III. What are the answers to Test your Understanding – I? What are the answers to Test your Understanding – II? What are the answers to Test your Understanding – III?"
+  }
+]
