@@ -47,16 +47,255 @@
   color: var(--text-primary);
 }
 
-/* ── Subject Breakdown ── */
+/* ── Section ── */
 .section {
   margin-bottom: var(--space-8);
 }
 
 .section h2 {
   font-size: 1.3rem;
-  margin-bottom: var(--space-4);
+  margin-bottom: var(--space-2);
 }
 
+.sectionSubtitle {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: var(--space-5);
+}
+
+/* ── Bar Chart ── */
+.chartContainer {
+  background: var(--bg-card);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5) var(--space-4) var(--space-3);
+  margin-bottom: var(--space-5);
+  position: relative;
+  display: flex;
+  gap: var(--space-3);
+}
+
+.chartBars {
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  flex: 1;
+  height: 160px;
+}
+
+.chartBarGroup {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  position: relative;
+  cursor: pointer;
+}
+
+.chartBarGroupHovered .chartBar {
+  filter: brightness(1.25);
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.1);
+}
+
+.chartBarTrack {
+  width: 100%;
+  height: 120px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.chartBar {
+  width: 100%;
+  max-width: 28px;
+  min-width: 8px;
+  border-radius: var(--radius-sm) var(--radius-sm) 2px 2px;
+  transition: all var(--transition-fast);
+}
+
+.chartDayLabel {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  font-weight: 600;
+  line-height: 1;
+}
+
+.chartWeekdayLabel {
+  font-size: 0.6rem;
+  color: var(--text-muted);
+  opacity: 0.6;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+/* Tooltip */
+.chartTooltip {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-md);
+  padding: 8px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  box-shadow: var(--shadow-lg);
+  z-index: 20;
+  pointer-events: none;
+  animation: fadeInUp var(--transition-fast) ease-out;
+}
+
+.chartTooltip strong {
+  color: var(--text-primary);
+  font-size: 0.8rem;
+  margin-bottom: 2px;
+}
+
+/* Y axis */
+.chartYAxis {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-end;
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  padding-bottom: 28px;
+  padding-top: 4px;
+  min-width: 20px;
+}
+
+/* ── Daily Table ── */
+.dailyTable {
+  background: var(--bg-card);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.dailyTableHeader {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr 1fr 1fr 1.5fr;
+  padding: var(--space-3) var(--space-4);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid var(--border-primary);
+  background: var(--bg-secondary);
+}
+
+.dailyRow {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr 1fr 1fr 1.5fr;
+  padding: var(--space-3) var(--space-4);
+  font-size: 0.88rem;
+  border-bottom: 1px solid var(--border-secondary);
+  transition: background var(--transition-fast);
+  align-items: center;
+}
+
+.dailyRow:last-child {
+  border-bottom: none;
+}
+
+.dailyRow:hover {
+  background: var(--bg-card-hover);
+}
+
+.dailyRowToday {
+  background: var(--accent-soft);
+  border-left: 3px solid var(--accent);
+}
+
+.dailyRowToday:hover {
+  background: var(--accent-soft);
+}
+
+.dailyColDate {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.dailyColStat {
+  display: flex;
+  align-items: center;
+}
+
+.dailyColSubjects {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.dailyDateLabel {
+  font-size: 0.88rem;
+}
+
+.todayBadge {
+  font-size: 0.65rem;
+  font-weight: 700;
+  background: var(--accent);
+  color: white;
+  padding: 1px 8px;
+  border-radius: var(--radius-full);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.dailyStatValue {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.dailyAccuracy {
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.dailySubjectChip {
+  font-size: 0.68rem;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  background: var(--bg-tertiary);
+  color: var(--text-secondary);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Show more button */
+.showMoreBtn {
+  display: block;
+  width: 100%;
+  margin-top: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  background: var(--bg-card);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.showMoreBtn:hover {
+  background: var(--bg-card-hover);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* ── Subject Breakdown ── */
 .subjectGrid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -134,4 +373,55 @@
   font-size: 3rem;
   margin-bottom: var(--space-4);
   display: inline-block;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .chartBars {
+    gap: 3px;
+    height: 120px;
+  }
+
+  .chartBarTrack {
+    height: 90px;
+  }
+
+  .chartWeekdayLabel {
+    display: none;
+  }
+
+  .dailyTableHeader,
+  .dailyRow {
+    grid-template-columns: 1.3fr 0.8fr 0.8fr 0.8fr 0.8fr;
+    font-size: 0.78rem;
+  }
+
+  .dailyColSubjects {
+    display: none;
+  }
+
+  .dailyTableHeader .dailyColSubjects {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .summaryGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-3);
+  }
+
+  .dailyTableHeader,
+  .dailyRow {
+    grid-template-columns: 1.2fr 0.7fr 0.7fr 0.8fr;
+    gap: 2px;
+  }
+
+  .dailyColStat:nth-child(4) {
+    display: none;
+  }
+
+  .dailyTableHeader .dailyColStat:nth-child(4) {
+    display: none;
+  }
 }

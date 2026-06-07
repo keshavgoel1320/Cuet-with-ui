@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { SUBJECTS } from '@/lib/constants';
+import ChapterList from './ChapterList';
 import styles from './subject.module.css';
 
 // Generate chapter icons dynamically
@@ -140,58 +141,14 @@ export default async function SubjectPage({ params }: PageProps) {
           </div>
         </div>
 
-        {/* Filters bar (like Marks) */}
-        <div className={styles.filters} id="chapter-filters">
-          <button className={`${styles.filterBtn} ${styles.filterBtnActive}`}>
-            🔍 Filter
-          </button>
-          <button className={styles.filterBtn}>All Chapters</button>
-          <button className={styles.filterBtn}>All Units</button>
-          <button className={styles.filterBtn}>Not Rated</button>
-          <button className={styles.filterBtn}>Weak Chapters</button>
-          <button className={styles.sortBtn}>↕ Sort</button>
-        </div>
 
-        <div className={styles.chapterCount}>
-          Showing all chapters ({totalChapters})
-        </div>
 
-        {/* Chapter list */}
-        <div className={`${styles.chapterList} stagger-children`} id="chapter-list">
-          {subject.chapters.map((chapter, idx) => {
-            const counts = mockYearCounts[chapter.id] || {};
-            const totalQ = Object.values(counts).reduce((a, b) => a + b, 0);
-            return (
-              <Link
-                key={chapter.id}
-                href={`/practice/${subjectSlug}/${chapter.slug}`}
-                className={styles.chapterRow}
-                id={`chapter-row-${chapter.slug}`}
-              >
-                <div
-                  className={styles.chapterRowIcon}
-                  style={{ background: subject.bgColor }}
-                >
-                  {CHAPTER_ICONS[idx % CHAPTER_ICONS.length]}
-                </div>
-                <span className={styles.chapterRowName}>{chapter.name}</span>
-                <div className={styles.chapterRowStats}>
-                  {Object.entries(counts).map(([year, count]) => (
-                    <span key={year} className={styles.chapterRowStat}>
-                      <span className={styles.chapterRowStatYear}>{year}:</span>{' '}
-                      <span className={styles.chapterRowStatCount}>{count} Qs</span>
-                      <span className={styles.chapterRowStatSep}>|</span>
-                    </span>
-                  ))}
-                </div>
-                <span className={styles.chapterRowTotal}>
-                  &gt;{totalQ} Qs
-                </span>
-                <span className={styles.chapterRowArrow}>›</span>
-              </Link>
-            );
-          })}
-        </div>
+        <ChapterList
+          chapters={subject.chapters}
+          subjectSlug={subjectSlug}
+          subjectBgColor={subject.bgColor}
+          mockYearCounts={mockYearCounts}
+        />
 
         {/* Bottom actions */}
         <div className={styles.bottomActions}>

@@ -10,9 +10,7 @@
   flex-direction: column;
   z-index: 100;
   transition: transform var(--transition-base);
-  overflow-y: auto;
-  overflow-x: hidden;
-  -webkit-overflow-scrolling: touch;
+  overflow: hidden;
 }
 
 .sidebarHidden {
@@ -24,11 +22,11 @@
   display: flex;
   align-items: center;
   gap: var(--space-3);
-  padding: var(--space-5) var(--space-5);
+  padding: var(--space-4) var(--space-5);
   border-bottom: 1px solid var(--border-secondary);
-  min-height: var(--header-height);
   text-decoration: none;
   cursor: pointer;
+  flex-shrink: 0;
 }
 
 .brandLogo {
@@ -95,10 +93,14 @@
 .nav {
   padding: var(--space-3) var(--space-3);
   flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
 }
 
 .navSection {
-  margin-bottom: var(--space-4);
+  margin-bottom: var(--space-3);
 }
 
 .navSectionLabel {
@@ -107,7 +109,7 @@
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--text-muted);
-  padding: var(--space-2) var(--space-3);
+  padding: var(--space-1) var(--space-3);
   margin-bottom: var(--space-1);
   display: flex;
   align-items: center;
@@ -117,7 +119,7 @@
   display: flex;
   align-items: center;
   gap: var(--space-3);
-  padding: var(--space-3) var(--space-3);
+  padding: var(--space-2) var(--space-3);
   border-radius: var(--radius-md);
   color: var(--text-secondary);
   font-size: 0.9rem;
@@ -170,7 +172,7 @@
   display: flex;
   align-items: center;
   gap: var(--space-3);
-  padding: var(--space-3) var(--space-3);
+  padding: var(--space-2) var(--space-3);
   border-radius: var(--radius-md);
   color: var(--text-secondary);
   font-size: 0.88rem;
@@ -212,12 +214,13 @@
 
 /* ── Bottom Section ────────────────────────────────────── */
 .sidebarBottom {
-  padding: var(--space-4) var(--space-4);
+  padding: var(--space-3) var(--space-4);
   border-top: 1px solid var(--border-secondary);
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: var(--space-3);
+  flex-shrink: 0;
 }
 
 .themeToggle {

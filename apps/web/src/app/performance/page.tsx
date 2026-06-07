@@ -13,10 +13,15 @@ export default async function PerformancePage() {
   let initialAttempts: any[] = [];
   
   if (session?.user?.id) {
-    initialAttempts = await prisma.questionAttempt.findMany({
+    const rawAttempts = await prisma.questionAttempt.findMany({
       where: { userId: session.user.id },
       orderBy: { createdAt: 'desc' },
     });
+    // Serialize Date objects to ISO strings for client component
+    initialAttempts = rawAttempts.map((a) => ({
+      ...a,
+      createdAt: a.createdAt.toISOString(),
+    }));
   }
 
   return <PerformanceDashboard initialAttempts={initialAttempts} isLoggedIn={!!session?.user?.id} />;

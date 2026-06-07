@@ -77,7 +77,7 @@ function LoginContent() {
 
             <div className={styles.stats}>
               <div className={styles.stat}>
-                <span className={styles.statNum}>6</span>
+                <span className={styles.statNum}>4</span>
                 <span className={styles.statLabel}>Subjects</span>
               </div>
               <div className={styles.stat}>

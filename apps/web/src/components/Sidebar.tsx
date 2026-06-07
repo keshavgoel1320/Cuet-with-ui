@@ -59,10 +59,8 @@ export default function Sidebar() {
   // Memoized: split sessions into starred + visible recent
   const starredChats = useMemo(() => sessions.filter(s => s.isStarred), [sessions]);
   const recentChats = useMemo(() => {
-    const unstarred = sessions.filter(s => !s.isStarred);
-    const maxVisible = limits?.maxVisible ?? 5;
-    return unstarred.slice(0, maxVisible);
-  }, [sessions, limits?.maxVisible]);
+    return sessions.filter(s => !s.isStarred);
+  }, [sessions]);
 
   // Fetch sessions on mount if authenticated and on ask page
   useEffect(() => {
