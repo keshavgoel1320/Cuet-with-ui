@@ -150,6 +150,21 @@ class AskRequest(BaseModel):
     tier: str = "FREE"
 
 
+class ExplainRequest(BaseModel):
+    """Simple request for the Explain with AI button without RAG."""
+    question: str
+    correctAnswer: str
+    studentAnswer: str
+    reasoning: str
+
+
+class AskQuestionChatRequest(BaseModel):
+    """Request for the inline Ask AI chat without RAG."""
+    query: str
+    conversation_context: str = ""
+    question_context: str = ""
+
+
 # ── Engine — singleton, identical to webapp.py ──────────
 _engine = None
 
@@ -466,6 +481,41 @@ async def ask_question(
             "RAG engine error",
             extra={"extra_data": {"error": str(exc), "traceback": traceback.format_exc()}},
         )
+        raise HTTPException(status_code=500, detail=str(exc))
+
+
+@app.post("/api/explain")
+def explain_question(req: ExplainRequest):
+    """Direct LLM endpoint for explaining a practice question (No RAG)."""
+    system_prompt = "You are a friendly expert tutor for the CUET exam. Explain the question to a student based on the official reasoning. Be encouraging. If they got it wrong, gently explain why. If right, reinforce the concept. Keep formatting simple."
+    user_msg = f"Question: {req.question}\nCorrect Answer: {req.correctAnswer}\nStudent's Answer: {req.studentAnswer}\nOfficial Reasoning: {req.reasoning}"
+    
+    try:
+        from llm import invoke_llm, STRONG_MODEL
+        ans = invoke_llm(user_msg, system_prompt=system_prompt, model=STRONG_MODEL, max_tokens=600)
+        return {"explanation": ans}
+    except Exception as exc:
+        raise HTTPException(status_code=500, detail=str(exc))
+
+
+@app.post("/api/ask-question-chat")
+def ask_question_chat(req: AskQuestionChatRequest):
+    """Direct LLM chat endpoint scoped to a specific question (No RAG)."""
+    system_prompt = """You are a helpful CUET exam tutor. Your task is strictly limited to explaining and answering follow-up questions about the CURRENT practice question provided in the context.
+Rules:
+1. Use the provided question context to explain the answer. Do NOT use outside information unless clarifying standard concepts directly related to the question.
+2. If the user asks for unusual functionality (e.g. "generate MCQs for this chapter", "summarize the whole chapter", "tell me about another topic"), you MUST decline and explicitly tell them: "Please use the 'Ask NCERT' tab on the home page for general questions, generating MCQs, or chapter summaries. Here, I can only help with the current question."
+3. Keep answers clear, concise, and helpful."""
+
+    user_msg = f"Question Context:\n{req.question_context}\n\nUser Query:\n{req.query}"
+    if req.conversation_context:
+        user_msg = f"Previous Conversation:\n{req.conversation_context}\n\n" + user_msg
+
+    try:
+        from llm import invoke_llm, FAST_MODEL
+        ans = invoke_llm(user_msg, system_prompt=system_prompt, model=FAST_MODEL, max_tokens=800)
+        return {"answer": ans}
+    except Exception as exc:
         raise HTTPException(status_code=500, detail=str(exc))
 
 

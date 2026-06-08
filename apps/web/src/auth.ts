@@ -49,12 +49,16 @@ export const { handlers, signIn, signOut, auth } = NextAuth({
         email: user.email ?? undefined,
       });
 
-      // Auto-create FREE membership for new signups
+      // Auto-create membership for new signups
       try {
+        const isPremiumUser = user.email === 'aryannnthakurrr@gmail.com' || user.email?.toLowerCase() === 'keshavgoel1320@gmail.com';
         await prisma.membership.create({
-          data: { userId: user.id! },
+          data: { 
+            userId: user.id!,
+            tier: isPremiumUser ? 'PRO' : 'FREE'
+          },
         });
-        logger.auth.info('Default membership created', { userId: user.id });
+        logger.auth.info(`Default membership created (Tier: ${isPremiumUser ? 'PRO' : 'FREE'})`, { userId: user.id });
       } catch (err) {
         logger.auth.error('Failed to create membership', {
           userId: user.id,

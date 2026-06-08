@@ -20,8 +20,12 @@ interface MiniChatMessage {
 }
 
 /* ── Simple markdown renderer ─────────────────────────── */
+function escapeHtml(unsafe: string): string {
+  return unsafe.replace(/[&<>"']/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;' }[m] || m));
+}
+
 function renderMarkdown(md: string): string {
-  return md
+  let html = md
     .replace(/^### (.+)$/gm, '<h4>$1</h4>')
     .replace(/^## (.+)$/gm, '<h3>$1</h3>')
     .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
@@ -31,7 +35,47 @@ function renderMarkdown(md: string): string {
       `<pre style="background:rgba(0,0,0,.3);padding:12px;border-radius:8px;overflow-x:auto;font-size:0.85em;line-height:1.6">${code.trim()}</pre>`
     )
     .replace(/^- (.+)$/gm, '<li>$1</li>')
-    .replace(/(<li>.*<\/li>\n?)+/g, '<ul style="padding-left:20px;margin:8px 0">$&</ul>')
+    .replace(/(<li>.*<\/li>\n?)+/g, '<ul style="padding-left:20px;margin:8px 0">$&</ul>');
+
+  // Markdown images: ![alt](url) -> Group consecutive images into a carousel
+  html = html.replace(/(?:!\[[^\]]*\]\([^)]+\)\s*)+/g, (match) => {
+    const imageRegex = /!\[([^\]]*)\]\(([^)]+)\)/g;
+    let imgMatch;
+    const images: {alt: string, url: string}[] = [];
+    while ((imgMatch = imageRegex.exec(match)) !== null) {
+      images.push({ alt: imgMatch[1], url: imgMatch[2] });
+    }
+    
+    const hostname = typeof window !== 'undefined' ? window.location.hostname : 'localhost';
+    
+    if (images.length === 1) {
+      const fullUrl = images[0].url.startsWith('/') ? `http://${hostname}:8001${images[0].url}` : images[0].url;
+      return `<img src="${fullUrl}" alt="${escapeHtml(images[0].alt || 'Figure')}" class="practice-element-image" style="max-width:100%;border-radius:8px;margin:12px 0;display:block;" />\n`;
+    }
+    
+    // Multiple images -> CSS scroll-snap carousel
+    let carouselHtml = `<div class="image-carousel-container" style="position: relative; margin: 16px 0;">`;
+    carouselHtml += `<div style="font-size: 0.75rem; color: #888; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 600;">Figures Carousel (${images.length} items) - Swipe or Scroll</div>`;
+    carouselHtml += `<div class="image-carousel" style="display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 16px; padding-bottom: 8px; scrollbar-width: thin; -webkit-overflow-scrolling: touch;">`;
+    
+    for (const img of images) {
+      const fullUrl = img.url.startsWith('/') ? `http://${hostname}:8001${img.url}` : img.url;
+      carouselHtml += `
+        <div style="flex: 0 0 85%; scroll-snap-align: center; border-radius: 8px; overflow: hidden; background: #fff; border: 1px solid rgba(0,0,0,0.1); box-shadow: 0 4px 12px rgba(0,0,0,0.05); display: flex; flex-direction: column;">
+          <div style="padding: 8px 12px; border-bottom: 1px solid rgba(0,0,0,0.05); font-size: 0.85rem; color: #444; font-weight: 600; background: #fafafa; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+            ${escapeHtml(img.alt || 'Figure')}
+          </div>
+          <div style="flex: 1; display: flex; align-items: center; justify-content: center; padding: 12px; background: #fdfdfd;">
+            <img src="${fullUrl}" alt="${escapeHtml(img.alt || 'Figure')}" style="max-width: 100%; max-height: 250px; object-fit: contain; display: block;" />
+          </div>
+        </div>
+      `;
+    }
+    carouselHtml += `</div></div>\n`;
+    return carouselHtml;
+  });
+
+  return html
     .replace(/\n\n/g, '</p><p>')
     .replace(/\n/g, '<br>')
     .replace(/^/, '<p>')
@@ -82,12 +126,16 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
     chatEndRef.current?.scrollIntoView({ behavior: 'smooth' });
   }, [chatMessages, chatLoading]);
 
-  // Focus input when chat opens
+  // Focus input when chat opens, and send initial question explanation request
   useEffect(() => {
+    if (chatOpen && chatMessages.length === 0) {
+      handleChatSubmit('Please explain what this question is and how to get the correct answer.', true);
+    }
     if (chatOpen) {
       setTimeout(() => chatInputRef.current?.focus(), 300);
     }
-  }, [chatOpen]);
+  }, [chatOpen]); // chatMessages.length intentionally omitted to only trigger on open state change
+
 
   // Reset chat when question changes
   useEffect(() => {
@@ -221,11 +269,13 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
   }, [subject.name, chapter.name, currentQ, OPTION_LABELS]);
 
   /* ── Send chat message ─────────────────────────────── */
-  const handleChatSubmit = useCallback(async (customMessage?: string) => {
+  const handleChatSubmit = useCallback(async (customMessage?: string, hidden: boolean = false) => {
     const userText = customMessage || chatInput.trim();
     if (!userText || chatLoading) return;
 
-    setChatInput('');
+    if (!hidden) {
+      setChatInput('');
+    }
     setChatError(null);
 
     // Build the query — include question context on first message
@@ -234,13 +284,15 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
       query = `${buildQuestionContext()}\n\n${userText}`;
     }
 
-    // Add user message to chat
-    const userMsg: MiniChatMessage = {
-      id: `user-${Date.now()}`,
-      role: 'user',
-      content: userText,
-    };
-    setChatMessages((prev) => [...prev, userMsg]);
+    // Add user message to chat only if not hidden
+    if (!hidden) {
+      const userMsg: MiniChatMessage = {
+        id: `user-${Date.now()}`,
+        role: 'user',
+        content: userText,
+      };
+      setChatMessages((prev) => [...prev, userMsg]);
+    }
     setChatLoading(true);
 
     try {
@@ -253,12 +305,15 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
           .join('\n\n');
       }
 
-      const payload: Record<string, unknown> = { query };
+      const payload: Record<string, unknown> = { 
+        query,
+        question_context: buildQuestionContext(),
+      };
       if (conversationContext) {
         payload.conversation_context = conversationContext;
       }
 
-      const response = await fetch('/api/rag', {
+      const response = await fetch('/api/ask-ai', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload),
@@ -453,10 +508,10 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
         <div className={styles.actionBarRight}>
           <button
             className={`btn btn-secondary btn-sm ${chatOpen ? styles.askBtnActive : ''}`}
-            id="ask-ncert-btn"
+            id="ask-ai-btn"
             onClick={() => setChatOpen((prev) => !prev)}
           >
-            🤖 Ask NCERT
+            🤖 Ask AI
           </button>
         </div>
       </div>
@@ -492,7 +547,7 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
         </div>
       </div>
 
-      {/* ═══ Ask NCERT Mini Chat Panel ═══════════════════ */}
+      {/* ═══ Ask AI Mini Chat Panel ═══════════════════ */}
       {chatOpen && (
         <div className={styles.chatOverlay} onClick={() => setChatOpen(false)} />
       )}
@@ -502,7 +557,7 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
         <div className={styles.chatHeader}>
           <div className={styles.chatHeaderTitle}>
             <span>🤖</span>
-            <span>Ask NCERT</span>
+            <span>Ask AI</span>
             <span className={styles.chatHeaderBadge}>AI</span>
           </div>
           <button

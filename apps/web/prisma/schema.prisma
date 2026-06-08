@@ -84,6 +84,8 @@ model Membership {
   tier               MembershipTier @default(FREE)
   ragQueriesToday    Int            @default(0)
   ragQueriesResetAt  DateTime       @default(now())
+  nonRagQueriesToday   Int          @default(0)
+  nonRagQueriesResetAt DateTime     @default(now())
   razorpayCustomerId String?
   subscriptionId     String?
   subscriptionStatus String         @default("inactive")

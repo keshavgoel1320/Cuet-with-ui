@@ -80,11 +80,42 @@ function renderMarkdown(md: string): string {
   html = html.replace(/\*(.+?)\*/g, '<em>$1</em>');
   html = html.replace(/`([^`]+)`/g, '<code class="' + styles.aiInlineCode + '">$1</code>');
 
-  // Markdown images: ![alt](url)
-  html = html.replace(/!\[([^\]]*)\]\(([^)]+)\)/g, (_match, alt: string, url: string) => {
+  // Markdown images: ![alt](url) -> Group consecutive images into a carousel
+  html = html.replace(/(?:!\[[^\]]*\]\([^)]+\)\s*)+/g, (match) => {
+    const imageRegex = /!\[([^\]]*)\]\(([^)]+)\)/g;
+    let imgMatch;
+    const images: {alt: string, url: string}[] = [];
+    while ((imgMatch = imageRegex.exec(match)) !== null) {
+      images.push({ alt: imgMatch[1], url: imgMatch[2] });
+    }
+    
     const hostname = typeof window !== 'undefined' ? window.location.hostname : 'localhost';
-    const fullUrl = url.startsWith('/') ? `http://${hostname}:8001${url}` : url;
-    return `<img src="${fullUrl}" alt="${escapeHtml(alt || 'Figure')}" class="${styles.elementImage}" style="max-width:100%;border-radius:8px;margin:12px 0;display:block;" />`;
+    
+    if (images.length === 1) {
+      const fullUrl = images[0].url.startsWith('/') ? `http://${hostname}:8001${images[0].url}` : images[0].url;
+      return `<img src="${fullUrl}" alt="${escapeHtml(images[0].alt || 'Figure')}" class="${styles.elementImage}" style="max-width:100%;border-radius:8px;margin:12px 0;display:block;" />\n`;
+    }
+    
+    // Multiple images -> CSS scroll-snap carousel
+    let carouselHtml = `<div class="image-carousel-container" style="position: relative; margin: 16px 0;">`;
+    carouselHtml += `<div style="font-size: 0.75rem; color: #888; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 600;">Figures Carousel (${images.length} items) - Swipe or Scroll</div>`;
+    carouselHtml += `<div class="image-carousel" style="display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 16px; padding-bottom: 8px; scrollbar-width: thin; -webkit-overflow-scrolling: touch;">`;
+    
+    for (const img of images) {
+      const fullUrl = img.url.startsWith('/') ? `http://${hostname}:8001${img.url}` : img.url;
+      carouselHtml += `
+        <div style="flex: 0 0 85%; scroll-snap-align: center; border-radius: 8px; overflow: hidden; background: #fff; border: 1px solid rgba(0,0,0,0.1); box-shadow: 0 4px 12px rgba(0,0,0,0.05); display: flex; flex-direction: column;">
+          <div style="padding: 8px 12px; border-bottom: 1px solid rgba(0,0,0,0.05); font-size: 0.85rem; color: #444; font-weight: 600; background: #fafafa; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+            ${escapeHtml(img.alt || 'Figure')}
+          </div>
+          <div style="flex: 1; display: flex; align-items: center; justify-content: center; padding: 12px; background: #fdfdfd;">
+            <img src="${fullUrl}" alt="${escapeHtml(img.alt || 'Figure')}" style="max-width: 100%; max-height: 250px; object-fit: contain; display: block;" />
+          </div>
+        </div>
+      `;
+    }
+    carouselHtml += `</div></div>\n`;
+    return carouselHtml;
   });
 
   html = html.replace(/^(\|.+\|)\n(\|[-:| ]+\|)\n((?:\|.+\|\n?)+)/gm, (_match, header: string, _sep: string, body: string) => {
@@ -594,9 +625,11 @@ export default function AskPage() {
           <ChatWelcome onSuggestionClick={handleSuggestionClick} />
         ) : (
           <div className={styles.messagesInner}>
-            {messages.map((msg, idx) => (
-              <ChatMessage key={msg.id} message={msg} renderMarkdown={renderMarkdown} allMessages={messages} messageIndex={idx} />
-            ))}
+            {messages.map((msg, idx) => {
+              // Hide empty assistant message while loading to prevent double loading indicators
+              if (msg.role === 'assistant' && !msg.content && !msg.metadata && loading) return null;
+              return <ChatMessage key={msg.id} message={msg} renderMarkdown={renderMarkdown} allMessages={messages} messageIndex={idx} />;
+            })}
 
             {error && !loading && (
               <div className={`${styles.messageRow} ${styles.messageRowAssistant}`}>

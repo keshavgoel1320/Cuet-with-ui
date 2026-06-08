@@ -46,6 +46,7 @@ Rules:
 - **Exception to word limits:** If a markdown table or journal entry is absolutely necessary to explain the answer (especially for Accountancy), you may include it and exceed the word target. Keep tables concise.
 - **Pedagogical Freedom:** You MUST ground the core concepts, facts, and formulas in the provided context. However, you have the liberty to "fill in the gaps" by explaining step-by-step logic, performing calculations, and demonstrating how to reach the solution for the specific question asked. You act as a tutor connecting the textbook theory to the student's exact problem.
 - **Sources Tag (MANDATORY):** After your answer, you MUST output a `<sources>` block listing the exact `chunk_id` values (from the `#chunk_id` in each context header) that you actually used to construct the answer. Format: `<sources>chunk_id_1, chunk_id_2</sources>`. This tag MUST appear at the very end of your response. Do NOT skip this tag.
+- **Figures Tag:** If the context contains highly relevant figures/diagrams that illustrate your explanation, you MUST output a `<figures>` block at the very end listing their exact `elem_id` values (found in the Linked elements, e.g., fig_1). Format: `<figures>fig_1, fig_2</figures>`. Visuals are highly encouraged for Economics and Mathematics. Do NOT include this tag if there are no relevant figures.
 
 Context:
 {context}
@@ -76,11 +77,14 @@ FOLLOW_UP_ANSWER_PROMPT = """
 You are a high-precision CUET exam preparation assistant.
 Answer the student's follow-up question based on the conversation history provided below.
 
+{format_instructions}
+
 Rules for follow-up questions:
 1. ALWAYS use the EXACT numbers, matrices, and data from the student's original problem in the conversation history.
 2. DO NOT introduce new values, generate random examples, or use textbook examples to explain a step unless explicitly asked.
 3. If explaining a calculation step (like matrix multiplication), use the exact rows and columns from the matrices the student previously provided.
 4. Keep the explanation focused on the specific numbers the student is working with.
+5. If your explanation refers to a diagram, graph, or figure that was provided in the previous Assistant responses, you MUST include the exact markdown image link (e.g. ![Figure](/artifact/...)) from the Conversation History in your answer so the student can see it again. Do not invent new image links.
 
 Conversation History:
 {conversation_context}
@@ -144,6 +148,8 @@ Rules:
 - If the context contains tables or journal entry formats, include them.
 - For Mathematics chapters, include key theorems, formulas, and worked examples.
 - For Business Studies chapters, include definitions, features, and importance.
+- Sources Tag (MANDATORY): After your summary, you MUST output a `<sources>` block listing the exact `chunk_id` values (from the `#chunk_id` in each context header) that you used for the summary. Format: `<sources>chunk_id_1, chunk_id_2</sources>`. This tag MUST appear at the very end of your response.
+- Figures Tag: If the context contains highly relevant figures/diagrams, you MUST output a `<figures>` block at the very end listing their exact `elem_id` values (e.g., fig_1). Format: `<figures>fig_1, fig_2</figures>`. Visuals are highly encouraged for summaries. Do NOT include this tag if there are no relevant figures.
 
 Textbook Context:
 {context}
@@ -167,6 +173,8 @@ Rules:
 - Do NOT hallucinate facts outside the context.
 - If the context does not contain enough information to generate a good MCQ about the requested topic, generate a question from the closest available topic in the context.
 - For Mathematics MCQs, ensure the options include plausible but incorrect computational results.
+- Sources Tag (MANDATORY): After your answer, you MUST output a `<sources>` block listing the exact `chunk_id` values (from the `#chunk_id` in each context header) that you used to generate the MCQ(s). Format: `<sources>chunk_id_1, chunk_id_2</sources>`. This tag MUST appear at the very end of your response.
+- Figures Tag: If the context contains highly relevant figures/diagrams, you MUST output a `<figures>` block at the very end listing their exact `elem_id` values. Format: `<figures>fig_1, fig_2</figures>`. Do NOT include this tag if there are no relevant figures.
 
 Textbook Context:
 {context}
@@ -593,19 +601,42 @@ class RAGEngine:
             format_instructions=format_instructions,
         )
 
-        answer = invoke_llm(prompt, model=STRONG_MODEL, max_tokens=2048).strip()
+        answer_text = invoke_llm(prompt, model=STRONG_MODEL, max_tokens=2048).strip()
 
         # Simplified confidence for summaries (coverage-based)
         confidence = min(0.95, 0.5 + len(docs) * 0.025)
 
-        # Optionally append figures found in the chunks
+        # ── Strip <sources> and <figures> tags and resolve figures ──
+        cited_chunk_ids: set[str] = set()
+        cited_figure_ids: set[str] = set()
+
+        # Parse <figures>
+        figures_match = re.search(r'<figures>(.*?)</figures>', answer_text, re.DOTALL)
+        if figures_match:
+            cited_figure_ids = {p.strip() for p in figures_match.group(1).split(',')}
+            answer_text = answer_text[:figures_match.start()].rstrip()
+
+        # Parse <sources>
+        sources_match = re.search(r'<sources>(.*?)</sources>', answer_text, re.DOTALL)
+        if sources_match:
+            sources_content = sources_match.group(1)
+            answer_text = answer_text[:sources_match.start()].rstrip()
+            for chunk in chunks:
+                if chunk.chunk_id and chunk.chunk_id in sources_content:
+                    cited_chunk_ids.add(chunk.chunk_id)
+
+        # Optionally append figures found ONLY in the cited chunks AND explicitly requested
         added_images = set()
         for chunk in chunks:
+            if chunk.chunk_id not in cited_chunk_ids:
+                continue
             for el in chunk.elements:
                 if el.get('type') in ('image', 'figure'):
                     img_path = el.get('relative_file_path') or el.get('file_path')
-                    if img_path and img_path not in added_images:
-                        answer += f"\n\n![Figure](/artifact/{chunk.book_slug}/{img_path})\n\n"
+                    elem_id = el.get('elem_id', '')
+                    if img_path and img_path not in added_images and elem_id in cited_figure_ids:
+                        caption = el.get('caption', '').strip() or 'Figure'
+                        answer_text += f"\n\n![{caption}](/artifact/{chunk.book_slug}/{img_path})\n\n"
                         added_images.add(img_path)
 
         return {
@@ -620,7 +651,7 @@ class RAGEngine:
             "retrieval_confidence": round(confidence, 3),
             "answer_support_confidence": round(confidence, 3),
             "iterations_used": 1,
-            "answer_markdown": answer,
+            "answer_markdown": answer_text,
             "citations": format_citations(docs),
             "rewrites_considered": [],
             "sources": [asdict(chunk) for chunk in chunks],
@@ -663,19 +694,42 @@ class RAGEngine:
             format_instructions=format_instructions,
         )
 
-        answer = invoke_llm(prompt, model=STRONG_MODEL, max_tokens=2048).strip()
+        answer_text = invoke_llm(prompt, model=STRONG_MODEL, max_tokens=2048).strip()
 
         # Simplified confidence for generation tasks
         confidence = min(0.95, 0.5 + len(docs) * 0.025)
 
-        # Optionally append figures found in the chunks
+        # ── Strip <sources> and <figures> tags and resolve figures ──
+        cited_chunk_ids: set[str] = set()
+        cited_figure_ids: set[str] = set()
+
+        # Parse <figures>
+        figures_match = re.search(r'<figures>(.*?)</figures>', answer_text, re.DOTALL)
+        if figures_match:
+            cited_figure_ids = {p.strip() for p in figures_match.group(1).split(',')}
+            answer_text = answer_text[:figures_match.start()].rstrip()
+
+        # Parse <sources>
+        sources_match = re.search(r'<sources>(.*?)</sources>', answer_text, re.DOTALL)
+        if sources_match:
+            sources_content = sources_match.group(1)
+            answer_text = answer_text[:sources_match.start()].rstrip()
+            for chunk in chunks:
+                if chunk.chunk_id and chunk.chunk_id in sources_content:
+                    cited_chunk_ids.add(chunk.chunk_id)
+
+        # Optionally append figures found ONLY in the cited chunks AND explicitly requested
         added_images = set()
         for chunk in chunks:
+            if chunk.chunk_id not in cited_chunk_ids:
+                continue
             for el in chunk.elements:
                 if el.get('type') in ('image', 'figure'):
                     img_path = el.get('relative_file_path') or el.get('file_path')
-                    if img_path and img_path not in added_images:
-                        answer += f"\n\n![Figure](/artifact/{chunk.book_slug}/{img_path})\n\n"
+                    elem_id = el.get('elem_id', '')
+                    if img_path and img_path not in added_images and elem_id in cited_figure_ids:
+                        caption = el.get('caption', '').strip() or 'Figure'
+                        answer_text += f"\n\n![{caption}](/artifact/{chunk.book_slug}/{img_path})\n\n"
                         added_images.add(img_path)
 
         return {
@@ -690,7 +744,7 @@ class RAGEngine:
             "retrieval_confidence": round(confidence, 3),
             "answer_support_confidence": round(confidence, 3),
             "iterations_used": 1,
-            "answer_markdown": answer,
+            "answer_markdown": answer_text,
             "citations": format_citations(docs),
             "rewrites_considered": [],
             "sources": [asdict(chunk) for chunk in chunks],
@@ -821,11 +875,18 @@ class RAGEngine:
 
         assert best_candidate is not None
 
-        # ── Strip <sources> tag and resolve figures ──
+        # ── Strip <sources> and <figures> tags and resolve figures ──
         answer_text = best_candidate.answer_markdown
         cited_chunk_ids: set[str] = set()
+        cited_figure_ids: set[str] = set()
 
-        # Parse and remove <sources>...</sources> from answer
+        # Parse <figures>
+        figures_match = re.search(r'<figures>(.*?)</figures>', answer_text, re.DOTALL)
+        if figures_match:
+            cited_figure_ids = {p.strip() for p in figures_match.group(1).split(',')}
+            answer_text = answer_text[:figures_match.start()].rstrip()
+
+        # Parse <sources>
         sources_match = re.search(r'<sources>(.*?)</sources>', answer_text, re.DOTALL)
         if sources_match:
             sources_content = sources_match.group(1)
@@ -834,12 +895,7 @@ class RAGEngine:
                 if chunk.chunk_id and chunk.chunk_id in sources_content:
                     cited_chunk_ids.add(chunk.chunk_id)
 
-        # Fallback: if no sources tag or no chunk_ids matched, use top 3 chunks
-        if not cited_chunk_ids:
-            for chunk in best_candidate.chunks[:3]:
-                cited_chunk_ids.add(chunk.chunk_id)
-
-        # Collect and deduplicate figures from cited chunks
+        # Collect and deduplicate figures from cited chunks AND explicitly requested
         seen_figures: set[str] = set()
         for chunk in best_candidate.chunks:
             if chunk.chunk_id not in cited_chunk_ids:
@@ -852,7 +908,7 @@ class RAGEngine:
                     continue
                 seen_figures.add(elem_id)
                 img_path = el.get('relative_file_path') or el.get('file_path')
-                if img_path:
+                if img_path and elem_id in cited_figure_ids:
                     caption = el.get('caption', '').strip() or 'Figure'
                     answer_text += f"\n\n![{caption}](/artifact/{chunk.book_slug}/{img_path})"
 
@@ -971,7 +1027,8 @@ class RAGEngine:
                 
                 prompt = FOLLOW_UP_ANSWER_PROMPT.format(
                     conversation_context=conversation_context,
-                    question=question
+                    question=question,
+                    format_instructions=format_instructions
                 )
                 
                 # Stream the follow-up answer directly
@@ -1023,14 +1080,14 @@ class RAGEngine:
         }
         yield f"data: {json.dumps(metadata)}\n\n"
         
-        # 6. Stream LLM tokens incrementally, intercepting the <sources> tag
+        # 6. Stream LLM tokens incrementally, intercepting the metadata tags
         buffer = ""
-        in_sources_tag = False
-        sources_text = ""
+        in_metadata_tags = False
+        metadata_text = ""
 
         async for token in invoke_llm_stream(prompt, model=STRONG_MODEL, max_tokens=2048):
-            if in_sources_tag:
-                sources_text += token
+            if in_metadata_tags:
+                metadata_text += token
                 continue
 
             buffer += token
@@ -1039,36 +1096,46 @@ class RAGEngine:
                 pre, post = buffer.split("<sources>", 1)
                 if pre:
                     yield f"data: {json.dumps({'type': 'token', 'content': pre})}\n\n"
-                in_sources_tag = True
-                sources_text = post
+                in_metadata_tags = True
+                metadata_text = "<sources>" + post
                 buffer = ""
                 continue
-                
-            # Hold the buffer if we might be in the middle of writing "<sources>"
-            if any(buffer.endswith("<sources>"[:i]) for i in range(1, 10)):
+
+            if "<figures>" in buffer:
+                pre, post = buffer.split("<figures>", 1)
+                if pre:
+                    yield f"data: {json.dumps({'type': 'token', 'content': pre})}\n\n"
+                in_metadata_tags = True
+                metadata_text = "<figures>" + post
+                buffer = ""
+                continue
+
+            # Hold the buffer if we might be in the middle of writing a tag
+            if any(buffer.endswith("<sources>"[:i]) for i in range(1, 10)) or any(buffer.endswith("<figures>"[:i]) for i in range(1, 10)):
                 continue
             else:
                 if buffer:
                     yield f"data: {json.dumps({'type': 'token', 'content': buffer})}\n\n"
                     buffer = ""
                     
-        if buffer and not in_sources_tag:
+        if buffer and not in_metadata_tags:
             yield f"data: {json.dumps({'type': 'token', 'content': buffer})}\n\n"
             
-        # ── Resolve figures from cited chunks (or fall back to top chunks) ──
+        # ── Resolve figures from cited chunks (using metadata_text) ──
         cited_chunk_ids: set[str] = set()
-        if sources_text:
-            # Extract chunk_ids the LLM cited in <sources>...</sources>
-            for chunk in chunks:
-                if chunk.chunk_id and chunk.chunk_id in sources_text:
-                    cited_chunk_ids.add(chunk.chunk_id)
+        cited_figure_ids: set[str] = set()
+        if metadata_text:
+            sources_match = re.search(r'<sources>(.*?)</sources>', metadata_text, re.DOTALL)
+            if sources_match:
+                for chunk in chunks:
+                    if chunk.chunk_id and chunk.chunk_id in sources_match.group(1):
+                        cited_chunk_ids.add(chunk.chunk_id)
+            
+            figures_match = re.search(r'<figures>(.*?)</figures>', metadata_text, re.DOTALL)
+            if figures_match:
+                cited_figure_ids = {p.strip() for p in figures_match.group(1).split(',')}
 
-        # Fallback: if no sources tag or no chunk_ids matched, use top 3 chunks
-        if not cited_chunk_ids:
-            for chunk in chunks[:3]:
-                cited_chunk_ids.add(chunk.chunk_id)
-
-        # Collect and deduplicate figures from the cited chunks
+        # Collect and deduplicate figures from the cited chunks AND explicitly requested
         seen_figures: set[str] = set()
         figure_tokens: list[str] = []
         for chunk in chunks:
@@ -1082,7 +1149,7 @@ class RAGEngine:
                     continue
                 seen_figures.add(elem_id)
                 img_path = el.get('relative_file_path') or el.get('file_path')
-                if img_path:
+                if img_path and elem_id in cited_figure_ids:
                     caption = el.get('caption', '').strip() or 'Figure'
                     img_token = f"\n\n![{caption}](/artifact/{chunk.book_slug}/{img_path})\n\n"
                     figure_tokens.append(img_token)

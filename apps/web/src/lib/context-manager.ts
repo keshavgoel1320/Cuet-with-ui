@@ -31,13 +31,22 @@ export function buildContextWindow(
   // Take last windowSize*2 messages (pairs of user+assistant)
   const recent = messages.slice(-(windowSize * 2));
 
-  const recentMessages = recent.map((msg) => ({
-    role: msg.role,
-    content:
-      msg.content.length > MAX_CONTENT_LENGTH
-        ? msg.content.substring(0, MAX_CONTENT_LENGTH) + '…'
-        : msg.content,
-  }));
+  const recentMessages = recent.map((msg) => {
+    // Extract markdown image links so they aren't lost during truncation
+    const imageLinks = msg.content.match(/!\[.*?\]\(\/artifact\/.*?\)/g) || [];
+    let textContent = msg.content.replace(/!\[.*?\]\(\/artifact\/.*?\)/g, '').trim();
+
+    if (textContent.length > MAX_CONTENT_LENGTH) {
+      textContent = textContent.substring(0, MAX_CONTENT_LENGTH) + '…';
+    }
+
+    return {
+      role: msg.role,
+      content: imageLinks.length > 0 
+        ? textContent + '\n\n' + imageLinks.join('\n\n') 
+        : textContent
+    };
+  });
 
   // Rough token estimate: ~4 chars per token
   const totalChars = recentMessages.reduce(
