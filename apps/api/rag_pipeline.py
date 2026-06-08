@@ -46,7 +46,7 @@ Rules:
 - **Exception to word limits:** If a markdown table or journal entry is absolutely necessary to explain the answer (especially for Accountancy), you may include it and exceed the word target. Keep tables concise.
 - **Pedagogical Freedom:** You MUST ground the core concepts, facts, and formulas in the provided context. However, you have the liberty to "fill in the gaps" by explaining step-by-step logic, performing calculations, and demonstrating how to reach the solution for the specific question asked. You act as a tutor connecting the textbook theory to the student's exact problem.
 - **Sources Tag (MANDATORY):** After your answer, you MUST output a `<sources>` block listing the exact `chunk_id` values (from the `#chunk_id` in each context header) that you actually used to construct the answer. Format: `<sources>chunk_id_1, chunk_id_2</sources>`. This tag MUST appear at the very end of your response. Do NOT skip this tag.
-- **Figures Tag:** If the context contains highly relevant figures/diagrams that illustrate your explanation, you MUST output a `<figures>` block at the very end listing their exact `elem_id` values (found in the Linked elements, e.g., fig_1). Format: `<figures>fig_1, fig_2</figures>`. Visuals are highly encouraged for Economics and Mathematics. Do NOT include this tag if there are no relevant figures.
+- **Figures Tag:** If the context contains figures/diagrams that are DIRECTLY RELEVANT to your answer, you MUST output a `<figures>` block at the very end listing their exact `elem_id` values (found in the Linked elements, e.g., fig_1). Format: `<figures>fig_1, fig_2</figures>`. Visuals are highly encouraged ONLY IF they are directly relevant. Do NOT include this tag if there are no relevant figures, and do NOT cite unrelated figures.
 
 Context:
 {context}
@@ -396,7 +396,18 @@ class RAGEngine:
             merged.append((doc, semantic_score, lexical_score, combined))
 
         merged.sort(key=lambda item: item[3], reverse=True)
-        return merged[:k]
+
+        # Guarantee a minimum of 5 chunks to provide sufficient context,
+        # but dynamically include up to 'k' chunks if they have high confidence.
+        min_chunks = min(5, len(merged))
+        num_high_confidence = sum(1 for m in merged if m[3] >= 0.38)
+
+        # Always take at least 5, but expand if more chunks are high-confidence
+        take_count = max(min_chunks, num_high_confidence)
+        # Cap at k (the caller's requested maximum)
+        take_count = min(take_count, max(k, min_chunks))
+
+        return merged[:take_count]
 
     def _serialize_chunk(
         self,
@@ -603,8 +614,42 @@ class RAGEngine:
 
         answer_text = invoke_llm(prompt, model=STRONG_MODEL, max_tokens=2048).strip()
 
-        # Simplified confidence for summaries (coverage-based)
-        confidence = min(0.95, 0.5 + len(docs) * 0.025)
+        # ── Real confidence calculation (same method as _answer_for_rewrite) ──
+        # Retrieval confidence: exponentially weighted toward top chunks
+        if chunks:
+            decay = np.array([0.5 ** i for i in range(len(chunks))])
+            decay /= decay.sum()
+            scores = np.array([chunk.combined_score for chunk in chunks])
+            retrieval_confidence = float(np.dot(decay, scores))
+        else:
+            retrieval_confidence = 0.0
+
+        # Answer support: embed question+answer and compare to source docs
+        answer_support_confidence = 0.0
+        if answer_text and docs:
+            qa_text = f"{question} {answer_text[:2000]}"
+            qa_vec = np.asarray(self.embeddings.embed_query(qa_text), dtype="float32")
+            doc_vecs = [
+                np.asarray(doc.metadata["embedding"], dtype="float32")
+                for doc in docs
+            ]
+            support_scores = [
+                float(
+                    np.dot(qa_vec, doc_vec)
+                    / (np.linalg.norm(qa_vec) * np.linalg.norm(doc_vec))
+                )
+                for doc_vec in doc_vecs
+            ]
+            sorted_support = sorted(support_scores, reverse=True)
+            top_n = min(2, len(sorted_support))
+            answer_support_confidence = max(0.0, float(np.mean(sorted_support[:top_n])))
+
+        # Final confidence: weighted fusion
+        top_score = chunks[0].combined_score if chunks else 0.0
+        confidence = min(
+            0.99,
+            0.35 * retrieval_confidence + 0.40 * answer_support_confidence + 0.25 * top_score,
+        )
 
         # ── Strip <sources> and <figures> tags and resolve figures ──
         cited_chunk_ids: set[str] = set()
@@ -613,8 +658,14 @@ class RAGEngine:
         # Parse <figures>
         figures_match = re.search(r'<figures>(.*?)</figures>', answer_text, re.DOTALL)
         if figures_match:
-            cited_figure_ids = {p.strip() for p in figures_match.group(1).split(',')}
+            cited_figure_ids.update({p.strip() for p in figures_match.group(1).split(',')})
             answer_text = answer_text[:figures_match.start()].rstrip()
+
+        # Parse plaintext Figures: ...
+        plaintext_figures_match = re.search(r'(?:\*\*|__)?Figures?:?(?:\*\*|__)?\s+((?:figure_[a-f0-9]+(?:,\s*)?)+)', answer_text, re.IGNORECASE)
+        if plaintext_figures_match:
+            cited_figure_ids.update({p.strip() for p in plaintext_figures_match.group(1).split(',')})
+            answer_text = answer_text[:plaintext_figures_match.start()].rstrip()
 
         # Parse <sources>
         sources_match = re.search(r'<sources>(.*?)</sources>', answer_text, re.DOTALL)
@@ -648,8 +699,8 @@ class RAGEngine:
             "word_target": profile.word_target,
             "selected_rewrite": question,
             "confidence": round(confidence, 3),
-            "retrieval_confidence": round(confidence, 3),
-            "answer_support_confidence": round(confidence, 3),
+            "retrieval_confidence": round(retrieval_confidence, 3),
+            "answer_support_confidence": round(answer_support_confidence, 3),
             "iterations_used": 1,
             "answer_markdown": answer_text,
             "citations": format_citations(docs),
@@ -696,8 +747,39 @@ class RAGEngine:
 
         answer_text = invoke_llm(prompt, model=STRONG_MODEL, max_tokens=2048).strip()
 
-        # Simplified confidence for generation tasks
-        confidence = min(0.95, 0.5 + len(docs) * 0.025)
+        # ── Real confidence calculation (same method as _answer_for_rewrite) ──
+        if chunks:
+            decay = np.array([0.5 ** i for i in range(len(chunks))])
+            decay /= decay.sum()
+            scores = np.array([chunk.combined_score for chunk in chunks])
+            retrieval_confidence = float(np.dot(decay, scores))
+        else:
+            retrieval_confidence = 0.0
+
+        answer_support_confidence = 0.0
+        if answer_text and docs:
+            qa_text = f"{question} {answer_text[:2000]}"
+            qa_vec = np.asarray(self.embeddings.embed_query(qa_text), dtype="float32")
+            doc_vecs = [
+                np.asarray(doc.metadata["embedding"], dtype="float32")
+                for doc in docs
+            ]
+            support_scores = [
+                float(
+                    np.dot(qa_vec, doc_vec)
+                    / (np.linalg.norm(qa_vec) * np.linalg.norm(doc_vec))
+                )
+                for doc_vec in doc_vecs
+            ]
+            sorted_support = sorted(support_scores, reverse=True)
+            top_n = min(2, len(sorted_support))
+            answer_support_confidence = max(0.0, float(np.mean(sorted_support[:top_n])))
+
+        top_score = chunks[0].combined_score if chunks else 0.0
+        confidence = min(
+            0.99,
+            0.35 * retrieval_confidence + 0.40 * answer_support_confidence + 0.25 * top_score,
+        )
 
         # ── Strip <sources> and <figures> tags and resolve figures ──
         cited_chunk_ids: set[str] = set()
@@ -706,8 +788,14 @@ class RAGEngine:
         # Parse <figures>
         figures_match = re.search(r'<figures>(.*?)</figures>', answer_text, re.DOTALL)
         if figures_match:
-            cited_figure_ids = {p.strip() for p in figures_match.group(1).split(',')}
+            cited_figure_ids.update({p.strip() for p in figures_match.group(1).split(',')})
             answer_text = answer_text[:figures_match.start()].rstrip()
+
+        # Parse plaintext Figures: ...
+        plaintext_figures_match = re.search(r'(?:\*\*|__)?Figures?:?(?:\*\*|__)?\s+((?:figure_[a-f0-9]+(?:,\s*)?)+)', answer_text, re.IGNORECASE)
+        if plaintext_figures_match:
+            cited_figure_ids.update({p.strip() for p in plaintext_figures_match.group(1).split(',')})
+            answer_text = answer_text[:plaintext_figures_match.start()].rstrip()
 
         # Parse <sources>
         sources_match = re.search(r'<sources>(.*?)</sources>', answer_text, re.DOTALL)
@@ -741,8 +829,8 @@ class RAGEngine:
             "word_target": profile.word_target,
             "selected_rewrite": question,
             "confidence": round(confidence, 3),
-            "retrieval_confidence": round(confidence, 3),
-            "answer_support_confidence": round(confidence, 3),
+            "retrieval_confidence": round(retrieval_confidence, 3),
+            "answer_support_confidence": round(answer_support_confidence, 3),
             "iterations_used": 1,
             "answer_markdown": answer_text,
             "citations": format_citations(docs),
@@ -883,8 +971,14 @@ class RAGEngine:
         # Parse <figures>
         figures_match = re.search(r'<figures>(.*?)</figures>', answer_text, re.DOTALL)
         if figures_match:
-            cited_figure_ids = {p.strip() for p in figures_match.group(1).split(',')}
+            cited_figure_ids.update({p.strip() for p in figures_match.group(1).split(',')})
             answer_text = answer_text[:figures_match.start()].rstrip()
+
+        # Parse plaintext Figures: ...
+        plaintext_figures_match = re.search(r'(?:\*\*|__)?Figures?:?(?:\*\*|__)?\s+((?:figure_[a-f0-9]+(?:,\s*)?)+)', answer_text, re.IGNORECASE)
+        if plaintext_figures_match:
+            cited_figure_ids.update({p.strip() for p in plaintext_figures_match.group(1).split(',')})
+            answer_text = answer_text[:plaintext_figures_match.start()].rstrip()
 
         # Parse <sources>
         sources_match = re.search(r'<sources>(.*?)</sources>', answer_text, re.DOTALL)
@@ -1058,7 +1152,22 @@ class RAGEngine:
             conversation_context=conversation_context,
         )
         
-        # 5. Send initial metadata event (so UI can render sources immediately)
+        # 5. Compute real retrieval confidence from chunk scores
+        if chunks:
+            decay = np.array([0.5 ** i for i in range(len(chunks))])
+            decay /= decay.sum()
+            scores = np.array([chunk.combined_score for chunk in chunks])
+            retrieval_confidence = float(np.dot(decay, scores))
+        else:
+            retrieval_confidence = 0.0
+        top_score = chunks[0].combined_score if chunks else 0.0
+
+        # Send initial metadata with real retrieval confidence
+        # (answer-support will be updated after streaming completes)
+        initial_confidence = min(
+            0.99,
+            0.35 * retrieval_confidence + 0.40 * retrieval_confidence + 0.25 * top_score,
+        )
         metadata = {
             "type": "metadata",
             "data": {
@@ -1068,9 +1177,9 @@ class RAGEngine:
                 "question_type_label": profile.label,
                 "word_target": profile.word_target,
                 "selected_rewrite": retrieval_query,
-                "confidence": 0.9, 
-                "retrieval_confidence": 0.9,
-                "answer_support_confidence": 0.9,
+                "confidence": round(initial_confidence, 3),
+                "retrieval_confidence": round(retrieval_confidence, 3),
+                "answer_support_confidence": 0.0,
                 "iterations_used": 1,
                 "citations": format_citations(docs),
                 "sources": [asdict(chunk) for chunk in chunks],
@@ -1082,10 +1191,13 @@ class RAGEngine:
         
         # 6. Stream LLM tokens incrementally, intercepting the metadata tags
         buffer = ""
+        full_generated_text = ""
         in_metadata_tags = False
         metadata_text = ""
 
         async for token in invoke_llm_stream(prompt, model=STRONG_MODEL, max_tokens=2048):
+            full_generated_text += token
+
             if in_metadata_tags:
                 metadata_text += token
                 continue
@@ -1120,6 +1232,51 @@ class RAGEngine:
                     
         if buffer and not in_metadata_tags:
             yield f"data: {json.dumps({'type': 'token', 'content': buffer})}\n\n"
+
+        # 7. Now compute real answer-support confidence and send a metadata update
+        answer_support_confidence = 0.0
+        # Strip metadata tags to get clean answer text for embedding
+        clean_answer = re.sub(r'<sources>.*?</sources>', '', full_generated_text, flags=re.DOTALL)
+        clean_answer = re.sub(r'<figures>.*?</figures>', '', clean_answer, flags=re.DOTALL).strip()
+        if clean_answer and docs:
+            import asyncio
+            loop = asyncio.get_running_loop()
+            def _compute_support():
+                qa_text = f"{display_question} {clean_answer[:2000]}"
+                qa_vec = np.asarray(self.embeddings.embed_query(qa_text), dtype="float32")
+                doc_vecs = [
+                    np.asarray(doc.metadata["embedding"], dtype="float32")
+                    for doc in docs
+                ]
+                support_scores = [
+                    float(
+                        np.dot(qa_vec, doc_vec)
+                        / (np.linalg.norm(qa_vec) * np.linalg.norm(doc_vec))
+                    )
+                    for doc_vec in doc_vecs
+                ]
+                sorted_support = sorted(support_scores, reverse=True)
+                top_n = min(2, len(sorted_support))
+                return max(0.0, float(np.mean(sorted_support[:top_n])))
+            answer_support_confidence = await loop.run_in_executor(None, _compute_support)
+
+        final_confidence = min(
+            0.99,
+            0.35 * retrieval_confidence + 0.40 * answer_support_confidence + 0.25 * top_score,
+        )
+        if "I'm sorry, but the provided context does not contain enough information" in full_generated_text:
+            final_confidence = 0.1
+
+        # Send updated confidence to the UI
+        confidence_update = {
+            "type": "metadata_update",
+            "data": {
+                "confidence": round(final_confidence, 3),
+                "retrieval_confidence": round(retrieval_confidence, 3),
+                "answer_support_confidence": round(answer_support_confidence, 3),
+            }
+        }
+        yield f"data: {json.dumps(confidence_update)}\n\n"
             
         # ── Resolve figures from cited chunks (using metadata_text) ──
         cited_chunk_ids: set[str] = set()
@@ -1133,7 +1290,12 @@ class RAGEngine:
             
             figures_match = re.search(r'<figures>(.*?)</figures>', metadata_text, re.DOTALL)
             if figures_match:
-                cited_figure_ids = {p.strip() for p in figures_match.group(1).split(',')}
+                cited_figure_ids.update({p.strip() for p in figures_match.group(1).split(',')})
+
+        # Also check for plain text figure references in the full stream output
+        plaintext_figures_match = re.search(r'(?:\*\*|__)?Figures?:?(?:\*\*|__)?\s+((?:figure_[a-f0-9]+(?:,\s*)?)+)', full_generated_text, re.IGNORECASE)
+        if plaintext_figures_match:
+            cited_figure_ids.update({p.strip() for p in plaintext_figures_match.group(1).split(',')})
 
         # Collect and deduplicate figures from the cited chunks AND explicitly requested
         seen_figures: set[str] = set()

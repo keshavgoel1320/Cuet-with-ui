@@ -48,7 +48,7 @@ class QuestionProfile:
 
 _TYPE_META: dict[str, dict] = {
     "summary": {"word_target": 0, "label": "Chapter / Topic Summary"},  # 0 = no limit
-    "definition": {"word_target": 100, "label": "Definition / Identification"},
+    "definition": {"word_target": 150, "label": "Definition / Identification"},
     "statement": {"word_target": 120, "label": "Statement Correctness"},
     "match": {"word_target": 120, "label": "Match the Columns"},
     "sequence": {"word_target": 120, "label": "Sequencing / Ordering"},
@@ -58,7 +58,7 @@ _TYPE_META: dict[str, dict] = {
     "case_based": {"word_target": 120, "label": "Case / Passage Based"},
     "assertion": {"word_target": 120, "label": "Assertion-Reason"},
     "multi_correct": {"word_target": 120, "label": "Multi-Correct Selection"},
-    "general": {"word_target": 150, "label": "General Inquiry"},
+    "general": {"word_target": 300, "label": "General Inquiry"},
     "mcq_generation": {"word_target": 0, "label": "MCQ Generation"},
     "comparison": {"word_target": 0, "label": "Comparison / Distinction"},
 }
@@ -88,8 +88,14 @@ _PATTERNS: list[tuple[re.Pattern, str]] = [
     # ── MCQ Generation ──
     (
         re.compile(
+            # verb + optional modifiers + mcq(s)
             r"(?:generate|create|make|frame|give|provide|ask)\s+(?:me\s+)?(?:an?\s+)?(?:some\s+)?(?:\d+\s+)?mcqs?"
-            r"|mcqs?\s+(?:from|on|for|about|based)",
+            # verb + optional modifiers + multiple-choice/quiz question(s)
+            r"|(?:generate|create|make|frame|give|provide|ask)\s+(?:me\s+)?(?:an?\s+)?(?:some\s+)?(?:\d+\s+)?(?:\w+\s+){0,3}(?:multiple[- ]?choice|quiz)\s+questions?"
+            # mcq(s) + preposition
+            r"|mcqs?\s+(?:from|on|for|about|based)"
+            # multiple-choice question(s) + preposition
+            r"|multiple[- ]?choice\s+questions?\s+(?:from|on|for|about|based)",
             re.IGNORECASE,
         ),
         "mcq_generation",
@@ -122,6 +128,16 @@ _PATTERNS: list[tuple[re.Pattern, str]] = [
         ),
         "sequence",
     ),
+    # ── Comparison / Distinction (MUST be before math so comparative math questions don't get trapped as problem-solving) ──
+    (
+        re.compile(
+            r"\bdifferentiate\s+between\b|\bdistinguish\b|\bdiffer\b|\bdifferences?\b|\bcompare\b|\bcomparison\b|\bcomparative\b|\bcomparing\b"
+            r"|\bvs\.?\b|\bversus\b"
+            r"|अंतर|तुलना",
+            re.IGNORECASE,
+        ),
+        "comparison",
+    ),
     # ── Mathematical problem-solving (BEFORE numerical so math isn't caught by accountancy patterns) ──
     (
         re.compile(
@@ -140,7 +156,7 @@ _PATTERNS: list[tuple[re.Pattern, str]] = [
             r"|\bdy\s*/\s*dx\b|\bdx\s*/\s*dy\b|d²y\s*/\s*dx²"
             r"|\blimit\b|\blim\b|\bcontinuit(?:y|ous)\b"
             r"|\bmaxima\b|\bminima\b|\brate\s+of\s+change\b"
-            r"|\banti[- ]?derivative\b|\bindefinite\s+integral\b|\bdefinite\s+integral\b"
+            r"|\banti[- ]?derivative\b|\bindefinite\s+integrals?\b|\bdefinite\s+integrals?\b"
             # Trigonometry
             r"|\btrigonometr|\bsin\b|\bcos\b|\btan\b|\bcot\b|\bsec\b|\bcosec\b"
             r"|\bsin⁻¹|\bcos⁻¹|\btan⁻¹"
@@ -219,14 +235,20 @@ _PATTERNS: list[tuple[re.Pattern, str]] = [
         ),
         "multi_correct",
     ),
-    # ── Comparison / Distinction ──
+
+    # ── Explain / Describe (catch BEFORE definition so "explain what is X" doesn't get truncated) ──
     (
         re.compile(
-            r"\bdifferentiate\b|\bdistinguish\b|\bdiffer\b|\bdifferences?\b|\bcompare\b|\bcomparison\b"
-            r"|अंतर|तुलना",
+            r"\bexplain\b|\bdescribe\b|\belaborate\b|\bdiscuss\b"
+            r"|\btell\s+me\s+about\b|\btell\s+(?:me\s+)?(?:in\s+detail|more)\b"
+            r"|\bwhat\s+do\s+you\s+(?:mean|understand)\s+by\b"
+            r"|\bgive\s+(?:a\s+)?(?:detailed|brief)\s+(?:explanation|account|note)\b"
+            r"|\bwrite\s+(?:a\s+)?(?:short\s+)?note\s+on\b"
+            r"|\bin\s+detail\b"
+            r"|\bसमझाइए|\bवर्णन\s+कीजिए|\bविस्तार\s+से",
             re.IGNORECASE,
         ),
-        "comparison",
+        "general",
     ),
     # ── Fill-in / definition / identification ──
     (

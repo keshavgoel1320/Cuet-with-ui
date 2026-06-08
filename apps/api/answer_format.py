@@ -37,7 +37,7 @@ FORMAT_TEMPLATES: dict[str, str] = {
         "- **Detailed Explanation:** Provide a comprehensive explanation of the concept, "
         "its features, or importance, using NCERT terminology. Make sure a student "
         "fully understands the 'why' and 'how'.\n"
-        "- Keep total answer under 100 words.\n"
+        "- Keep total answer under 150 words.\n"
     ),
     "statement": (
         "Answer format instructions:\n"
@@ -154,7 +154,7 @@ FORMAT_TEMPLATES: dict[str, str] = {
         "- **Detailed Explanation:** Provide a comprehensive, educational explanation "
         "using NCERT concepts. Walk the student through the concept so they fully understand it. "
         "Use bullet points if helpful.\n"
-        "- Keep total answer under 150 words.\n"
+        "- Keep total answer under 300 words.\n"
     ),
     "comparison": (
         "Answer format instructions:\n"
