@@ -23,6 +23,39 @@ _WORD_COUNT_RE = re.compile(
 )
 
 
+# ── Regex to detect length-modifier synonyms ──────────────
+# "Make it longer / shorter / elaborate / be brief" etc.
+_LENGTH_LONGER_RE = re.compile(
+    r"\b(?:longer|lengthen|elaborate|elabor(?:ate|ation)\s+(?:more|on|further)"
+    r"|expand|expand\s+(?:on|more|further|it)"
+    r"|more\s+detail(?:ed|s)?|in\s+(?:more\s+)?detail"
+    r"|detailed|in\s+depth|in-depth"
+    r"|extend|extended|extensive"
+    r"|thorough|comprehensive"
+    r"|write\s+more|explain\s+more|say\s+more|tell\s+more"
+    r"|go\s+(?:deeper|further)|deep\s*dive"
+    r"|make\s+it\s+(?:long|longer|big(?:ger)?|detailed)"
+    r"|(?:can|could)\s+you\s+(?:elaborate|expand|explain\s+more|go\s+deeper)"
+    r"|(?:thoda|thodi|zyada|aur)\s+(?:detail|lamba|bada|bdi)\b"
+    r"|विस्तार\s+से|और\s+(?:बताओ|बताइए|विस्तार))\b",
+    re.IGNORECASE,
+)
+
+_LENGTH_SHORTER_RE = re.compile(
+    r"\b(?:shorter|shorten|brief(?:ly|er)?|concise(?:ly)?|succinct(?:ly)?"
+    r"|summarize|summarise|to\s+the\s+point|cut\s+(?:it\s+)?short"
+    r"|keep\s+it\s+(?:short|brief|concise|simple|crisp|tight)"
+    r"|make\s+it\s+(?:short|shorter|brief|concise|small(?:er)?|crisp|compact|tight)"
+    r"|less\s+(?:detail(?:ed|s)?|words|lengthy|verbose)"
+    r"|too\s+(?:long|lengthy|verbose|detailed|much)"
+    r"|reduce|trim|condense|compress"
+    r"|(?:can|could)\s+you\s+(?:shorten|make\s+it\s+(?:short|brief)|keep\s+it\s+short|be\s+brief)"
+    r"|(?:thoda|thodi)\s+(?:chhota|chota|short|kam)\b"
+    r"|संक्षेप\s+में|छोटा|कम\s+(?:शब्दों|में))\b",
+    re.IGNORECASE,
+)
+
+
 def _extract_explicit_word_count(question: str) -> int | None:
     """Return the explicit word count from the query, or None if not specified."""
     match = _WORD_COUNT_RE.search(question)
@@ -34,6 +67,15 @@ def _extract_explicit_word_count(question: str) -> int | None:
     return None
 
 
+def _extract_length_modifier(question: str) -> str | None:
+    """Return 'longer' or 'shorter' if the student asks for a length change, else None."""
+    if _LENGTH_SHORTER_RE.search(question):
+        return "shorter"
+    if _LENGTH_LONGER_RE.search(question):
+        return "longer"
+    return None
+
+
 @dataclass(frozen=True)
 class QuestionProfile:
     """Result of classifying a question."""
@@ -42,6 +84,7 @@ class QuestionProfile:
     label: str
     word_target: int
     explicit_word_count: int | None = None  # user-requested word count (if any)
+    length_modifier: str | None = None     # 'longer', 'shorter', or None
 
 
 # ── Question type metadata ──────────────────────────────
@@ -278,6 +321,15 @@ _PATTERNS: list[tuple[re.Pattern, str]] = [
 ]
 
 
+# ── Multipliers for length modifiers ──────────────────────
+# When the student says "elaborate" or "make it shorter", we scale the
+# default word target by these factors.
+_LENGTH_MODIFIER_SCALE = {
+    "longer": 2.0,   # double the target
+    "shorter": 0.5,  # halve the target
+}
+
+
 def classify_question(question: str) -> QuestionProfile:
     """
     Classify a question into an MCQ type using regex patterns.
@@ -289,26 +341,40 @@ def classify_question(question: str) -> QuestionProfile:
     that value is stored in ``explicit_word_count`` and overrides the
     default ``word_target``.
 
+    If the user uses length synonyms (e.g. "make it shorter",
+    "elaborate more"), ``length_modifier`` is set and the default word
+    target is scaled accordingly.
+
     Zero LLM calls — pure regex for minimal latency.
     """
     question_clean = question.strip()
     explicit_wc = _extract_explicit_word_count(question_clean)
+    length_mod = _extract_length_modifier(question_clean)
 
     for pattern, question_type in _PATTERNS:
         if pattern.search(question_clean):
             meta = _TYPE_META[question_type]
+            base_target = explicit_wc or meta["word_target"]
+            # Apply length modifier if no explicit word count
+            if length_mod and not explicit_wc and base_target > 0:
+                base_target = int(base_target * _LENGTH_MODIFIER_SCALE[length_mod])
             return QuestionProfile(
                 question_type=question_type,
                 label=meta["label"],
-                word_target=explicit_wc or meta["word_target"],
+                word_target=base_target,
                 explicit_word_count=explicit_wc,
+                length_modifier=length_mod,
             )
 
     # Default fallback
     meta = _TYPE_META["general"]
+    base_target = explicit_wc or meta["word_target"]
+    if length_mod and not explicit_wc and base_target > 0:
+        base_target = int(base_target * _LENGTH_MODIFIER_SCALE[length_mod])
     return QuestionProfile(
         question_type="general",
         label=meta["label"],
-        word_target=explicit_wc or meta["word_target"],
+        word_target=base_target,
         explicit_word_count=explicit_wc,
+        length_modifier=length_mod,
     )

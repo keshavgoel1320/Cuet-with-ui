@@ -104,8 +104,6 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
   const [selectedOption, setSelectedOption] = useState<number | null>(null);
   const [isRevealed, setIsRevealed] = useState(false);
   const [score, setScore] = useState({ correct: 0, incorrect: 0, total: 0 });
-  const [aiExplanation, setAiExplanation] = useState<string | null>(null);
-  const [aiExplainLoading, setAiExplainLoading] = useState(false);
   const [isBookmarked, setIsBookmarked] = useState(false);
   const [bookmarkLoading, setBookmarkLoading] = useState(false);
 
@@ -215,7 +213,6 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
       setCurrentIdx((prev) => prev + 1);
       setSelectedOption(null);
       setIsRevealed(false);
-      setAiExplanation(null);
     }
   }, [currentIdx, questions.length]);
 
@@ -224,38 +221,9 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
       setCurrentIdx((prev) => prev - 1);
       setSelectedOption(null);
       setIsRevealed(false);
-      setAiExplanation(null);
     }
   }, [currentIdx]);
 
-  /* ── Fetch Inline AI Explanation ───────────────────────── */
-  const fetchAiExplanation = useCallback(async () => {
-    if (selectedOption === null || aiExplainLoading) return;
-    setAiExplainLoading(true);
-    setAiExplanation(null);
-    
-    try {
-      const response = await fetch('/api/explain', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          question: currentQ.questionText,
-          correctAnswer: OPTION_LABELS[currentQ.correctOption],
-          studentAnswer: OPTION_LABELS[selectedOption],
-          reasoning: currentQ.solutionText,
-        }),
-      });
-
-      if (!response.ok) throw new Error('Failed to fetch explanation');
-      
-      const data = await response.json();
-      setAiExplanation(data.explanation);
-    } catch (err) {
-      setAiExplanation('Failed to load AI explanation. Please check the official reasoning above.');
-    } finally {
-      setAiExplainLoading(false);
-    }
-  }, [currentQ, selectedOption, aiExplainLoading, OPTION_LABELS]);
 
   /* ── Build question context for the AI ──────────────── */
   const buildQuestionContext = useCallback(() => {
@@ -451,25 +419,6 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
               </span>
             </div>
             <p className={styles.solutionText}>{currentQ.solutionText}</p>
-            <div style={{ marginTop: 'var(--space-4)' }}>
-              {!aiExplanation && (
-                <button 
-                  className={`btn btn-secondary btn-sm ${aiExplainLoading ? 'loading' : ''}`}
-                  onClick={fetchAiExplanation}
-                  disabled={aiExplainLoading}
-                >
-                  {aiExplainLoading ? 'Thinking...' : '🤖 Explain with AI'}
-                </button>
-              )}
-              {aiExplanation && (
-                <div style={{ marginTop: 'var(--space-3)', padding: 'var(--space-4)', background: 'var(--bg-tertiary)', borderRadius: 'var(--radius-md)', borderLeft: '3px solid var(--accent)' }}>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '8px', fontWeight: 'bold', color: 'var(--accent)' }}>
-                    <span>🤖</span> AI Tutor
-                  </div>
-                  <div className="markdown-body" dangerouslySetInnerHTML={{ __html: renderMarkdown(aiExplanation) }} />
-                </div>
-              )}
-            </div>
           </div>
         )}
       </div>

@@ -62,12 +62,12 @@ FORMAT_TEMPLATES: dict[str, str] = {
     ),
     "numerical": (
         "Answer format instructions:\n"
-        "- **Answer:** State the correct numerical answer concisely.\n"
-        "- **Formula:** You MUST show the relevant formula inside a fenced code block tagged `formula`. Example:\n"
+        "- **Answer:** State the final computed answer or result concisely.\n"
+        "- **Formula:** (Skip entirely if no formula is relevant). You MUST show the relevant formula inside a fenced code block tagged `formula`. Example:\n"
         "  ```formula\n"
         "  Total Received = Number of Shares × Issue Price\n"
         "  ```\n"
-        "- **Working:** Show step-by-step calculations inside a fenced code block tagged `calculation`. Example:\n"
+        "- **Working:** (Skip entirely if no calculations are required). Show step-by-step calculations inside a fenced code block tagged `calculation`. Example:\n"
         "  ```calculation\n"
         "  Issue Price = 10 + 2 = ₹12\n"
         "  1000 × 12 = ₹12,000\n"
@@ -228,6 +228,33 @@ def get_format_instructions(profile: QuestionProfile) -> str:
         else:
             # No existing line found — append before the last newline
             template = template.rstrip("\n") + "\n" + user_limit
+
+    elif profile.length_modifier:
+        # Student asked for longer/shorter without a specific word count
+        import re
+        if profile.length_modifier == "longer":
+            length_instruction = (
+                "- **LENGTH ADJUSTMENT:** The student has asked for a **more detailed / longer** answer. "
+                "You MUST provide a significantly more thorough and elaborate response than usual. "
+                "Expand on each point, add more examples, explain the 'why' behind each step, "
+                "and cover edge cases. Aim for roughly **double** the normal length.\n"
+            )
+        else:  # shorter
+            length_instruction = (
+                "- **LENGTH ADJUSTMENT:** The student has asked for a **shorter / more concise** answer. "
+                "You MUST be significantly more brief than usual. Get straight to the point. "
+                "State the answer, give the essential reasoning only, and skip elaboration. "
+                "Aim for roughly **half** the normal length.\n"
+            )
+        replaced = re.sub(
+            r"- (?:Keep total answer under|There is NO word limit|There is NO strict word limit)[^\n]*\n",
+            length_instruction,
+            template,
+        )
+        if replaced != template:
+            template = replaced
+        else:
+            template = template.rstrip("\n") + "\n" + length_instruction
 
     # Always append math rules — the classifier can't reliably detect math
     # from OCR text, and the token cost is minimal (~200 tokens)

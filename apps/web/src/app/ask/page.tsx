@@ -45,7 +45,7 @@ interface RAGResponse {
 }
 
 /* ── Markdown rendering (matches webapp.py) ── */
-function renderMarkdown(md: string): string {
+export function renderMarkdown(md: string): string {
   if (!md) return '';
   let html = md;
 
