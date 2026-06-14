@@ -1,0 +1,35 @@
+{
+  "figure_e5a5c75a": {
+    "elem_id": "figure_e5a5c75a",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_e5a5c75a.png"
+  },
+  "figure_ff04ef14": {
+    "elem_id": "figure_ff04ef14",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**CHAPTER**",
+    "section": "**Concept**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_ff04ef14.png"
+  },
+  "figure_7c2d2a4e": {
+    "elem_id": "figure_7c2d2a4e",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**CHAPTER**",
+    "section": "**Features of Planning**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_7c2d2a4e.png"
+  }
+}

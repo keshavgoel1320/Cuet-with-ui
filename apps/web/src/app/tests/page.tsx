@@ -1,8 +1,8 @@
 import styles from './tests.module.css';
 
 export const metadata = {
-  title: 'Mock Tests — CUET Prep',
-  description: 'Create custom CUET mock tests or take daily challenges.',
+  title: 'Mock Tests — Book Buddy',
+  description: 'Create custom mock tests or take daily challenges.',
 };
 
 export default function TestsPage() {

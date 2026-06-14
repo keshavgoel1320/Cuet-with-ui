@@ -63,11 +63,15 @@ app = FastAPI(
     version="0.1.0",
 )
 
+import os
+
+ALLOWED_ORIGINS = os.environ.get("CORS_ORIGINS", "http://localhost:3000").split(",")
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
-    allow_methods=["*"],
-    allow_headers=["*"],
+    allow_origins=ALLOWED_ORIGINS,
+    allow_methods=["POST", "GET"],
+    allow_headers=["Content-Type", "X-User-ID", "X-User-Tier"],
 )
 
 
@@ -330,9 +334,22 @@ def _slim_result(result: dict[str, Any]) -> dict[str, Any]:
     return slimmed
 
 
+# ── Debug key guard ─────────────────────────────────────
+API_DEBUG_KEY = os.environ.get("API_DEBUG_KEY", "")
+
+
+def _require_debug_key(request: Request):
+    """Raise 404 if the debug key is set but the request doesn't match."""
+    if API_DEBUG_KEY and request.headers.get("X-Debug-Key") != API_DEBUG_KEY:
+        raise HTTPException(status_code=404)
+
+
 # ── Endpoints ───────────────────────────────────────────
 @app.get("/health")
-def health():
+def health(request: Request):
+    # Minimal public health check (no internal details leaked)
+    if API_DEBUG_KEY and request.headers.get("X-Debug-Key") != API_DEBUG_KEY:
+        return {"status": "ok", "engine_loaded": _engine is not None}
     return {
         "status": "ok",
         "engine_loaded": _engine is not None,
@@ -344,8 +361,9 @@ def health():
 
 
 @app.get("/api/benchmark")
-async def run_benchmark():
+async def run_benchmark(request: Request):
     """Run an on-demand LLM latency benchmark."""
+    _require_debug_key(request)
     from benchmarks import run_full_benchmark
     loop = asyncio.get_event_loop()
     result = await loop.run_in_executor(_rag_pool, run_full_benchmark)
@@ -353,8 +371,9 @@ async def run_benchmark():
 
 
 @app.get("/api/llm-metrics")
-def llm_metrics():
+def llm_metrics(request: Request):
     """Return recent LLM call latency metrics for debugging."""
+    _require_debug_key(request)
     metrics = get_recent_metrics()
     return {
         "provider": LLM_PROVIDER,
@@ -387,8 +406,9 @@ async def serve_artifact(book_slug: str, file_path: str):
 
 
 @app.get("/scheduler/stats")
-def scheduler_stats():
+def scheduler_stats(request: Request):
     """Monitoring endpoint for the fair scheduler."""
+    _require_debug_key(request)
     return scheduler.get_stats()
 
 

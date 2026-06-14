@@ -1,0 +1,522 @@
+[
+  {
+    "chunk_id": "dd9145b9-0634-45fc-b52e-de625c0ad336",
+    "text": "Tiill now you have learnt about the financial statements being primarily inclusive of Position Statement (showing the financial position of an enterprise as on a particular date) and Income Statement (showing the result of the operational activities of an enterprise over a particular period). There is also a third important financial statement known as *Cash flow statement,* which shows inflows and outflows of the cash and cash equivalents. This statement is usually prepared by companies which comes as a tool in the hands of users of financial information to know about the sources and uses of cash and cash equivalents of an enterprise over a period of time from various activities o*f an enterprise.* It has gained substantial importance in the last decade because of its practical utility to the users of financial information. Financial Statement of companies are prepared following the accounting standards prescribed in the companies Act, 2013. Accounting Standards are notified under section 133 of the Companies Act, 2013 vide Accounting Standards Rules, 2006 and are mandatory in nature. Companies Act, 2013 also specifies that if the accounting standards are not followed, financial statements will not be true and fair, which is a quality of financial statement. Financial Statements are defined in Companies Act, 2013 (Section 2 (40)] and includes Cash Flow Statement prepared in accordance with Accounting Standard- 3 (AS-3)- Cash Flow Statement. A cash flow statement provides information about the historical changes in cash and cash *After studying this chapter, you will be able to :* - *state the purpose and preparation of statement of cash flow statement;* - *distinguish between operating activities, investing activities and financing activities;* - *prepare the statement of cash flows using direct method;* - *prepare the cash flow statement using indirect method.* equivalents of an enterprise by classifying cash flows into operating, investing and financing activities. It requires that an enterprise should prepare a cash flow statement and should present it for each accounting period for which financial statements are presented. This chapter discusses this technique and explains the method of preparing a cash flow statement for an accounting period.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": null,
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk introduces the cash flow statement as a third important financial statement, detailing its purpose, preparation, and the classification of cash flows into operating, investing, and financing activities, all within the framework of the Companies Act, 2013 and Accounting Standards. What are the three main financial statements of an enterprise? What is the purpose of a cash flow statement? Under which section of the Companies Act, 2013 are accounting standards notified?"
+  },
+  {
+    "chunk_id": "d566f901-2f8d-4cbf-b850-a42de0bbcfb3",
+    "text": "A Cash flow statement shows inflow and outflow of cash and cash equivalents from various activities of a company during a specific period. The primary objective of cash flow statement is to provide useful information about cash flows (inflows and outflows) of an enterprise during a particular period under various heads, i.e., operating activities, investing activities and financing activities. This information is useful in providing users of financial statements with a basis to assess the ability of the enterprise to generate cash and cash equivalents and the needs of the enterprise to utilise those cash flows. The economic decisions that are taken by users require an evaluation of the ability of an enterprise to generate cash and cash equivalents and the timing and certainty of their generation.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**LEARNING OBJECTIVES**",
+    "section": "**6.1 Objectives of Cash Flow Statement**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This section explains that a cash flow statement details the cash inflows and outflows from a company's operating, investing, and financing activities over a specific period, aiding users in assessing the company's ability to generate and utilize cash. What does a cash flow statement show? What are the primary objectives of a cash flow statement? Why is information from a cash flow statement useful for users of financial statements?"
+  },
+  {
+    "chunk_id": "6112ff88-bf60-4891-a4c1-34b8a70a308b",
+    "text": "Cash flow statement provides the following benefits : - A cash flow statement when used along with other financial statements provides information that enables users to evaluate changes in net assets of an enterprise, its financial structure (including its liquidity and solvency) and its ability to affect the amounts and timings of cash flows in order to adapt to changing circumstances and opportunities. - Cash flow information is useful in assessing the ability of the enterprise to generate cash and cash equivalents and enables users to develop models to assess and compare the present value of the future cash flows of different enterprises. - It also enhances the comparability of the reporting of operating performance by different enterprises because it eliminates the effects of using different accounting treatments for the same transactions and events. - It also helps in balancing its cash inflow and cash outflow, keeping in response to changing condition. It is also helpful in checking the accuracy of past assessments of future cash flows and in examining the relationship between profitability and net cash flow and impact of changing prices.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**LEARNING OBJECTIVES**",
+    "section": "**6.2 Benefits of Cash Flow Statement**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk outlines the benefits of a cash flow statement, including its role in evaluating an enterprise's financial structure, liquidity, solvency, and ability to generate cash, while also enhancing comparability and aiding in financial planning. How does a cash flow statement help users evaluate an enterprise's financial structure? In what ways does cash flow information assist users in assessing an enterprise's ability to generate cash and cash equivalents? How does a cash flow statement improve the comparability of operating performance between different enterprises?"
+  },
+  {
+    "chunk_id": "0f4f22c3-392e-410e-8380-08651fa4763e",
+    "text": "As stated earlier, cash flow statement shows inflows and outflows of cash and cash equivalents from various activities of an enterprise during a particular period. As per AS-3, 'Cash' comprises cash in hand and demand deposits with banks, and 'Cash equivalents' means short-term highly liquid investments that are readily convertible into known amounts *of cash and which are subj*ect to an insignificant risk of changes in value. An investment normally qualifies as cash equivalents only when it has a short maturity, of say, three months or less from the date of acquisition. Investments in shares are excluded from cash equivalents unless they are in substantial cash equivalents. For example, preference shares of a company acquired shortly before their specific redemption date, provided there is only insignificant risk of failure of the company to repay the amount at maturity. Similarly, short-term marketable securities which can be readily converted into cash are treated as cash equivalents and is liquidable immediately without considerable change in value.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**LEARNING OBJECTIVES**",
+    "section": "**6.3 Cash and Cash Equivalents**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This section defines cash and cash equivalents according to AS-3, outlining criteria for investments to be considered cash equivalents, such as short maturity and low risk. What does 'cash' comprise according to AS-3? What are 'cash equivalents' as defined by AS-3? What is the typical maturity period for an investment to qualify as a cash equivalent?"
+  },
+  {
+    "chunk_id": "129ed786-c671-4bed-b6ad-9bf7f142dce3",
+    "text": "'Cash Flows' implies movement of cash in and out due to some non-cash items. Receipt of cash from a non-cash item is termed as cash inflow while cash payment in respect of such items as cash outflow. For example, purchase of machinery by paying cash is cash outflow while sale proceeds received from sale of machinery is cash inflow. Other examples of cash flows include collection of cash from trade receivables*,* payment to trade payables, payment to employees, receipt of dividend, interest payments, etc. Cash management includes the investment of excess cash in cash equivalents. Hence, purchase of marketable securities or short-term investment which constitutes cash equivalents is not considered while preparing cash flow statement.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**LEARNING OBJECTIVES**",
+    "section": "**6.4 Cash Flows**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk defines cash flows as the movement of cash in and out of a business, distinguishing between cash inflows and outflows with examples, and clarifies that cash equivalents are not included in cash flow statements. What is meant by cash flows in the context of a business? What are some examples of cash inflows and cash outflows? Why are investments in cash equivalents not considered when preparing a cash flow statement?"
+  },
+  {
+    "chunk_id": "0dbae7b6-8d56-4110-a854-40c73da9bb57",
+    "text": "You know that various activities of an enterprise result into cash flows (inflows or receipts and outflows or payments) which is the subject matter of a cash flow statement. As per AS-3, these activities are to be classified into three categories: (1) operating, (2) investing, and (3) financing activities so as to show separately the cash flows generated (or used) by (in) these activities. This helps the users of cash flow statement to assess the impact of these activities on the financial position of an enterprise and also on its cash and cash equivalents.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**6.5 Classification of Activities for the Preparation of Cash Flow Statement**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk explains that AS-3 classifies enterprise activities into operating, investing, and financing categories for cash flow statements to assess their impact on financial position and cash equivalents. What are the three categories of activities as per AS-3 for a cash flow statement? Why are cash flows classified into operating, investing, and financing activities? What is the purpose of showing cash flows generated by different activities separately in a cash flow statement?"
+  },
+  {
+    "chunk_id": "5247a8e8-02fc-4e41-84aa-f6494464254e",
+    "text": "Operating activities are the activities that constitute the primary or main activities of an enterprise. For example, for a company manufacturing garments, operating activities are procurement of raw material, incurrence of manufacturing expenses, sale of garments, etc. These are the principal revenue generating activities (or the main activities) of the enterprise and these activities are not investing or financing activities. The amount of cash from operations' indicates the internal solvency level of the company, and is regarded as the key indicator of the extent to which the operations of the enterprise have generated sufficient cash flows to maintain the operating capability of the enterprise, paying dividends, making of new investments and repaying of loans without recourse to external source of financing. Cash flows from operating activities are primarily derived from the main activities of the enterprise. They generally result from the transactions and other events that enter into the determination of net profit or loss. Examples of cash flows from operating activities are: *Cash Inflows from operating activities* - cash receipts from sale of goods and the rendering of services. - cash receipts from royalties, fees, commissions and other revenues. *Cash Outflows from operating activities* - Cash payments to suppliers for goods and services. - Cash payments to and on behalf of the employees. - Cash payments to an insurance enterprise for premiums and claims, annuities, and other policy benefits. - Cash payments of income taxes unless they can be specifically identified with financing and investing activities. The net position is shown in case of operating cash flows. An enterprise may hold securities and loans for dealing or for trading purposes. In either case they represent Inventory specifically held for resale. Therefore, cash flows arising from the purchase and sale of dealing or trading securities are classified as operating activities. Similarly, cash advances and loans made by financial enterprises are usually classified as operating activities since they relate to main activity of that enterprise. As per AS-3, investing activities are the acquisition anddisposal of long-term assets and other investments not included in cash equivalents. Investing activities relate to purchase and sale of long-term assets or fixed assets such as machinery, furniture, land and building, etc. Transactions related to longterm investment are also investing activities. Separate disclosure of cash flows from investing activities is important because they represent the extent to which expenditures have been made for resources intended to generate",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**6.5 Classification of Activities for the Preparation of Cash Flow Statement**",
+    "section": null,
+    "subsection": "*6.5.1 Cash from Operating Activities*",
+    "associated_elements": [],
+    "enriched_text": "This chunk defines operating activities as the primary revenue-generating activities of an enterprise, providing examples of cash inflows and outflows, and explaining their significance as an indicator of internal solvency and operational capability. What are operating activities in the context of a business? What are some examples of cash inflows and outflows from operating activities? Why is the amount of cash from operations considered a key indicator for a company?"
+  },
+  {
+    "chunk_id": "e7ec12ea-6965-4fc9-a747-1a9888479889",
+    "text": "sale of long-term assets or fixed assets such as machinery, furniture, land and building, etc. Transactions related to longterm investment are also investing activities. Separate disclosure of cash flows from investing activities is important because they represent the extent to which expenditures have been made for resources intended to generate future income and cash flows. Examples of cash flows arising from investing activities are:",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**6.5 Classification of Activities for the Preparation of Cash Flow Statement**",
+    "section": null,
+    "subsection": "*6.5.1 Cash from Operating Activities*",
+    "associated_elements": [],
+    "enriched_text": "This chunk explains that investing activities involve the purchase and sale of long-term assets and investments, and highlights the importance of disclosing these cash flows to understand future income generation. What types of transactions are considered investing activities? Why is it important to separately disclose cash flows from investing activities? What are some examples of cash flows that arise from investing activities?"
+  },
+  {
+    "chunk_id": "f2072d57-730b-45da-9807-f6d7cc51c384",
+    "text": "- Cash payments to acquire fixed assets including intangibles and capitalised research and development. - Cash payments to acquire shares, warrants or debt instruments of other enterprises other than the instruments those held for trading purposes. - Cash advances and loans made to third party (other than advances and loans made by a financial enterprise wherein it is operating activities).",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*6.5.2 Cash from Investing Activities*",
+    "section": "*Cash Outflows from investing activities*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This section details cash payments made for investments, including acquiring fixed assets, shares, warrants, debt instruments, and making advances or loans to third parties. What types of fixed assets are included when considering cash payments for acquisition? What are examples of instruments of other enterprises that would be considered cash payments for investment, excluding those held for trading? Under what conditions are cash advances and loans made to third parties considered cash payments for investment activities?"
+  },
+  {
+    "chunk_id": "1d18080a-7e40-4dc2-a92a-6be467823d70",
+    "text": "- Cash receipt from disposal of fixed assets including intangibles. - Cash receipt from the repayment of advances or loans made to third parties (except in case of financial enterprise). - Cash receipt from disposal of shares, warrants or debt instruments of other enterprises except those held for trading purposes. - Interest received in cash from loans and advances. - Dividend received from investments in other enterprises.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*6.5.2 Cash from Investing Activities*",
+    "section": "*Cash Inflows from Investing Activities*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This section details various cash receipts that fall under investing activities, such as from the sale of fixed assets, repayment of loans, sale of investments, and income from interest and dividends. What are examples of cash receipts from the disposal of fixed assets? Under what conditions are cash receipts from the repayment of advances or loans considered investing activities? What types of cash receipts related to investments in other enterprises are included in investing activities?"
+  },
+  {
+    "chunk_id": "8d3b0562-e7d7-47fb-869a-e4023ec2cac3",
+    "text": "As the name suggests, financing activities relate to long-term funds or capital of an enterprise, e.g., cash proceeds from issue of equity shares, debentures, raising long-term bank loans, repayment of bank loan, etc. As per AS-3, financing activities are activities that result in changes in the size and composition of the owners' capital (including preference share capital in case of a company) and borrowings of the enterprise. Separate disclosure of cash flows arising from financing activities is important because it is useful in predicting claims on future cash flows by providers of funds ( both capital and borrowings ) to the enterprise. Examples of financing activities are: - Cash proceeds from issuing shares (equity or/and preference). - Cash proceeds from issuing debentures, loans, bonds and other short/ long-term borrowings.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*6.5.3 Cash from Financing Activities*",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This section defines financing activities as those related to long-term funds, including changes in owners' capital and borrowings, and provides examples such as issuing shares or debentures and obtaining loans. What are financing activities in the context of an enterprise's funds? According to AS-3, what changes do financing activities result in? What are some examples of cash flows arising from financing activities?"
+  },
+  {
+    "chunk_id": "d4ffdd99-0bae-43e1-969e-e0c5aabf9c5a",
+    "text": "- Cash repayments of amounts borrowed. - Interest paid on debentures and long-term loans and advances. - Dividends paid on equity and preference capital. It is important to mention here that a transaction may include cash flows that are classified differently. For example, when the instalment paid in respect of a fixed asset acquired on deferred payment basis includes both interest and loan, the interest element is classified under financing activities and the loan element is classified under investing activities. Moreover, same activity may be classified differently for different enterprises. For example, purchase of shares is an operating activity for a share brokerage firm while it is investing activity in case of other enterprises. **Exhibit 6.1:** *Classification of Cash inflows and Cash Outflows Activities*",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Cash Inflows from financing activities*",
+    "section": "*Cash Outflows from financing activities*",
+    "subsection": null,
+    "associated_elements": [
+      "figure_d75534eb"
+    ],
+    "enriched_text": "This section details the classification of cash flows, including examples of how a single transaction can have components classified differently and how the same activity can be viewed differently by different enterprises. How are cash repayments of amounts borrowed classified? How is interest paid on debentures and long-term loans classified? How are dividends paid on equity and preference capital classified?"
+  },
+  {
+    "chunk_id": "ab8e43c9-0c0d-4be4-aa34-fa97410f082c",
+    "text": "Extraordinary items are not the regular phenomenon, e.g., loss due to theft or earthquake or flood. Extraordinary items are non-recurring in nature and hence cash flows associated with extraordinary items should be classified and disclosed separately as arising from operating, investing or financing activities. This is done to enable users to understand their nature and effect on the present and future cash flows of an enterprise. In case of a financial enterprise (whose main business is lending and borrowing), interest paid, interest received and dividend received are classified as operating activities while dividend paid is a financing activity. In case of a non-financial enterprise, as per AS-3, it is considered more appropriate that payment of interest and dividends are classified as financing activities whereas receipt of interest and dividends are classified as investing activities.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Cash Inflows from financing activities*",
+    "section": "*6.5.4 Treatment of Some Peculiar Items*",
+    "subsection": "*Extraordinary items*",
+    "associated_elements": [],
+    "enriched_text": "This chunk explains the classification of extraordinary items and the treatment of interest and dividend payments/receipts for financial and non-financial enterprises in cash flow statements. How should cash flows associated with extraordinary items be treated in a cash flow statement? How are interest paid, interest received, and dividend received classified for a financial enterprise? According to AS-3, how should payment and receipt of interest and dividends be classified for a non-financial enterprise?"
+  },
+  {
+    "chunk_id": "982383ab-51b2-4c74-9610-facc40db9861",
+    "text": "Taxes may be income tax (tax on normal profit), capital gains tax (tax on capital profits), dividend tax (tax on the amount distributed as dividend to shareholders). AS-3 requires that cash flows arising from taxes on income should be separately disclosed and should be classified as cash flows from operating activities unless they can be specifically identified with financing and investing activities. This clearly implies that: - tax on operating profit should be classified as operating cash flows. - dividend tax, i.e., tax paid on dividend should be classified as financing activity along with dividend paid. - Capital gains tax paid on sale of fixed assets should be classified under investing activities.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Cash Inflows from financing activities*",
+    "section": "*Taxes on Income and Gains*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk explains the classification of different types of taxes, such as income tax, capital gains tax, and dividend tax, within cash flow statements according to AS-3. How should taxes on income be disclosed in a cash flow statement according to AS-3? Under which activity should dividend tax be classified in a cash flow statement? Where should capital gains tax paid on the sale of fixed assets be classified in a cash flow statement?"
+  },
+  {
+    "chunk_id": "83fc97e7-8849-4fec-a0d9-1508713c6e0b",
+    "text": "As per AS-3, investing and financing transactions that do not require the use of cash or cash equivalents should be excluded from a cash flow statement. Examples of such transactions are – acquisition of machinery by issue of equity shares or redemption of debentures by issue of equity shares. Such transactions should be disclosed elsewhere in the financial statements in a way that provide all the relevant information about these investing and financing activities. Hence, assets acquired by issue of shares are not disclosed in cash flow statement due to non-cash nature of the transaction. With these three classifications, Cash Flow Statement is shown in Exhibit 6.2.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Cash Inflows from financing activities*",
+    "section": "*Non-cash Transactions*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This section explains that non-cash investing and financing transactions, as per AS-3, are excluded from the cash flow statement but must be disclosed elsewhere in the financial statements. According to AS-3, which types of transactions should be excluded from a cash flow statement? What are some examples of investing and financing transactions that do not involve cash or cash equivalents? Where should non-cash investing and financing transactions be disclosed if they are excluded from the cash flow statement?"
+  },
+  {
+    "chunk_id": "2e997d68-45c8-4201-b246-975c77145c50",
+    "text": "Operating activities are the main source of revenue and expenditure in an enterprise. Therefore, the ascertainment of cash flows from operating activities need special attention. As per AS-3, an enterprise should report cash flows from operating activities either by using : Direct method whereby major classes of gross cash receipts and gross cash payments are disclosed; or Indirect method whereby net profit or loss is duly adjusted for the effects of (1) transactions of a non-cash nature, (2) any deferrals or accruals of past/future operating cash receipts, and (3) items of income or expenses associated with investing or financing cash flows. It is important to mention here that under indirect method, the starting point is net profit/loss before taxation and extra ordinary items as per Statement of Profit and Loss of the enterprise. Then this amount is for non-cash items, etc., adjusted for ascertaining cash flows from operating activities. Accordingly, cash flow from operating activities can be determined using either the Direct method or the Indirect method.The direct method provides information which is useful in estimating future cash flows. But such information is not available under the indirect method. However, in practice, indirect method is mostly used by the companies for arriving at the net cash flow from operating activities. The Chapter deals with preparing cash flow statement using indirect method.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Cash Inflows from financing activities*",
+    "section": "**6.6 Ascertaining Cash Flow from Operating Activities**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk explains cash flows from operating activities, detailing the direct and indirect methods for their ascertainment as per AS-3, and notes the common practice of using the indirect method. What are the two methods for reporting cash flows from operating activities as per AS-3? What adjustments are made when using the indirect method to ascertain cash flows from operating activities? Why is the indirect method of calculating cash flow from operating activities more commonly used in practice despite the direct method providing more useful information for future cash flow estimation?"
+  },
+  {
+    "chunk_id": "36d86027-eab2-43dc-b6fb-417b3eb4c3bf",
+    "text": "As per AS-4, *Contingencies and Events Occurring after the Balance Sheet Date*, Proposed dividend is shown in the Notes to Accounts. It will be shown as contingent liability since it becomes a liability after it is declared (approved) by the shareholders. It will be accounted in the books of account after it is declared (approved) by the shareholders in the Annual General Meeting. Since, previous year's Proposed Dividend will be declared (approved) in the current year; previous year's Proposed Dividend will be accounted as dividend payable. Also, declared dividend is paid within 30 days of its declaration therefore; it will be paid within the same financial year. Briefly, proposed dividend of previous year after declaration (approved) by the shareholders will be debited to surplus i.e., Balance in Statement of Profit and Loss. While preparing cash flow statement, previous year's proposed dividend will be added to Act Profit under operating activities and will be shown under financial activity.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Proposed Dividend*",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk explains the accounting treatment of proposed dividends as per AS-4, including their classification as contingent liabilities, their accounting upon declaration, and their presentation in financial statements and cash flow statements. How is proposed dividend treated as per AS-4, *Contingencies and Events Occurring after the Balance Sheet Date*? When does a proposed dividend become a liability and get accounted for in the books of account? How is the previous year's proposed dividend presented in the cash flow statement?"
+  },
+  {
+    "chunk_id": "0ec13236-47f1-43b3-b19b-87215c19646a",
+    "text": "Indirect method of ascertaining cash flow from operating activities begins with the amount of net profit/loss. This is so because statement of profit and loss incorporates the effects of all operating activities of an enterprise. However, Statement of Profit and Loss is prepared on accrual basis (and not on cash basis). Moreover, it also includes certain non-operating items such as interest paid, profit/loss on sale of fixed assets, etc.) and non-cash items (such as depreciation, goodwill written-off, divident declared, etc. Therefore, it becomes necessary to adjust the amount of net profit/loss as shown by Statement of Profit and Loss for arriving at cash flows from operating activities. Let us look at the example : > **Statement of Profit and Loss Account for the year ended March 31, 2017** Note: Other income includes profit on sale of land. The above Statement of Profit and Loss shows the amount of net profit of Rs. 30,000. This has to be adjusted for arriving cash flows from operating activities. Let us take various items one by one. - 1. *Depreciation* is a non-cash item and hence, Rs. 5,000 charged as depreciation does not result in any cash flow. Therefore, this amount must be added back to the net profit. - 2. *Finance costs* of Rs. 5,000 is a cash outflow on account of financing activity. Therefore, this amount must also be added back to net profit while calculating cash flows from operating activities. This amount of finance cost will be shown as an outflow under the head of financing activities. 3. *Other income includes profit on sale of land:* It is cash inflow from investing activity. Hence, this amount must be deducted from the amount of net profit while calculating cash flows from operating activities. The above example gives you an idea as to how various adjustments are made in the amount of net profit/loss. Other important adjustments relate to changes in working capital which are necessary (i.e., items of current assets and current liabilities) to convert net profit/loss which is based on accrual basis into cash flows from operating activities. Therefore, the increase in current assets and decrease in current liabilities are deducted from the operating profit, and the decrease in current assets and increase in current liabilities are added to the operating profit so as to arrive at the exact amount of net cash flow from operating activities. As per AS-3, under",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Proposed Dividend*",
+    "section": "*6.6.1 Indirect Method*",
+    "subsection": null,
+    "associated_elements": [
+      "table_78114e8c",
+      "table_605f5f2d",
+      "table_9a780032"
+    ],
+    "enriched_text": "The indirect method for calculating cash flow from operating activities starts with net profit and adjusts for non-operating and non-cash items, as well as changes in working capital. Why does the indirect method of ascertaining cash flow from operating activities begin with net profit? What adjustments are made to net profit when using the indirect method for cash flow from operating activities? How do changes in current assets and current liabilities affect the calculation of cash flow from operating activities using the indirect method?"
+  },
+  {
+    "chunk_id": "0282df68-e0c5-4b99-9355-0f0e09cc4149",
+    "text": "in current assets and decrease in current liabilities are deducted from the operating profit, and the decrease in current assets and increase in current liabilities are added to the operating profit so as to arrive at the exact amount of net cash flow from operating activities. As per AS-3, under indirect method, net cash flow from operating activities is determined by adjusting net profit or loss for the effect of : - Non-cash items such as depreciation, goodwill written-off, provisions, deferred taxes, etc., which are to be added back. - All other items for which the cash effects are investing or financing cash flows. The treatment of such items depends upon their nature. All investing and financing incomes are to be deducted from the amount of net profits while all such expenses are to be added back. For example, finance cost which is a financing cash outflow is to be added back while other income such as interest received which is investing cash inflow is to be deducted from the amount of net profit. Dividend declared is a financial activity and is therefore added back to net profit and shown as out flow under financial activity. - Changes in current assets and liabilities during the period. Increase in current assets and decrease in current liabilities are to be deducted while increase in current liabilities and decrease in current assets are to be added up. Exhibit 6.4 shows the proforma of calculating cash flows from operating activities as per indirect method. **Exhibit 6.4:** *Proforma of Cash Flows from Operating Activities (Indirect Method)* As stated earlier, while working out the cash flow from operating activities, the starting point is the 'Net profit before tax and extraordinary items' and not the 'Net profit as per Statement of Profit and Loss'. Income tax paid is deducted as the last item to arrive at the net cash flow from operating activities.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Proposed Dividend*",
+    "section": "*6.6.1 Indirect Method*",
+    "subsection": null,
+    "associated_elements": [
+      "table_78114e8c",
+      "table_605f5f2d",
+      "table_9a780032"
+    ],
+    "enriched_text": "This chunk explains how to calculate net cash flow from operating activities using the indirect method, detailing adjustments for non-cash items, investing/financing activities, and changes in current assets and liabilities, starting with net profit before tax. What adjustments are made to operating profit when calculating net cash flow from operating activities based on changes in current assets and liabilities? According to AS-3, what types of items are adjusted for when determining net cash flow from operating activities using the indirect method? What is the starting point for calculating cash flow from operating activities using the indirect method, and where is income tax paid accounted for?"
+  },
+  {
+    "chunk_id": "642f3116-2317-4ded-8efe-6b4b2a69daf3",
+    "text": "Using the data given in Illustration 1, calculate cash flows from operating activities using indirect method.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Proposed Dividend*",
+    "section": "*Illustration 2*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk explains how to calculate cash flows from operating activities using the indirect method, based on provided data. What is the indirect method for calculating cash flows from operating activities? How are non-cash expenses like depreciation treated in the indirect method? How are changes in working capital accounts reflected in the cash flow from operations using the indirect method?"
+  },
+  {
+    "chunk_id": "ca2fc598-dc85-4eb7-8eb5-13d161d6b9dd",
+    "text": "*You will notice that the amount of cash flows from operating activities are the same whether we use direct method or indirect method for its calculation.* The net profit before taxation and extraordinary items has been worked out as under: Net Profit = Rs. 32,000 + Income Tax = Rs. 10,000 = Net Profit before Tax and Extraordinary Items = Rs. 42,000",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Proposed Dividend*",
+    "section": "*Solution:*",
+    "subsection": "**Cash Flows from Operating Activities**",
+    "associated_elements": [
+      "table_bc409c1b"
+    ],
+    "enriched_text": "This chunk explains that the cash flow from operating activities remains the same regardless of whether the direct or indirect method is used, and provides an example calculation of net profit before tax and extraordinary items. Does the method used to calculate cash flows from operating activities affect the final amount? How is net profit before taxation and extraordinary items calculated? If net profit is Rs. 32,000 and income tax is Rs. 10,000, what is the net profit before tax and extraordinary items?"
+  },
+  {
+    "chunk_id": "2665ece4-ff5b-4355-b292-c0c196f0622a",
+    "text": "Net Profit before Tax and Extraordinary items: 2. Income tax paid during the year has been ascertained by preparing provision for Taxation accout as follows:",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Notes to Accounts**",
+    "section": "**Cash Flow from Operating Activities**",
+    "subsection": "**1. Working Notes:**",
+    "associated_elements": [
+      "table_99e43703"
+    ],
+    "enriched_text": "This chunk explains how to ascertain income tax paid during the year by preparing a provision for taxation account. How is income tax paid during the year ascertained? What account is prepared to ascertain income tax paid? What is the starting point for calculating income tax paid during the year?"
+  },
+  {
+    "chunk_id": "db38da5c-9a3d-43a0-a26a-4d9a7ed5b542",
+    "text": "Charles Ltd.,made a profit of Rs. 1,00,000 after charging depreciation of Rs. 20,000 on assets and a transfer to general reserve of Rs. 30,000. The goodwill amortised was Rs. 7,000 and gain on sale of machinery was Rs. 3,000. Other information available to you (changes in the value of current assets and current liabilities) are trade receivables showed an increase of Rs. 3,000; trade payables an increase of Rs. 6,000; prepaid expenses an increase of Rs. 200; and outstanding expenses a decrease of Rs. 2,000. Ascertain cash flow from operating activities. Ascertain Cash from Operations. Show your workings clearly.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Notes to Accounts**",
+    "section": "**Provision for Taxation Account**",
+    "subsection": "*Illustration 4*",
+    "associated_elements": [
+      "table_30f80e76"
+    ],
+    "enriched_text": "This chunk explains how to calculate cash flow from operating activities by adjusting net profit for non-cash items and changes in working capital. How is depreciation treated when calculating cash flow from operating activities? What is the impact of a transfer to general reserve on cash flow from operating activities? How does an increase in trade receivables affect cash flow from operating activities?"
+  },
+  {
+    "chunk_id": "ec89df30-3fca-4607-815e-44ae254662cd",
+    "text": "2. While computing cash from operating activities, indicate whether the following items will be added or subtracted from the net profit- if not to be considered, write NC *Items: Treatment* - (a) Increase in the value of creditors - (b) Increase in the value of patents - (c) Decrease in prepaid expenses - (d) Decrease in income received in advance - (e) Decrease in value of inventory - (f) Increase in share capital - (g) Increase in the value of trade receivables - (h) Increase in the amount of outstanding expenses - (i) Conversion of debentures into shares - (j) Decrease in the value of trade payables - (k) Increase in the value of trade receivables - (l) Decrease in the amount of accrued income. Sometimes, neither the amount of net profit is specified nor the Statement of profit and loss is given. In such a situation, the amount of net profit can be worked out by comparing the balances of Statement of Profit and Loss given in the comparative balance sheets for two years. The difference is treated as the net profit for the year; and, then, by adjusting it with the amount of provision for tax made during the year (as worked out by comparing the provision for tax balances of two years given in balance sheets), the amount of 'Net Profit before tax' can be ascertained (see Illustration 7 and 8).",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Note 5: Depreciation and Amortization eExpenses**",
+    "section": "**Note 6: Other Expenses**",
+    "subsection": "**Test your Understanding – II**",
+    "associated_elements": [
+      "table_73cb6dbf"
+    ],
+    "enriched_text": "This section explains how to adjust net profit for cash flow from operating activities by detailing whether various items are added or subtracted, and how to ascertain net profit before tax when it's not explicitly given. How is an increase in the value of creditors treated when computing cash from operating activities? What is the treatment for a decrease in prepaid expenses when calculating cash from operating activities? How can 'Net Profit before tax' be ascertained if the net profit amount is not specified and the Statement of Profit and Loss is not provided?"
+  },
+  {
+    "chunk_id": "01bf46dc-58cd-4f64-8509-ba0abe26794d",
+    "text": "The details of item leading inflows and outflows from investing and financing activities have already been outlined. While preparing the cash flow statement, all major items of gross cash receipts, gross cash payments, and net cash flows from investing and financing activities must be shown separately under the headings 'Cash Flow from Investing Activities' and 'Cash Flow from Financing Activities' respectively.' The ascertainment of net cash flows from investing and financing activities have been briefly dealt with in Illustrations 5 and 6. Welprint Ltd. has given you the following information: Rs. Accumulated Depreciation on April 01, 2016 25,000 Accumulated Depreciation on March 31, 2017 15,000 During the year, a Machine costing Rs. 25,000 with Accumulated Depreciation of Rs. 15,000 was sold for Rs. 13,000. Calculate cash flow from Investing Activities on the basis of the above information.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**6.7 Ascertainment of Cash Flow from Investing and Financing Activities**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "table_bd5a34a9"
+    ],
+    "enriched_text": "This section explains the presentation of cash flow from investing and financing activities and provides an example for calculating cash flow from investing activities. What are the main headings for cash flow from investing and financing activities? Where can one find examples of ascertaining net cash flows from investing and financing activities? How is the cash flow from investing activities calculated given the sale of a machine with specific cost and accumulated depreciation?"
+  },
+  {
+    "chunk_id": "11f92efa-35c1-49fc-ad46-a4cc6c28042d",
+    "text": "*Cash Flows from Investing Activities* Rs. Sale of Machinery 13,000 Purchase of Machinery (35,000) Net cash used in Investing Activities **(22,000)** *Working Notes:*",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**6.7 Ascertainment of Cash Flow from Investing and Financing Activities**",
+    "section": "*Solution:*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This section details cash flows related to the purchase and sale of machinery, resulting in a net cash outflow from investing activities. What is the amount received from the sale of machinery? What is the cost incurred for the purchase of machinery? What is the net cash flow from investing activities based on the provided transactions?"
+  },
+  {
+    "chunk_id": "058e11a1-5f6c-401a-ae3b-d98a1e6f4256",
+    "text": "From the following information, calculate cash flows from financing activities: April 1, March 31, 2016 2017 Rs. Rs. Long-term Loans 2,00,000 2,50,000 During the year, the company repaid a loan of Rs. 1,00,000. 1. From the following particulars, calculate cash flows from investing activities: Interest received on debentures held as investment Rs. 60,000 Dividend received on shares held as investment Rs. 10,000 A plot of land had been purchased for investment purposes and was let out for commercial use and rent received Rs. 30,000. 2. From the following Information, calculate cash flows from investing and financing activities: In year 2017, machine costing Rs. 2,00,000 was sold at a profit of Rs. 1,50,000, Depreciation charged on machine during the year 2015 amounted to Rs. 2,50,000.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**6.7 Ascertainment of Cash Flow from Investing and Financing Activities**",
+    "section": "**Accumulated Depreciation Account**",
+    "subsection": "*Illustration 6*",
+    "associated_elements": [
+      "table_c25287e8",
+      "table_8d0d5c40"
+    ],
+    "enriched_text": "This chunk explains how to calculate cash flows from financing and investing activities, including examples of loan repayments, interest and dividend receipts, sale of assets, and rent received. How are cash flows from financing activities calculated when a company repays a loan? What are the components of cash flows from investing activities when interest, dividends, and rent are received? How is the cash flow from the sale of a machine calculated, considering profit and depreciation?"
+  },
+  {
+    "chunk_id": "4bac22c4-07f2-4dc9-b22a-00bf4ca2c8a8",
+    "text": "As stated earlier cash flow statement provides information about change in the position of Cash and Cash Equivalents of an enterprise, over an accounting period. The activities contributing to this change are classified into operating, investing and financing. The methology of working out the net cash flow (or use) from all the three activities for an accounting period has been explained in details and a brief format of Cash Flow Statement has also been given in Exhibit 6.2. However, while preparing a cash flow statement, full details of inflows and outflows are given under these heads including the net cash flow (or use). The aggregate of the net 'cash flows (or use) is worked out and is shown as 'Net Increase/Decrease in cash and Cash Equivalents' to which the amount of 'cash and cash equivalent at the beginning' is added and thus the amount of 'cash and cash equivalents at the end' is arrived at as shown in Exhibit 6.2. This figure will be the same as the total amount of cash in hand, cash at bank and cash equivalants (if any) given in the balance sheet (see Illustrations 7 to 10). Another point that needs to be noted is that when cash flows from operating activities are worked out by an indirect method and shown as such in the cash flow statement, the statement itself is termed as 'Indirect method cash flow statement'. Thus, the Cash flow statements prepared in Illustrations 7, 8 and 9 fall under this category as the cash flows from operating activities have been worked out by indirect method. Similarly, if the cash flows from operating activities are worked by direct method while preparing the cash flow statement, it will be termed as 'direct method Cash Flow Statement'. Illustration 10 shows both types of Cash Flow Statement. However, unless it is specified clearly as to which method is to be used, the cash flow statement may preferably be prepared by an indirect method as is done by most companies in practice. *Illustration 7* From the following information, prepare Cash Flow Statement for Pioneer Ltd. **Balance Sheet of Pioneer Ltd., as on March 31, 2017** #### Notes to Accounts:",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**6.7 Ascertainment of Cash Flow from Investing and Financing Activities**",
+    "section": "**Accumulated Depreciation Account**",
+    "subsection": "**6.8 Preparation of Cash Flow Statement**",
+    "associated_elements": [
+      "table_46214f31",
+      "table_d91f6ecf",
+      "table_49083121"
+    ],
+    "enriched_text": "This section explains how a cash flow statement is prepared by classifying activities into operating, investing, and financing, and details the calculation of net cash flow and its reconciliation with the balance sheet, also distinguishing between direct and indirect methods for preparing the statement. What are the three main activities classified in a cash flow statement? How is the 'Net Increase/Decrease in cash and Cash Equivalents' calculated and reconciled with the balance sheet figures? What distinguishes an 'Indirect method cash flow statement' from a 'Direct method Cash Flow Statement'?"
+  },
+  {
+    "chunk_id": "cf3b8dc3-828c-49df-b017-e7a9bf205250",
+    "text": "During the year, equipment costing Rs. 80,000 was purchased. Loss on sale of equipment amounted to Rs. 5,000. Depreciation of Rs. 15,000 and Rs. 3,000 charged on equipments and furniture. Loan Rs. 50,000 was repaid on 31.03.2017. Proposed dividend for the year 2015-16 was Rs. 50,000.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**6.7 Ascertainment of Cash Flow from Investing and Financing Activities**",
+    "section": "Additional Information",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk details financial transactions including equipment purchases and sales, depreciation charges, loan repayment, and proposed dividends. What was the cost of equipment purchased during the year? What was the amount of loss incurred on the sale of equipment? How much depreciation was charged on equipment and furniture, respectively?"
+  },
+  {
+    "chunk_id": "a5c9cb14-3e46-4287-b5b1-b2a09614fd74",
+    "text": "*Dr. Cr.* (2) Patents of Rs. 5,000 (i.e., Rs. 1,00,000-Rs. 95,000) were written-off during the year, and depreciation on furniture was Rs. 30,000. (Rs. 3,00,000-Rs. 2,70,000) (3) It is assumed that dividend of Rs. 50,000 and tax of Rs. 30,000 provided in 2015-2016 has been paid during the year 2016-17. Hence, proposed dividend and provision for tax during the year amounts to Rs. 70,000 and Rs. 50,000 respectively. (4) Rs. - 1. Proposed dividend 2016-17 is Rs. 2,25,000 and for 2015-16 is Rs. 1,50,000. - 2. Income tax paid during the year includes Rs. 15,000 on account of dividend tax. - 3. Land and building book value Rs. 1,50,000 was sold at a profit of 10%. - 4. The rate of depreciation on plant and machinery is 10%. - 5. 9% debentures redeemed on April 2017, 5% bank loan was opted on March 31, 2017. #### *Working Notes:* (1) Total tax paid during the year Rs. 80,0000 (–) Dividend Distribution tax paid (given) Rs. (15,000) Income tax paid for operating activities **Rs. 65,000** (2) Net profit earned during the year after tax and dividend = Rs. 7,50,000 – 6,00,000 = Rs. 1,50,000 (3) Net profit before tax - = Net profit earned during the year after tax and dividend + Provision for tax made + Declared Dividend - = Rs. 1,50,000 + Rs. 95,000 (See provision for taxation)+ Rs. 1,50,000 - = Rs. 3,95,000",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**(1) Equipment Account**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "table_51da2486",
+      "table_8a07a4aa",
+      "table_d56d976c",
+      "table_67c0cc19"
+    ],
+    "enriched_text": "This section details adjustments for depreciation, write-offs, dividend payments, and asset sales, along with working notes to calculate net profit before tax and income tax paid for operating activities. What is the amount of patents written-off during the year? What is the total tax paid during the year, and how much of it is dividend distribution tax? What is the net profit earned during the year after tax and dividend?"
+  },
+  {
+    "chunk_id": "236d33c1-e78b-42b8-9f40-eaf55f653140",
+    "text": "From the following information of Oswal Mills Ltd., prepare cash flow statement: **Balance Sheet of Oswal Mills**",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Plant and Machinery Account**",
+    "section": "*Illustration 9*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk provides the balance sheet of Oswal Mills, which is the necessary information to prepare a cash flow statement. What is the name of the company whose balance sheet is provided? What financial statement is provided for Oswal Mills? What is the purpose of providing the balance sheet of Oswal Mills?"
+  },
+  {
+    "chunk_id": "bdd6d542-fe89-491e-b9db-06e784966b35",
+    "text": "(Rupees in Lakhs) #### Additional information: - 1. No dividend paid by the company during the current financial year. - 2. Out of fixed assets, land worth Rs. 1,000 Lakhs was sold at this amount. (Rupees in Lakhs) (1) Net Profit before Tax and Extraordinary Items = Rs. 700 + Rs. 1,100 + Rs. 1,000 = Rs. 2,800",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Plant and Machinery Account**",
+    "section": "**as on 31st March, 2016 and 2017**",
+    "subsection": "**Statement of Profit and Loss for the year ended 31st March, 2017**",
+    "associated_elements": [
+      "table_7eedcf2c",
+      "table_f7c8ec5b"
+    ],
+    "enriched_text": "This chunk explains how to calculate Net Profit before Tax and Extraordinary Items by adding back depreciation, loss on sale of assets, and interest on debentures to the net profit after tax. How is Net Profit before Tax and Extraordinary Items calculated? What is the value of depreciation added back in the calculation? What is the value of loss on sale of assets added back in the calculation?"
+  },
+  {
+    "chunk_id": "5494c69d-5b96-49ae-b3dc-9c8470c1eb64",
+    "text": "*Illustration 10* From the following information of Banjara Ltd., prepare a cash flow statement: (Rupees in thousands) #### Notes to Accounts: (Rs. '000) - (i) An amount of Rs. 250 was raised from the issue of share capital and a further Rs. 250 was raised from long-term borrowings. - (ii) Interest expense was Rs. 400 of which Rs. 170 was paid during the period. Rs. 100 relating to interest expense of the prior period was also paid during the period. - (iii) Dividends paid were Rs. 1,200. - (iv) 10% loan of Rs. 70,00,000 was obtained in March 31, 2017 - (v) During the period, the enterprise acquired Fixed Assets for Rs. 350. The payment was made in cash. - (vi) Plant with original cost of Rs. 80 and accumulated depreciation of Rs. 60 was sold for Rs. 20. - (vii) Trade Receivables and Trade Payables include amounts relating to credit sales and credit purchases only.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Accumulated Depreciation Account**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "table_a01d0e49",
+      "table_2bb0e206",
+      "table_c50a095e"
+    ],
+    "enriched_text": "This chunk provides notes to accounts for Banjara Ltd. to prepare a cash flow statement, detailing information on share capital, borrowings, interest payments, dividends, loan acquisition, fixed asset purchases, and sale of plant. How much was raised from the issue of share capital and long-term borrowings? What was the total interest expense and how much of it was paid during the period, including prior period interest? What was the cost and accumulated depreciation of the plant sold, and for how much was it sold?"
+  },
+  {
+    "chunk_id": "e4b7d48a-9a5a-47ad-968c-3e4f1abbdbf0",
+    "text": "*(Rs. '000)* *Note:* Cash flow statement is prepared from statement of profit and loss. Hence, dividend paid will be adjusted in financing activity only. Cash and Cash Equivalents consist of cash in hand and balances with banks, and investments in money-market instruments. Cash and Cash Equivalents included in the Cash Flow Statement comprise of the following balance sheet amounts.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Solution:*",
+    "section": "**Cash Flow Statement**",
+    "subsection": null,
+    "associated_elements": [
+      "table_18e749f4",
+      "table_9433536b",
+      "table_0d5a8230"
+    ],
+    "enriched_text": "This note explains that the cash flow statement is prepared from the statement of profit and loss, that dividends paid are adjusted in financing activities, and defines cash and cash equivalents. From which statement is the cash flow statement prepared? In which activity of the cash flow statement will the dividend paid be adjusted? What constitutes cash and cash equivalents according to this note?"
+  },
+  {
+    "chunk_id": "1bbd384f-f6bf-4a8b-a3fd-eb7ddac7fd86",
+    "text": "*Cash Flow Statement:* The Cash Flow Statement helps in ascertaining the liquidity of an enterprise. Cash Flow Statement is to be prepared and reported by Indian companies according to AS-3 notified as per Companies Act 2013. The cash flows are categorised into flows from operating, investing and financing activities. This statement helps the users to ascertain the amount and certainty of cash flows to be generated by company. - 1. What is a Cash flow statement? - 2. How are the various activities classified (as per AS-3 revised) while preparing cash flow statement? - 3. State the objectives of cash flow statement. - 4. What are the objectives of preparing cash flow statement? - 5. State the meaning of the terms: (i) Cash Equivalents, (ii) Cash flows. - 6. Prepare a format of cash flow from operating activities. - 7. State clearly what would constitute the operating activities for each of the following enterprises: - (i) Hotel - (ii) Film production house - (iii) Financial enterprise - (iv) Media enterprise - (v) Steel manufacturing unit - (vi) Software development business unit. - 8. \"The nature/type of enterprise can change altogether the category into which a particular activity may be classified.\" Do you agree? Illustrate your answer. - 1. Describe the procedure to prepare Cash Flow Statement. - 2. Describe \"Indirect\" method of ascertaining Cash Flow from operating activities. - 3. Explain the major Cash Inflows and outflows from investing activities. - 4. Explain the major Cash Inflows and outflows from financing activities.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Summary*",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk introduces the Cash Flow Statement, its purpose in assessing liquidity, its preparation according to AS-3, and the categorization of cash flows into operating, investing, and financing activities. What is the primary purpose of a Cash Flow Statement? According to which standard and act must Indian companies prepare a Cash Flow Statement? What are the three main categories into which cash flows are classified in a Cash Flow Statement?"
+  },
+  {
+    "chunk_id": "f2ed5876-cf04-4453-8099-4402eaee3690",
+    "text": "1. Anand Ltd., arrived at a net income of Rs. 5,00,000 for the year ended March 31, 2017. Depreciation for the year was Rs. 2,00,000. There was a profit of Rs. 50,000 on assets sold which was transferred to Statement of Profit and Loss account. Trade Receivables increased during the year Rs. 40,000 and Trade Payables also increased by Rs. 60,000. Compute the cash flow from operating activities by the indirect approach. [**Ans.:** Rs. 6,70,000] 2. From the information given below you are required to calculate the cash paid for the inventory: [**Ans.:** Rs. 1,59,500] - 3. For each of the following transactions, calculate the resulting cash flow and state the nature of cash flow, viz., operating, investing and financing. - (a) Acquired machinery for Rs. 2,50,000 paying 20% by cheque and executing a bond for the balance payable. - (b) Paid Rs. 2,50,000 to acquire shares in Informa Tech. and received a dividend of Rs. 50,000 after acquisition. - (c) Sold machinery of original cost Rs. 2,00,000 with an accumulated depreciation of Rs. 1,60,000 for Rs. 60,000. [**Ans.:** (a) Rs. 50,000 investing activity (outflow); (b) Rs. 2,00,000 investing activity (outflow); (c) Rs. 60,000 investing activity (inflow)]. 4. The following is the Profit and Loss Account of Yamuna Limited: **Statement of Profit and Loss of Yamuna Ltd., for the Year ended March 31, 2017**",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Summary*",
+    "section": null,
+    "subsection": "**Numerical Questions**",
+    "associated_elements": [
+      "table_2866490d",
+      "table_72a765ab"
+    ],
+    "enriched_text": "This section provides practice problems for calculating cash flow from operating activities using the indirect method, determining cash paid for inventory, and classifying various transactions as operating, investing, or financing activities. How is cash flow from operating activities computed using the indirect approach given net income, depreciation, profit on asset sale, and changes in trade receivables and payables? How can the cash paid for inventory be calculated using provided financial information? How are the acquisition of machinery, purchase of shares and receipt of dividend, and sale of machinery classified and quantified in terms of cash flow activities?"
+  },
+  {
+    "chunk_id": "61f4dd7d-92bd-4689-85e8-2daf6dcc7019",
+    "text": "- (i) Trade receivables decrease by Rs. 30,000 during the year. - (ii) Prepaid expenses increase by Rs. 5,000 during the year. - (iii) Trade payables increase by Rs. 15,000 during the year. - (iv) Outstanding expenses payable increased by Rs. 3,000 during the year. - (v) Other expenses included depreciation of Rs. 25,000. Compute net cash from operations for the year ended March 31, 2017 by the indirect method. [**Ans.:** Cash from operations Rs. 2,18,000]. - 5. Compute cash from operations from the following figures: - (i) Profit for the year 2016-17 is a sum of Rs. 10,000 after providing for depreciation of Rs. 2,000. - (ii) The current assets and current liabilities of the business for the year ended March 31, 2016 and 2015 are as follows: [**Ans.:** Cash from operations: Rs. 7,700]. 6. From the following particulars of Bharat Gas Limited, calculate Cash Flows from Investing Activities. Also show the workings clearly preparing the ledger accounts: **Balance Sheet of Bharat Gas Ltd., as on 31 March, 2016 and 31 March 2017** Notes: 1 Tangible assets = Machinery 2 Intangible assets = Patents Notes to accounts: - (a) Patents were written-off to the extent of Rs. 40,000 and some Patents were sold at a profit of Rs. 20,000. - (b) A Machine costing Rs. 1,40,000 (Depreciation provided thereon Rs. 60,000) was sold for Rs. 50,000. Depreciation charged during the year was Rs. 1,40,000. - (c) On March 31, 2016, 10% Investments were purchased for Rs. 1,80,000 and some Investments were sold at a profit of Rs. 20,000. Interest on Investment was received on March 31, 2017. - (d) Amartax Ltd., paid Dividend @ 10% on its shares. - (e) A plot of Land had been purchased for investment purposes and let out for commercial use and rent received Rs. 30,000. [**Ans.:** Rs. 5,24,000]. 7. From the following Balance Sheet of Mohan Ltd., prepare cash flow Statement: **Balance Sheet of Mohan Ltd., as at 31st March 2016 and 31st March 2017** #### Notes to accounts: Machine Costing Rs. 80,000 on which accumulated depreciation was Rs. 50,000 was sold for Rs. 20,000. 9% bank loan Rs. 20,000 was repaid on March 31, 2017. Proposed dividend for the year 2015-16 was Rs. 60,000. Rs. [**Ans.:** Cash flow from Operating Activities 1,89,000 Cash flow from Investing Activities 2,60,000 Cash flow from Financing Activities 11,000]. 8. From the following Balance Sheets of Tiger",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Summary*",
+    "section": "*Additional information:*",
+    "subsection": null,
+    "associated_elements": [
+      "table_8c6ba29d",
+      "table_3819ad0b",
+      "table_df6de0f2",
+      "table_67297e8a",
+      "table_da56f169",
+      "table_c6b518a5",
+      "table_677c8a78"
+    ],
+    "enriched_text": "This chunk provides practice problems for calculating cash flows from operating and investing activities, including adjustments for depreciation, changes in working capital, and the sale of assets. How is cash from operations computed using the indirect method when given changes in trade receivables, prepaid expenses, trade payables, outstanding expenses, and depreciation? How is cash from operations calculated given the profit for the year, depreciation, and changes in current assets and current liabilities? How are cash flows from investing activities calculated, considering the sale of patents and machinery, purchase and sale of investments, and receipt of rent and dividend?"
+  },
+  {
+    "chunk_id": "13275271-13e0-49f6-ad02-2ccf63155c17",
+    "text": "Rs. 20,000. 9% bank loan Rs. 20,000 was repaid on March 31, 2017. Proposed dividend for the year 2015-16 was Rs. 60,000. Rs. [**Ans.:** Cash flow from Operating Activities 1,89,000 Cash flow from Investing Activities 2,60,000 Cash flow from Financing Activities 11,000]. 8. From the following Balance Sheets of Tiger Super Steel Ltd., prepare Cash Flow Statement: \\*Proposed dividend for 2016-17 is Rs. 15,600 and for 2015-16 is Rs. 11,200. Depreciation Charged on Land & Building Rs. 20,000, and Plant Rs. 10,000 during the year. Proposed dividend for 2016-17 Rs. 15,600 and 2015-16 Rs. 11,200",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Summary*",
+    "section": "*Additional information:*",
+    "subsection": null,
+    "associated_elements": [
+      "table_8c6ba29d",
+      "table_3819ad0b",
+      "table_df6de0f2",
+      "table_67297e8a",
+      "table_da56f169",
+      "table_c6b518a5",
+      "table_677c8a78"
+    ],
+    "enriched_text": "This chunk provides an example of calculating cash flow from operating, investing, and financing activities, along with a problem statement for preparing a cash flow statement for a company. What is the cash flow from operating activities based on the provided figures? What is the cash flow from investing activities based on the provided figures? What is the cash flow from financing activities based on the provided figures?"
+  },
+  {
+    "chunk_id": "6a06b092-aae4-499d-b87f-3d25c4f2cc5d",
+    "text": "Depreciation Charged on Plant amounted to Rs. 80,000. Rs. [**Ans.:** Cash inflow from Operating Activities 4,28,000 Cash inflow from Investing Activities 2,80,000 Cash inflow from Financing Activities 48,000].",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Summary*",
+    "section": "*Additional Information:*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk provides the answer to a problem involving depreciation and cash flow activities, detailing the cash inflows from operating, investing, and financing activities. What is the cash inflow from Operating Activities? What is the cash inflow from Investing Activities? What is the cash inflow from Financing Activities?"
+  },
+  {
+    "chunk_id": "98218f2c-dd58-4d4e-bb54-b3d2b237739e",
+    "text": "Net Profit for the year after charging Rs. 50,000 as Depreciation was Rs. 1,50,000. Dividend paid on Share was Rs. 50,000, Tax Provision created during the year amounted to Rs. 60,000. 8% loan was repaid on March 31, 2017 and an additional 9% loan of Rs. 1,30,000 was obtained from Rahul on April 01, 2016. Rs. [**Ans.:** Cash from Operating Activities 1,49,500 Cash from Investing Activities 13,50,000 Cash from Financing Activities 1,50,000]. 11. Following is the Balance sheet of Garima Ltd., prepare cash flow statement. *Notes to Accounts:* 1. Depreciation charged during the year Rs. 32,000 Rs. 12. From the following Balance Sheet of Computer India Ltd., prepare cash flow statement. *(Rs. in '000)*",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Summary*",
+    "section": "10. From the following Balance Sheet of Yogeta Ltd., prepare cash flow statement:",
+    "subsection": "*Additional Information:*",
+    "associated_elements": [
+      "table_56dcc642",
+      "table_11d62193",
+      "table_cb0e06bc",
+      "table_0a6db44b",
+      "table_7d8f1271",
+      "table_1801adfe"
+    ],
+    "enriched_text": "This chunk provides examples of calculating cash flow from operating, investing, and financing activities, along with preparing a cash flow statement from a balance sheet. What is the net profit for the year after charging depreciation? What is the amount of dividend paid on shares? What is the amount of tax provision created during the year?"
+  },
+  {
+    "chunk_id": "d4b60e60-a37e-44bc-8fde-6c7b521b3ee9",
+    "text": "**Answer :** a) Operating activities - 3, 6, 7, 10, 13, 15, 19, 20, 23, 24, 27; b) Investing activities - 1, 5, 8, 11, 12, 16, 17, 21, 22 c) Financing activities - 2, 4, 9, 14, 18, 25, 26, 28, 29; d) Cash equivalents - 30, 31, 32, 33. **Answers:** (a) 40,000, (b) 60,000, (c) deducted from, (d) deducted from, (e) added to, (f) added to **Answers:** 1. +, 2. NC, 3. +, 4. –, 5. +, 6. NC, 7. –, 8 +, 9. NC, 10 –, 11 –, 12 +",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Summary*",
+    "section": "**Answers to Test your Understanding**",
+    "subsection": "**Test your Understanding – I**",
+    "associated_elements": [],
+    "enriched_text": "This chunk provides answers to questions related to classifying cash flow activities (operating, investing, financing) and cash equivalents, along with specific numerical answers and indicators for adjustments. Which items are classified under operating activities? Which items are classified under investing activities? Which items are classified under financing activities?"
+  }
+]

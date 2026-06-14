@@ -1,7 +1,7 @@
 {
-  "name": "CUET Prep — PYQ Practice & AI Study",
-  "short_name": "CUET Prep",
-  "description": "Chapter-wise PYQ practice, AI-powered NCERT explanations, and analytics for CUET UG entrance exam preparation.",
+  "name": "Book Buddy — Practice with AI",
+  "short_name": "Book Buddy",
+  "description": "Chapter-wise PYQ practice, AI-powered NCERT explanations, and analytics for entrance exam preparation.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0b0d14",

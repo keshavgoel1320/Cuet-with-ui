@@ -1,0 +1,134 @@
+{
+  "figure_0ce42a46": {
+    "elem_id": "figure_0ce42a46",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_0ce42a46.png"
+  },
+  "figure_86a22124": {
+    "elem_id": "figure_86a22124",
+    "type": "figure",
+    "page": 1,
+    "chapter": "Financial Management",
+    "section": "Financial Decisions",
+    "subsection": "Investment Decision",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_86a22124.png"
+  },
+  "figure_c42333dd": {
+    "elem_id": "figure_c42333dd",
+    "type": "figure",
+    "page": 1,
+    "chapter": "Financial Management",
+    "section": "*Factors affecting Capital Budgeting Decision*",
+    "subsection": "Financing Decision",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_c42333dd.png"
+  },
+  "formula_e89ad75e": {
+    "elem_id": "formula_e89ad75e",
+    "type": "formula",
+    "page": 1,
+    "chapter": "Financial Management",
+    "section": "Capital Structure",
+    "subsection": null,
+    "raw_content": "$$\\left(\\frac{Debt}{Equity}\\right)$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_4019f5b9": {
+    "elem_id": "formula_4019f5b9",
+    "type": "formula",
+    "page": 1,
+    "chapter": "Financial Management",
+    "section": "Capital Structure",
+    "subsection": null,
+    "raw_content": "$$\\left(\\frac{\\text{Debt}}{\\text{Debt} + \\text{Equity}}\\right)$$",
+    "caption": null,
+    "file_path": null
+  },
+  "table_ad5bf125": {
+    "elem_id": "table_ad5bf125",
+    "type": "table",
+    "page": 1,
+    "chapter": "Financial Management",
+    "section": "Capital Structure",
+    "subsection": null,
+    "raw_content": "| Total Funds used | Rs. 30 Lakh |\n|------------------|-------------|\n| Interest rate    | 10% p.a.    |\n| Tax rate         | 30%         |\n| E<br>BIT         | Rs. 4 Lakh  |\n| Debt             |             |\n| Situation I      | Nil         |\n| Situation II     | Rs. 10 Lakh |\n| Situation III    | Rs. 20 Lakh |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_c13245ec": {
+    "elem_id": "table_c13245ec",
+    "type": "table",
+    "page": 1,
+    "chapter": "Financial Management",
+    "section": "Capital Structure",
+    "subsection": null,
+    "raw_content": "|                         | Situation I | Situation II | Situation III |\n|-------------------------|-------------|--------------|---------------|\n| E<br>BIT                | 4,00,000    | 4,00,000     | 4,00,000      |\n| Interest                | NIL         | 1,00,000     | 2,00,000      |\n| E<br>BT                 | 4,00,000    | 3,00,000     | 2,00,000      |\n| (Earnings before taxes) |             |              |               |\n| Tax                     | 1,20,000    | 90,000       | 60,000        |\n| E<br>AT                 | 2,80,000    | 2,10,000     | 1,40,000      |\n| (Earnings after taxes)  |             |              |               |\n| No. of shares of Rs.10  | 3,00,000    | 2,00,000     | 1,00,000      |\n| E<br>PS                 | 0.93        | 1.05         | 1.40          |\n| (Earnings per share)    |             |              |               |",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_4ffdd566": {
+    "elem_id": "formula_4ffdd566",
+    "type": "formula",
+    "page": 1,
+    "chapter": "Financial Management",
+    "section": "Capital Structure",
+    "subsection": null,
+    "raw_content": "$$\\left(\\frac{\\text{EBIT}}{\\text{Total Investment}} \\times 100\\right)$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_8270825f": {
+    "elem_id": "formula_8270825f",
+    "type": "formula",
+    "page": 1,
+    "chapter": "Financial Management",
+    "section": "Capital Structure",
+    "subsection": null,
+    "raw_content": "$$\\left(\\frac{4Lakh}{30Lakh} \\times 100\\right)$$",
+    "caption": null,
+    "file_path": null
+  },
+  "table_aba54716": {
+    "elem_id": "table_aba54716",
+    "type": "table",
+    "page": 1,
+    "chapter": "Financial Management",
+    "section": "Capital Structure",
+    "subsection": null,
+    "raw_content": "|                        | Situation I | Situation II | Situation III |\n|------------------------|-------------|--------------|---------------|\n| EBIT                   | 2,00,000    | 2,00,000     | 2,00,000      |\n| Interest               | NIL         | 1,00,000     | 2,00,000      |\n| E<br>BT                | 2,00,000    | 1,00,000     | NIL           |\n| Tax                    | 60,000      | 30,000       | NIL           |\n| E<br>AT                | 1,40,000    | 70,000       | NIL           |\n| No. of shares of Rs.10 | 3,00,000    | 2,00,000     | 1,00,000      |\n| E<br>PS                | 0.47        | 0.35         | NIL           |",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_185019c9": {
+    "elem_id": "formula_185019c9",
+    "type": "formula",
+    "page": 1,
+    "chapter": "Financial Management",
+    "section": "Capital Structure",
+    "subsection": null,
+    "raw_content": "$$\\frac{2\\text{Lakh}}{30\\text{Lakh}} \\times 100$$",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_d27b44eb": {
+    "elem_id": "formula_d27b44eb",
+    "type": "formula",
+    "page": 1,
+    "chapter": "Financial Management",
+    "section": "Factors affecting the Choice of Capital Structure",
+    "subsection": null,
+    "raw_content": "$$ICR = \\frac{EBIT}{Interest}$$",
+    "caption": null,
+    "file_path": null
+  }
+}

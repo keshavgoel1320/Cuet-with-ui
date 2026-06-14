@@ -1,0 +1,90 @@
+{
+  "figure_910376dd": {
+    "elem_id": "figure_910376dd",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_910376dd.png"
+  },
+  "figure_266530b9": {
+    "elem_id": "figure_266530b9",
+    "type": "figure",
+    "page": 1,
+    "chapter": "Concept of Financial Market",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_266530b9.png"
+  },
+  "figure_6a3a73ca": {
+    "elem_id": "figure_6a3a73ca",
+    "type": "figure",
+    "page": 1,
+    "chapter": "Concept of Financial Market",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_6a3a73ca.png"
+  },
+  "figure_4edfeb7a": {
+    "elem_id": "figure_4edfeb7a",
+    "type": "figure",
+    "page": 1,
+    "chapter": "Classification of Financial Markets",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_4edfeb7a.png"
+  },
+  "table_f1f29717": {
+    "elem_id": "table_f1f29717",
+    "type": "table",
+    "page": 1,
+    "chapter": "Secondary Market",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Prim<br>ary and Secondary Markets — A<br>Com<br>parison                                                                                |                                                     |  |  |\n|----------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------|--|--|\n| Primary Market                                                                                                                         | Secondary Market                                    |  |  |\n| (New Issue Market)                                                                                                                     | (Stock Exchange)                                    |  |  |\n| (i)<br>There is sale of securities by new<br>companies or further (new issues of<br>securities by existing companies to<br>investors). | (i)<br>There is trading of existing shares<br>only. |  |  |\n| (ii)                                                                                                                                   | (ii)                                                |  |  |\n| Securities are sold by the company                                                                                                     | Ownership of existing securities is                 |  |  |\n| to the investor directly (or through                                                                                                   | exchanged between investors. The                    |  |  |\n| an intermediary).                                                                                                                      | company is not involved at all.                     |  |  |\n| (iii)                                                                                                                                  | (iii)                                               |  |  |\n| The flow of funds is from savers to                                                                                                    | Enhances encashability (liquidity)                  |  |  |\n| investors, i.e. the primary market                                                                                                     | of shares, i.e. the secondary market                |  |  |\n| directly promotes capital formation.                                                                                                   | indirectly promotes capital formation.              |  |  |\n| (iv)                                                                                                                                   | (iv)                                                |  |  |\n| Only buying of securities takes place                                                                                                  | Both the buying and the selling of                  |  |  |\n| in the primary market, securities                                                                                                      | securities can take place on the stock              |  |  |\n| cannot be sold there.                                                                                                                  | exchange.                                           |  |  |\n| (v)                                                                                                                                    | (v)                                                 |  |  |\n| Prices are determined and decided by                                                                                                   | Prices are determined by demand and                 |  |  |\n| the management of the company.                                                                                                         | supply for the security.                            |  |  |\n| (vi)<br>There is no fixed geographical<br>location.                                                                                    | (vi)<br>Located at specified places.                |  |  |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_93f6686e": {
+    "elem_id": "figure_93f6686e",
+    "type": "figure",
+    "page": 1,
+    "chapter": "Functions of a Stock Exchange",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_93f6686e.png"
+  },
+  "figure_22885838": {
+    "elem_id": "figure_22885838",
+    "type": "figure",
+    "page": 1,
+    "chapter": "Trading and Settlement Procedure",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_22885838.png"
+  },
+  "table_52705066": {
+    "elem_id": "table_52705066",
+    "type": "table",
+    "page": 1,
+    "chapter": "Key Terms",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Financial Market | Money Market   | Treasury Bills         |\n|------------------|----------------|------------------------|\n| Commercial Paper | Call Money     | Certificate of Deposit |\n| Commercial Bill  | Money Market   | Mutual Fund<br>Capital |\n| Market           | Primary Market | Secondary Market       |\n| Stock Exchange   | SEBI, NSE      | OTCEI                  |",
+    "caption": null,
+    "file_path": null
+  }
+}

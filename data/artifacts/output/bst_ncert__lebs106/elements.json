@@ -1,0 +1,68 @@
+{
+  "figure_77ac49fe": {
+    "elem_id": "figure_77ac49fe",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_77ac49fe.png"
+  },
+  "figure_68776009": {
+    "elem_id": "figure_68776009",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Staffing Process**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_68776009.png"
+  },
+  "figure_ee15ca32": {
+    "elem_id": "figure_ee15ca32",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Recruitment**",
+    "section": "**Sources of Recruitment**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_ee15ca32.png"
+  },
+  "figure_a8eb61a5": {
+    "elem_id": "figure_a8eb61a5",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Recruitment**",
+    "section": "**External Sources**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_a8eb61a5.png"
+  },
+  "figure_0867fdbb": {
+    "elem_id": "figure_0867fdbb",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Selection**",
+    "section": "**Right/ Wrong Selection Decisions Matter a lot to the Organisations!**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_0867fdbb.png"
+  },
+  "table_daa81b83": {
+    "elem_id": "table_daa81b83",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Training and Development**",
+    "section": "**Training, Development and Education**",
+    "subsection": null,
+    "raw_content": "| Training                                               | Development                                            |\n|--------------------------------------------------------|--------------------------------------------------------|\n| It is a process of increasing knowledge<br>and skills. | It is a process of learning and growth.                |\n| It is to enable the employee to do the job<br>better.  | It is to enable the overall growth of the<br>employee. |\n| It is a job oriented process.                          | It is a career oriented process.                       |",
+    "caption": null,
+    "file_path": null
+  }
+}

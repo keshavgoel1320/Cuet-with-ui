@@ -11,7 +11,18 @@ export default async function HomePage() {
     dailyProgress: 0, // questions solved today
   };
 
+  const now = new Date();
+  let targetYear = now.getMonth() >= 4 ? now.getFullYear() + 1 : now.getFullYear(); // After May → next year
+
   if (session?.user?.id) {
+    const user = await prisma.user.findUnique({
+      where: { id: session.user.id },
+      select: { cuetTargetYear: true },
+    });
+    if (user?.cuetTargetYear) {
+      targetYear = user.cuetTargetYear;
+    }
+
     const attempts = await prisma.questionAttempt.findMany({
       where: { userId: session.user.id },
       select: { isCorrect: true, createdAt: true },
@@ -32,5 +43,5 @@ export default async function HomePage() {
     };
   }
 
-  return <HomeClient stats={stats} isLoggedIn={!!session?.user?.id} />;
+  return <HomeClient stats={stats} isLoggedIn={!!session?.user?.id} targetYear={targetYear} />;
 }

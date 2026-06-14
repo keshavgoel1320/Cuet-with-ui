@@ -1,0 +1,1267 @@
+{
+  "table_of_contents": [
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          60.662109375,
+          77.36962890625
+        ],
+        [
+          178.400390625,
+          77.36962890625
+        ],
+        [
+          178.400390625,
+          110.24169921875
+        ],
+        [
+          60.662109375,
+          110.24169921875
+        ]
+      ]
+    },
+    {
+      "title": "Money and Banking",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          225.9140625,
+          156.3427734375
+        ],
+        [
+          449.7262268066406,
+          156.3427734375
+        ],
+        [
+          449.7262268066406,
+          186.7030029296875
+        ],
+        [
+          225.9140625,
+          186.7030029296875
+        ]
+      ]
+    },
+    {
+      "title": "3.1 FUNCTIONS OF MONEY",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          225.6000518798828,
+          546.3402709960938
+        ],
+        [
+          358.5606689453125,
+          546.3402709960938
+        ],
+        [
+          358.5606689453125,
+          558.3412780761719
+        ],
+        [
+          225.6000518798828,
+          558.3412780761719
+        ]
+      ]
+    },
+    {
+      "title": "3.2 DEMAND FOR MONEY AND SUPPLY OF MONEY",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          57.97265625,
+          531.16455078125
+        ],
+        [
+          305.2806701660156,
+          531.16455078125
+        ],
+        [
+          305.2806701660156,
+          543.7001953125
+        ],
+        [
+          57.97265625,
+          543.7001953125
+        ]
+      ]
+    },
+    {
+      "title": "3.2.1. Demand for Money",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          59.16796875,
+          560.02783203125
+        ],
+        [
+          199.44094848632812,
+          560.02783203125
+        ],
+        [
+          199.44094848632812,
+          571.6425323486328
+        ],
+        [
+          59.16796875,
+          571.6425323486328
+        ]
+      ]
+    },
+    {
+      "title": "3.2.2. Supply of Money",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          155.091796875,
+          82.18017578125
+        ],
+        [
+          283.44000244140625,
+          82.18017578125
+        ],
+        [
+          283.44000244140625,
+          94.042724609375
+        ],
+        [
+          155.091796875,
+          94.042724609375
+        ]
+      ]
+    },
+    {
+      "title": "Central bank",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          156.0,
+          154.7392578125
+        ],
+        [
+          230.6953125,
+          154.7392578125
+        ],
+        [
+          230.6953125,
+          165.6927490234375
+        ],
+        [
+          156.0,
+          165.6927490234375
+        ]
+      ]
+    },
+    {
+      "title": "Commercial Banks",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          155.689453125,
+          327.9189453125
+        ],
+        [
+          260.8795166015625,
+          327.9189453125
+        ],
+        [
+          260.8795166015625,
+          338.4925231933594
+        ],
+        [
+          155.689453125,
+          338.4925231933594
+        ]
+      ]
+    },
+    {
+      "title": "3.3 MONEY CREATION BY BANKING SYSTEM",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          59.765625,
+          396.46923828125
+        ],
+        [
+          278.8811950683594,
+          396.46923828125
+        ],
+        [
+          278.8811950683594,
+          410.0199890136719
+        ],
+        [
+          59.765625,
+          410.0199890136719
+        ]
+      ]
+    },
+    {
+      "title": "3.3.1 Balance Sheet of a Fictional Bank",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          155.390625,
+          146.7216796875
+        ],
+        [
+          373.4415283203125,
+          146.7216796875
+        ],
+        [
+          373.4415283203125,
+          158.36260986328125
+        ],
+        [
+          155.390625,
+          158.36260986328125
+        ]
+      ]
+    },
+    {
+      "title": "3.3.2 Limits to Credit Creation and Money Multiplier",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          154.79296875,
+          408.5024719238281
+        ],
+        [
+          445.4394226074219,
+          408.5024719238281
+        ],
+        [
+          445.4394226074219,
+          419.0024719238281
+        ],
+        [
+          154.79296875,
+          419.0024719238281
+        ]
+      ]
+    },
+    {
+      "title": "Cash Reserve Ratio (CRR) = Percentage of deposits which a bank must\nkeep as cash reserves with itself.",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          155.390625,
+          562.8225402832031
+        ],
+        [
+          552.234375,
+          562.8225402832031
+        ],
+        [
+          552.234375,
+          585.8025512695312
+        ],
+        [
+          155.390625,
+          585.8025512695312
+        ]
+      ]
+    },
+    {
+      "title": "3.4 POLICY TOOLS TO CONTROL MONEY SUPPLY",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          156.0,
+          273.3994140625
+        ],
+        [
+          397.4420166015625,
+          273.3994140625
+        ],
+        [
+          397.4420166015625,
+          286.6612548828125
+        ],
+        [
+          156.0,
+          286.6612548828125
+        ]
+      ]
+    },
+    {
+      "title": "Box 3.1: Demand and Supply for Money : A Detailed Discussion",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          82.4765625,
+          353.97607421875
+        ],
+        [
+          434.39892578125,
+          353.97607421875
+        ],
+        [
+          434.39892578125,
+          364.5230407714844
+        ],
+        [
+          82.4765625,
+          364.5230407714844
+        ]
+      ]
+    },
+    {
+      "title": "The Transaction Motive",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          83.671875,
+          486.26611328125
+        ],
+        [
+          220.07962036132812,
+          486.26611328125
+        ],
+        [
+          220.07962036132812,
+          497.373291015625
+        ],
+        [
+          83.671875,
+          497.373291015625
+        ]
+      ]
+    },
+    {
+      "title": "The Speculative Motive",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          76.201171875,
+          142.31201171875
+        ],
+        [
+          206.87957763671875,
+          142.31201171875
+        ],
+        [
+          206.87957763671875,
+          154.1728515625
+        ],
+        [
+          76.201171875,
+          154.1728515625
+        ]
+      ]
+    },
+    {
+      "title": "THE SUPPLY OF MONEY : VARIOUS MEASURES",
+      "heading_level": null,
+      "page_id": 11,
+      "polygon": [
+        [
+          80.0859375,
+          444.57470703125
+        ],
+        [
+          264.7201843261719,
+          444.57470703125
+        ],
+        [
+          264.7201843261719,
+          456.0777587890625
+        ],
+        [
+          80.0859375,
+          456.0777587890625
+        ]
+      ]
+    },
+    {
+      "title": "Legal Definitions: Narrow and Broad Money",
+      "heading_level": null,
+      "page_id": 12,
+      "polygon": [
+        [
+          176.90625,
+          188.01220703125
+        ],
+        [
+          401.625,
+          188.01220703125
+        ],
+        [
+          401.625,
+          199.276611328125
+        ],
+        [
+          176.90625,
+          199.276611328125
+        ]
+      ]
+    },
+    {
+      "title": "Box No. 3.2: Demonetisation",
+      "heading_level": null,
+      "page_id": 13,
+      "polygon": [
+        [
+          77.6953125,
+          95.00830078125
+        ],
+        [
+          235.4765625,
+          95.00830078125
+        ],
+        [
+          235.4765625,
+          106.522705078125
+        ],
+        [
+          77.6953125,
+          106.522705078125
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 14,
+      "polygon": [
+        [
+          124.611328125,
+          324.31103515625
+        ],
+        [
+          135.966796875,
+          324.31103515625
+        ],
+        [
+          135.966796875,
+          361.99365234375
+        ],
+        [
+          124.611328125,
+          361.99365234375
+        ]
+      ]
+    },
+    {
+      "title": "Suggested Readings",
+      "heading_level": null,
+      "page_id": 14,
+      "polygon": [
+        [
+          300.47998046875,
+          536.9036254882812
+        ],
+        [
+          407.7597961425781,
+          536.9036254882812
+        ],
+        [
+          407.7597961425781,
+          547.4036254882812
+        ],
+        [
+          300.47998046875,
+          547.4036254882812
+        ]
+      ]
+    },
+    {
+      "title": "Changes in the Composition of the Sources of Monetary Base Over Time\nComponents of Money Stock",
+      "heading_level": null,
+      "page_id": 16,
+      "polygon": [
+        [
+          164.953125,
+          81.779296875
+        ],
+        [
+          538.11279296875,
+          81.779296875
+        ],
+        [
+          538.11279296875,
+          104.3509521484375
+        ],
+        [
+          164.953125,
+          104.3509521484375
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          95
+        ],
+        [
+          "Line",
+          41
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          121
+        ],
+        [
+          "Line",
+          52
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          106
+        ],
+        [
+          "Line",
+          53
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Footnote",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          116
+        ],
+        [
+          "Line",
+          53
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          107
+        ],
+        [
+          "Line",
+          46
+        ],
+        [
+          "TableCell",
+          14
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          146
+        ],
+        [
+          "TableCell",
+          58
+        ],
+        [
+          "Line",
+          36
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "Caption",
+          2
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "TableGroup",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          112
+        ],
+        [
+          "Line",
+          49
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "Equation",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          110
+        ],
+        [
+          "Line",
+          50
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          179
+        ],
+        [
+          "Line",
+          79
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "Equation",
+          3
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 9,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          169
+        ],
+        [
+          "Line",
+          72
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "Equation",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 10,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          195
+        ],
+        [
+          "Line",
+          80
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "Equation",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 11,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          158
+        ],
+        [
+          "Line",
+          67
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "Equation",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 12,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          74
+        ],
+        [
+          "Line",
+          32
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Footnote",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 13,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          94
+        ],
+        [
+          "Line",
+          47
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 14,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          125
+        ],
+        [
+          "Line",
+          36
+        ],
+        [
+          "ListItem",
+          13
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "PageHeader",
+          4
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 15,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          233
+        ],
+        [
+          "TableCell",
+          67
+        ],
+        [
+          "Line",
+          56
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "Equation",
+          5
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 16,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          246
+        ],
+        [
+          "TableCell",
+          108
+        ],
+        [
+          "Line",
+          29
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/economics_ncert__leec103"
+}

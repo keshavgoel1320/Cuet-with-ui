@@ -7,8 +7,11 @@
 
 import { useState, useCallback, useRef, useEffect } from 'react';
 import Link from 'next/link';
+import { useSearchParams, useRouter, usePathname } from 'next/navigation';
 import type { Subject, Chapter } from '@/lib/constants';
 import styles from './chapter.module.css';
+import katex from 'katex';
+import 'katex/dist/katex.min.css';
 
 import { getQuestionsByChapter } from '@/lib/mcq-questions-data';
 
@@ -89,9 +92,13 @@ interface ChapterPracticeProps {
 }
 
 export default function ChapterPractice({ subject, chapter }: ChapterPracticeProps) {
+  const searchParams = useSearchParams();
+  const router = useRouter();
+  const pathname = usePathname();
+
   const allQuestions = getQuestionsByChapter(subject.slug, chapter.slug);
   // Ensure we have at least one question so UI doesn't crash if empty
-  const questions = allQuestions.length > 0 ? allQuestions : [{
+  const [questions, setQuestions] = useState(allQuestions.length > 0 ? allQuestions : [{
     id: 'empty',
     questionText: 'No practice questions are available for this chapter yet. Please check back later.',
     options: ['Option A'],
@@ -99,7 +106,7 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
     solutionText: 'N/A',
     source: 'N/A',
     difficulty: 'easy' as const
-  }];
+  }]);
   const [currentIdx, setCurrentIdx] = useState(0);
   const [selectedOption, setSelectedOption] = useState<number | null>(null);
   const [isRevealed, setIsRevealed] = useState(false);
@@ -118,8 +125,24 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
   const chatEndRef = useRef<HTMLDivElement>(null);
   const chatInputRef = useRef<HTMLTextAreaElement>(null);
 
+  // Study with AI state
+  const [studyModalOpen, setStudyModalOpen] = useState(false);
+  const [studyTopic, setStudyTopic] = useState('');
+  const [studyLoading, setStudyLoading] = useState(false);
+  const [studySummary, setStudySummary] = useState<string | null>(null);
+
   const currentQ = questions[currentIdx];
   const OPTION_LABELS = ['A', 'B', 'C', 'D'];
+
+  // Automatically open modal if ?study=true is in URL
+  useEffect(() => {
+    if (searchParams.get('study') === 'true') {
+      // eslint-disable-next-line react-hooks/set-state-in-effect
+      setStudyModalOpen(true);
+      // Remove study param from URL so it doesn't re-trigger on refresh
+      router.replace(pathname, { scroll: false });
+    }
+  }, [searchParams, router, pathname]);
 
   // Auto-scroll chat to bottom
   useEffect(() => {
@@ -139,6 +162,7 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
 
   // Reset chat when question changes
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setChatMessages([]);
     setChatError(null);
     setChatLoading(false);
@@ -152,6 +176,7 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
 
   // Reset bookmark state when changing questions
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setIsBookmarked(false);
     // Ideally, we would fetch the bookmark status for this specific question here.
     // For now, we assume false until checked.
@@ -250,7 +275,7 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
       
       const data = await response.json();
       setAiExplanation(data.explanation);
-    } catch (err) {
+    } catch {
       setAiExplanation('Failed to load AI explanation. Please check the official reasoning above.');
     } finally {
       setAiExplainLoading(false);
@@ -346,6 +371,113 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
     }
   }, [handleChatSubmit]);
 
+  const parseGeneratedMCQs = (markdown: string) => {
+    const newQuestions = [];
+    const questionBlocks = markdown.split('**Question:**').filter(b => b.trim());
+    
+    for (const block of questionBlocks) {
+      try {
+        const qTextMatch = block.split('**Options:**')[0].trim();
+        const optionsPart = block.split('**Options:**')[1].split('**Correct Answer:**')[0].trim();
+        const answerPart = block.split('**Correct Answer:**')[1].split('**Explanation:**')[0].trim();
+        const explanationPart = block.split('**Explanation:**')[1]?.split('---')[0]?.trim() || '';
+
+        const optionLines = optionsPart.split('\n').filter(l => l.trim());
+        const options = optionLines.map(l => l.replace(/^\([a-d]\)\s*/i, '').trim());
+        
+        let correctOption = 0;
+        if (answerPart.toLowerCase().includes('(a)')) correctOption = 0;
+        else if (answerPart.toLowerCase().includes('(b)')) correctOption = 1;
+        else if (answerPart.toLowerCase().includes('(c)')) correctOption = 2;
+        else if (answerPart.toLowerCase().includes('(d)')) correctOption = 3;
+        else {
+          const ansText = answerPart.replace(/^\([a-d]\)\s*/i, '').trim();
+          correctOption = Math.max(0, options.findIndex(o => o === ansText));
+        }
+
+        newQuestions.push({
+          id: `ai-${Date.now()}-${Math.random()}`,
+          questionText: qTextMatch,
+          options,
+          correctOption,
+          solutionText: explanationPart,
+          source: 'AI Generated',
+          difficulty: 'medium' as const
+        });
+      } catch (err) {
+        console.error('Failed to parse a generated MCQ', err);
+      }
+    }
+    return newQuestions;
+  };
+
+  const handleStartStudy = async () => {
+    setStudyLoading(true);
+    setStudySummary(null);
+    try {
+      const topicText = studyTopic.trim() ? `topic: ${studyTopic}` : `entire chapter`;
+      const combinedQuery = `Provide a very detailed and comprehensive summary of the ${topicText} for ${chapter.name} in ${subject.name} (at least 800 words). 
+
+At the very end of your summary, you MUST generate 3 multiple choice questions based EXCLUSIVELY on the summary you just wrote.
+Format EACH question EXACTLY like this:
+
+**Question:** [Question text]
+
+**Options:**
+(a) [Option A]
+(b) [Option B]
+(c) [Option C]
+(d) [Option D]
+
+**Correct Answer:** (a) [Option A]
+
+**Explanation:** [Brief explanation]`;
+
+      const res = await fetch('/api/rag', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ query: combinedQuery })
+      });
+
+      if (!res.ok) throw new Error('Failed to generate study materials');
+
+      const data = await res.json();
+      const combinedMarkdown = data.answer_markdown || data.answer || '';
+      
+      const firstQIndex = combinedMarkdown.indexOf('**Question:**');
+      let summaryPart = combinedMarkdown;
+      let mcqPart = '';
+      if (firstQIndex !== -1) {
+        summaryPart = combinedMarkdown.substring(0, firstQIndex).trim();
+        mcqPart = combinedMarkdown.substring(firstQIndex).trim();
+      }
+
+      setStudySummary(summaryPart || 'Could not generate a summary.');
+      
+      const parsedQuestions = parseGeneratedMCQs(mcqPart);
+      if (parsedQuestions.length > 0) {
+        setQuestions(prev => [...prev, ...parsedQuestions]);
+      }
+    } catch (err) {
+      console.error(err);
+      alert('Failed to generate study session. Please try again.');
+    } finally {
+      setStudyLoading(false);
+      setStudyModalOpen(false);
+    }
+  };
+
+  const closeStudySummary = () => {
+    const aiQuestionIdx = questions.findIndex(q => q.id.startsWith('ai-'));
+    if (aiQuestionIdx !== -1 && aiQuestionIdx > currentIdx) {
+      setCurrentIdx(aiQuestionIdx);
+      setSelectedOption(null);
+      setIsRevealed(false);
+      setAiExplanation(null);
+    }
+    setStudySummary(null);
+  };
+
   const getOptionClass = (idx: number) => {
     const classes = [styles.option];
     if (!isRevealed && selectedOption === idx) {
@@ -413,9 +545,14 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
       <div className={styles.questionCard} id="question-card">
         <div className={styles.questionBody}>
           <div className={styles.questionNumber}>
-            Q{currentIdx + 1} of {questions.length}
+            {currentQ.id.startsWith('ai-') 
+              ? `AI Question ${currentIdx - allQuestions.length + 1} of ${questions.length - allQuestions.length}`
+              : `Q${currentIdx + 1} of ${allQuestions.length}`}
           </div>
-          <div className={styles.questionText}>{currentQ.questionText}</div>
+          <div 
+            className={styles.questionText} 
+            dangerouslySetInnerHTML={{ __html: renderMarkdown(currentQ.questionText) }} 
+          />
 
           {/* Options */}
           <div className={styles.options} id="options-list">
@@ -431,7 +568,10 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
                    isRevealed && selectedOption === idx ? '✗' :
                    OPTION_LABELS[idx]}
                 </span>
-                <span className={styles.optionText}>{option}</span>
+                <span 
+                  className={styles.optionText} 
+                  dangerouslySetInnerHTML={{ __html: renderInlineMarkdown(option) }} 
+                />
               </button>
             ))}
           </div>
@@ -506,6 +646,14 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
           </button>
         </div>
         <div className={styles.actionBarRight}>
+          <button
+            className={`btn btn-secondary btn-sm`}
+            id="study-with-ai-btn"
+            onClick={() => setStudyModalOpen(true)}
+            style={{ marginRight: '8px' }}
+          >
+            📚 Study with AI
+          </button>
           <button
             className={`btn btn-secondary btn-sm ${chatOpen ? styles.askBtnActive : ''}`}
             id="ask-ai-btn"
@@ -645,6 +793,53 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
           </button>
         </div>
       </div>
+
+      {/* ═══ Study with AI Topic Modal ═══════════════════ */}
+      {studyModalOpen && (
+        <div className={styles.chatOverlay} onClick={() => !studyLoading && setStudyModalOpen(false)}>
+          <div className={styles.chatPanel} style={{ top: '30%', bottom: 'auto', left: '50%', transform: 'translateX(-50%)', width: '90%', maxWidth: '400px', height: 'auto', padding: '24px', borderRadius: '16px' }} onClick={e => e.stopPropagation()}>
+            <h3 style={{ marginBottom: '16px' }}>Study with AI</h3>
+            <p style={{ marginBottom: '16px', fontSize: '0.9rem', color: 'var(--text-secondary)' }}>
+              Do you want to study a specific topic or subtopic of this chapter, or the entire chapter?
+            </p>
+            <input 
+              type="text" 
+              className="input" 
+              placeholder="E.g., Matrix Multiplication (leave blank for entire chapter)" 
+              value={studyTopic}
+              onChange={e => setStudyTopic(e.target.value)}
+              disabled={studyLoading}
+              style={{ width: '100%', marginBottom: '16px', padding: '12px', borderRadius: '8px', border: '1px solid var(--border)' }}
+            />
+            <div style={{ display: 'flex', gap: '12px', justifyContent: 'flex-end' }}>
+              <button className="btn btn-ghost" onClick={() => setStudyModalOpen(false)} disabled={studyLoading}>Cancel</button>
+              <button className={`btn btn-primary ${studyLoading ? 'loading' : ''}`} onClick={handleStartStudy} disabled={studyLoading}>
+                {studyLoading ? 'Generating...' : 'Start Studying'}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* ═══ Fullscreen Study Summary ═══════════════════ */}
+      {studySummary && (
+        <div className={styles.chatOverlay} style={{ zIndex: 100, display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '24px' }}>
+          <div style={{ background: 'var(--bg-primary)', width: '100%', maxWidth: '800px', maxHeight: '90vh', borderRadius: '16px', display: 'flex', flexDirection: 'column', boxShadow: '0 20px 40px rgba(0,0,0,0.2)' }}>
+            <div style={{ padding: '24px', borderBottom: '1px solid var(--border)', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+              <h2 style={{ margin: 0 }}>📚 Study Material</h2>
+              <button className="btn btn-ghost btn-icon" onClick={closeStudySummary}>✕</button>
+            </div>
+            <div style={{ padding: '24px', overflowY: 'auto', flex: 1 }} className="markdown-body">
+              <div dangerouslySetInnerHTML={{ __html: renderMarkdown(studySummary) }} />
+            </div>
+            <div style={{ padding: '24px', borderTop: '1px solid var(--border)', display: 'flex', justifyContent: 'flex-end' }}>
+              <button className="btn btn-primary" onClick={closeStudySummary}>
+                Start Practice →
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }

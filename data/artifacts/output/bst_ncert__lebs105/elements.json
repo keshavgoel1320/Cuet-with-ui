@@ -1,0 +1,123 @@
+{
+  "figure_0a8c2f5b": {
+    "elem_id": "figure_0a8c2f5b",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_0a8c2f5b.png"
+  },
+  "figure_1d3c4c21": {
+    "elem_id": "figure_1d3c4c21",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Organisation Structure**",
+    "section": "**Honda to Strengthen Structure of its R&D Operations**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_1d3c4c21.png"
+  },
+  "figure_cd6d2cf4": {
+    "elem_id": "figure_cd6d2cf4",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Types of Organisation Structures**",
+    "section": "**Functional structure**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_cd6d2cf4.png"
+  },
+  "figure_72a184e2": {
+    "elem_id": "figure_72a184e2",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Types of Organisation Structures**",
+    "section": "**Divisional Structure**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_72a184e2.png"
+  },
+  "table_c6b9646f": {
+    "elem_id": "table_c6b9646f",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Types of Organisation Structures**",
+    "section": "**Divisional Structure**",
+    "subsection": null,
+    "raw_content": "| Basis                     | Functional Structure                                                                | Divisional Structure                                                                                           |\n|---------------------------|-------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------|\n| Formation                 | Formation is based on<br>functions                                                  | Formation is based on product<br>lines and is supported by<br>functions.                                       |\n| Specialisation            | Functional specialisation.                                                          | Product specialisation.                                                                                        |\n| Responsibility            | Difficult to fix on a<br>department.                                                | Easy to fix responsiblity for<br>performance.                                                                  |\n| Managerial<br>Development | Difficult, as each<br>functional manager<br>has to report to the top<br>management. | Easier, autonomy as well as<br>the chance to perform multiple<br>functions helps in managerial<br>development. |\n| Cost                      | Functions are not<br>duplicated hence<br>economical                                 | Duplication of resources in<br>various departments, hence<br>costly.                                           |\n| Coordination              | Difficult for a multi<br>product company.                                           | Easy, because all functions<br>related to a particular<br>product are integrated in one<br>department.         |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_394e0ee3": {
+    "elem_id": "figure_394e0ee3",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Types of Organisation Structures**",
+    "section": "**Divisional Structure**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_394e0ee3.png"
+  },
+  "table_74d21556": {
+    "elem_id": "table_74d21556",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Informal Organisation**",
+    "section": null,
+    "subsection": "**Formal and informal organisation: A Comparative view**",
+    "raw_content": "| Basis                 | Formal organisation                                                  | Informal organisation                                                                             |\n|-----------------------|----------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|\n| Meaning               | Structure of authority<br>relationships created by the<br>management | Network of social<br>relationships arising out<br>of interaction among<br>employees               |\n| Origin                | Arises as a result of<br>company rules and policies                  | Arises as a result of social<br>interaction                                                       |\n| Authority             | Arises by virtue of position<br>in management                        | Arises out of personal<br>qualities                                                               |\n| Behavior              | It is directed by rules                                              | There is no set behaviour<br>pattern                                                              |\n| Flow of Communication | Communication takes place<br>through the scalar chain                | Flow of communication<br>is not through a planned<br>route. It can take place in<br>any direction |\n| Nature                | Rigid                                                                | Flexible                                                                                          |\n| Leadership            | Managers are leaders.                                                | Leaders may or may not<br>be managers. They are<br>chosen by the group.                           |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_a713ba99": {
+    "elem_id": "figure_a713ba99",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Delegation**",
+    "section": "**Elements of Delegation**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_a713ba99.png"
+  },
+  "figure_145f43d5": {
+    "elem_id": "figure_145f43d5",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Delegation**",
+    "section": "**Elements of Delegation**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_145f43d5.png"
+  },
+  "table_d5d1d6d5": {
+    "elem_id": "table_d5d1d6d5",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Delegation**",
+    "section": "**Overview of the elements of delegation**",
+    "subsection": null,
+    "raw_content": "| Basis      | Authority                                          | Responsibility                                   | Accountability                                        |\n|------------|----------------------------------------------------|--------------------------------------------------|-------------------------------------------------------|\n| Meaning    | Right to command.                                  | Obligation to<br>perform an assigned<br>task.    | Answerability for<br>outcome of the<br>assigned task. |\n| Delegation | Can be delegated.                                  | Cannot be entirely<br>delegated.                 | Cannot be delegated<br>at all.                        |\n| Origin     | Arises from formal<br>position .                   | Arises from<br>delegated authority.              | Arises from<br>responsibility.                        |\n| Flow       | Flows downward<br>from superior to<br>subordinate. | Flows upward from<br>subordinate to<br>superior. | Flows upward from<br>subordinate to<br>superior       |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_c3ee26dc": {
+    "elem_id": "table_c3ee26dc",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Importance**",
+    "section": "**Delegation and Decentralisation: A Comparative view**",
+    "subsection": null,
+    "raw_content": "| Basis             | Delegation                                                                                   | Decentralisation                                                                                                                  |\n|-------------------|----------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------|\n| Nature            | Delegation is a compulsory<br>act because no individual can<br>perform all tasks on his own. | Decentralisation is an optional<br>policy<br>decision.<br>It<br>is<br>done<br>at the discretion of the top<br>management.         |\n| Freedom of action | More<br>control<br>by<br>superiors<br>hence less freedom to take<br>own decisions.           | Less control over executives<br>hence<br>greater<br>freedom<br>of<br>action.                                                      |\n| Status            | It is a process followed to<br>share tasks.                                                  | It<br>is<br>the<br>result<br>of<br>the<br>policy<br>decision<br>of<br>the<br>top<br>management.                                   |\n| Scope             | It has narrow scope as it is<br>limited to superior and his<br>immediate subordinate.        | It has wide scope as it implies<br>extension of delegation to the<br>lowest level of management.                                  |\n| Purpose           | To lessen the burden of the<br>manager.                                                      | To<br>increase<br>the<br>role<br>of<br>the<br>subordinates<br>in<br>the<br>organisation<br>by<br>giving<br>them<br>more autonomy. |",
+    "caption": null,
+    "file_path": null
+  }
+}

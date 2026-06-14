@@ -201,4 +201,5 @@ export const NAV_ITEMS = [
   { label: 'Ask NCERT', href: '/ask', icon: '🤖' },
   { label: 'Bookmarks', href: '/bookmarks', icon: '🔖' },
   { label: 'Performance', href: '/performance', icon: '📊' },
+  { label: 'Support', href: '/support', icon: '🎧' },
 ];

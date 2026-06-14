@@ -11,7 +11,7 @@ import { NextResponse } from 'next/server';
 import { logger } from '@/lib/logger';
 
 const PROTECTED_PATHS = ['/ask', '/tests', '/practice', '/analytics', '/bookmarks'];
-const PUBLIC_PATHS = ['/', '/login', '/api/auth'];
+
 
 export default auth((req) => {
   const { nextUrl } = req;
@@ -31,7 +31,7 @@ export default auth((req) => {
 
   // ── Route protection ───────────────────────────────
   const isProtected = PROTECTED_PATHS.some((p) => pathname.startsWith(p));
-  const isPublic = PUBLIC_PATHS.some((p) => pathname === p || pathname.startsWith(p));
+
 
   // Redirect unauthenticated users away from protected routes
   if (isProtected && !isLoggedIn) {

@@ -16,10 +16,7 @@ export default function ThemeProvider({
 
   useEffect(() => {
     const saved = localStorage.getItem('cuet-theme') as 'dark' | 'light' | null;
-    const preferred = window.matchMedia('(prefers-color-scheme: light)').matches
-      ? 'light'
-      : 'dark';
-    const theme = saved || preferred;
+    const theme = saved || 'light';
     setTheme(theme);
   }, [setTheme]);
 

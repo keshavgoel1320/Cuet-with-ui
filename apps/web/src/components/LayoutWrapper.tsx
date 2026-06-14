@@ -17,7 +17,7 @@ export default function LayoutWrapper({
   return (
     <div className="app-container">
       {showSidebar && <Sidebar />}
-      <main className={showSidebar ? 'main-content' : ''}>{children}</main>
+      <main className={showSidebar ? 'main-content' : ''} style={!showSidebar ? { flex: 1, width: '100%' } : undefined}>{children}</main>
     </div>
   );
 }

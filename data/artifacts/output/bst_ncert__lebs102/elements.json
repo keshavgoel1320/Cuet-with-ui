@@ -1,0 +1,112 @@
+{
+  "figure_d5e86faa": {
+    "elem_id": "figure_d5e86faa",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_d5e86faa.png"
+  },
+  "figure_3aa18345": {
+    "elem_id": "figure_3aa18345",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**PRINCIPLES OF MANAGEMENT**",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_3aa18345.png"
+  },
+  "figure_d4b0e273": {
+    "elem_id": "figure_d4b0e273",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**PRINCIPLES OF MANAGEMENT**",
+    "section": "**Principles of Scientific Management**",
+    "subsection": "**Taylor's Contribution to Scientific Management**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_d4b0e273.png"
+  },
+  "figure_42023a33": {
+    "elem_id": "figure_42023a33",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**PRINCIPLES OF MANAGEMENT**",
+    "section": "**Functional Foremanship**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_42023a33.png"
+  },
+  "figure_687ac124": {
+    "elem_id": "figure_687ac124",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**PRINCIPLES OF MANAGEMENT**",
+    "section": "**Fayol's Principles of Management**",
+    "subsection": "**Henri Fayol**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_687ac124.png"
+  },
+  "table_2e802184": {
+    "elem_id": "table_2e802184",
+    "type": "table",
+    "page": 1,
+    "chapter": "**PRINCIPLES OF MANAGEMENT**",
+    "section": "**Fayol's Principles of Management**",
+    "subsection": "**Henri Fayol**",
+    "raw_content": "| Basis<br>Unity of Command |                                                                                                     | Unity of Direction                                                                       |  |\n|---------------------------|-----------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|--|\n| 1. Meaning                | One subordinate should<br>receive orders from and<br>should be responsible to<br>only one superior. | Each group of activities<br>having same objective must<br>have one head and one<br>plan. |  |\n| 2. Aim                    | It prevents dual<br>subordination.                                                                  | It prevents overlapping of<br>activities.                                                |  |\n| 3. Implications           | It affects an individual<br>employee.                                                               | It affects the entire<br>organisation.                                                   |  |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_42f754be": {
+    "elem_id": "figure_42f754be",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**PRINCIPLES OF MANAGEMENT**",
+    "section": "**Fayol's Principles of Management**",
+    "subsection": "**Henri Fayol**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_42f754be.png"
+  },
+  "figure_703c24ae": {
+    "elem_id": "figure_703c24ae",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**PRINCIPLES OF MANAGEMENT**",
+    "section": "**Fayol's Principles of Management**",
+    "subsection": "**Henri Fayol**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_703c24ae.png"
+  },
+  "table_fb63eb41": {
+    "elem_id": "table_fb63eb41",
+    "type": "table",
+    "page": 1,
+    "chapter": "**PRINCIPLES OF MANAGEMENT**",
+    "section": "**Fayol's Principles of Management**",
+    "subsection": "**Fayol: Then and Now**",
+    "raw_content": "|     | Name of Principle                                         | THEN                                                        | NOW                                                             |\n|-----|-----------------------------------------------------------|-------------------------------------------------------------|-----------------------------------------------------------------|\n| 1.  | Division of Work                                          | Specialisation in workers<br>Job design                     | Generalisation in workers'<br>Job design                        |\n| 2.  | Authority &<br>Responsibility                             | Managers are empowered                                      | Employees are<br>empowered                                      |\n| 3.  | Discipline                                                | Formalised Controls                                         | Informal, Peer pressure<br>controls                             |\n| 4.  | Unity of Command                                          | Subordinates report to only<br>one boss                     | Subordinates report to<br>multiple bosses                       |\n| 5.  | Unity of Direction                                        | Functions have only one<br>plan and one boss                | Functions have multiple<br>plans and multiple bosses            |\n| 6.  | Subordination of<br>individual interest<br>to common good | Employees are committed<br>to the organisation              | Organisation is committed<br>to the employees and vice<br>versa |\n| 7.  | Remuneration of<br>personnel                              | Reasonable Pay reward<br>system                             | Performance based reward<br>system                              |\n| 8.  | Centralisation                                            | Trickle down decision<br>making                             | Task relevant ad hoc<br>decision making                         |\n| 9.  | Scalar Chain                                              | Hierarchical, formalised<br>communication channel           | Less formalised, flatter<br>communication structure.            |\n| 10. | Order                                                     | Internal information system<br>for control purposes         | Internal information<br>system for coordination<br>purposes.    |\n| 11. | Equity                                                    | Commitment obtained<br>through kindness                     | Commitment obtained<br>through a sense of<br>ownership          |\n| 12. | Stability of tenure<br>of personnel                       | Train employees and<br>encourage them to remain             | On-going employee<br>training and development                   |\n| 13. | Initiative                                                | Managers conceive and<br>implement new ideas                | Workers conceive and<br>implement new ideas                     |\n| 14. | Espirit de corps                                          | Maintaining high morale<br>among employees is<br>imperative | Maintaining high morale<br>among employees is<br>desirable.     |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_3612bf16": {
+    "elem_id": "table_3612bf16",
+    "type": "table",
+    "page": 1,
+    "chapter": "**PRINCIPLES OF MANAGEMENT**",
+    "section": "**Fayol Versus Taylor — A Comparison**",
+    "subsection": null,
+    "raw_content": "| Sl. No. | Basis of difference | Henri Fayol                         | F. W. Taylor                                                                                                                      |\n|---------|---------------------|-------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------|\n| 1.      | Perspective         | Top level of<br>management          | Shop floor level of a<br>factory                                                                                                  |\n| 2.      | Unity of Command    | Staunch Proponent                   | Did not feel that<br>it is important as<br>under functional<br>foremanship a worker<br>received orders from<br>eight specialists. |\n| 3.      | Applicability       | Applicable<br>universally           | Applicable to<br>specialised situations                                                                                           |\n| 4.      | Basis of formation  | Personal experience                 | Observations and<br>experimentation                                                                                               |\n| 5.      | Focus               | Improving overall<br>administration | Increasing Productivity                                                                                                           |\n| 6.      | Personality         | Practitioner                        | Scientist                                                                                                                         |\n| 7.      | Expression          | General Theory of<br>Administration | Scientific Management                                                                                                             |",
+    "caption": null,
+    "file_path": null
+  }
+}
