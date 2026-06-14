@@ -531,7 +531,7 @@ class RAGEngine:
         context = build_cited_context(docs, profile.question_type)
 
         # Build the prompt: base ANSWER_PROMPT, with image preamble if needed
-        prompt_context = context[:12000]
+        prompt_context = context
         if image_data:
             prompt_context = IMAGE_PREAMBLE.format(image_data=image_data[:8000]) + "\n\n" + prompt_context
 
@@ -683,7 +683,7 @@ class RAGEngine:
         context = build_cited_context(docs, profile.question_type)
 
         prompt = SUMMARY_ANSWER_PROMPT.format(
-            context=context[:24000],  # much larger context window for summaries
+            context=context,
             question=question,
             format_instructions=format_instructions,
         )
@@ -827,7 +827,7 @@ class RAGEngine:
         context = build_cited_context(docs, profile.question_type)
 
         prompt = MCQ_GENERATION_PROMPT.format(
-            context=context[:24000],  # large context window to source good questions
+            context=context,
             question=question,
             format_instructions=format_instructions,
         )
@@ -933,7 +933,7 @@ class RAGEngine:
     ) -> dict[str, Any]:
         # Server-side context cap to control token usage
         if conversation_context and len(conversation_context) > 2000:
-            conversation_context = conversation_context[:2000]
+            conversation_context = conversation_context
 
         # Check response cache (only for standalone queries without conversation)
         cache_key = hashlib.md5(f"{question}:{image_data[:100]}".encode()).hexdigest()
@@ -1670,7 +1670,7 @@ class RAGEngine:
         context = build_cited_context(docs, profile.question_type)
 
         prompt = SUMMARY_ANSWER_PROMPT.format(
-            context=context[:24000],
+            context=context,
             question=question,
             format_instructions=format_instructions,
         )
@@ -1799,7 +1799,7 @@ class RAGEngine:
         profile, format_instructions = classify_and_format(classify_text)
         context = build_cited_context(docs, profile.question_type)
 
-        prompt_context = context[:12000]
+        prompt_context = context
         if image_data:
             prompt_context = IMAGE_PREAMBLE.format(image_data=image_data[:8000]) + "\n\n" + prompt_context
 
@@ -1877,7 +1877,7 @@ class RAGEngine:
         context = build_cited_context(docs, profile.question_type)
 
         prompt = MCQ_GENERATION_PROMPT.format(
-            context=context[:24000],
+            context=context,
             question=question,
             format_instructions=format_instructions,
         )
@@ -2006,7 +2006,7 @@ class RAGEngine:
 
         # Server-side context cap (same as answer_question)
         if conversation_context and len(conversation_context) > 2000:
-            conversation_context = conversation_context[:2000]
+            conversation_context = conversation_context
 
         # ── Route: follow-up vs. new retrieval (same as answer_question) ──
         if conversation_context and not image_data:

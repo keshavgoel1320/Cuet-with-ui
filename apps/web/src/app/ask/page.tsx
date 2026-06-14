@@ -49,8 +49,6 @@ export function renderMarkdown(md: string): string {
   if (!md) return '';
   let html = md;
 
-  html = html.replace(/([0-9a-zA-Z]+)\s*\*\s*([0-9a-zA-Z]+)/g, '$1 × $2');
-
   const mathBlocks: string[] = [];
   html = html.replace(/(\$\$|\\\[)([\s\S]*?)(\$\$|\\\])/g, (_match, _open, content: string) => {
     const idx = mathBlocks.length;
