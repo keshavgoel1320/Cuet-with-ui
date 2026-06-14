@@ -267,20 +267,16 @@ export default function ChapterDetailPage() {
             <div className={styles.chatArea}>
               {messages.length === 0 && !askLoading && (
                 <div className={styles.chatWelcome}>
-                  <div className={styles.chatWelcomeIcon}>🤖</div>
-                  <h3>Ask about this chapter</h3>
-                  <p>Ask any question about <strong>{chapterName}</strong> and get answers backed by NCERT textbook content.</p>
-                  <div className={styles.suggestions}>
-                    <button onClick={() => setQuery(`What are the key concepts in ${chapterName}?`)} className={styles.suggestion}>
-                      Key concepts
-                    </button>
-                    <button onClick={() => setQuery(`Explain the most important formulas in ${chapterName}`)} className={styles.suggestion}>
-                      Important formulas
-                    </button>
-                    <button onClick={() => setQuery(`What are common exam questions from ${chapterName}?`)} className={styles.suggestion}>
-                      Exam questions
-                    </button>
+                  <div className={styles.welcomeIconWrap}>
+                    <div className={styles.welcomeIconGlow} />
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className={styles.welcomeIconSvg}>
+                      <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                      <path d="M2 17l10 5 10-5" />
+                      <path d="M2 12l10 5 10-5" />
+                    </svg>
                   </div>
+                  <h2 className={styles.welcomeTitle}>Ask about this chapter</h2>
+                  <p className={styles.welcomeSubtitle}>Ask any question about <strong>{chapterName}</strong> and get answers backed by NCERT textbook content.</p>
                 </div>
               )}
 
@@ -307,45 +303,47 @@ export default function ChapterDetailPage() {
               <div ref={messagesEndRef} />
             </div>
 
-            <div className={styles.inputBar}>
-              <input
-                type="file"
-                ref={fileInputRef}
-                accept="image/*"
-                onChange={handleImageUpload}
-                style={{ display: 'none' }}
-                id="chapter-image-upload"
-              />
-              {imagePreview && (
-                <div className={styles.imagePreview}>
-                  <img src={imagePreview} alt="Upload preview" />
-                  <button onClick={removeImage} className={styles.removeImage} title="Remove image">✕</button>
-                </div>
-              )}
-              <button
-                onClick={() => fileInputRef.current?.click()}
-                className={styles.uploadBtn}
-                disabled={askLoading}
-                title="Upload an image"
-              >
-                📷
-              </button>
-              <textarea
-                value={query}
-                onChange={e => setQuery(e.target.value)}
-                onKeyDown={handleKeyDown}
-                placeholder={`Ask about ${chapterName}...`}
-                className={styles.textInput}
-                rows={1}
-                disabled={askLoading}
-              />
-              <button
-                onClick={handleAsk}
-                className={styles.sendBtn}
-                disabled={(!query.trim() && !imageData) || askLoading}
-              >
-                {askLoading ? '⏳' : '➤'}
-              </button>
+            <div className={styles.inputBarWrap}>
+              <div className={styles.inputBar}>
+                <input
+                  type="file"
+                  ref={fileInputRef}
+                  accept="image/*"
+                  onChange={handleImageUpload}
+                  style={{ display: 'none' }}
+                  id="chapter-image-upload"
+                />
+                {imagePreview && (
+                  <div className={styles.imagePreview}>
+                    <img src={imagePreview} alt="Upload preview" />
+                    <button onClick={removeImage} className={styles.removeImage} title="Remove image">✕</button>
+                  </div>
+                )}
+                <button
+                  onClick={() => fileInputRef.current?.click()}
+                  className={styles.uploadBtn}
+                  disabled={askLoading}
+                  title="Upload an image"
+                >
+                  📷
+                </button>
+                <textarea
+                  value={query}
+                  onChange={e => setQuery(e.target.value)}
+                  onKeyDown={handleKeyDown}
+                  placeholder={`Ask about ${chapterName}...`}
+                  className={styles.textInput}
+                  rows={1}
+                  disabled={askLoading}
+                />
+                <button
+                  onClick={handleAsk}
+                  className={styles.sendBtn}
+                  disabled={(!query.trim() && !imageData) || askLoading}
+                >
+                  {askLoading ? '⏳' : '➤'}
+                </button>
+              </div>
             </div>
           </motion.div>
         )}
