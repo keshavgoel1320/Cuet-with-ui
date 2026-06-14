@@ -1,0 +1,804 @@
+[
+  {
+    "chunk_id": "7f3f3c1d-b486-4789-adc3-b40f92db4d5a",
+    "text": "#### **LEARNING OBJECTIVES** *After studying this chapter, you will be able to :* - *explain the basic nature of a joint stock company as a form of business organisation and the various kinds of companies based on liability of their members;* - *describe the types of shares issued by a company;* - *explain the accounting treatment of shares issued at par, at premium and at discount including oversubsription;* - *outline the accounting for forfeiture of shares and reissue of forfeited shares under varying situations;* - *workout the amounts to be transferred to capital reserve when forfeited shares are reissued; and prepare share forfeited account ;* A company form of organisation is the third stage in the evolution of forms of organisation. Its capital is contributed by a large number of persons called shareholders who are the real owners of the company. But neither it is possible for all of them to participate in the management of the company nor considered desirable. Therefore, they elect a Board of Directors as their representative to manage the affairs of the company. In fact, all the affairs of the company are governed by the provisions of the Companies Act, 2013. A company means a company incorporated or registered under the Companies Act, 2013 or under any other earlier Companies Acts. According to Chief Justice Marshal, \"a company is a person, artificial, invisible, intangible and existing only in the eyes of law. Being a mere creation of law, it possesses only those properties which the charter of its creation confers upon it, either expressly or as incidental to its very existence\". A company usually raises its capital in the form of shares (called share capital) and debentures (debt capital.) This chapter deals with the accounting for share capital of companies.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": null,
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chapter introduces the concept of a joint stock company as a form of business organization, its legal nature, and how it raises capital through share capital. What is a joint stock company? Who are the owners of a company and how are its affairs managed? What is the legal definition of a company according to Chief Justice Marshal?"
+  },
+  {
+    "chunk_id": "32ec4f65-2be6-44c9-826a-88dfa0558643",
+    "text": "A company may be viewed as an association of person who contribute money or money's worth to a common inventory and use it for a common purpose. It is an artificial person having corporate legal entity distinct from its members (shareholders) and has a common seal used for its signature. Thus, it has certain special features which distinguish it from the other forms of organisation. These are as follows: - *Body Corporate:* A company is formed according to the provisions of Law enforced from time to time. Generally, in India, the companies are formed and registered under Companies Law except in the case of Banking and Insurance companies for which a separate Law is provided for. - *Separate Legal Entity:* A company has a separate legal entity which is distinct and separate from its members. It can hold and deal with any type of property. It can enter into contracts and even open a bank account in its own name. - *Limited Liability:* The liability of the members of the company is limited to the extent of unpaid amount of the shares held by them. In the case of the companies limited by guarantee, the liability of its members is limited to the extent of the guarantee given by them in the event of the company being wound up. - *Perpetual Succession:* The company being an artificial person created by law continues to exist irrespective of the changes in its membership. A company can be terminated only through law. The death or insanity or insolvency of any member of the company in no way affects the existence of the company. Members may come and go but the company continues. - *Common Seal:* The company being an artificial person, cannot sign its name by itself. Therefore, every company is required to have its own seal which acts as official signatures of the company. Any document which does not carry the common seal of the company is not binding on the company. - *Transferability of Shares:* The shares of a public limited company are freely transferable. The permission of the company or the consent of any member of the company is not necessary for the transfer of shares. But the Articles of the company can prescribe the manner in which the transfer of shares will be made. - *May Sue or be Sued:* A company being a legal person can enter into",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**1.1 Features of a Company**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk describes the special features of a company as a form of organization, including its body corporate status, separate legal entity, limited liability, perpetual succession, common seal, and transferability of shares. What is a company considered to be in terms of its members and purpose? What does it mean for a company to have a separate legal entity? How is the liability of members limited in a company?"
+  },
+  {
+    "chunk_id": "31834ba5-e91e-439b-a2e4-7fdb8db1e9d2",
+    "text": "the consent of any member of the company is not necessary for the transfer of shares. But the Articles of the company can prescribe the manner in which the transfer of shares will be made. - *May Sue or be Sued:* A company being a legal person can enter into contracts and can enforce the contractual rights against others. It can sue and be sued in its name if there is a breach of contract by the company.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**1.1 Features of a Company**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk explains that a company's articles can dictate the process for share transfers, and that a company, as a legal entity, has the capacity to sue and be sued. Is the consent of a company member required for the transfer of shares? What can the Articles of a company prescribe regarding the transfer of shares? In what capacity can a company sue or be sued?"
+  },
+  {
+    "chunk_id": "a9dce4fd-ae6c-4eae-850b-a35257932d3b",
+    "text": "Companies can be classified either on the basis of the liability of its members or on the basis of the number of members. On the basis of liability of its members the companies can be classified into the following three categories: (i) *Companies Limited by Shares:* In this case, the liability of its members is limited to the extent of the nominal value of shares held by them. If a member has paid the full amount of the shares, there is no liability on his part whatsoever may be for the debts of the company. He need not pay a single paise from his private property. However, if there is - any liability involved, it can be enforced during the existence of the company as well as during the winding up. - (ii) *Companies Limited by Guarantee:* In this case, the liability of its members is limited to the amount they undertake to contribute in the event of the company being wound up. Thus, the liability of the members will arise only in the event of its winding up. - (iii) *Unlimited Companies:* When there is no limit on the liability of its members, the company is called an unlimited company. When the company's property is not sufficient to pay off its debts, the private property of its members can be used for the purpose. In other words, the creditors can claim their dues from its members. Such companies are not found in India even though permitted by the Companies Act. On the basis of the number of members, companies can be divided into three categories as follows: - (i) *Public Company*: A public company means a company which (a) is not a private company; (b) is a company which is not a subsidiary of a private company. - (ii) *Private Company*: A private company is one which by its articles of association: - (a) Restricts the right to transfer its shares; - (b) A private company must have at least 2 persons, except in case of one person company; - (c) Limits the number of its members to 200 (excluding its employees); - (iii) *One Person Company (OPC)*: Sec. 2 (62) of the companies Act, 2013, defines OPC as a \"company which has only one person as a member\". Rule 3 of the Companies (Incorporation) Rules, 2014 provides that: - (a) Only a natural person being an Indian citizen",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**1.2 Kinds of Companies**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk classifies companies based on the liability of their members (limited by shares, limited by guarantee, unlimited) and the number of members (public, private, one-person company). What are the three categories of companies based on the liability of their members? How is the liability of members limited in a company limited by shares? What are the defining characteristics of a private company according to its articles of association?"
+  },
+  {
+    "chunk_id": "8167493b-1b33-4bab-a814-fbdc8ac95cc3",
+    "text": "(excluding its employees); - (iii) *One Person Company (OPC)*: Sec. 2 (62) of the companies Act, 2013, defines OPC as a \"company which has only one person as a member\". Rule 3 of the Companies (Incorporation) Rules, 2014 provides that: - (a) Only a natural person being an Indian citizen and resident in India can form one person company, - (b) It cannot carry out non-banking financial investment activities. - (c) Its paid up share capital is not more than Rs. 50 Lakhs - (d) Its average annual turnover of three years does not exceed Rs. 2 Crores. A company, being an artificial person, cannot generate its own capital which has necessarily to be collected from several persons. These persons are known as shareholders and the amount contributed by them is called share capital. Since the number of shareholders is very very large, a separate capital account cannot be opened for each one of them. Hence, innumerable streams of capital contribution merge their identities in a common capital account called as 'Share Capital Account'.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**1.2 Kinds of Companies**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This section defines a One Person Company (OPC) according to the Companies Act, 2013, outlining its formation requirements, restrictions, and the concept of share capital in companies. What is a One Person Company (OPC) as defined by the Companies Act, 2013? What are the eligibility criteria for forming a One Person Company (OPC)? What is the concept of 'Share Capital' in the context of a company?"
+  },
+  {
+    "chunk_id": "f05a6621-ca05-4659-abaa-21b269c2fe8f",
+    "text": "From accounting point of view the share capital of the company can be classified as follows: - *Authorised Capital:* Authorised capital is the amount of share capital which a company is authorised to issue by its Memorandum of Association. The company cannot raise more than the amount of capital as specified in the Memorandum of Association. It is also called Nominal or Registered capital. The authorised capital can be increased or decreased as per the procedure laid down in the Companies Act. It should be noted that the company need not issue the entire authorised capital for public subscription at a time. Depending upon its requirement, it may issue share capital but in any case, it should not be more than the amount of authorised capital. - *Issued Capital:* It is that part of the authorised capital which is actually issued to the public for subscription including the shares allotted to vendors and the signatories to the company's memorandum. The authorised capital which is not offered for public subscription is known as 'unissued capital'. Unissued capital may be offered for public subscription at a later date. - *Subscribed Capital:* It is that part of the issued capital which has been actually subscribed by the public. When the shares offered for public subscription are subscribed fully by the public the issued capital and subscribed capital would be the same. It may be noted that ultimately, the subscribed capital may be equal to or less than issued capital. In case the number of shares subscribed is less than what is offered, the company allots only the number of shares for which subscription has been received. In case it is higher than what is offered, the allotment will be equal to the offer. In other words, the fact of over subscription is not reflected in the books. - *Called up Capital:* It is that part of the subscribed capital which has been called up on the shares, i.e., what the company has asked the shareholders to pay. The company may decide to call the entire amount or part of the face value of the shares, For example, if the face value (also called nominal value) of a share allotted is Rs. 10 and the company has called up only Rs. 7 per share, in that scenario, the called up capital is Rs. 7 per share. The remaining Rs. 3 may be collected from",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**1.3 Share Capital of a Company**",
+    "section": null,
+    "subsection": "*1.3.1 Categories of Share Capital*",
+    "associated_elements": [
+      "figure_783edeb4"
+    ],
+    "enriched_text": "This chunk explains the different classifications of share capital from an accounting perspective: Authorised, Issued, Subscribed, and Called-up Capital. What is authorised capital and what are its other names? What is the difference between issued capital and unissued capital? What is called-up capital and how does it relate to the face value of a share?"
+  },
+  {
+    "chunk_id": "39d870e7-727d-4dad-b70c-913965f16443",
+    "text": "the shares, For example, if the face value (also called nominal value) of a share allotted is Rs. 10 and the company has called up only Rs. 7 per share, in that scenario, the called up capital is Rs. 7 per share. The remaining Rs. 3 may be collected from its shareholders as and when needed. - *Paid up Capital:* It is that portion of the called up capital which has been actually received from the shareholders. When the shareholders have paid all the called amount, the called up capital is the same to the paid up capital. If any of the shareholders has not paid amount on calls, such an amount may be called as 'calls in arrears'. Therefore, paid up capital is equal to the called-up capital minus call in arrears. - *Uncalled Capital:* That portion of the subscribed capital which has not yet been called up. As stated earlier, the company may collect this amount any time when it needs further funds. • *Reserve Capital:* A company may reserve a portion of its uncalled capital to be called only in the event of winding up of the company. Such uncalled amount is called 'Reserve Capital' of the company. It is available only for the creditors on winding up of the company. **Exhibit. 1.1 :** *Categories of Share Capital* Let us take the following example and show how the share capital will be shown in the balance sheet. Sunrise Company Ltd., New Delhi, has registered its capital as Rs. 40,00,000, divided into 4,00,000 shares of Rs. 10 each. The company offered to the public for subscription of 2,00,000 shares of Rs. 10 each, to be received as Rs. 2 on application, Rs.3 on allotment, Rs.3 on first call and the balance on final call. The company received applications for 2,50,000 shares. The company finalised the allotment of 2,00,000 shares and rejected applications for 50,000 shares. The company did not make the final call. The company received all the amount except on 2,000 shares where call money has not been received. The above amounts will be shown in the Notes to Accounts of the balance sheet of Sunrise Company Ltd. as follows:",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**1.3 Share Capital of a Company**",
+    "section": null,
+    "subsection": "*1.3.1 Categories of Share Capital*",
+    "associated_elements": [
+      "figure_783edeb4"
+    ],
+    "enriched_text": "This chunk explains different types of share capital including called-up, paid-up, uncalled, and reserve capital, and illustrates their presentation in a company's balance sheet with an example. What is the difference between called-up capital and paid-up capital? What is uncalled capital and when can a company collect it? How is reserve capital defined and for what purpose is it reserved?"
+  },
+  {
+    "chunk_id": "5b0359dc-9293-4c7c-8c71-5a244edb009e",
+    "text": "Shares, refer to the units into which the total share capital of a company is divided. Thus, a share is a fractional part of the share capital and forms the basis of ownership interest in a company. The persons who contribute money through shares are called shareholders. The amount of authorised capital, together with the number of shares in which it is divided, is stated in the Memorandum of Association but the classes of shares in which the company's capital is to be divided, along with their respective rights and obligations, are prescribed by the Articles of Association of the company. As per The Companies Act, a company can issue two types of shares (1) preference shares, and (2) equity shares (also called ordinary shares).",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**1.3 Share Capital of a Company**",
+    "section": "**Notes to Accounts**",
+    "subsection": "**1.4 Nature and Classes of Shares**",
+    "associated_elements": [],
+    "enriched_text": "This chunk defines shares as units of share capital, explains shareholders, and introduces the two main types of shares: preference and equity shares, as outlined in the Memorandum and Articles of Association. What is a share in the context of a company's capital? Who are shareholders and what do they do? What are the two types of shares a company can issue according to The Companies Act?"
+  },
+  {
+    "chunk_id": "1cd3915d-6535-4785-abb4-bc7591b81e8e",
+    "text": "According to Section 43 of The Companies Act, 2013, a preference share is one, which fulfils the following conditions : - (a) That it carries a preferential right to dividend to be paid either as a fixed amount payable to preference shareholders or an amount calculated by a fixed rate of the nominal value of each share before any dividend is paid to the equity shareholders. - (b) That with respect to capital it carries or will carry, on the winding up of the company, the preferential right to the repayment of capital before anything is paid to equity shareholders. However, notwithstanding the above two conditions, a holder of the preference share may have a right to participate fully or to a limited extent in the surpluses of the company as specified in the Memorandum or Articles of the company. Thus, the preference shares can be participating and nonparticipating. Similarly, these shares can be cumulative or non-cumulative, and redeemable or irredeemable.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**1.3 Share Capital of a Company**",
+    "section": "*1.4.1 Preference Shares*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This section defines preference shares according to Section 43 of The Companies Act, 2013, outlining their preferential rights to dividends and capital repayment, and introduces the concepts of participating/non-participating and cumulative/non-cumulative, redeemable/irredeemable preference shares. What are the two main conditions that a share must meet to be classified as a preference share under Section 43 of The Companies Act, 2013? What preferential right do preference shareholders have regarding dividends? What preferential right do preference shareholders have concerning capital repayment during the winding up of a company?"
+  },
+  {
+    "chunk_id": "b233edc8-e903-46d3-8815-139a289a3ab6",
+    "text": "According to Section 43 of The Companies Act, 2013, an equity share is a share which is not a preference share. In other words, shares which do not enjoy any preferential right in the payment of dividend or repayment of capital, are termed as equity/ordinary shares. The equity shareholders are entitled to share the distributable profits of the company after satisfying the dividend rights of the preference share holders. The dividend on equity shares is not fixed and it may vary from year to year depending upon the amount of profits available for distribution. The equity share capital may be (i) with voting rights; or (ii) with differential rights as to voting, dividend or otherwise in accordance with such rules and subject to such conditions as may be prescribed in the Articles of Association of the company. #### **Test your Understanding – I** State which of the following statements are true : - (a) A company is an artificial person. - (b) Shareholders of a company are liable for the acts of the company. - (c) Every member of a company is entitled to take part in its management. - (d) Company's shares are generally transferable. - (e) Share application account is a personal account. - (f) The director of a company must be a shareholder. - (g) Paid up capital can exceed called up capital. - (h) Capital reserves are created from capital profits. - (i) At the time of issue of shares, the maximum rate of securities premium is 10%. - (j) The part of capital which is called up only on winding up is called reserve capital.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**1.3 Share Capital of a Company**",
+    "section": "*1.4.2 Equity Shares*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This section defines equity shares as those without preferential rights in dividend or capital repayment, outlines their entitlement to distributable profits after preference shareholders, notes that their dividend is variable, and describes equity share capital as either having voting rights or differential rights. What is an equity share according to Section 43 of The Companies Act, 2013? What rights do equity shareholders have regarding the company's profits? What are the two ways equity share capital can be structured in terms of rights?"
+  },
+  {
+    "chunk_id": "a1523467-e9a6-482c-a277-59c9dc0b9adc",
+    "text": "A salient characteristic of the capital of a company is that the amount on its shares can be gradually collected in easy instalments spread over a period of time depending upon its growing financial requirement. The first instalment is collected along with application and is thus, known as application money, the second on allotment (termed as allotment money), and the remaining instalments are termed as first call, second call and so on. The word final is suffixed to the last instalment. However, this in no way which prevents a company from calling the full amount on shares right at the time of application. The important steps in the procedure of share issue are : - *Issue of Prospectus:* The company first issues the prospectus to the public. Prospectus is an invitation to the public that a new company has come into existence and it needs funds for doing business. It contains complete information about the company and the manner in which the money is to be collected from the prospective investors. - *Receipt of Applications:* When prospectus is issued to the public, prospective investors intending to subscribe the share capital of the company would make an application along with the application money and deposit the same with a scheduled bank as specified in the prospectus. The company has to get minimum subscription within 120 days from the date of the issue of the prospectus. If the company fails to receive the same within the said period, the company cannot proceed for the allotment of shares and application money should be returned within 130 days of the date of issue of prospectus. • *Allotment of Shares:* If minimum subscription has been received, the company may proceed for the allotment of shares after fulfilling certain other legal formalities. Letters of allotment are sent to those whom the shares have been alloted, and letters of regret to those to whom no allotment has been made. When allotment is made, it results in a valid contract between the company and the applicants who now became the shareholders of the company.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**1.5 Issue of Shares**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk explains the process of issuing shares by a company, including the collection of share capital in installments, the issue of a prospectus, the receipt of applications, and the allotment of shares. What are the different installments into which share capital can be collected? What is the purpose of issuing a prospectus? What happens if a company does not receive the minimum subscription within 120 days of issuing the prospectus?"
+  },
+  {
+    "chunk_id": "27297cb3-36db-444c-b08c-f483d8107c2c",
+    "text": "The minimum amount that, in the opinion of directors, must be raised to meet the needs of business operations of the company relating to: - the price of any property purchased, or to be purchased, which has to be met wholly or partly out of the proceeds of issue; - preliminary expenses payable by the company and any commission payable in connection with the issue of shares; - the repayment of any money borrowed by the company for the above two matters; - working capital; and - any other expenditure required for the usual conduct of business operations. It is to be noted that 'minimum subscription' of capital cannot be less than 90% of the issued amount according to SEBI (Disclosure and Investor Protection) Guidelines, 2000 [6.3.8.1 and 6.3.8.2]. If this condition is not satisfied, the company shall forthwith refund the entire subscription amount received. If a delay occurs beyond 8 days from the date of closure of subscription list, the company shall be liable to pay the amount with interest at the rate of 15% [Section 73(2)]. Shares of a company are issued either at par or at a premium. Shares are to be issued at *par* when their issue price is exactly equal to their nominal value according to the terms and conditions of issue. When the shares of a company are issued more than its nominal value (face value), the excess amount is called premium. Irrespective of the fact that shares are issued at par or at a premium, the share capital of a company as stated earlier, may be collected in instalments payable at different stages. *On application :* The amount of money paid with various instalment represents the contribution to share capital and should ultimately be credited to share capital. However, for the sake of convenience, initially individual accounts are opened for each instalment. All money received along with application is deposited with a scheduled bank in a separate account opened for the purpose. The journal entry is as follows: *On allotment :* When minimum subscription has been received and certain legal formalities on the allotment of shares have been duly compiled with, the directors of the company proceed to make the allotment of shares. The allotment of shares implies a contract between the company and the applicants who now become the allottees and assume the status of shareholders or members.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**1.5 Issue of Shares**",
+    "section": null,
+    "subsection": "**Minimum Subscription**",
+    "associated_elements": [
+      "table_88ef80d2"
+    ],
+    "enriched_text": "This chunk explains the concept of minimum subscription for company shares, including its legal requirements and implications, and also touches upon the issuance of shares at par or premium, and the initial stages of share capital collection like application and allotment. What is considered the minimum subscription amount for a company's business operations? What are the consequences if a company fails to meet the minimum subscription requirement? What is the difference between issuing shares at par and at a premium?"
+  },
+  {
+    "chunk_id": "8da1893c-bcff-4b5d-9083-630a140f2e71",
+    "text": "- It is customary to ask for some amount called \"Allotment Money\" from the allottees on the shares allotted to them as soon as the allotment is made. - With the acceptance to the offer made by the applicants, the amount of application money received has to be transferred to share capital account as it has formally become the part of the same. - The money received on rejected applications should be fully returned to the applicant within period prescribed by law/SEBI. - In case lesser number of shares have to be allotted, than those applied for the excess application money must be adjusted towards the amount due on allotment from the allottees. - The effect of the later two steps is to close the share application account which is only a temporary account for share capital transactions. The journal entries with regard to allotment of shares are as follows: 1. *For Transfer of Application Money* Share Application A/c Dr. To Share Capital A/c (Application money on \\_\\_\\_\\_\\_ Shares allotted/ transferred to Share Capital) 2. *For Money Refunded on Rejected Application* Share Application A/c Dr. > To Bank A/c (Application money returned on rejected application for \\_\\_\\_shares) 3. *For Amount Due on Allotment* Share Allotment A/c Dr. To Share Capital A/c 4. *For Adjustment of Excess Application Money* Share Application A/c Dr. To Share Allotment A/c (Application Money on \\_\\_Shares @ Rs\\_\\_per shares adjusted to the amount due on allotment). 5. *For Receipt of Allotment Money* Bank A/c Dr. To Share Allotment A/c (Allotment money received on \\_\\_\\_Shares @ Rs. — per share Combined Account) Note:- The journal entries (2) and (4) can also be combined as follows: Share Application A/c To Share Allotment A/c To Bank A/c (Excess application money adjusted to share allotment and balance refunded) Sometimes *a combined account* for share application and share allotment called 'Share Application and Allotment Account' is opened in the books of a company. The combined account is based on the reasoning that allotment without application is impossible while application without allotment is meaningless. These two stages of share capital are closely inter-related. When a combined account is maintained, journal entries are recorded in the following manner: #### **Applications Supported by Blocked Amount (ASBA)** Initial Public Offers and Rights Issues etc. of securities (Shares, Debentures or Other Financial Instruments) may be subscribed by paying Application Money by a banking instrument (Cheque, Pay",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**1.5 Issue of Shares**",
+    "section": null,
+    "subsection": "**Allotment of Shares (Implications from accounting point of view)**",
+    "associated_elements": [
+      "table_b0f425bb"
+    ],
+    "enriched_text": "This chunk details the accounting treatment for share allotment, including the transfer of application money, refunds for rejected applications, adjustment of excess application money, and the receipt of allotment money, along with journal entries and the concept of a combined share application and allotment account. What is allotment money and when is it asked for? What happens to the application money received when an offer is accepted? How is excess application money handled when fewer shares are allotted than applied for?"
+  },
+  {
+    "chunk_id": "1d12c9a8-efac-46e5-bbee-adca7d9c4276",
+    "text": "inter-related. When a combined account is maintained, journal entries are recorded in the following manner: #### **Applications Supported by Blocked Amount (ASBA)** Initial Public Offers and Rights Issues etc. of securities (Shares, Debentures or Other Financial Instruments) may be subscribed by paying Application Money by a banking instrument (Cheque, Pay order / Draft, Debit to Bank Account or through Applications Supported Blocked Amount (ASBA). ASBA is one of the methods for payment of Application Money. ASBA is a process developed by Securities and Exchange Board of India (SEBI)to apply for subscribing to IPOs and Rights Issue etc. of securities. Under the method, the applicant authorises the bank to block the bank account for the application money, for subscribing the issue. The Bank debits the applicant's account with application money only if he / she is allotted securities (Shares / Debentures etc.) for the amount payable on allotted securities. In case, securities are not allotted, the bank removes the block (lien) on the amount. Under ASBA based applications, Application Amount payable on the securities applied is blocked by the bank i.e., it marks a lien on amount payable as Application Money on Securities applied. After the company has allotted securities, bank debits the applicant's bank account by the amount payable on allotted securities and remove the lien on the balance amount. *On Calls :* Calls play a vital role in making shares fully paid-up and for realising the full amount of shares from the shareholders. In the event of shares not being fully called up till the completion of allotment, the directors have the authority to ask for the remaining amount on shares as and when they decide about the same. It is also possible that the timing of the payment of calls by the shareholders is determined at the time of share issue itself and given in the prospectus. Two points are important regarding the calls on shares. First, the amount on any call should not exceed 25% of the face value of shares. Second, there must be an interval of at least one month between the making of two calls unless otherwise provided by the articles of association of the company. When a call is made and the amount of the same is received, the journal entries are as given below: 1. *For Call Amount Due* Share Call A/c Dr. To Share Capital A/c (Call money due on \\_\\_\\_Shares",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**1.5 Issue of Shares**",
+    "section": null,
+    "subsection": "**Allotment of Shares (Implications from accounting point of view)**",
+    "associated_elements": [
+      "table_b0f425bb"
+    ],
+    "enriched_text": "This chunk explains the Applications Supported by Blocked Amount (ASBA) method for subscribing to securities and details the process and journal entries for calls on shares. What is Applications Supported by Blocked Amount (ASBA)? What are the two important points regarding calls on shares? What is the journal entry for recording the call amount due?"
+  },
+  {
+    "chunk_id": "696139ce-9013-40bb-9c89-93add3cba2c0",
+    "text": "calls unless otherwise provided by the articles of association of the company. When a call is made and the amount of the same is received, the journal entries are as given below: 1. *For Call Amount Due* Share Call A/c Dr. To Share Capital A/c (Call money due on \\_\\_\\_Shares @ Rs. \\_\\_\\_\\_ per share) 2. *For Receipt of Call Amount* Bank A/c Dr. To Share Call A/c (Call money received) The word/words First, Second, or Third must be added between the words \"Share\" and 'Call' in the Share Call account depending upon the identity of the call made. For example, in case of first call it will be termed as 'Share First Call Account', in case of second call it will be 'Share Second Call Account' and so on. Another point to be noted is that the words 'and Final' will also be added to the last call, say, if second call is the last call it will be termed as 'Second and Final Call' and if it is the third call which is the last call, it will be termed as 'Third and Final Call'. It is also possible that the whole balance after allotment may be collected in one call only. In that case the first call itself, shall be termed as the 'First and Final Call'. The following points should be kept in mind while issuing the share capital for public subscription : - 1. The application money should be at least 5% of the face value of the share. - 2. Calls are to be made as per the provisions of the articles of association. - 3. Where there is no articles of association of its own, the following provisions of Table A will apply: - (a) A period of one month must elapse between two calls; - (b) The amount of call should not exceed 25% of the face value of the share; - (c) A minimum of 14 days' notice is given to the shareholders to pay the amount; and - (d) Calls must be made on a uniform basis on all shares within the same class. - *4.* The procedure for accounting for the issue of both equity and preference shares is the same. To differentiate between the two the words 'Equity' and 'Preference' is prefixed to each and every instalment. Mona Earth Mover Limited decided to issue 12,000 shares of Rs.100",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**1.5 Issue of Shares**",
+    "section": null,
+    "subsection": "**Allotment of Shares (Implications from accounting point of view)**",
+    "associated_elements": [
+      "table_b0f425bb"
+    ],
+    "enriched_text": "This chunk details the journal entries for share calls, the naming conventions for different calls (first, second, final), and key points to consider when issuing share capital for public subscription, including regulations from Table A for companies without their own articles of association. What are the journal entries for recording a share call when the amount is due and when it is received? How are share call accounts named to indicate the specific call being made (e.g., first call, second call)? What are the key provisions of Table A regarding the making of share calls if a company does not have its own articles of association?"
+  },
+  {
+    "chunk_id": "c9f2bb9f-fda3-4a64-a28f-f9f1eea9a02c",
+    "text": "within the same class. - *4.* The procedure for accounting for the issue of both equity and preference shares is the same. To differentiate between the two the words 'Equity' and 'Preference' is prefixed to each and every instalment. Mona Earth Mover Limited decided to issue 12,000 shares of Rs.100 each payable at Rs.30 on application, Rs.40 on allotment, Rs.20 on first call and balance on second and final call. Applications were received for 13,000 shares. The directors decided to reject application of 1,000 shares and their application money being refunded in full. The allotment money was duly received on all the shares, and all sums due on calls are received except on 100 shares. Record the transactions in the books of Mona Earth Movers Limited Eastern Company Limited issued 40,000 shares of Rs. 10 each to the public for the subscription out of its share capital, payable as Rs. 4 on application, Rs. 3 on allotment and the balance on Ist and final call. Applications were received for 40,000 shares. The company made the allotment to the applicants in full. All the amounts due on allotment and first and final call were duly received. Give the journal entries in the books of the company.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**1.5 Issue of Shares**",
+    "section": null,
+    "subsection": "**Allotment of Shares (Implications from accounting point of view)**",
+    "associated_elements": [
+      "table_b0f425bb"
+    ],
+    "enriched_text": "This chunk explains how to account for the issue of equity and preference shares, differentiating them by prefixing 'Equity' or 'Preference' to installments, and provides two examples of journal entries for share issuance with oversubscription and calls. How are equity and preference shares differentiated in accounting when issued in installments? What are the journal entries for issuing shares when applications exceed the number of shares offered, and some application money is refunded? What are the journal entries for issuing shares when applications are received in full, and all amounts due on allotment and calls are received?"
+  },
+  {
+    "chunk_id": "0bd99120-3df3-4cce-95aa-c2e37915442d",
+    "text": "1. On April 01, 2019, a limited company was incorporated with an authorised capital of Rs. 40,000 divided into shares of Rs. 10 each. It offered to the public for subscription of 3,000 shares payable as follows: The shares were fully subscribed for by the public and application money duly received on April 15, 2019. The directors made the allotment on May 1, 2015. How will you record the share capital transactions in the books of a company if the amounts due have been duly received, and the company maintains the combined account for application and allotment. 2. Harsha Ltd., was registered with authorised capital of Rs. 25,00,000 divided into 2,50,000 Equity Shares of Rs. 10 each. Promoters of the company had undertaken to subscribe 25,000 Equity Shares of Rs. 10 each once the company was incorporated. The amount was paid by the subscribers and received by the company. The company later issued at par 2,00,000 shares to public for subscription. It received applications for 1,80.000 Equity Shares both through ASBA and physical mode. Shares were allotted to all the applicants. Determine the Authorised Share Capital, Issued Share Capital and Subscribed Share Capital of the Harsha Ltd.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Books of Mona Earth Mover Limited Journal**",
+    "section": "**Books of Eastern Company Limited Journal**",
+    "subsection": "*Do it Yourself*",
+    "associated_elements": [
+      "table_32f8a71e"
+    ],
+    "enriched_text": "This chunk covers the accounting treatment of share capital transactions for a limited company, including recording share subscriptions, allotments, and determining authorized, issued, and subscribed share capital. How are share capital transactions recorded in the books of a company when shares are fully subscribed and application money is received? What is the procedure for recording share allotment when application money has been duly received? How do you determine the Authorised Share Capital, Issued Share Capital, and Subscribed Share Capital for a company like Harsha Ltd.?"
+  },
+  {
+    "chunk_id": "8cb4e3ab-4b45-4bec-90c8-59d30a29dbaa",
+    "text": "It may happen that shareholders do not pay the call amount on due date. When any shareholder fails to pay the amount due on allotment or on any of the calls, such amount is known as 'Calls in Arrears'/'Unpaid Calls'. Calls in Arrears represent the debit balance of all the calls account. Such amount shall appear as 'Note to Accounts (Refer Chapter 3). However, where a company maintains 'Calls in Arrears' Account, it needs to pass the following additional journal entry: Calls in Arrears A/c Dr. To Share First Call Account A/c To Share Second and Final Call Account A/c (Calls in arrears brought into account) The Articles of Association of a company may empower the directors to charge interest at a stipulated rate on calls in arrears. If the articles are silent in this regard, the rule contained in Table F shall be applicable which states that the interest at a rate not exceeding 10% p.a. shall have to be paid on all unpaid amounts on shares for the period intervening between the day fixed for payment and the time of actual payment thereof. On receipt of the call amount together with interest, the amount of interest shall be credited to interest account while call money shall be credited to the respective call account or to calls in arrears account. When the shareholder makes the payment of calls in arrears together with interest, the entry will be as follows: Bank A/c Dr. To Calls in Arrears A/c To Interest on Calls in Arrears A/c (Calls in arrears received with interest) *Note:* If nothing is specified, there is no need to take the interest on calls in arrears account and record the above entry",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Books of Mona Earth Mover Limited Journal**",
+    "section": "**Books of Eastern Company Limited Journal**",
+    "subsection": "*1.6.1 Calls in Arrears*",
+    "associated_elements": [],
+    "enriched_text": "This chunk explains the concept of 'Calls in Arrears' in company accounting, including journal entries for recording unpaid calls and interest, and the procedures for receiving such payments. What is meant by 'Calls in Arrears'? What journal entry is passed when a shareholder fails to pay the call amount on the due date? What is the maximum rate of interest a company can charge on calls in arrears if its Articles of Association are silent on the matter?"
+  },
+  {
+    "chunk_id": "f907f510-538f-4def-91c1-9448d48b983d",
+    "text": "Cronic Limited issued 10,000 equity shares of Rs. 10 each payable at Rs. 2.50 on application, Rs. 3 on allotment, Rs. 2 on first call, and the balance of Rs. 2.50 on second and final call. All the shares were fully subscribed and paid except of a shareholder having 100 shares who could not pay for second and final call. Give journal entries to record these transactions.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Books of Mona Earth Mover Limited Journal**",
+    "section": "*Illustration 3*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk covers the journal entries for the issuance of equity shares with calls in arrears. What are the journal entries to record the application money received for Cronic Limited's shares? How are the allotment and call money entries recorded when shares are fully subscribed except for a default on the final call? What is the journal entry for the calls in arrears account when a shareholder fails to pay the final call?"
+  },
+  {
+    "chunk_id": "087bda9d-da24-4e51-9665-16d35fd80c91",
+    "text": "Sometimes shareholders pay a part or the whole of the amount of the calls not yet made. The amount so received from the shareholders is known as \"Calls in Advance\". The amount received in advance is a liability of the company and should be credited to 'Call in Advance Account.\" The amount received will be adjusted towards the payment of calls as and when they becomes due. Table F of the Companies Act provides for the payment of interest on calls in advance at a rate not exceeding 12% per annum. The following journal entry is recorded for the amount of calls received in advance. Bank A/c Dr. To Calls in Advance A/c (Amount received on call in advance) On the due date of the calls, the amount of 'Calls in Advance' is adjusted by the following entry : Calls in Advance A/c Dr. To Particular Call A/c (Calls in advance adjusted with the call money due) The balance in 'Calls in Advance' account is shown as a separate item under the title *Equity and Liabilities* in the company's balance sheet under the head *'current liabilities'*, as sub-head *'others current liabilities'.* It is not added to the amount of paid-up capital. As 'Calls in Advance' is a liability of the company, it is under obligation, if provided by the Articles, to pay interest on such amount from the date of its receipt up to the date when appropriate call is due for payment. A stipulation is generally made in the Articles regarding the rate at which interest is payable. However, if Articles are silent on this account, Table F is applicable which provides for interest on calls in advance at a rate not exceeding 12% per annum. The accounting treatment of interest on Calls in Advance is as follows: 1. *For Payment of Interest* Interest on Calls in Advance A/c Dr. To Bank A/c (Interest paid on Calls in Advance) OR 2.*(a) For Interest due* Interest on Calls in Advance A/c Dr. To Sundry Shareholder's A/c (Interest paid on Calls in Advance) 2.*(b) For Interest Paid* Sundry Shareholder's A/c Dr. To Bank A/c Konica Limited registered with an authorised equity capital of Rs. 2,00,000 divided into 2,000 shares of Rs. 100 each, issued for subscription of 1,000 shares payable at Rs. 25 per share on application, Rs. 30 per share on allotment, Rs. 20 per share on first call and",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Books of Cronic Limited Journal**",
+    "section": null,
+    "subsection": "*1.6.2 Calls in Advance*",
+    "associated_elements": [],
+    "enriched_text": "This section explains the concept of Calls in Advance, its accounting treatment, disclosure in the balance sheet, and the provision for interest on such amounts as per the Companies Act. What is meant by 'Calls in Advance' in the context of company finance? How is 'Calls in Advance' presented in a company's balance sheet? What is the maximum rate of interest payable on calls in advance according to Table F of the Companies Act?"
+  },
+  {
+    "chunk_id": "4f051080-bc8f-4297-819c-782db589fd01",
+    "text": "To Bank A/c Konica Limited registered with an authorised equity capital of Rs. 2,00,000 divided into 2,000 shares of Rs. 100 each, issued for subscription of 1,000 shares payable at Rs. 25 per share on application, Rs. 30 per share on allotment, Rs. 20 per share on first call and the balance as and when required. Application money on 1,000 shares was duly received and allotment was made to them. The allotment amount was received in full, but when the first call was made, one shareholder failed to pay the amount on 100 shares held by him and another shareholder with 50 shares, paid the entire amount on his shares. The company did not make any other call. Give the necessary journal entries in the books of the company to record these share capital transactions.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Books of Cronic Limited Journal**",
+    "section": null,
+    "subsection": "*1.6.2 Calls in Advance*",
+    "associated_elements": [],
+    "enriched_text": "This chunk details the journal entries required for share capital transactions, including application, allotment, calls, and handling of calls in arrears and calls in advance. What are the journal entries for receiving application money for shares? How are allotment and first call amounts recorded in the journal when received in full? What are the journal entries for a shareholder failing to pay the first call (calls in arrears) and another shareholder paying the entire amount in advance (calls in advance)?"
+  },
+  {
+    "chunk_id": "0f5567d5-1b4d-45b0-be41-b70a3091a356",
+    "text": "In practice the entries for the amount received are recorded in the cash book and not in the journal (See Illustration 5). Unique Pictures Limited was registered with an authorised capital of Rs. 5,00,000 divided into 20,000, 5% preference shares of Rs. 10 each and 30,000 equity shares of Rs. 10 each. The company issued 10,000 preference and 15,000 equity shares for public subscription. Calls on shares were made as under All these shares were fully subscribed. All the dues were received except the second and final call on 100 equity shares and on 200 preference shares. Record these transactions in the journal. You are also required to prepare the cash book and balance sheet.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Books of Cronic Limited Journal**",
+    "section": "Books of Konica Limited Journal",
+    "subsection": null,
+    "associated_elements": [
+      "table_84f2e5f2",
+      "table_8383722f"
+    ],
+    "enriched_text": "This chunk explains that cash receipts are recorded in the cash book, not the journal, and provides an example of a company issuing shares, detailing the authorized and issued capital, calls made, and amounts received, requiring journal entries, a cash book, and a balance sheet. Where are entries for the amount received typically recorded in accounting practice? What is the authorized capital of Unique Pictures Limited and how is it divided? What was the total number of preference and equity shares issued by Unique Pictures Limited for public subscription?"
+  },
+  {
+    "chunk_id": "ebe3c83a-6425-46c5-bd26-b26699cdecf5",
+    "text": "Rohit & Company issued 30,000 shares of Rs.10 each payable Rs.3 on application, Rs.3 on allotment and Rs.2 on first call after two months. All money due on allotment was received, but when the first call was made a shareholder having 400 shares did not pay the first call and a shareholder of 300 shares paid the money for the second and final call of Rs.2 which had not been made as yet. Give the necessary journal entries in the books of the company.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Balance Sheet of unique pictures as at . . . . .**",
+    "section": null,
+    "subsection": "*Illustration 6*",
+    "associated_elements": [],
+    "enriched_text": "This chunk covers the necessary journal entries for issuing shares with different payment stages, including handling non-payment of calls and advance payments. What are the journal entries for receiving application money when shares are issued? How are journal entries recorded when allotment money is received, including cases of non-payment? What are the journal entries for calls on shares, including advance payments and non-payments?"
+  },
+  {
+    "chunk_id": "e7aa8521-eeda-4061-b461-c67237089529",
+    "text": "#### **Do it Yourself** - 1. A company issued 20,000 equity shares of Rs.10 each payable Rs.3 on application, Rs.3 on allotment, Rs.2 on first call and Rs.2 on second and the final call. The allotment money was payable on or before May 01, 2015; first call money on or before August Ist, 2015; and the second and final call on or before October Ist, 2015; 'X', whom 1,000 shares were allotted, did not pay the allotment and call money; 'Y', an allottee of 600 shares, did not pay the two calls; and 'Z', whom 400 shares were allotted, did not pay the final call. Pass journal entries and prepare the balance sheet of the company. - 2. Alfa Company Ltd. issued 10,000 shares of Rs.10 each for cash payable Rs.3 on application, Rs.2 on allotment and the balance in two equal instalments. The allotment money was payable on or before March 31, 2015; the first call money on or before 30 June, 2015; and the final call money on or before August, 31. 2015. Mr. 'A', to whom 600 shares were allotted, paid the entire remaining face value of shares allotted to him on allotment. Record journal entries in company's books and also exhibit the share capital in the balance sheet on the date.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Balance Sheet of unique pictures as at . . . . .**",
+    "section": "**Books of Rohit & Company Journal**",
+    "subsection": "*Alternatively*",
+    "associated_elements": [
+      "table_bcda5d8c"
+    ],
+    "enriched_text": "This section provides two practical problems for students to solve, involving journal entries and balance sheet preparation for companies issuing equity shares with various payment schedules and instances of non-payment or advance payment of call money. What are the journal entries required for the issuance of 20,000 equity shares with specified payment terms and defaults by shareholders X, Y, and Z? How would the balance sheet of the company be prepared after accounting for the share issuance and defaults in the first problem? What journal entries are needed for Alfa Company Ltd. issuing 10,000 shares with a specific payment schedule and an instance of advance payment by Mr. A, and how would the share capital be presented in the balance sheet?"
+  },
+  {
+    "chunk_id": "d06f28d6-b193-47a7-8996-7dd302a6b2e4",
+    "text": "There are instances when applications for more shares of a company are received than the number offered to the public for subscription. This usually happens in respect of shares issue of well-managed and financially strong companies and is said to be a case of 'Over Subscription'. In such a condition, three alternatives are available to the directors to deal with the situation: (1) they can accept some applications in full and totally reject the others; (2) they can make a pro-rata allotment to all; and (3) they can adopt a combination of the above two alternatives which happens to be the most common course adopted in practice. The problem of over subscription is resolved with the allotment of shares. Therefore, from the accounting point of view, it is better to place the situation of over subscription within the total frame of application and allotment, i.e. receipt of application amount, amount due on allotment and its receipt from the shareholders, and the same has been observed in the pattern of entries. *First Alternative :* When the directors decide to fully accept some applications and totally reject the others, the application money received on rejected applications is fully refunded. For example, a company invited applications for 20,000 shares and received the applications for 25,000 shares. The directors rejected the applications for 5,000 shares which are in excess of the required number and refunded their application money in full. In this case, the journal entries on application and allotment will be as follows : The journal entries on application and allotment according to this alternative are as follows: 1 Bank A/c Dr. To Share Application A/c (Money received on application for 25,000 shares @ Rs. \\_ per share) 2 Share Application A/c Dr. To Share Capital A/c To Bank A/c (Transfer of application for money 20,000 for shares allotted and money refunded on applications for 5,000 shares rejected) 3 Share Allotment A/c Dr. To Share Capital A/c (Amount due on the allotment of 20,000 shares @ Rs. \\_ per share) 4 Bank A/c Dr. To Share Allotment A/c (Allotment money received) *Second Alternative :* When the directors opt to make a proportionate allotment to all applicants (called 'pro-rata' allotment), the excess application money received is normally adjusted towards the amount due on allotment. In case, the excess application money received is more than the amount due on allotment of shares, such excess amount",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Balance Sheet of unique pictures as at . . . . .**",
+    "section": "**Books of Rohit & Company Journal**",
+    "subsection": "*1.6.3 Over Subscription*",
+    "associated_elements": [],
+    "enriched_text": "This chunk explains the concept of oversubscription of shares and outlines three methods for directors to handle excess applications: accepting some fully and rejecting others, making a pro-rata allotment, or a combination of both, detailing the accounting entries for the first alternative. What is meant by 'over subscription' of shares? What are the three alternatives available to directors when a company's shares are oversubscribed? How are journal entries made when directors accept some applications in full and reject others during an oversubscription scenario?"
+  },
+  {
+    "chunk_id": "8117fbad-dac2-4f18-964a-726dc2f8bf3b",
+    "text": ":* When the directors opt to make a proportionate allotment to all applicants (called 'pro-rata' allotment), the excess application money received is normally adjusted towards the amount due on allotment. In case, the excess application money received is more than the amount due on allotment of shares, such excess amount may either be refunded or credited to calls in advance. For example, in the event of applications for 20,000 shares being invited and those received are for 25,000 shares, it is decieded to allot shares in the ratio of 4:5 to all applicants. It is a case of pro-rata allotment and the excess application money received on 5,000 shares would be adjusted towards the amount due on the allotment of 20,000 shares. In this case, the journal entries on application and allotment will be as follows. - 1 Bank A/c Dr. To Share Application A/c (Application money received on 25,000 shares @ Rs. \\_ per Share) - 2 Share Application A/c Dr. To Share Capital A/c To Share Allotment A/c (Transfer of application money to share capital and the excess application money on 5,000 shares credited to share allotment account) - 3 Share Allotment A/c Dr. To Share Capital A/c (Amount due on allotment of 25,000 share @ Rs. \\_ per share) - 4 Bank A/c Dr. To Share Allotment A/c (Allotment money received after adjusting the amount already received as excess application money) *Third Alternative :* When the application for some shares are rejected outrightly; and pro-rata allotment is made to the remaining applicants, the money on rejected applications is refunded and the excess application money received from applicants to whom pro-rata allotment has been made is adjusted towards the amount due on the allotment of shares allotted. For example, a company invited applications for 10,000 shares and received applications for 15,000 shares. The directors decided to reject the applications for 2,500 shares outright and to make a pro-rata allotment of 10,000 shares to the applicants for the remaining 12,500 shares so that four shares are allotted for every five shares applied. In this case, the money on applications for 2,500 shares rejected would be refunded fully and that on the remaining 2,500 shares (12,500 shares – 10,000 shares) would be adjusted against the allotment amount due on 10,000 shares allotted and credited to share allotment account, the journal entries on application and allotment recorded as follows: 1 Bank",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Balance Sheet of unique pictures as at . . . . .**",
+    "section": "**Books of Rohit & Company Journal**",
+    "subsection": "*1.6.3 Over Subscription*",
+    "associated_elements": [],
+    "enriched_text": "This chunk explains how excess application money is handled during pro-rata share allotments, including adjustments towards allotment or refunds, and details journal entries for both full pro-rata and partial rejection/pro-rata scenarios. What happens to excess application money when a pro-rata allotment is made? How is excess application money adjusted if it exceeds the amount due on allotment? What are the journal entries for a pro-rata allotment where some applications are rejected and others receive shares on a pro-rata basis?"
+  },
+  {
+    "chunk_id": "dbbd5045-a5bb-4f89-8537-f38500d5bfe9",
+    "text": "for 2,500 shares rejected would be refunded fully and that on the remaining 2,500 shares (12,500 shares – 10,000 shares) would be adjusted against the allotment amount due on 10,000 shares allotted and credited to share allotment account, the journal entries on application and allotment recorded as follows: 1 Bank A/c Dr. To Share Application A/c (Money received on application for 15,000 shares @ Rs. \\_ per share) 2 Share Application A/c Dr. To Share Capital A/c To Share Allotment A/c To Bank A/c (Transfer of application money to share capital, and the excess application amount of pro-rata allottees credited to share allotment and the amount on rejected applications refunded) 3 Share Allotment A/c Dr. To Share Capital A/c (Amount due on the Allotment of 10,000 shares @ Rs. \\_ per share) 4 Bank A/c Dr. To Share Allotment A/c (Allotment money received after adjusting the amount already received as excess application money)",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Balance Sheet of unique pictures as at . . . . .**",
+    "section": "**Books of Rohit & Company Journal**",
+    "subsection": "*1.6.3 Over Subscription*",
+    "associated_elements": [],
+    "enriched_text": "This chunk details the journal entries for share application and allotment, including the treatment of excess application money and rejected applications. What are the journal entries for receiving share application money? How is excess application money handled during the allotment process? What is the journal entry for refunding rejected applications?"
+  },
+  {
+    "chunk_id": "368652c6-1c5e-42bb-8867-7b32a201d206",
+    "text": "Janta Papers Limited invited applications for 1,00,000 equity shares of Rs. 25 each payable as under: On Application Rs. 5.00 per share On Allotment Rs. 7.50 per share On First Call Rs. 7.50 per share (due two months after allotment) On Second and Final Call Rs. 5.00 per share (due two months after First Call) Applications were received for 4,00,000 shares on January 01, 2017 and allotment was made on February 01, 2017. Record journal entries in the books of the company to record these share capital transactions under each of the following circumstances: - 1 The directors decide to allot 1,00,000 shares in full to selected applicants and the applications for the remaining 3,00,000 shares were rejected outright. - 2 The directors decide to make a pro-rata allotment of 25 per cent of the shares applied for to every applicant; to apply the balance of application money towards amount due on allotment; and to refund the amount remaining thereafter. - 3 The directors totally reject applications for 2,00,000 shares, accept full applications for 80,000 shares and make a pro-rata allotment of the 20,000 shares to remaining applicants and the excess application money is to be adjusted towards allotment and calls to be made.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Balance Sheet of unique pictures as at . . . . .**",
+    "section": "**Books of Rohit & Company Journal**",
+    "subsection": "*Illustration 7*",
+    "associated_elements": [],
+    "enriched_text": "This chunk details the process of recording journal entries for share capital transactions under various allotment scenarios, including full allotment, pro-rata allotment with adjustments, and a combination of rejection, full allotment, and pro-rata allotment with adjustments for excess application money. What are the journal entries required when a company receives applications for more shares than issued and decides to allot shares in full to selected applicants while rejecting the rest? How should journal entries be recorded when a company makes a pro-rata allotment of shares and adjusts the excess application money towards the allotment amount, refunding any remaining balance? What journal entries are necessary when a company rejects some applications, accepts others in full, and makes a pro-rata allotment to the remaining applicants, adjusting excess application money towards allotment and calls?"
+  },
+  {
+    "chunk_id": "ba1523f0-19d7-4acd-bb12-ce35039a64ec",
+    "text": "*Note :* The entries regarding the two calls would be the same as given in preceding method.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Balance Sheet of unique pictures as at . . . . .**",
+    "section": "*First Alternative*",
+    "subsection": "*Second Alternative*",
+    "associated_elements": [
+      "table_e9154de1"
+    ],
+    "enriched_text": "This note indicates that the entries for two specific calls are identical to those provided in a preceding method. What information is provided regarding the entries for two calls? Where can the entries for the two calls be found? Under what condition are the entries for the two calls the same?"
+  },
+  {
+    "chunk_id": "e690ff94-2e3f-40dd-b590-aed8921e1130",
+    "text": "*Note:* The balance of excess application money as a result of pro-rata distribution in journal entry 3 above is large enough to meet the demands on allotted shares in respect of the allotment and the two call money, as well as to leave an amount to be refunded along with that on the rejected applications. Under subscription is a situation where number of shares applied for is less than the number for which applications have been invited for subscription. For example, a comapny offered 2 lakh shares for subscription to the public but the applications were received for 1,90,000 shares, only. In such a situation, the allotment will be confirmed to 1,90,000 shares and entries shall be made accordingly. However, as stated earlier, it must be ensured that the company has received the minimum subscriptions and the company will have to refund the entire subscription amount received.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Balance Sheet of unique pictures as at . . . . .**",
+    "section": "*Third Alternative*",
+    "subsection": null,
+    "associated_elements": [
+      "table_16092f30",
+      "table_e9d41f5b"
+    ],
+    "enriched_text": "This chunk explains the concept of under subscription in share applications, where fewer shares are applied for than offered, and how to handle excess application money and allotment in such cases, emphasizing the need for minimum subscription. What is under subscription in the context of share applications? How is allotment handled when a company experiences under subscription? What is the significance of minimum subscription in cases of under subscription?"
+  },
+  {
+    "chunk_id": "b25a9ae8-e548-433b-831c-73768e164abe",
+    "text": "It is quite common for the shares of financially strong and well-managed companies to be issued at a premium, i.e. at an amount more than the nominal or par value of shares. Thus, when a share of the nominal value of Rs. 100 is issued at Rs. 105, it is said to have been issued at a premium of 5 per cent. When the issue of shares is at a premium, the amount of premium may technically be called at any stage of the issue of shares. However, premium is generally called with the amount due on allotment, sometimes with the application money and rarely with the call money. The premium amount is credited to a separate account called 'Securities Premium Account' and is shown under the title *'Equity and Liabilities'* of the company's balance sheet under the head *'Reserves and Surpluses'*. It can be used only for the following five purposes: - (a) to issue fully paid bonus shares to the extent not exceeding unissued share capital of the company; - (b) to write-off preliminary expenses of the company; - (c) to write-off the expenses of, or commission paid, or discount allowed on any securities of the company; and - (d) to pay premium on the redemption of preference shares or debentures of the company. - (e) Purchase of its own shares (i.e., buy back of shares). The journal entries for shares issued at a premium are as follows: - 1. For *Premium Amount called with Application money* - (a) Bank A/c Dr. To Share Application A/c (Money received on application for shares @ Rs. — per share including premium) (b) Share Application A/c Dr. To Share Capital A/c To Securities Premium Reserve A/c (Transfer of application money to share capital and securities premium account) - 2. *Premium Amount called with Allotment Money* - (a) Share Allotment A/c Dr. To Share Capital A/c To Securities Premium Reserve A/c (Amount due on allotment of shares @ Rs — per share including premium) (b) Bank A/c Dr. To Share Allotment A/c (Allotment money received including premium) - 3. *Premium Amount called with Call Money* - (a) Share Application A/c To Share Capital Reserve A/c To Securities Premium A/c (Amount due on Ist/2nd call @Rs— per share including premium) (b) Bank A/c Dr. To Share Call A/c (Call money received including premium) Jupiter Company Limited issued 35,000 equity shares of Rs. 10",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*1.6.5 Issue of Shares at a Premium*",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk explains the concept of issuing shares at a premium, detailing when and how the premium amount is collected, its accounting treatment in the Securities Premium Account, its permissible uses, and the journal entries involved. What is meant by issuing shares at a premium? What are the five purposes for which the Securities Premium Account can be used? What are the journal entries for shares issued at a premium when the premium amount is called with the allotment money?"
+  },
+  {
+    "chunk_id": "054be08f-49e1-4641-ac87-cfa801ca7204",
+    "text": "with Call Money* - (a) Share Application A/c To Share Capital Reserve A/c To Securities Premium A/c (Amount due on Ist/2nd call @Rs— per share including premium) (b) Bank A/c Dr. To Share Call A/c (Call money received including premium) Jupiter Company Limited issued 35,000 equity shares of Rs. 10 each at a premium of Rs.2 payable as follows: On Application Rs. 3 On Allotment Rs. 5 (including premium) Balance on First and Final Call The issue was fully subscribed. All the money was duly received. Record journal entries in the books of the Company. There are instances when the shares of a company are issued at a discount, i.e. at an amount less than the nominal or par value of shares, the difference between the nominal value and issue price representing discount on the issue of shares. For example, when a share of the nominal value of Rs. 100 is issued at Rs. 98, it is said to have been issued at a discount of two per cent. As a general rule, a company cannot ordinarily issue shares at a discount. It can do so only in cases such as 'reissue of forfeited shares' (to be discussed later) and issue of sweat equity shares.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*1.6.5 Issue of Shares at a Premium*",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk explains how to record journal entries for call money received, including premium, and discusses the concept of issuing shares at a discount, outlining the limited circumstances under which it is permissible. What are the journal entries to record call money received, including premium? Under what specific circumstances can a company ordinarily issue shares at a discount? What is the definition of issuing shares at a discount, and what does the difference between nominal value and issue price represent in such cases?"
+  },
+  {
+    "chunk_id": "f018dd60-b2e7-447c-b441-befe9ffeb00c",
+    "text": "There are instances where a company enters into an arrangement with the vendors from whom it has purchased assets, whereby the latter agrees to accept, the payment in the form of fully paid shares of the company issued to them. Normally, no such cash is received for issue of shares. These shares can also be issued either at par, at premium or at discount, and the number of shares to be issued will depend upon the price at which the shares are issued and the amount payable to the vendor. The number of shares to be issued to the vendor will be calculated as follows: Number of shares to be issued= Amount Payable Issue Price For example, Rahul Limited purchased building from Handa Limited for Rs.5,40,000 and the payment is to be made by the issue of shares of Rs.100 each. The number of shares to be issued shall be worked out as follows in different situations: (a) *When shares are issued at par, i.e., at Rs.100* Number of shares to be issued = (b) *When shares issued at premium of 20%, i.e., at Rs. 120 (100 + 20)* Amount Payable Number of shares to be issued = Issue Price Rs. 5,40,000 <sup>=</sup> Rs. 120 = 4,500shares The journal entries recorded for the shares issued for consideration other than cash in above situations will be as follows : Jindal and Company purchased a machine from High Life Machine Limited for Rs.3,80,000. As per purchase agreement, Rs. 20,000 were paid in cash and balance by issue of shares of Rs.100 each. What will be the entries passed if the shares are issued : - (a) at par - (b) at 20% premium Number of shares will be calculated as follows: (a) When shares issued at par = 3,600 shares (b) When shares issued at premium Rs. 3,60,000= 3,000 shares Rs.120",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*1.6.7 Issue of Shares for Consideration other than Cash*",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "formula_9d926276",
+      "formula_36d7f60b",
+      "formula_9edb190d",
+      "formula_8c183df0"
+    ],
+    "enriched_text": "This chunk explains how companies issue shares to vendors for assets purchased, detailing the calculation of the number of shares when issued at par or at a premium, and provides examples with journal entries. How is the number of shares to be issued to a vendor calculated when payment is made through shares? What is the formula to calculate the number of shares issued at a premium? How are journal entries recorded for shares issued for consideration other than cash?"
+  },
+  {
+    "chunk_id": "a94e92b0-79d3-4fd8-a3b0-13e45cdc191e",
+    "text": "#### Test your Understanding – II Choose the correct answer. - (a) Equity shareholders are: - (i) creditors - (ii) owners - (iii) customers of the company - (iv) none of the above - (b) Nominal share capital is : - (i) that part of the authorised capital which is issued by the company. - (ii) the amount of capital which is actually applied for by the prospective shareholders. - (iii) the maximum amount of share capital which a company is authorised to issue. - (iv) the amount actually paid by the shareholders. - (c) Interest on calls in arrears is charged according to \"Table F\" at : - (i) 10% - (ii) 6% - (iii) 8% - (iv) 11% - (d) Money received in advance from shareholders before it is actually called-up by the directors is : - (i) debited to calls in advance account - (ii) credited to calls in advance account - (iii) debited to calls account - (iv) none of the above - (e) Shares can be forfeited : - (i) for non-payment of call money - (ii) for failure to attend meetings - (iii) for failure to repay the loan to the bank - (iv) for which shares are pledged as a security - (f) The Profit on reissue of forfeited shares is transferred to : - (i) general reserve - (ii) capital redemption reserve - (iii) capital reserve - (iv) reveneue reserve - (g) Balance of share forfeiture account is shown in the balance sheet under the item : - (i) current liabilities and provisions - (ii) reserves and surpluses - (iii) share capital - (iv) unsecured loans The Companies Act, 2013 (Section 42)describes Private Placement as an offer of securities or invitation to subscribe securities to a select group of persons through issue of private placement offer letter.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "Books of Jindal and Company Journal",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "table_3fa89ae2"
+    ],
+    "enriched_text": "This section covers various aspects of company shares, including the definition of equity shareholders, nominal share capital, interest on calls in arrears, calls in advance, forfeiture of shares, reissue of forfeited shares, and the presentation of share forfeiture accounts in the balance sheet, along with a brief mention of private placement as defined by the Companies Act, 2013. What is the definition of equity shareholders according to the options provided? What does nominal share capital represent among the given choices? Where is the profit on the reissue of forfeited shares transferred according to the options?"
+  },
+  {
+    "chunk_id": "37ae5411-fa60-4b5a-8c54-e6641a0ca554",
+    "text": "A company may offer option to its employees and employee directors to subscribe shares of the company at lower than its market value or fair value at a future date. It is known as Employees Stock Option Plan (ESOP). It being an option granted by the company, an employee may or may not exercise the right to subscribe. Employees Stock Option Plan falls in the category of Sweat Equity, Sweat Equity being a wider. A company issuing the options has to fulfil following prescribed conditions: - (a) these shares are of the same class of shares already issued; - (b) it is authorised by a special resolution passed by the company; - (c) the resolution specifies the number of shares, the current market price, consideration, if any, and the class or classes of directors or employees to whom such equity shares are to be issued; - (d) not less than one year has, at the date of issue, elapsed since the date on which the company had commenced business; and - (e) these shares are issued in accordance with SEBI regulations, if the shares are listed. #### **Important Terms of ESOP** **Grant:** Grant means giving an option to the Employees to subscribe to the shares of the company at the pre-determined price. **Grant Date:** It is the date of agreement between the enterprise and its employees to the terms of Employees Stock Option Plan (ESOP). **Vesting:** A process to give right to employees to apply for shares of the company. **Vesting Date:** It is the date on which the employee becomes entitled to apply for the shares once he has satisfiedthe vesting conditions. **Vesting Period:** The period between the grant date and the date on which all the specified vesting conditions of an Employees Stock Option Plan (ESOP) need to be satisfied. **Exercise:** It means applying by the employee for issue of shares against the option vested in him. **Exercise Period :**Period after vesting within which the employee must exercise the right to apply for shares against the option vested in him in pursuance of the Employees Stock Option Plan. **Exercise Price :**The price payable by the employee for exercising the option granted in pursuance of the Employees Stock Option Plan. **Value of Option :**Difference between the market price and the issue price of the security.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "Books of Jindal and Company Journal",
+    "section": null,
+    "subsection": "**Employees Stock Option Plan (ESOP)**",
+    "associated_elements": [],
+    "enriched_text": "This chunk defines the Employees Stock Option Plan (ESOP), its conditions for issuance, and key terms associated with it. What is an Employees Stock Option Plan (ESOP)? What are the prescribed conditions a company must fulfill to issue ESOPs? What is the difference between 'Grant Date' and 'Vesting Date' in the context of ESOPs?"
+  },
+  {
+    "chunk_id": "2df8cfa0-16aa-4145-887c-880c606e1efd",
+    "text": "It may happen that some shareholders fail to pay one or more instalments, viz. allotment money and/or call money. In such circumstances, the company can forfeit their shares, i.e. cancel their allotment and treat the amount already received thereon as forfeited to the company within the framework of the provisions in its articles. These provisions are usually based on Table F which authorise the directors to forefeit the shares for non-payment of calls made. For this purpose, they have to strictly follow the procedure laid down in this regard. Following is the accounting treatment of shares issued at par, premium or at a discount. When shares are forefeited all entries relating to the shares forfeited except those relating to premium, already recorded in the accounting records must be reversed. Accordingly, share capital account is debited with the amount called-up in respect of shares are forfeited and crediting the respective unpaid calls accounts's or calls in arrears account with the amount already received. Thus, the journal entry will be as follows: ``` (a) Forfeiture of Shares issued at Par: Share Capital A/c..........(Called up amount) Dr. To Share Forfeiture A/c...........(Paid up amount) To Share Allotment A/c To Share Calls A/c (individually) (..... shares forfeited for non-payment of ``` allotment money and calls made) It may be noted here that when the shares are forfeited, all entries relating to the forfeited shares must be reversed except the entry relating to share premium received, if any. Accordingly, the share capital is debited to the extent to called-up capital and credited to (i) respective unpaid calls account i.e., calls in arrears and (ii) share forfeiture account with the amount already received on shares. The balance of shares forfeited account is shown as an addition to the total paid-up capital of the company under the head *'Share Capital'* under title *'Equity and Liabilities'* of the Balance Sheet till the forfeited shares are reissued. Honda Limited issued 10,000 equity shares of 100 each payable as follows: Rs. 20 on application, Rs. 30 on allotment, Rs. 20 on first call and Rs. 30 on second and final calls 10,000 shares were applied for and allotted. All money due was received with the exception of both calls on 300 shares held by Supriya. These shares were forfeited. Give necessary journal entries.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "Books of Jindal and Company Journal",
+    "section": null,
+    "subsection": "**1.7 Forfeiture of Shares**",
+    "associated_elements": [],
+    "enriched_text": "This chunk explains the process of forfeiting shares when shareholders fail to pay installments, detailing the accounting treatment and providing an example with journal entries for Honda Limited. What is share forfeiture and under what circumstances can a company forfeit shares? What is the general journal entry for the forfeiture of shares issued at par? How are forfeited shares presented in the Balance Sheet before reissue?"
+  },
+  {
+    "chunk_id": "7795e2d8-b4b6-41e7-8621-c219c9e8a3f2",
+    "text": "*Forfeiture of Shares issued at a Premium:* If shares were initially issued at a premium and the premium amount has been fully realised, but some of the shares are forfeited due to non-payment of call money, the accounting treatment for forfeiture shall be on the same pattern as in the case of shares issued at par. The important point to be noted in this context is that the securities premium account is not to be debited at the time of forfeiture if the premium has been received in respect of the forefeited shares and the amount of forfeiture shall be excluding premium amount. In case, however, if the premium amount has not been received, either wholly or partially, in respect of the shares forfeited, the Securities Premium Reserve Account will also be debited with the amount of premium not received along with the Share Capital Account at the time forfeiture. This will usually be the case when even the amount due on allotment has not been received. Thus, the journal entry to record the forfeiture of shares issued at a premium on which premium has not been fully received, will be : Share Capital A/c Dr. Securities Premium Reserve A/c Dr. To Share Forfeiture A/c To Share Allotment A/c and/or To Share Calls A/c (individually) (..... shares forefeited for non-payment of allotment money and calls made) *Note:* If Calls in Arrears Account is maintained, Calls in Arrears Account is credited and not the Share Allotment and/or Share Call/Calls Accounts. Sahil, a share holder, failed to pay the money for second and final call of Rs. 20 on 1,000 shares issued to him at Rs. 120 (face value of Rs. 100 per share). His shares were forfeited after the second and final call. Give the necessary journal entry for forefeiture of the shares. Sunena, a shareholder holding 500 shares of Rs. 10 each, did not pay the allotment money of Rs. 4 per share (including a premium of Rs. 2) and the first and final call of Rs. 3. Her shares were forfeited after the first and final call. Give journal entry for forefeiture of the shares.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Books of Honda Limited Journal**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "table_0251fa2b",
+      "table_6d8a18ba"
+    ],
+    "enriched_text": "This section explains the accounting treatment for forfeiting shares that were initially issued at a premium, detailing scenarios where the premium has been received versus when it has not been fully received. What is the accounting treatment for forfeiting shares issued at a premium if the premium amount has been fully realised? When should the Securities Premium Reserve Account be debited during the forfeiture of shares issued at a premium? What is the journal entry for forfeiting shares issued at a premium if the premium amount has not been fully received?"
+  },
+  {
+    "chunk_id": "a1e8a876-04fc-4466-8135-f244487eee61",
+    "text": "Ashok Limited issued 3,00,000 equity shares of Rs. 10 each at a premium of Rs. 2 per share, payable as Rs. 3 on application, Rs. 5 on allotment (including premium) and the balance in two calls of equal amount. Applications were received for 4,00,000 shares and pro-rata allotment was made to all the applicants. The excess application money was adjusted towards allotment. Mukesh who was allotted 800 shares failed to pay both the calls and his shares were forfeited after the second call. Record necessary journal entries in the books of Ashok Limited and also show the balance sheet.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Books of Honda Limited Journal**",
+    "section": "*Illustration 13*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk details the accounting treatment for issuing shares at a premium, including pro-rata allotment, adjustment of excess application money, forfeiture of shares due to non-payment of calls, and presentation in the balance sheet. What are the journal entries required for the issue of shares at a premium when applications exceed the number of shares offered, and pro-rata allotment is made? How is the excess application money adjusted towards the allotment when pro-rata allotment is made? What are the journal entries for the forfeiture of shares after the second call, and how are these reflected in the balance sheet?"
+  },
+  {
+    "chunk_id": "9075ffb4-9046-4c2a-83b8-e4a916b252d1",
+    "text": "High Light India Ltd. invited applications for 30,000 Shares of Rs. 100 each at a premium of Rs. 20 per share payable as follows: On Application Rs. 40 (including Rs.10 premium) On Allotment Rs. 30 (including Rs.10 premium) On First Call Rs. 30 On Second and Final Call Rs. 20 Applications were received for 40,000 shares and pro-rata allotment was made on the application for 35,000 share. Excess application money was utilised towards allotment. Rohan to whom 600 shares were allotted failed to pay the allotment money and his shares were forfeited immediately after allotment. Aman who applied for 1,050 shares failed to pay first call and his share were forfeited immediatelyafter first Call. Second and final call was made. All the money due on second call have been received. Of the shares forfeited, 1,000 share were reissued as fully paid-up for Rs. 80 per share, which included the whole of Aman's shares. Record necessary journal entries in the books of High Light India Ltd. #### **(I) Excess amount received on Rohan's application** Rohan has been alloted = 600 Shares #### **(II) Amount recieved on allotment**",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Books of Honda Limited Journal**",
+    "section": "**Books of Ashok Limited Journal**",
+    "subsection": "*Illustration 14*",
+    "associated_elements": [
+      "table_e3bf0fb4",
+      "table_18b4eae4"
+    ],
+    "enriched_text": "This chunk details the journal entries for share issuance, including premium, pro-rata allotment, forfeiture of shares due to non-payment, and reissuance of forfeited shares. What is the total amount to be received by High Light India Ltd. if all shares were issued at face value? How is the share capital and premium accounted for when shares are issued at a premium? What are the journal entries required for the forfeiture of Rohan's shares due to non-payment of allotment money?"
+  },
+  {
+    "chunk_id": "c6138542-1fcf-4a98-a3cb-1ec1ccccd593",
+    "text": "First Call money due on 29,400 shares 29,400 × Rs. 30 = 8,82,000 Application money not received on 900 Shares 900 × Rs. 30 (27,000) **8,55,000** #### **(IV) 1000 shares have been reissued including 900 shares of Aman and Balance 100 shares of Rohan** Gain on 100 shares = = 3,667 Gain in 900 shares = 45,000 48,667 Less: Loss on reissue of 1,000 shares (20,000) Transferred to Capital Reserve 28,667 #### **(V) Balance in Share Forfeiture Account of 500 shares** Rs. = Rs. 18,333 #### **Do it Yourself** - 1. A company forfeited 100 equity shares of Rs.10 each issued at a premium of 20% for non-payment of final call of Rs.5 including the premium. Show the journal entry for forefeiture of shares. - 2. A company forfeited 800 equity shares of Rs.10 each issued at a discount of 10% for non-payment of first and final calls of Rs.2 each. Calculate the amount forfeited by the company and pass the journal entry for forefeiture of the shares. X Ltd. issued for public subscription 40,000 equity shares of Rs. 10 each at premium of Rs. 2 per share payable as under : On application Rs. 4 per share On Allotment Rs. 5 per share (including premium) On Call Rs. 3 per share Applications were received for 60,000 shares. Allotment was made pro-rata to the applicants for 48,000 shares, the remaining applications being rejected. Money overpaid on application was applied towards sums due on allotment. Shri Chitnis, to whom 1,600 shares were allotted, failed to pay the allotment money and Shri Jagdale, to whom 2,000 shares were allotted, failed to pay the call money. These shares were subsequently forfeited. Record journal entries in the books of the company to record the above transactions.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Books of Honda Limited Journal**",
+    "section": "**Books of Ashok Limited Journal**",
+    "subsection": "**(III) Money received on First Call**",
+    "associated_elements": [
+      "formula_5b28c27a",
+      "formula_defd8ac1"
+    ],
+    "enriched_text": "This section details the calculation of amounts due on shares, the gain on reissued shares, and the balance in the Share Forfeiture Account, followed by practical problems involving share forfeiture and reissue. How is the first call money due on 29,400 shares calculated? What is the total gain on reissued shares, considering gains on shares from Aman and Rohan, and the loss on reissue? What is the balance in the Share Forfeiture Account for 500 shares?"
+  },
+  {
+    "chunk_id": "1a0dab95-c89e-4b2a-a8f6-e2edf397b00b",
+    "text": "#### *Working Notes :* According to the ratio of pro-rata distribution (40,000 shares : 48,000 shares), for 1,600 shares to be allotted, Chitnis must have applied for 1,920 shares (1,600 shares × 6/5). (d) Allotment money received (Amount actually due on Allotment) 1,68,000 *Less* Amount unpaid by Chitnis (6,720) Amount received 1,61,280 #### **II. Balance on Shares Forfeited Account** Amount paid by Chitnis : 1,920 Shares applied for × Rs. 4 per share 7,680 Amount paid by Jagdale : 2,000 Shares × (Rs. 4 + Rs. 3) Rs.7 per share 14,000 Total balance 21,680 *Note :* Premium amount on Jagdale's shares will not be taken into account as it has been received in full by the company.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Books of X Ltd. Journal**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "table_7d866298",
+      "table_09392db7",
+      "table_31c19671"
+    ],
+    "enriched_text": "This section details the calculation of shares applied for by Chitnis based on pro-rata allotment, the net amount received on share allotment after accounting for unpaid calls, and the balance in the Shares Forfeited Account for both Chitnis and Jagdale, excluding premium received. How many shares must Chitnis have applied for if 1,600 shares were allotted based on a pro-rata ratio of 40,000 shares to 48,000 shares? What is the net amount received on share allotment if the amount due was Rs. 1,68,000 and Chitnis had an unpaid amount of Rs. 6,720? What is the total balance in the Shares Forfeited Account, considering the amounts paid by Chitnis and Jagdale, and why is the premium on Jagdale's shares not included?"
+  },
+  {
+    "chunk_id": "319801c8-a223-4d75-b898-d0e99ae545b0",
+    "text": "The directors can either cancel or re-issue the forefeited shares. In most cases, they reissue such shares which may be at par, at premium or at a discount. Forfeited shares may be reissued as fully paid at a par, premium, discount. In this context, it may be noted that the amount of discount allowed cannot exceed the amount that had been received on forfeited shares at the time of initial issue, and that the discount allowed on reissue of forfeited shares should be debited to the 'Forfeited Share Account'. The balance, if any, left in the Share-Forfeited Account relating to reissued Shares, should be treated as capital profit and transferred to Capital Reserve Account. For example, when a company forfeits 200 shares of Rs. 10 each on which Rs. 600 had been received, it can allow a maximum discount of Rs. 600 on their reissue. Assuming that the company reissues these shares for Rs. 1,800 as fully paid, the necessary journal entry will be: Bank A/c Dr. 1,800 Share Forfeiture A/c Dr. 200 To Share Capital A/c 2,000 (Reissue of 200 forfeited shares at Rs. 9 per share as fully paid) This shall leave a balance of Rs. 400 in share forfeited account which should be transferred to Capital Reserve Account by recording the following journal entry: Share Forfeiture A/c Dr. 400 To Capital Reserve 400 (Profit on reissue of forfeited shares transferred) Another important point to be noted in this context is that the capital profit arises only in respect of the forefited share reissued, and not on all forefeited shares. Hence, when a part of the forfeited shares are reissued, the whole balance of share forfeiture account cannot be transferred to the capital reserve. In such a situation, it is only the proportionate amount of balance that relates to the forefeited shares reissued which should be transferred to capital reserve, ensuring that the remaining balance in share forefeiture account is proportionate to the amount forefeited on shares not yet reissued.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*1.7.1 Reissue of Forfeited Shares*",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk explains the process of reissuing forfeited shares, including the conditions for reissue at par, premium, or discount, the accounting treatment for discounts, and the transfer of profits to the Capital Reserve Account, emphasizing that profit is only recognized on reissued shares. What are the options available to directors regarding forfeited shares? What is the maximum discount that can be allowed when reissuing forfeited shares, and how is it accounted for? How is the profit arising from the reissue of forfeited shares treated, and under what circumstances is it transferred to the Capital Reserve Account?"
+  },
+  {
+    "chunk_id": "68105191-4ef6-4548-a624-ed96a3fd93aa",
+    "text": "The director of Poly Plastic Limited resolved that 200 equity shares of Rs.100 each be forfeited for non-payment of the second and final call of Rs.30 per share. Out of these, 150 shares were re-issued at Rs.60 per share to Mohit. Show the necessary journal entries .",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*1.7.1 Reissue of Forfeited Shares*",
+    "section": "*Illustration 16*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk demonstrates the necessary journal entries for the forfeiture and re-issue of equity shares due to non-payment of calls. What is the total number of equity shares forfeited and their face value? What was the amount of the final call per share that was not paid? How many forfeited shares were re-issued and at what price?"
+  },
+  {
+    "chunk_id": "d4f2d489-2e30-4c60-8f03-fcedf694645d",
+    "text": "#### *Working Notes :* Rs. Total amount forfeited on 200 shares = 14,000 (200 shares × Rs. 70) Amount forfeited on 150 shares = 10,500 (150 shares × Rs. 70) Amount of loss on reissue of 150 shares = 6,000 (150 shares × Rs. 40) Amount of profit on reissued shares transferred to capital reserve = 4,500 (Rs. 10,500 – Rs. 6,000) Amount forfeited on 50 shares = 3,500 (50 shares × Rs. 70) Balance left in share forfeited account = 3,500 (Rs.14,000 – Rs. 6,000 (equal to amount forfeited on 50 shares) – Rs. 4,500)",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*1.7.1 Reissue of Forfeited Shares*",
+    "section": "**Books of Poly Plastic Limited Journal**",
+    "subsection": null,
+    "associated_elements": [
+      "table_42288995"
+    ],
+    "enriched_text": "This section details the calculation of forfeited shares, the profit or loss on reissue, and the final balance transferred to the capital reserve account. What is the total amount forfeited on 200 shares? How is the amount of profit on reissued shares transferred to the capital reserve calculated? What is the balance left in the share forfeited account after accounting for reissued shares and capital reserve transfer?"
+  },
+  {
+    "chunk_id": "1782c840-7cfc-4963-8a17-cf439a6f1826",
+    "text": "On January 1, 2015, the Director of X Ltd. issued for public subscription 50,000 equity shares of Rs. 10 each at Rs. 12 per share payable as to Rs. 5 on application (including premium), Rs. 4 on allotment and the balance on call on May 01, 2015. The lists were closed on February 10, 2015 by which date applications for 70,000 shares were received. Of the cash received Rs. 40,000 was returned and Rs.60,000 was applied to the amount due on allotment, the balance of which was paid on February 16, 2015. All the shareholders paid the call due on May 01, 2015 with the exception of an allottee of 500 shares. These shares were forfeited on September 29, 2015 and reissued us fully paid at Rs. 8 per share on November 01, 2015. The company, as a matter of policy, does not maintain a calls-in-arrears account. Give journal entries to record these share capital transactions in the books of X. Ltd.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*1.7.1 Reissue of Forfeited Shares*",
+    "section": "**Books of Poly Plastic Limited Journal**",
+    "subsection": "*Illustration 17*",
+    "associated_elements": [],
+    "enriched_text": "This chunk details the journal entries required for various share capital transactions of X Ltd., including issue of shares, oversubscription, forfeiture, and reissue of shares, while not using a calls-in-arrears account. What are the journal entries for the issue of 50,000 equity shares of Rs. 10 each at Rs. 12 per share by X Ltd.? How should the oversubscription of shares be handled in the journal entries, considering applications for 70,000 shares were received? What are the journal entries for the forfeiture and reissue of 500 shares by X Ltd.?"
+  },
+  {
+    "chunk_id": "39c31c14-187d-4ab9-a134-661f8ec3fe79",
+    "text": "O Limited issued a prospectus offering 2,00,000 equity shares of Rs. 10 each, at a premium of Rs. 2 per share, payable as follows: On Application Rs. 2.50 per share On Allotment Rs. 4.50 per share (including premium) On First Call (three months from allotment) Rs. 2.50 per share On Second Call (three months after first call) Rs. 2.50 per share Subscriptions were received for 3,17,000 shares on April 23, 2017 and the allotment made on April 30, was as under: Cash amounting to Rs. 77,500 (being application money received with applications on 31,000 shares upon which no allotments were made) was returned to applicants on May 6, 2017. The amounts called from the allottees were received on the due dates with the exception of the final call on 100 shares. These shares were forfeited on November 15, 2017 and reissued to Aman on November 16 for payment of Rs. 9 per share. Record journal entries other than those relating to cash, in the books of O Limited, and also show how to transaction would appear in the balance sheet assuming that the company paid interest due from it on October 31, 2017.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*1.7.1 Reissue of Forfeited Shares*",
+    "section": "**Books of Poly Plastic Limited Journal**",
+    "subsection": "*Illustration 18*",
+    "associated_elements": [
+      "table_47a34827"
+    ],
+    "enriched_text": "This chunk details the process of issuing shares, including oversubscription, allotment, calls, forfeiture, and reissue, with a focus on recording journal entries and balance sheet presentation for O Limited. What is the total amount O Limited aimed to raise through its prospectus offering? How were the payments for the equity shares structured by O Limited? What were the key dates and events related to the share issue, allotment, calls, forfeiture, and reissue for O Limited?"
+  },
+  {
+    "chunk_id": "a2970dd0-7206-4249-8e51-5073d7284034",
+    "text": "*Dr. Cr.* *<sup>\\*</sup> Date column omitted.* #### *Working Notes :* #### 1. Excess Application Money **2,86,000 2,00,000** *Therefore,* refund of application money = (3,17,000 – 2,86,000) × Rs. 2.50 = Rs. 77,500 Application money received = Rs. 7,15,000 (2,86,000 shares @ Rs. 2.50) Application money due : = Rs. 5,00,000 (2,00,000 shares @ Rs. 2.50) Excess application money Rs. 2,15,000 #### 2. Amount of Calls in Advance As two allotees, each holding 4,000 shares, paid the full amount on allotment, amount of calls-in-advance is thus : 8,000 shares × (Rs. 2.50 + Rs. 2.50) = Rs. 40,000 **Buy-back of Shares :** When a company purchase its own shares, it is called 'Buy-back of Shares'. Section 68 of The Companies Act, 2013 provides that the company can buy their own shares from either of the following sources : - (a) Existing equity shareholders on a proportionate basis - (b) Open Market - (c) Odd-lot shareholders - (d) Employees of the company The company can buy back its own shares either from the free reserves, securities premium or from the proceeds of any shares or other specified securities. In case shares are bought back out of free reserves, the company must transfer a sum equal to the nominal value of shares bought back to 'Capital Redemption Reserve Account'. The following procedures have been laid down for buy back of shares : - (a) The Articles of the Association must authorise the company for the buy back of shares. - (b) A special resolution must be passed in the companies' Annual General Body meeting. - (c) The amount of buy back of shares in any financial year should not exceed 25% of the paid-up capital and free reserves. - (d) The debt-equity ratio should not be more than a ratio of 2:1 after the buy back. - (e) All the shares of buy back should be fully paid-up. - (f) The buy-back of the shares should be completed within 12 months from the date of passing the special resolution. - (g) The company should file a solvency declaration with the Registrar and SEBI which must be signed by at least two directors of the company. Garima Limited issued a prospectus inviting applications for 3,000 shares of Rs. 100 each at a premium of Rs.20 payable as follows: On Application Rs.20 per share On Allotment Rs.50 per share (Including premium) On First call Rs.20",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Cash Book**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "table_e0719703",
+      "table_8a8e22b6"
+    ],
+    "enriched_text": "This chunk explains the concept of buy-back of shares, including the legal sources, procedures, and conditions for a company to purchase its own shares, along with calculations for excess application money and calls in advance. What are the permissible sources from which a company can buy back its own shares according to Section 68 of The Companies Act, 2013? What is the maximum amount a company can spend on buy-back of shares in a financial year, and what is the required debt-equity ratio after the buy-back? What is the procedure a company must follow, including resolutions and filings, to buy back its own shares?"
+  },
+  {
+    "chunk_id": "e163b87d-a38a-486c-b851-9624c9b2faba",
+    "text": "which must be signed by at least two directors of the company. Garima Limited issued a prospectus inviting applications for 3,000 shares of Rs. 100 each at a premium of Rs.20 payable as follows: On Application Rs.20 per share On Allotment Rs.50 per share (Including premium) On First call Rs.20 per share On Second call Rs.30 per share Applications were received for 4,000 shares and allotments made on prorata basis to the applicants of 3,600 shares, the remaining applications being rejected, money received on application was adjusted on account of sums due on allotment. Renuka to whom 360 shares were allotted, failed to pay allotment money and calls money, and her shares were forfeited. Kanika, the applicant of 200 shares failed to pay the two calls, her shares were also forfeited. All these shares were sold to Naman as fully paid for Rs.80 per share. Show the journal entries in the books of the company.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Cash Book**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "table_e0719703",
+      "table_8a8e22b6"
+    ],
+    "enriched_text": "This chunk details the journal entries for share issuance, including oversubscription, pro-rata allotment, forfeiture of shares due to non-payment, and re-issuance of forfeited shares. What are the journal entries for issuing shares when there is an oversubscription and pro-rata allotment? How are journal entries recorded for the forfeiture of shares when a shareholder fails to pay allotment and call money? What are the journal entries for the re-issuance of forfeited shares as fully paid?"
+  },
+  {
+    "chunk_id": "30f82157-a146-4d67-b17b-b0e55f403ecf",
+    "text": "#### *Working Notes :* Amount received on allotment has been calculated as follows: Rs. Total money due on allotment (including premium) 1,50,000 Renuka, not received 1,38,000 (16,560) Net amount received on 2,640 shares 1,21,440 Since the allotment money which includes securities premium of Rs. 20 per share has not been received on 360 shares held by Renuka (now forfeited) has been debited to Securities premium account as per rules. Amount forefeited has been worked out as follows : Application money received from Renuka: Rs. 20 = Rs. 8,640 Application and Allotment money received from Kanika on 200 shares Rs. 10,000 Total amount received on forefeited shares Rs. 18,640",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Cash Book**",
+    "section": "**Books of Garima Limited Journal**",
+    "subsection": null,
+    "associated_elements": [
+      "table_b89b007d",
+      "table_3d4b7b44",
+      "table_a0801eca",
+      "formula_2880fefc",
+      "formula_e5e72627"
+    ],
+    "enriched_text": "This section details the calculation of the amount received on allotment, including adjustments for non-receipts and forfeited shares, and also outlines the calculation of the total amount forfeited from specific shareholders. How is the net amount received on allotment calculated, considering amounts due and amounts not received? How is the securities premium account adjusted when allotment money, including premium, is not received on forfeited shares? What is the total amount forfeited from shareholders, and how is it calculated based on application and allotment money received?"
+  },
+  {
+    "chunk_id": "558abe7a-e374-464a-ad8d-1bd495611409",
+    "text": "Excel Company Limited made an issue of 1,00,000 Equity Shares of Rs.10 each, payable as follows : On Application Rs.2.50 per share On Allotment Rs.2.50 per share On First and Final Call Rs.5.00 per share X, the holder of 400 shares did not pay the call money and his shares were forfeited. 200 of the forfeited shares were reissued as fully paid at Rs.8 per share. Draft necessary journal entries and prepare Share Capital and Share Forfeiture accounts in the books of the company. #### **Test Your Understanding – III** - (a) If a Share of Rs. 10 on which Rs. 8 is called-up and Rs. 6 is paid as forfeited. State with what amount the Share Capital account will be debited. - (b) If a Share of Rs. 10 on which Rs. 6 has been paid is forfeited, at what minimum price it can be reissued. - (c) Ahluwalia Ltd. issued 1,000 equity shares of Rs. 100 each as fully paid-up in consideration of the purchase of plant and machinery worth Rs. 1,00,000. What entry will be recorded in company's journal. Sunrise Company Limited offered for public subscription 10,000 shares of Rs.10 each at Rs. 11 per share. Money was payable as follows: - Rs. 3 on application - Rs. 4 on allotment (including premium) - Rs. 4 on first and final call. Applications were received for 12,000 shares and the directors made *prorata* allotment. Mr. Ahmad*,* an applicant for 120 shares, could not pay the allotment and call money, and Mr. Basu, a holder of 200 shares, failed to pay the call. All these shares were forfeited. Out of the forfeited shares, 150 shares (the whole of Mr. Ahmad's shares being included) were issued at Rs. 8 per share. Record journal entries for the above transactions and prepare the share forfeiture account.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Cash Book**",
+    "section": "**Books of Garima Limited Journal**",
+    "subsection": "**Do it Yourself**",
+    "associated_elements": [],
+    "enriched_text": "This section covers journal entries for share forfeiture and reissue, including scenarios with pro-rata allotment and premium on shares, and poses specific questions about share capital debits, minimum reissue price, and journal entries for shares issued for assets. If a share of Rs. 10 on which Rs. 8 is called-up and Rs. 6 is paid is forfeited, with what amount will the Share Capital account be debited? If a share of Rs. 10 on which Rs. 6 has been paid is forfeited, at what minimum price can it be reissued? Ahluwalia Ltd. issued 1,000 equity shares of Rs. 100 each as fully paid-up in consideration of the purchase of plant and machinery worth Rs. 1,00,000. What entry will be recorded in the company's journal?"
+  },
+  {
+    "chunk_id": "d469676d-695d-4f2f-9f8c-ba89a070d04b",
+    "text": "Dr. Cr. #### *Working Notes :* 1. Amount received on allotment has been calculated as follows: *Less:* Amount due from an applicant for 120 shares who was allotted only 100 shares Amount received on allotment - 2. Securities Premium Account has been debited only with Rs. 100 relating to 100 shares allotted Mr. Ahmad's shares from whom the allotment money (including premium) has not been received. - 3. Shares Forfeiture Account represents the money received on forfeited shares excluding Securites premium. This has been worked out as follows:",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Cash Book**",
+    "section": "**Books of Sunrise Company Limited Journal**",
+    "subsection": "**Share Forfeiture Account**",
+    "associated_elements": [
+      "table_b1cdc01c",
+      "table_eb9b0183",
+      "formula_7630a8c7",
+      "formula_00adb9f8",
+      "table_3f5dd9ee"
+    ],
+    "enriched_text": "This chunk details the working notes for calculating amounts received on allotment, debits to Securities Premium Account, and the balance in Shares Forfeiture Account, specifically addressing scenarios with over-allotment and non-receipt of allotment money. How is the amount received on allotment calculated when an applicant for more shares than allotted is involved? Under what circumstances is the Securities Premium Account debited, and how is it calculated in relation to forfeited shares? What does the Shares Forfeiture Account represent, and how is its balance determined, excluding Securities Premium?"
+  },
+  {
+    "chunk_id": "030ae77f-56ba-4d04-9279-ec5c6a057f29",
+    "text": "Devam Limited issued a prospectus inviting application for 30,000 equity shares of Rs.10 each at a premium of Rs. 4 per share payable as follows: Applications were received for 45,000 shares. 20% of the applications received were rejected and their application money was refunded. Remaining applicants were allotted shares on pro-rata basis. Mr. Sudhir, who has applied for 600 shares, failed to pay the allotment money and his shares were forfeited immediately after that. Ms. Muskan, to whom 750 shares were allotted failed to pay the first call and hence her shares were forfeited. The forfeited shares of Mr. Sudhir were re-issued to Lakshya for Rs. 8 per share as fully paid up. Final call was made due on remaining applicants and was received except on 1,000 shares of Amit. These shares were forfeited. Of the shares forfeited, 1,500 shares were re-issued to Devika for Rs. 12 per share as fully paid up, the whole of Amit's share being included. Record journal entries in the books of the company.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Cash Book**",
+    "section": "**Books of Sunrise Company Limited Journal**",
+    "subsection": "*Illustration 21*",
+    "associated_elements": [
+      "table_96df38f4"
+    ],
+    "enriched_text": "This chunk details the accounting treatment for share issuance, including oversubscription, pro-rata allotment, forfeiture of shares due to non-payment of allotment and call money, and re-issuance of forfeited shares. What is the total amount of share capital that Devam Limited intended to raise through its prospectus? How many shares were initially applied for, and how many were actually allotted after considering rejections and pro-rata basis? What are the journal entries required for the forfeiture and re-issuance of shares for Mr. Sudhir and Ms. Muskan?"
+  },
+  {
+    "chunk_id": "6bd95610-f845-47ec-b67e-101445380546",
+    "text": "#### *Working Notes:* 2. 1,500 shares have been re-issued including 1,000 shares of Amit and balance 500 shares of Muskan. Profit on 1,000 shares of Amit 8,000 Profit on 500 shares of Muskan = 3. Balance in Share Forfeiture Account of 250 shares of Muskan = #### **Journalise the following :** - (a) The directors of a company forfeited 200 equity shares of Rs.10 each on which Rs. 800 had been paid. The shares were reissued upon payment of Rs.1,500. - (b) A holds 100 shares of Rs.10 each on which he has paid Re.1 per share on application. B holds 200 shares of Rs.10 each on which he has paid Re.1 on application Rs.2 on allotment. C holds 300 shares of Rs.10 each who has paid Re.1 on applications, Rs.2 on allotment and Rs.3 on first call. They all failed to pay their arrears and second call of Rs.4 per share as well. All the shares of A, B and C were forfeited and subsequently reissued at Rs.11 per share as fully Paid-up.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Books of Devam Limited Journal**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "table_053c94f0",
+      "table_98f64a7d",
+      "table_a3db2310",
+      "formula_a5fcc7c5",
+      "formula_bb6cc618"
+    ],
+    "enriched_text": "This section details the journal entries for share forfeiture and reissue, including scenarios with partial payments and subsequent defaults on calls. What are the journal entries for forfeiting 200 equity shares when Rs. 800 has been paid and then reissuing them for Rs. 1,500? How are the journal entries for forfeiture and reissue handled when shareholders have paid different amounts and subsequently default on calls? What is the journal entry for reissuing forfeited shares at a price higher than their face value?"
+  },
+  {
+    "chunk_id": "92818b44-86b1-4add-9b8f-60f539c7e78b",
+    "text": "- 1. Joint Stock Company 16. Premium on Shares - 5. Unissued Capital 20. Calls in Arrears - 6. Subscribed Capital 21. Calls in Advance - 7. Subscribed and fully paid-up 22. Over subscription - 8. Subscribed but not fully paid up 23. Under subscription - 12. Preference Shares - 13. Non-redeemable Preference Shares - 14. Equity Shares - 15. Issue of Shares for Consideration Other than Cash - 2. Share Capital 17. Application Money - 3. Authorised Capital 18. Minimum Subscription - 4. Issued Capital 19. Calls on Shares - 9. Paid-up Capital 24. Forfeiture of Shares - 10. Reserve Capital 25. Reissue of forfeited shares - 11. Shares 26. Buy-back of Shares",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Books of Devam Limited Journal**",
+    "section": "*Termes Used in the Chapter*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk lists various terms related to share capital in a joint stock company, including types of capital, shares, and processes like subscription, calls, forfeiture, and reissue. What is the difference between authorised capital and issued capital? What are the different types of preference shares mentioned? What does 'calls in arrears' refer to in the context of shares?"
+  },
+  {
+    "chunk_id": "a6992265-3c72-4f24-bfc3-bf45b4da5535",
+    "text": "*Company:* An organisation consisting of individuals called 'shareholders' by virtue of their holding the shares of a company, who can act as legal person as regards its business through board of directors. *Share:* Fractional part of the capital, and forms the basis of ownership in a company. Shares are generally of two types, viz. equity shares and preference shares, according to the provisions of the Companies Act, 2013. Preference shares again are of different types based on varying shades of rights attached to them. Share Capital of a company is collected by issuing shares to either a select group of persons through the route of private placements and/or offered to the public for subscription. Thus, the issue of shares is basic to the capital of a company. Shares are issued either for cash or for consideration other than cash, the former being more common. Shares are said to be issued for consideration other than cash when a company purchases business, or some asset/assets, and the vendors have agreed to receive payment in the form of fully paid shares of a company. *Stages of Share Issue:* The issue of shares for cash is required to be made in strict conformity with the procedure laid down by law for the same. When shares are issued for cash, the amount on them can be collected at one or more of the following stages: - (i) Application for shares - (ii) Allotment of shares - (iii) Call/Calls on shares. *Calls in Arrears:* Sometimes, the full amount called on allotment and/or call (calls) is not received from the allottees/shareholders. The amount not so received are cumulatively called 'Unpaid calls' or 'Calls in Arrears'. However, it is not mandatory for a company to maintain a separate Calls-in-Arrears Account. There are also instances where some shareholders consider it discreet to pay a part or whole of the amount not yet called-up on the shares allotted to them. Any amount paid by a shareholder in the excess of the amount due from him on allotment/call (calls) is known as 'Calls in Advance' for which a separate account is maintained. A company has the power to charge interest on calls in arrears and is under an obligation to pay interest on calls-in-advance if it accepts them in accordance with the provisions of Articles of Association. *Over Subscription:* It is possible for the shares of some companies to be over",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Summary*",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk defines a company and its shares, explains the types of shares and how share capital is raised, details the stages of issuing shares for cash, and describes concepts like calls in arrears and calls in advance. What is a company and who are its shareholders? What are the two main types of shares according to the Companies Act, 2013? What are 'Calls in Arrears' and 'Calls in Advance' in the context of share issuance?"
+  },
+  {
+    "chunk_id": "843e6fae-ccac-4c2a-b9a9-ea3bcac602ef",
+    "text": "maintained. A company has the power to charge interest on calls in arrears and is under an obligation to pay interest on calls-in-advance if it accepts them in accordance with the provisions of Articles of Association. *Over Subscription:* It is possible for the shares of some companies to be over subscribed which means that applications for more shares are received than the number offered for subscription. If the amount of minimum subscription is not received to the extent of 90%, the issue dissolves. In case the applications received are less than the number of shares offered to the public, the issue is termed as 'under subscribed'. *Issue of Shares at Premium:* Irrespective of the fact that shares have been issued for consideration other than cash, they can be issued either at par or at premium. The issue of shares at par implies that the shares have been issued for an amount exactly equal to their face or nominal value. In case shares are issued at a premium, i.e. at an amount more than the nominal or par value of shares, the amount of premium is credited to a separate account called 'Securities Premium Reserve Account', the use of which is strictly regulated by law. *Issue of Shares at Discount:* Shares can as well be issued at a discount, i.e. for an amount less than the nominal or par value of shares provided the company fully complies with the provisions laid down by law with regard to the same. Apart from such compliance, shares of a company cannot ordinarily be issued at a discount. According to the Companies Act, 2013, only sweat equity shares can be issued at a discount. When shares are issued at a discount, the amount of discount is debited to 'Discount on Issue of Share Account', which is in the nature of capital loss for the company. *Forfeiture of Shares:* Sometimes, shareholders fail to pay one or more instalments on shares allotted to them. In such a case, the company has the authority to forfeit shares of the defaulters. This is called 'Forfeiture of Shares'. Forfeiture means the cancellation of allotment due to breach of contract and to treat the amount already received on such shares as forfeited to the company. The precise accounting treatment of share forfeiture depends upon the conditions on which the shares have been issued — at par, premium or discount. Generally speaking,",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Summary*",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk explains the concepts of calls in arrears, calls in advance, oversubscription, undersubscription, issuing shares at par, premium, and discount, and the forfeiture of shares. What is the difference between calls in arrears and calls in advance? What happens if a company's shares are oversubscribed or undersubscribed? Under what conditions can a company issue shares at a discount, and what is the accounting treatment for such issues and for forfeited shares?"
+  },
+  {
+    "chunk_id": "7819c2e0-5ce0-49b5-8a6c-be176124a03e",
+    "text": "the cancellation of allotment due to breach of contract and to treat the amount already received on such shares as forfeited to the company. The precise accounting treatment of share forfeiture depends upon the conditions on which the shares have been issued — at par, premium or discount. Generally speaking, accounting treatment on forfeiture is to reverse the entries passed till the stage of forfeiture, the amount already received on the shares being credited to Forfeiture Shares Account. *Reissue of Shares:* The management of a company is vested with the power to reissue the shares once forfeited by it, subject of course, to the terms and conditions in the articles of association relating to the same. The shares can be reissued even at a discount provided the amount of discount allowed does not exceed the credit balance of Share forfeiture account relating to shares being reissued. Therefore, discount allowed on the reissue of forfeited shares is debited to Share forfeiture account. Once all the forfeited shares have been reissued, any credit balance on Share forfeiture account is transferred to Capital Reserve representing profit on forfeiture of shares. In the event of all forfeited share not being reissued, the credit amount on Share forfeiture account relating to shares yet to be reissued is carried forward and the remaining balance on the account only is credited to capital reserve account.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Summary*",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk explains the accounting treatment for the forfeiture and reissue of shares, including how to handle amounts received, discounts on reissue, and the transfer of remaining balances to capital reserves. What is the accounting treatment for share forfeiture when a contract is breached? Under what conditions can forfeited shares be reissued? How is the discount allowed on the reissue of forfeited shares accounted for, and how is the final balance in the Share forfeiture account treated?"
+  },
+  {
+    "chunk_id": "c1967ce3-2b81-4334-b1e0-a36587533d5a",
+    "text": "- 1. What is public company? - 2. What is a private company. - 3. When can shares be Forfeited? - 4. What is meant by Calls in Arrears? - 5. What do you mean by a listed company? - 6. What are the uses of securities premium? - 7. What is meant by Calls in Advance? - 8. Write a brief note on \"Minimum Subscription\". #### **Long Answer Questions** - 1. What is meant by the word 'Company'? Describe its characteristics. - 2. Explain in brief the main categories in which the share capital of a company is divided. - 3. What do you mean by the term 'share'? Discuss the type of shares, which can be issued under the Companies Act, 2013 as amended to date. - 4. Discuss the process for the allotment of shares of a company in case of over subscription. - 5. What is a 'Preference Share'? Describe the different types of preference shares. - 6. Describe the provisions of law relating to 'Calls in Arrears' and 'Calls in Advance'. - 7. Explain the terms 'Over subscription' and 'Under subscription'. How are they dealt with in accounting records? - 8. Describe the purposes for which a company can use the amount of Securities Premium. - 9. State clearly the conditions under which a company can issue shares at a discount. - 10. Explain the term 'Forfeiture of Shares' and give the accounting treatment on forfeiture.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Summary*",
+    "section": null,
+    "subsection": "**Short Answer Questions**",
+    "associated_elements": [],
+    "enriched_text": "This chunk covers various aspects of company shares, including definitions of different company types, share capital, share types, allotment processes, calls in arrears and advance, forfeiture, and the uses of securities premium. What are the characteristics of a company? What are the different types of shares that can be issued under the Companies Act, 2013? What are the provisions of law relating to 'Calls in Arrears' and 'Calls in Advance'?"
+  },
+  {
+    "chunk_id": "b9686214-92f4-42a2-822f-6b3781fb4b48",
+    "text": "- 1. Anish Limited issued 30,000 equity shares of Rs.100 each payable at Rs.30 on application, Rs.50 on allotment and Rs.20 on Ist and final call. All money was duly received. - Record these transactions in the journal of the company. - 2. The Adarsh Control Device Ltd. was registered with the authorised capital of Rs.3,00,000 divided into 30,000 shares of Rs.10 each, which were offered to the public. Amount payable as Rs.3 per share on application, Rs.4 per share on allotment and Rs.3 per share on first and final call. These shares were fully subscribed and all money was dully received. Prepare journal and Cash Book. - 3. Software Solution India Ltd. invited applications for 20,000 equity shares of Rs.100 each, payable Rs.40 on application, Rs.30 on allotment and Rs.30 on first and final call. The company received applications for 32,000 shares. Application for 2,000 shares were rejected and money returned to applicants. Applications for 10,000 shares were accepted in full and applicants for 20,000 shares allotted half of the number of shares applied and excess application money adjusted into allotment. All money due on allotment and call was received. - Prepare journal and cash book. - 4. Rupak Ltd. issued 10,000 shares of Rs.100 each payable Rs.20 per share on application, Rs.30 per share on allotment and balance in two calls of Rs.25 per share. The application and allotment money were duly received. On first call, all members paid their dues except one member holding 200 shares, while another member holding 500 shares paid for the balance due in full. Final call was not made. - Give journal entries and prepare cash book. - 5. Mohit Glass Ltd. issued 20,000 shares of Rs.100 each at Rs.110 per share, payable Rs.30 on application, Rs.40 on allotment (including Premium), Rs.20 on first call and Rs.20 on final call. The applications were received for 24,000 shares and allotted 20,000 shares and rejected 4,000 shares and amount returned thereon. The money was duly received. - Give journal entries. - 6. A limited company offered for subscription of 1,00,000 equity shares of Rs.10 each at a premium of Rs.2 per share, 2,00,000 10% Preference shares of Rs.10 each at par. The amount on share was payable as under : *Equity Shares Preference Shares* On Application Rs.3 per share Rs.3 per share On Allotment Rs.5 per share Rs.4 per share (including premium) On First",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Summary*",
+    "section": null,
+    "subsection": "*Numerical Questions*",
+    "associated_elements": [],
+    "enriched_text": "This section presents a series of accounting problems related to the issuance of shares by companies, including scenarios with full subscription, oversubscription with adjustments, and partial payments on calls, along with premium on issue. How would you record the journal entries for Anish Limited issuing 30,000 equity shares of Rs.100 each with specific payment terms, assuming all money was duly received? What are the journal entries and cash book entries for Adarsh Control Device Ltd. when it offers 30,000 shares of Rs.10 each to the public with specified payment installments, and all shares are fully subscribed and paid? How should Software Solution India Ltd. record journal entries and prepare a cash book when it invites applications for 20,000 equity shares of Rs.100 each, receives applications for 32,000 shares, rejects some, adjusts excess application money, and receives all subsequent payments?"
+  },
+  {
+    "chunk_id": "0d97540e-3cc8-4785-a232-182133fb53dd",
+    "text": "each at a premium of Rs.2 per share, 2,00,000 10% Preference shares of Rs.10 each at par. The amount on share was payable as under : *Equity Shares Preference Shares* On Application Rs.3 per share Rs.3 per share On Allotment Rs.5 per share Rs.4 per share (including premium) On First Call Rs.4 per share Rs.3 per share All the shares were fully subscribed, called-up and paid. Record these transactions in the journal and cash book of the company: 7. Eastern Company Limited, with an authorised capital of Rs.10,00,000 is divided into equity shares of Rs.10 each, issued 50,000 equity shares at a premium of Rs.3 per share payable as follows: On Application Rs.3 per share On Allotment (including premium) Rs.5 per share On first call (due three months after allotment) Rs.3 per share and the balance as and when required. Applications were received for 60,000 shares and the directors allotted the shares as follows : - (a) Applicants for 40,000 shares received in full. - (b) Applicants for 15,000 shares received an allotment of 8,000 shares. - (c) Applicants for 5000 shares received on allotment of 2000 shares, excess money being returned. All amounts due on allotment were received. The first call was duly made and the money was received with the exception of the call due on 100 shares. Give journal and cash book entries to record these transactions of the company. Also prepare the Balance Sheet of the company. 8. Sumit Machine Ltd. issued 50,000 shares of Rs.100 each at premium of 5%. The shares were payable Rs.25 on application, Rs. 50 on allotment and Rs.30 on first and final call. The issue was fully subscribed and money was duly received except the final call on 400 shares. The premium was adjusted on allotment. Give journal entries and prepare the balance sheet. 9. Kumar Ltd. purchased assets of Rs.6,30,000 from Bhanu Oil Ltd. Kumar Ltd. issued equity share of Rs.100 each fully paid in consideration. What journal entries will be made, if the shares are issued, (a) at par, and (b) at premium of 20%. (Answer: Numbers of shares issued (a) 6,300 (b) 5,250) 10. Bansal Heavy Machine Ltd. purchased machine worth Rs.3,80,000 from Handa Trader. Payment was made as Rs.50,000 cash and remaining amount by issue of equity shares of the face value of Rs. 100 each fully paid at an issue price of Rs.110 each. Give",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Summary*",
+    "section": null,
+    "subsection": "*Numerical Questions*",
+    "associated_elements": [],
+    "enriched_text": "This chunk presents several accounting problems related to the issuance of shares, including scenarios with premiums, oversubscription, and asset purchases settled by share issuance. How would a company record the issuance of shares at a premium when applications exceed the number of shares issued, and how are excess application monies handled? What are the journal entries and balance sheet preparation steps for a company issuing shares at a premium, with partial receipt of the final call money? How are journal entries made when a company purchases assets and settles the payment by issuing shares at par versus at a premium?"
+  },
+  {
+    "chunk_id": "6e55b7fe-a4a6-45ba-b860-a99d5b409f48",
+    "text": "shares issued (a) 6,300 (b) 5,250) 10. Bansal Heavy Machine Ltd. purchased machine worth Rs.3,80,000 from Handa Trader. Payment was made as Rs.50,000 cash and remaining amount by issue of equity shares of the face value of Rs. 100 each fully paid at an issue price of Rs.110 each. Give journal entries to record the above transaction. (Answer: Numbers of shares issued = 3,000 shares) 11. Naman Ltd. issued 20,000 shares of Rs.100 each, payable Rs.25 on application, Rs.30 on allotment, Rs.25 on first call and the balance on final call. All money duly received except Anubha, who holding 200 shares did not pay allotment and calls money and Kumkum, who holding 100 shares did not pay both the calls. The directors forfeited the shares of Anubha and Kumkum. Give journal entries. 12. Kishna Ltd. issued 15,000 shares of Rs.100 each at a premium of Rs.10 per share, payable as follows: On application Rs.30 On allotment Rs.50 [including premium] On first and final call Rs.30 All the shares subscribed and the company received all the money due, with the exception of the allotment and call money on 150 shares. These shares were forfeited and reissued to Neha as fully paid share at an issue price of Rs.12 each. Give journal entries in the books of the company. (Answer: Capital Reserve = Rs. 4,500) 13. Arushi Computers Ltd. issued 10,000 equity shares of Rs.100 each at 10% premium. The net amount payable as follows: On application Rs.20 On allotment Rs.50 (Rs.40 + premium Rs.10 ) On first call Rs.30 On final call Rs.10 A shareholder holding 200 shares did not pay final call. His shares were forfeited. Out of these 150 shares were reissued to Ms.Sonia at Rs.75 per share. Give journal entries in the books of the company. (Answer: Capital Reserve = Rs.9,750) 14. Raunak Cotton Ltd. issued a prospectus inviting applications for 6,000 equity shares of Rs.100 each at a premium of Rs.20 per shares, payable as follows: On application Rs.20 On allotment Rs.50 [including premium] On first call Rs.30 On final call Rs.20 Applications were received for 10,000 shares and allotment was made pro-rata to the applicants of 8,000 shares, the remaining applications being refused. Money received in excess on the application was adjusted toward the amount due on allotment. Rohit, to whom 300 shares were allotted failed to pay allotment and calls money, his shares were forfeited.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Summary*",
+    "section": null,
+    "subsection": "*Numerical Questions*",
+    "associated_elements": [],
+    "enriched_text": "This chunk presents several accounting problems related to the issuance, forfeiture, and reissue of company shares, including calculations for the number of shares issued, journal entries, and capital reserves. How many shares were issued by Bansal Heavy Machine Ltd. to Handa Trader? What is the total amount of capital reserve created when Kishna Ltd. forfeits and reissues shares? How many shares were allotted to applicants of 8,000 shares by Raunak Cotton Ltd. if applications were received for 10,000 shares and allotment was made pro-rata?"
+  },
+  {
+    "chunk_id": "a305d5ea-b743-44e4-8b78-2f47509c6885",
+    "text": "shares and allotment was made pro-rata to the applicants of 8,000 shares, the remaining applications being refused. Money received in excess on the application was adjusted toward the amount due on allotment. Rohit, to whom 300 shares were allotted failed to pay allotment and calls money, his shares were forfeited. Itika, who applied for 600 shares, failed to pay the two calls and her shares were also forfeited. All these shares were sold to Kartika as fully paid for Rs.80 per share. Give journal entries in the books of the company. (Answer: Capital Reserve = Rs.15,500) 15. Himalaya Company Limited issued for public subscription of 1,20,000 equity shares of Rs.10 each at a premium of Rs.2 per share payable as under : With Application Rs. 3 per share On allotment (including premium) Rs. 5 per share On First call Rs. 2 per share On Second and Final call Rs. 2 per share Applications were received for 1,60,000 shares. Allotment was made on prorata basis. Excess money on application was adjusted against the amount due on allotment. Rohan, whom 4,800 shares were allotted, failed to pay for the two calls. These shares were subsequently forfeited after the second call was made. All the shares forfeited were reissued to Teena as fully paid at Rs. 7 per share. Record journal entries and show the transactions relating to share capital in the company's balance sheet. (Answer = Rs. 14,400) 16. Prince Limited issued a prospectus inviting applications for 20,000 equity shares of Rs.10 each at a premium of Rs.3 per share payable as follows: With Application Rs.2 On Allotment (including premium) Rs.5 On First Call Rs.3 On Second Call Rs.3 Applications were received for 30,000 shares and allotment was made on pro-rata basis. Money overpaid on applications was adjusted to the amount due on allotment. Mr. Mohit whom 400 shares were allotted, failed to pay the allotment money and the first call, and his shares were forfeited after the first call. Mr. Joly, whom 600 shares were allotted, failed to pay for the two calls and hence, his shares were forfeited. Of the shares forfeited, 800 shares were reissued to Supriya as fully paid for Rs.9 per share, the whole of Mr. Mohit's shares being included. Record journal entries in the books of the Company and prepare the Balance Sheet. (Answer: Capital Reserve = Rs. 2,000) 17. Life Machine Tools Limited issued 50,000",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Summary*",
+    "section": null,
+    "subsection": "*Numerical Questions*",
+    "associated_elements": [],
+    "enriched_text": "This chunk presents three complex accounting problems involving the issuance of shares at a premium, pro-rata allotment, forfeiture of shares due to non-payment, and subsequent reissue of these shares, requiring detailed journal entries and balance sheet preparation. What are the journal entries required for the forfeiture and reissue of shares in the Himalaya Company Limited case, and how are these transactions reflected in the company's balance sheet? What journal entries are needed to record the share issuance, forfeiture, and reissue for Prince Limited, and how should the company's balance sheet be prepared? What are the journal entries for the forfeiture and reissue of shares in the first problem, and what is the resulting Capital Reserve amount?"
+  },
+  {
+    "chunk_id": "7c0e36d4-8c5e-47bb-89b2-c66d89482d0d",
+    "text": "shares forfeited, 800 shares were reissued to Supriya as fully paid for Rs.9 per share, the whole of Mr. Mohit's shares being included. Record journal entries in the books of the Company and prepare the Balance Sheet. (Answer: Capital Reserve = Rs. 2,000) 17. Life Machine Tools Limited issued 50,000 equity shares of Rs.10 each at Rs.12 per share, payable at to Rs.5 on application (including premium), Rs.4 on allotment and the balance on the first and final call. Applications for 70,000 shares had been received. Of the cash received, Rs.40,000 was returned and Rs.60,000 was applied to the amount due on allotment. All shareholders paid the call due, with the exception of one shareholder of 500 shares. These shares were forfeited and reissued as fully paid at Rs.8 per share. Journalise the transactions. (Answer: Capital Reserve = Rs. 2,500) 18. The Orient Company Limited offered for public subscription 20,000 equity shares of Rs.10 each at a premium of 10% payable at Rs.2 on application; Rs.4 on allotment including premium; Rs.3 on First Call and Rs.2 on Second and Final call. Applications for 26,000 shares were received. Applications for 4,000 shares were rejected. Pro-rata allotment was made to the remaining applicants. Both the calls were made and all the money were received except the final call on 500 shares which were forfeited. 300 of the forfeited shares were later reissued as fully paid at Rs.9 per share. Give journal entries and prepare the balance sheet. (Answer: Capital Reserve = Rs. 2,100) 19. Alfa Limited invited applications for 4,00,000 of its equity shares of Rs.10 each on the following terms : Payable on application Rs.5 per share Payable on allotment Rs.3 per share Payable on first and final call Rs.2 per share Applications for 5,00,000 shares were received. It was decided : - (a) to refuse allotment to the applicants for 20,000 shares; - (b) to allot in full to applicants for 80,000 shares; - (c) to allot the balance of the available shares' pro-rata among the other applicants; and - (d) to utilise excess application money in part as payment of allotment money. One applicant, whom shares had been allotted on pro-rata basis, did not pay the amount due on allotment and on the call, and his 400 shares were forfeited. The shares were reissued @ Rs.9 per share. Show the journal and prepare Cash book to record the above.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Summary*",
+    "section": null,
+    "subsection": "*Numerical Questions*",
+    "associated_elements": [],
+    "enriched_text": "This chunk presents several accounting problems related to the issuance, forfeiture, and reissue of company shares, requiring journal entries and balance sheet preparation. What are the journal entries required for the forfeiture and reissue of shares in the given scenarios? How is the Capital Reserve calculated and shown in the Balance Sheet after share forfeiture and reissue? What are the steps to prepare the Balance Sheet of a company after recording share capital transactions, including forfeited and reissued shares?"
+  },
+  {
+    "chunk_id": "459f1b14-2a22-4b84-9568-77623a9aee89",
+    "text": "of allotment money. One applicant, whom shares had been allotted on pro-rata basis, did not pay the amount due on allotment and on the call, and his 400 shares were forfeited. The shares were reissued @ Rs.9 per share. Show the journal and prepare Cash book to record the above. (Answer: Capital Reserve = Rs. 2,100) 20. Ashoka Limited Company which had issued equity shares of Rs.20 each at a premium of Rs. 4 per share, forfeited 1,000 shares for non-payment of final call of Rs.2 per share. 400 of the forfeited shares were reissued at Rs.14 per share out of the remaining shares of 200 shares reissued at Rs.20 per share. Give journal entries for the forfeiture and reissue of shares and show the amount transferred to capital reserve and the balance in Share Forfeiture Account. (Answer: Capital Reserve = Rs. 8,400, Balance of Share Forfeiture Account: Rs. 7200) 21. Amit holds 100 shares of Rs.10 each on which he has paid Re.1 per share as application money. Bimal holds 200 shares of Rs.10 each on which he has paid Re.1 and Rs.2 per share as application and allotment money, respectively. Chetan holds 300 shares of Rs.10 each and has paid Re.1 on application, Rs.2 on allotment and Rs.3 for the first call. They all failed to pay their arrears and the second call of Rs.2 per share and the directors, therefore, forfeited their shares. The shares are reissued subsequently for Rs.11 per share as fully paid. Journalise the transactions. (Answer: Capital Reserve = Rs. 2,500) 22. Ajanta Company Limited having a nominal capital of Rs.3,00,000, divided into shares of Rs.10 each offered for public subscription of 20,000 shares payable at Rs.2 on application; Rs.3 on allotment and the balance in two calls of Rs.2.50 each. Applications were received by the company for 24,000 shares. Applications for 20,000 shares were accepted in full and the shares allotted. Applications for the remaining shares were rejected and the application money was refunded. All moneys due were received with the exception of the final call on 600 shares which were forfeited after legal formalities were fulfilled. 400 shares of the forfeited shares were reissued at Rs.9 per share. Record necessary journal entries and prepare the balance sheet showing the amount transferred to capital reserve and the balance in share forfeiture account. (Answer: Capital Reserve = Rs. 2,600) - 23. Journalise the following",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Summary*",
+    "section": null,
+    "subsection": "*Numerical Questions*",
+    "associated_elements": [],
+    "enriched_text": "This section presents several accounting problems related to the forfeiture and reissue of shares, requiring journal entries, cash book preparation, and calculation of capital reserve and balance in the Share Forfeiture Account. How are journal entries recorded for the forfeiture of shares when an applicant fails to pay the allotment and call money? What is the process for reissuing forfeited shares and how does it impact the Share Forfeiture Account? How is the amount transferred to the Capital Reserve calculated after the reissue of forfeited shares?"
+  },
+  {
+    "chunk_id": "52ee58ee-525f-49c1-896b-bece5846c0bb",
+    "text": "legal formalities were fulfilled. 400 shares of the forfeited shares were reissued at Rs.9 per share. Record necessary journal entries and prepare the balance sheet showing the amount transferred to capital reserve and the balance in share forfeiture account. (Answer: Capital Reserve = Rs. 2,600) - 23. Journalise the following transactions in the books Bhushan Oil Ltd.: - (a) 200 shares of Rs.100 each issued at a premium of Rs.10 were forfeited for the non-payment of allotment money of Rs.60 per share. The first and final call of Rs.20 per share on these shares were not made. The forfeited shares were reissued at Rs.70 per share as fully paid-up. - (b) 150 shares of Rs.10 each issued at a premium of Rs.4 per share payable with allotment were forfeited for non-payment of allotment money of Rs.8 per share including premium. The first and final calls of Rs.4 per share were not made. The forfeited shares were reissued at Rs.15 per share fully paid-up. - (c) 400 shares of Rs.50 each issued at par were forfeited for non-payment of final call of Rs.10 per share. These shares were reissued at Rs.45 per share fully paid-up. (Answer: Capital Reserve = (a) NIL (b) Rs. 300 (c) Rs.14,000) 24. Amisha Ltd. invited applications for 40,000 shares of Rs.100 each at a premium of Rs.20 per share. Amount payable on application Rs.40 ; on allotment Rs.40 (Including premium): on first call Rs.25 and second and final call Rs.15. Applications were received for 50,000 shares and allotment was made on prorata basis. Excess money on application was adjusted against the sums due on allotment. Rohit to whom 600 shares were allotted failed to pay the allotment money and his shares were forfeited after allotment. Ashmita, who applied for 1,000 shares failed to pay the two calls and her shares were forfeited after the second call. Of the shares forfeited, 1,200 shares were sold to Kapil for Rs.85 per share as fully paid, the whole of Rohit's shares being included. Record necessary journal entries. (Answer: Capital Reserve = Rs. 48,000 Balace of Share Forfeiture A/c Rs.12,000) #### **Test your Understanding – I** - (a) True, (b) False, (c) False, (d) True, (e) True, (f) True, (g) False, (h) True, - (i) False, (j) True, (k) True #### **Test your Understanding – II** (a) (ii), (b) (iii), (c) (i), (d) (ii), (e) (i), (f) (iii), (g) (iii)",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Summary*",
+    "section": null,
+    "subsection": "*Numerical Questions*",
+    "associated_elements": [],
+    "enriched_text": "This section provides practice problems for journalizing transactions related to the forfeiture and reissue of shares, including scenarios with premiums, par value, and different call payment statuses, and also includes answers to 'Test your Understanding' sections. What are the necessary journal entries for Bhushan Oil Ltd. when forfeiting and reissuing shares under different circumstances? How are the capital reserve and balance in the share forfeiture account calculated for Amisha Ltd. after forfeiting and reissuing shares? What are the correct answers for the 'Test your Understanding – I' true/false questions?"
+  },
+  {
+    "chunk_id": "8f587f5c-76d2-45d6-9857-457645b5e3e8",
+    "text": "#### **Test your Understanding – I** - (a) True, (b) False, (c) False, (d) True, (e) True, (f) True, (g) False, (h) True, - (i) False, (j) True, (k) True #### **Test your Understanding – II** (a) (ii), (b) (iii), (c) (i), (d) (ii), (e) (i), (f) (iii), (g) (iii) #### **Test your Understanding – III** - (a) Rs. 8, (b) Rs. 4, - (c) Vendor Dr. 1,00,000 To Share Capital A/c 1,00,000",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Summary*",
+    "section": null,
+    "subsection": "*Numerical Questions*",
+    "associated_elements": [],
+    "enriched_text": "This section provides answers to True/False questions, multiple-choice questions, and specific accounting problems involving vendors and share capital. What are the answers to the True/False questions in 'Test your Understanding - I'? Which options correspond to the correct answers for 'Test your Understanding - II'? What is the journal entry to record the purchase of assets from a vendor for Rs. 1,00,000 by issuing shares of Rs. 100 each?"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "chunk_id": "3efe787a-298e-4993-b934-afb97a53a16c",
+    "text": "We have so far talked about the national income, price level, rate of interest etc. in an ad hoc manner – without investigating the forces that govern their values. The basic objective of macroeconomics is to develop theoretical tools, called models, capable of describing the processes which determine the values of these variables. Specifically, the models attempt to provide theoretical explanation to questions such as what causes periods of slow growth or recessions in the economy, or increment in the price level, or a rise in unemployment. It is difficult to account for all the variables at the same time. Thus, when we concentrate on the determination of a particular variable, we must hold the values of all other variables constant. This is a stylisation typical of almost any theoretical exercise and is called the assumption of *ceteris paribus*, which literally means 'other things remaining equal'. You can think of the procedure as follows – in order to solve for the values of two variables *x* and *y* from two equations, we solve for one variable, say *x*, in terms of *y* from one equation first, and then substitute this value into the other equation to obtain the complete solution. We apply the same method in the analysis of the macroeconomic system. In this chapter we deal with the determination of National Income under the assumption of fixed price of final goods and constant rate of interest in the economy. The theoretical model used in this chapter is based on the theory given by John Maynard Keynes. In the chapter on National Income Accounting, we have come across terms like consumption, investment, or the total output of final goods and services in an economy (GDP). These terms have dual connotations. In Chapter 2 they were used in the accounting sense – denoting actual values of these items as measured by the activities within the economy in a certain year. We call these actual or accounting values ex post measures of these items. These terms, however, can be used with a different connotation. Consumption may denote not what people have actually consumed in a given year, but what they",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "Determination of Income and Employment",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk introduces macroeconomics as the study of factors determining national income, price level, and interest rates, explaining the use of models and the ceteris paribus assumption, and previews the chapter's focus on national income determination with fixed prices and interest rates, based on Keynesian theory, while also distinguishing between ex post and ex ante measures of economic variables. What is the basic objective of macroeconomics? What does the assumption of 'ceteris paribus' mean in theoretical exercises? What specific assumptions are made in this chapter regarding the determination of National Income?"
+  },
+  {
+    "chunk_id": "a1fecaa2-48b6-4133-8403-4d09e66113d6",
+    "text": "had planned to consume during the same period. Similarly, investment can mean the amount a producer plans to add to her inventory. It may be different from what she ends up doing. Suppose the producer plans to add Rs 100 worth goods to her stock by the end of the year. Her planned investment is, therefore, Rs 100 in that year. However, due to an unforeseen upsurge of demand for her goods in the market the volume of her sales exceeds what she had planned to sell and, to meet this extra demand, she has to sell goods worth Rs 30 from her stock. Therefore, at the end of the year, her inventory goes up by Rs (100 – 30) = Rs 70 only. Her planned investment is Rs 100 whereas her actual, or ex post, investment is Rs 70 only. We call the planned values of the variables – consumption, investment or output of final goods – their ex ante measures. In simple words, ex-ante depicts what has been planned, and ex-post depicts what has actually happened. In order to understand the determination of income, we need to know the planned values of different components of aggregate demand. Let us look at these components now.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "Chapter 4",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "figure_94f531fa"
+    ],
+    "enriched_text": "This chunk explains the difference between planned (ex-ante) and actual (ex-post) values of economic variables like consumption and investment, using an example of a producer's inventory changes. What is the difference between ex-ante and ex-post measures of economic variables? How can a producer's planned investment differ from their actual investment? If a producer plans to add Rs 100 to inventory but sells Rs 30 from stock to meet demand, what is their planned investment and what is their actual investment?"
+  },
+  {
+    "chunk_id": "f8de629e-cd7c-41e4-81dc-52eb9fb99a9c",
+    "text": "The most important determinant of consumption demand is household income. A consumption function describes the relation between consumption and income. The simplest consumption function assumes that consumption changes at a constant rate as income changes. Of course, even if income is zero, some consumption still takes place. Since this level of consumption is independent of income, it is called *autonomous consumption.* We can describe this function as: The above equation is called the consumption function. Here *C* is the consumption expenditure by households. This consists of two components autonomous consumption and induced consumption ( *cY* ). Autonomous consumption is denoted by *C* and shows the consumption which is independent of income. If consumption takes place even when income is zero, it is because of autonomous consumption. The induced component of consumption, *cY* shows the dependence of consumption on income. When income rises by Re 1. induced consumption rises by MPC i.e. *c* or the marginal propensity to consume. It may be explained as a rate of change of consumption as income changes. Now, let us look at the value that MPC can take. When income changes, change in consumption ( ) ∆*C* can never exceed the change in income ( Y) ∆ . The maximum value which *c* can take is 1. On the other hand consumer may choose not to change consumption even when income has changed. In this case MPC = 0. Generally, MPC lies between 0 and 1 (inclusive of both values). This means that as income increases either the consumers does not increase consumption at all (MPC = 0) or use entire change in income on consumption (MPC = 1) or use part of the change in income for changing consumption (0< MPC<1). Imagine a country Imagenia which has a consumption function described by *C=100+0.8Y* . This indicates that even when Imagenia does not have any income, its citizens still consume Rs. 100 worth of goods. Imagenia's autonomous consumption is 100. Its marginal propensity to consume is 0.8. This means that if income goes up by Rs. 100 in Imagenia, consumption will go up by Rs. 80. Let us also look at another dimension of this, savings. Savings is that part of income that is not consumed. In other words, We define the marginal propensity to save (MPS) as the rate of change in savings as income increases. Since, *S Y C* = − *,* ####",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "4.1.1. Consumption",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "formula_500f7bf6",
+      "formula_10b15ef8",
+      "formula_6879eed5",
+      "formula_9d187889",
+      "formula_93f0c910",
+      "formula_7690a93a",
+      "formula_518fe9ef",
+      "figure_215601c8"
+    ],
+    "enriched_text": "This chunk explains the consumption function, defining autonomous consumption and induced consumption, and introduces the marginal propensity to consume (MPC) and marginal propensity to save (MPS). What is a consumption function and what are its main components? What is autonomous consumption and what does the marginal propensity to consume (MPC) represent? How is savings defined in relation to income and consumption, and what is the marginal propensity to save (MPS)?"
+  },
+  {
+    "chunk_id": "2a81e003-536b-41d6-8a57-d013c5906746",
+    "text": "80. Let us also look at another dimension of this, savings. Savings is that part of income that is not consumed. In other words, We define the marginal propensity to save (MPS) as the rate of change in savings as income increases. Since, *S Y C* = − *,* #### Some Definitions Marginal propensity to consume (MPC): it is the change in consumption per unit change in income. It is denoted by *c* and is equal to *<sup>C</sup> Y* ∆ ∆ . Marginal propensity to save (MPS): it is the change in savings per unit change in income. It is denoted by *s* and is equal to 1− *c* . It implies that *s c* + =1 . Average propensity to consume (APC): it is the consumption per unit of income i.e., *<sup>C</sup> Y* . Average propensity to save (APS): it is the savings per unit of income i.e., *S Y* .",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "4.1.1. Consumption",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "formula_500f7bf6",
+      "formula_10b15ef8",
+      "formula_6879eed5",
+      "formula_9d187889",
+      "formula_93f0c910",
+      "formula_7690a93a",
+      "formula_518fe9ef",
+      "figure_215601c8"
+    ],
+    "enriched_text": "This chunk defines and explains the concepts of marginal propensity to consume (MPC), marginal propensity to save (MPS), average propensity to consume (APC), and average propensity to save (APS). What is the definition of marginal propensity to consume (MPC)? How is the marginal propensity to save (MPS) related to the marginal propensity to consume (MPC)? What is the formula for average propensity to save (APS)?"
+  },
+  {
+    "chunk_id": "a86ce6c8-63f2-4935-81c3-9b43dbd4636b",
+    "text": "Investment is defined as addition to the stock of physical capital (such as machines, buildings, roads etc., i.e. anything that adds to the future productive capacity of the economy) and changes in the inventory (or the stock of finished goods) of a producer. Note that 'investment goods' (such as machines) are also part of the final goods – they are not intermediate goods like raw materials. Machines produced in an economy in a given year are not 'used up' to produce other goods but yield their services over a number of years. Investment decisions by producers, such as whether to buy a new machine, depend, to a large extent, on the market rate of interest. However, for simplicity, we assume here that firms plan to invest the same amount every year. We can write the ex ante investment demand as where *I* is a positive constant which represents the autonomous (given or exogenous) investment in the economy in a given year.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "4.1.2. Investment",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "formula_8903ed83"
+    ],
+    "enriched_text": "This chunk defines investment as the addition to physical capital and changes in inventory, explaining that investment goods are final goods and that firms' investment decisions are influenced by the interest rate, though for simplicity, autonomous investment is assumed constant. What is investment in economics? Are machines considered intermediate goods or final goods in the context of investment? What factor influences a producer's decision to invest, and what simplifying assumption is made in this text regarding investment?"
+  },
+  {
+    "chunk_id": "b53f6217-8f87-4dc3-8dc6-588415297f19",
+    "text": "In an economy without a government, the ex ante aggregate demand for final goods is the sum total of the ex ante consumption expenditure and ex ante investment expenditure on such goods, viz. *AD* = *C* + *I*. Substituting the values of *C* and *I* from equations (4.1) and (4.2), aggregate demand for final goods can be written as If the final goods market is in equilibrium this can be written as where *Y* is the ex ante, or planned, ouput of final goods. This equation can be further simplified by adding up the two autonomous terms, *C* and *I* , making it where *A* = *C* + *I* is the total autonomous expenditure in the economy. In reality, these two components of autonomous expenditure behave in different ways. *C* , representing subsistence consumption level of an economy, remains more or less stable over time. However, *I* has been observed to undergo periodic fluctuations. A word of caution is in order. The term *Y* on the left hand side of equation (4.3) represents the ex ante output or the planned supply of final goods. On the other hand, the expression on the right hand side denotes ex ante or planned aggregate demand for final goods in the economy. Ex ante supply is equal to ex ante demand only when the final goods market, and hence the economy, is in equilibrium. Equation (4.3) should not, therefore, be confused with the accounting identity of Chapter 2, which states that the ex post value of total output must always be equal to the sum total of ex post consumption and ex post investment in the economy. If ex ante demand for final goods falls short of the output of final goods that the producers have planned to produce in a given year, equation (4.3) will not hold. Stocks will be piling up in the warehouses which we may consider as *unintended accumulation of inventories*. It should be noted that inventories or stocks refers to that part of output produced which is not sold and therefore remains with the firm. Change in inventory is called inventory investment. It can be negative as well as positive: if there is a rise in inventory, it is positive inventory investment, while a depletion of inventory is negative inventory investment. The inventory investment can take place due to two reasons: (i) the firm decides to keep some stocks",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "4.2 DETERMINATION OF INCOME IN TWO-SECTOR MODEL",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "formula_92ad30bd",
+      "formula_df0c08cf",
+      "formula_fc642d8d",
+      "formula_d533e379"
+    ],
+    "enriched_text": "This chunk explains the concept of aggregate demand in an economy without government, defining it as the sum of consumption and investment, and introduces autonomous expenditure, while also clarifying the distinction between ex ante supply and demand and the concept of unintended inventory accumulation. What is the aggregate demand for final goods in an economy without a government? What is autonomous expenditure and how is it represented? What happens when ex ante demand for final goods falls short of the planned output, and what is unintended accumulation of inventories?"
+  },
+  {
+    "chunk_id": "c7667dae-e438-4863-8c2f-a6457a95c655",
+    "text": "called inventory investment. It can be negative as well as positive: if there is a rise in inventory, it is positive inventory investment, while a depletion of inventory is negative inventory investment. The inventory investment can take place due to two reasons: (i) the firm decides to keep some stocks for various reasons (this is called *planned* inventory investment) (ii) the sales differ from the planned level of sales, in which case the firm has to add to/run down existing inventories (this is called *unplanned* inventory investment). Thus even though planned *Y* is greater than planned *C* + *I*, actual *Y* will be equal to actual *C* + *I*, with the extra output showing up as unintended accumulation of inventories in the ex post *I* on the right hand side of the accounting identity. At this point, we can introduce a government in this economy. The major economic activities of the government that affect the aggregate demand for final goods and services can be summarized by the fiscal variables Tax (*T*) and Government Expenditure (*G*), both autonomous to our analysis. Government, through its expenditure *G* on final goods and services, adds to the aggregate demand like other firms and households. On the other hand, taxes imposed by the government take a part of the income away from the household, whose disposable income, therefore, becomes *Y<sup>d</sup>* = *Y* – *T*. Households spend only a fraction of this disposable income for consumption purpose. Hence, equation (4.3) has to be modified in the following way to incorporate the government Note that *G* – *c.T* , like *C* or *I* , just adds to the autonomous term *A* . It does not significantly change the analysis in any qualitative way. We shall, for the sake of simplicity, ignore the government sector for the rest of this chapter. Observe also, that without the government imposing indirect taxes and subsidies, the total value of final goods and services produced in the economy, GDP, becomes identically equal to the National Income. Henceforth, throughout the rest of the chapter, we shall refer to *Y* as GDP or National Income interchangeably.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "4.2 DETERMINATION OF INCOME IN TWO-SECTOR MODEL",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "formula_92ad30bd",
+      "formula_df0c08cf",
+      "formula_fc642d8d",
+      "formula_d533e379"
+    ],
+    "enriched_text": "This chunk explains inventory investment, its planned and unplanned components, and introduces the government sector with its fiscal variables (Tax and Government Expenditure) and their impact on aggregate demand, before simplifying the model by ignoring the government sector for the rest of the chapter. What are the two types of inventory investment? How do government expenditure (G) and taxes (T) affect aggregate demand? Why is the government sector ignored for the rest of the chapter?"
+  },
+  {
+    "chunk_id": "0da41b3f-56ac-4e4b-b202-4ccc5b389dbe",
+    "text": "You would recall that in microeconomic theory when we analyse the equilibrium of demand and supply in a single market, the demand and supply curves simultaneously determine the equilibrium price and the equilibrium quantity. In macroeconomic theory we proceed in two steps: at the first stage, we work out a macroeconomic equilibrium taking the price level as fixed. At the second stage, we allow the price level to vary and again, analyse macroeconomic equilibrium. What is the justification for taking the price level as fixed? Two reasons can be put forward: (i) at the first stage, we are assuming an economy with unused resources: machineries, buildings and labours. In such a situation, the law of diminishing returns will not apply; hence additional output can be produced without increasing marginal cost. Accordingly, price level does not vary even if the quantity produced changes (ii) this is just a simplifying assumption which will be changed later. #### 4.3.1 Macroeconomic Equilibrium with Price Level Fixed #### *(A) Graphical Method* As already explained, the consumers demand can be expressed by the equation Where *C* is Autonomous expenditure and *c* is the marginal propensity to consume. How can this relation be shown as a graph? To answer this question we will need to recall the \"intercept form of the linear equation\", Here, the variables are X and Y and there is a linear relation between them. a and b are constants. This equation is depicted in figure 4.1. The constant 'a' is shown as the \"intercept\" on the Y axis, i.e, the value of Y when X is zero. The constant 'b' is the slope of the line i.e. tangent θ *= b*. Using the same logic, the consumption function can be shown as follows: where, *C* = intercept of the consumption function *c* = slope of consumption function = tan <sup>α</sup>",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "4.3 DETERMINATION OF EQUILIBRIUM INCOME IN THE SHORT RUN",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "formula_5ddba366",
+      "figure_c2f3117f",
+      "formula_b6c2449d"
+    ],
+    "enriched_text": "This chunk explains the two-step approach to macroeconomic equilibrium, justifying the initial assumption of a fixed price level due to unused resources and its simplification, and then introduces the graphical representation of the consumption function. Why is the price level taken as fixed in the first stage of macroeconomic equilibrium analysis? What are the two main reasons for assuming a fixed price level when analyzing macroeconomic equilibrium? How is the consumption function represented graphically, and what do the intercept and slope signify?"
+  },
+  {
+    "chunk_id": "0bcaaa7f-b92b-4e06-9f62-5b9f12277519",
+    "text": "In a two sector model, there are two sources of final demand, the first is consumption and the second is investment. The investment function was shown as I = *I* Graphically, this is shown as a horizontal line at a height equal to *I* above the horizontal axis. In this model, I is autonomous which means, it is the same no matter whatever is the level of income. *Intercept form of the linear equation.* *Consumption function with intercept C .* *Investment function with I as autonomous.* #### *Aggregate Demand: Graphical Representation* The Aggregate Demand function shows the total demand (made up of consumption + investment) at each level of income. Graphically it means the aggregate demand function can be obtained by vertically adding the consumption and investment function. Here, OM = *C* OJ = *I* OL = *C I* + The aggregate demand function is parallel to the consumption function i.e., they have the same slope *c*. It may be noted that this function shows ex ante demand. *Aggregate demand is obtained by vertically adding the consumption and investment functions.* #### *Supply Side of Macroeconomic Equilibrium* In microeconomic theory, we show the supply curve on a diagram with price on the vertical axis and quantity supplied on horizontal axis. In the first stage of macroeconomic theory, we are taking the price level as fixed. Here, aggregate supply or the GDP is assumed to smoothly move up or down since they are unused resources of all types available. Whatever is the level of GDP, that much will be supplied and price level has no role to play. This kind of supply situation is shown by a 45<sup>0</sup> line. Now, the 45<sup>0</sup> line has the feature that every point on it has the same horizontal and vertical coordinates. *Aggregate supply curve with 45<sup>o</sup> line.* Suppose, GDP is Rs.1,000 at point A. How much will be supplied? The answer is Rs.1000 worth of goods. How can that point be shown? The answer is that supply corresponding to point A is at point B which is obtained at the intersection of the 45<sup>0</sup> line and the vertical line at A.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Investment Function – Graphical Representation*",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "figure_18c9ca0c",
+      "figure_b9ff14cb",
+      "figure_6bcf2777",
+      "figure_91e18f6e",
+      "figure_6e7ee938"
+    ],
+    "enriched_text": "This chunk explains the graphical representation of aggregate demand by vertically adding consumption and investment functions, and introduces the aggregate supply curve as a 45-degree line, assuming a fixed price level. In a two-sector model, what are the two sources of final demand? How is the aggregate demand function graphically obtained? What characteristic does the 45-degree line representing aggregate supply possess?"
+  },
+  {
+    "chunk_id": "ef03aa65-2b2d-404d-b710-f86af479ec6d",
+    "text": "Equilibrium is shown graphically by putting ex ante aggregate demand and supply together in a diagram (Fig. 4.6). The point where ex ante aggregate demand is equal to ex ante aggregate supply will be equilibrium. Thus, equilibrium point is E and equilibrium level of income is OY<sup>1</sup> .",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Investment Function – Graphical Representation*",
+    "section": "*Equilibrium*",
+    "subsection": null,
+    "associated_elements": [
+      "figure_577ef6c6"
+    ],
+    "enriched_text": "This chunk explains how equilibrium is graphically represented by the intersection of aggregate demand and aggregate supply curves, indicating the equilibrium level of income. How is equilibrium shown graphically? What does the point where ex ante aggregate demand equals ex ante aggregate supply represent? What is the equilibrium level of income as shown in the diagram?"
+  },
+  {
+    "chunk_id": "4b1d520f-d59d-4892-b3bc-04c60969aa17",
+    "text": "Ex ante aggregate demand = *I C cY* + + Ex ante aggregate supply = *Y* Equilibrium requires that the plans of suppliers are matched by plans of those who provide final demands in the economy. Thus, in this situation, ex ante aggregate demand = ex ante aggregate supply, *Equilibrium of ex ante aggregate demand and supply* (4.4)",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "*Investment Function – Graphical Representation*",
+    "section": "*(B) Algebraic Method*",
+    "subsection": null,
+    "associated_elements": [
+      "figure_76f690e6",
+      "formula_691f5e6f",
+      "formula_f62fba08",
+      "formula_5fc85531"
+    ],
+    "enriched_text": "This chunk defines the conditions for equilibrium in an economy, where ex ante aggregate demand must equal ex ante aggregate supply. What is the formula for ex ante aggregate demand? What is the formula for ex ante aggregate supply? What condition must be met for equilibrium in an economy?"
+  },
+  {
+    "chunk_id": "6bc4c5b9-6720-404b-ba9b-c9a7982fbe30",
+    "text": "We have seen that the equilibrium level of income depends on aggregate demand. Thus, if aggregate demand changes, the equilibrium level of income changes. This can happen in any one or combination of the following situations: - 1. Change in consumption: this can happen due to (i) change in*C* (ii) change in *c* . - 2. Change in investment: we have assumed that investment is autonomous. However, it just means that it does not depend on income. There are a number of variables other than income which can affect investment. One important factor is availability of credit: easy availability of credit encourages investment. Another factor is interest rate: interest rate is the cost of investible funds, and at higher interest rates, firms tend to lower investment. Let us now concentrate on change in investment with the help of the following example. Let *C Y* = + 40 0.8 , *I* =10 . In this case, the equilibrium income (obtained by equation *Y* to *AD* ) comes out to be 250<sup>1</sup> . Now, let investment rise to 20. It can be seen that the new equilibrium will be 300. This can be seen by looking at the graph. This increase in income is due to rise in investment, which is a component of autonomous expenditure here. When autonomous investment increases, the *AD*<sup>1</sup> line shifts in parallel upwards and assumes the position *AD*<sup>2</sup> . The value of aggregate demand at , so that $Y = 50 + 0.8Y$ , or $Y = \\frac{1}{1 - 0.8} 50 = 250$ output *Y* \\* 1 is *Y* \\* <sup>1</sup> *F*, which is greater than the value of output 0*Y* \\* 1 = *Y* \\* <sup>1</sup> *E*<sup>1</sup> by an amount *E*1*F*. *E*1*F* measures the amount of excess demand that emerges in the economy as a result of the increase in autonomous expenditure. Thus, *E*<sup>1</sup> no longer represents the equilibrium. To find the new equilibrium in the final goods market we must look for the point where the new aggregate demand line, *AD*<sup>2</sup> , intersects the 45<sup>o</sup> line. That occurs at point *E*<sup>2</sup> , which is, therefore, the new equilibrium point. The new equilibrium values of output and aggregate demand are *Y* \\* 2 and *AD*\\* 2 , respectively. Note that in the new equilibrium, output and aggregate demand have increased by an amount *E*1*G* = *E*2*G*, which is greater than the initial increment in autonomous expenditure,",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "4.3.2 Effect of an Autonomous Change in Aggregate Demand on Income and Output",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "formula_4b3dc413",
+      "figure_9731c686",
+      "formula_331bc465",
+      "formula_2d892c3a",
+      "table_268150cd",
+      "formula_11e29c38",
+      "formula_d306d2bc",
+      "figure_48ca039a",
+      "formula_d523fc27",
+      "formula_b4888578",
+      "figure_167a9d5a"
+    ],
+    "enriched_text": "This chunk explains how changes in aggregate demand, specifically through shifts in consumption or investment, affect the equilibrium level of income, illustrating the concept with an example of an increase in autonomous investment. What are the two main situations that can cause a change in the equilibrium level of income? What factors, besides income, can influence investment according to the text? How does an increase in autonomous investment affect the aggregate demand curve and the equilibrium level of income?"
+  },
+  {
+    "chunk_id": "ac993733-b955-4844-9552-5c563b439983",
+    "text": "the new equilibrium point. The new equilibrium values of output and aggregate demand are *Y* \\* 2 and *AD*\\* 2 , respectively. Note that in the new equilibrium, output and aggregate demand have increased by an amount *E*1*G* = *E*2*G*, which is greater than the initial increment in autonomous expenditure, ∆ *I* = *E*1*F* = *E*<sup>2</sup> *J*. Thus an initial increment in the autonomous expenditure seems to have a multiplier on the equilibrium values of aggregate demand and output. What causes aggregate demand and output to increase by *Equilibrium Output and Aggregate Demand in the Fixed Price Model* an amount larger than the size of the initial increment in autonomous expenditure? We discuss it in section 4.3.3. #### 4.3.3 The Multiplier Mechanism It was seen in the previous section that with a change in the autonomous expenditure of 10 units, the change in equilibrium income is equal to 50 units (from 250 to 300). We can understand this by looking at the *multiplier mechanism*, which is explained below: The production of final goods employs factors such as labour, capital, land and entrepreneurship. In the absence of indirect taxes or subsidies, the total value of the final goods output is distributed among different factors of production – wages to labour, interest to capital, rent to land etc. Whatever is left over is appropriated by the entrepreneur and is called profit. Thus the sum total of aggregate factor payments in the economy, National Income, is equal to the aggregate value of the output of final goods, GDP. In the above example the value of the extra output, 10, is distributed among various factors as factor payments and hence the income of the economy goes up by 10. When income increases by 10, consumption expenditure goes up by (0.8)10, since people spend 0.8 (= mpc) fraction of their additional income on consumption. Hence, in the next round, aggregate demand in the economy goes up by (0.8)10 and there again emerges an excess demand equal to (0.8)10. Therefore, in the next production cycle, producers increase their planned output further by (0.8)10 to restore equilibrium. When this extra output is distributed among factors, the income of the economy goes up by (0.8)10 and consumption demand increases further by (0.8)<sup>2</sup>10, once again creating excess demand of the same amount. This process goes on, round after round, with producers increasing their output to clear the excess demand",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "4.3.2 Effect of an Autonomous Change in Aggregate Demand on Income and Output",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "formula_4b3dc413",
+      "figure_9731c686",
+      "formula_331bc465",
+      "formula_2d892c3a",
+      "table_268150cd",
+      "formula_11e29c38",
+      "formula_d306d2bc",
+      "figure_48ca039a",
+      "formula_d523fc27",
+      "formula_b4888578",
+      "figure_167a9d5a"
+    ],
+    "enriched_text": "This section explains the multiplier mechanism, where an initial change in autonomous expenditure leads to a larger change in equilibrium output and aggregate demand due to a chain reaction of increased income and consumption. What is the multiplier mechanism in economics? How does an initial increase in autonomous expenditure lead to a larger increase in equilibrium income? What is the relationship between national income, GDP, and factor payments in the context of the multiplier mechanism?"
+  },
+  {
+    "chunk_id": "ab5cdfec-a058-4a7b-81be-5255cee9ed7f",
+    "text": "When this extra output is distributed among factors, the income of the economy goes up by (0.8)10 and consumption demand increases further by (0.8)<sup>2</sup>10, once again creating excess demand of the same amount. This process goes on, round after round, with producers increasing their output to clear the excess demand in each round and consumers spending a part of their additional income from this extra production on consumption items – thereby creating further excess demand in the next round. Let us register the changes in the values of aggregate demand and output at each round in Table 4.1. The last column measures the increments in the value of the output of final goods (and hence the income of the economy) in each round. The second and third columns measure the increments in total consumption expenditure in the economy and increments in the value of aggregate demand in a similar way. In order to find out the total increase in output of the final goods, we must add up the infinite geometric series in the last column, i.e., Table 4.1: The Multiplier Mechanism in the Final Goods Market The increment in equilibrium value of total output thus exceeds the initial increment in autonomous expenditure. The ratio of the total increment in equilibrium value of final goods output to the initial increment in autonomous expenditure is called the investment multiplier of the economy. Recalling that 10 and 0.8 represent the values of ∆ *I* = ∆ *A* and mpc, respectively, the expression for the multiplier can be explained as The investment multiplier (4.5) where ∆*Y* is the total increment in final goods output and *c mpc* <sup>=</sup> . Observe that the size of the multiplier depends on the value of *c* . As *c* becomes larger the multiplier increases. #### Paradox of Thrift If all the people of the economy increase the proportion of income they save (i.e. if the mps of the economy increases) the total value of savings in the economy will not increase – it will either decline or remain unchanged. This result is known as the Paradox of Thrift – which states that as people become more thrifty they end up saving less or same as before. This result, though sounds apparently impossible, is actually a simple application of the model we have learnt. Let us continue with the example. Suppose at the initial equilibrium of *Y* =",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "4.3.2 Effect of an Autonomous Change in Aggregate Demand on Income and Output",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "formula_4b3dc413",
+      "figure_9731c686",
+      "formula_331bc465",
+      "formula_2d892c3a",
+      "table_268150cd",
+      "formula_11e29c38",
+      "formula_d306d2bc",
+      "figure_48ca039a",
+      "formula_d523fc27",
+      "formula_b4888578",
+      "figure_167a9d5a"
+    ],
+    "enriched_text": "This chunk explains the multiplier mechanism, defining the investment multiplier and its dependence on the marginal propensity to consume (mpc), and introduces the Paradox of Thrift, which states that increased saving can lead to decreased or unchanged total savings. How does the multiplier mechanism lead to an increase in the income of the economy? What is the investment multiplier and how is it calculated? What is the Paradox of Thrift and what does it imply about increased saving?"
+  },
+  {
+    "chunk_id": "6651ed37-701e-409f-b1b7-1d84cea225ab",
+    "text": "Thrift – which states that as people become more thrifty they end up saving less or same as before. This result, though sounds apparently impossible, is actually a simple application of the model we have learnt. Let us continue with the example. Suppose at the initial equilibrium of *Y* = 250, there is an exogenous or autonomous shift in peoples' expenditure pattern – they suddenly become more thrifty. This may happen due to a new information regarding an imminent war or some other impending disaster, which makes people more circumspect and conservative about their expenditures. Hence the mps of the economy increases, or, alternatively, the mpc decreases from 0.8 to 0.5. At the initial income level of *AD*\\* 1 = *Y* \\* 1 = 250, this sudden decline in mpc will imply a decrease in aggregate consumption spending and hence in aggregate demand, *AD* = *A* + *cY* , by an amount equal to (0.8 – 0.5) 250 = 75. This can be regarded as an autonomous reduction in consumption expenditure, to the extent that the change in mpc is occurring from some exogenous cause and is not a consequence of changes in the variables of the model. But as aggregate demand decreases by 75, it falls short of the output *Y* \\* 1 = 250 and there emerges an excess supply equal to 75 in the economy. Stocks are piling up in warehouses and producers decide to cut the value of production by 75 in the next round to restore equilibrium in the market. But that would mean a reduction in factor payments in the next round and hence a reduction in income by 75. As income decreases people reduce consumption proportionately but, this time, according to the new value of mpc which is 0.5. Consumption expenditure, and hence aggregate demand, decreases by (0.5)75, which creates again an excess supply in the market. In the next round, therefore, producers reduce output further by (0.5)75. Income of the people decreases accordingly and consumption expenditure and aggregate demand goes down again by (0.5)<sup>2</sup> 75. The process goes on. However, as can be inferred from the dwindling values of the successive round effects, the process is convergent. What is the total decrease in the value of output and aggregate demand? Add up the infinite series 75 + (0.5) 75 + (0.5)<sup>2</sup>75 + ........ ∞ and the total reduction in output turns out",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "4.3.2 Effect of an Autonomous Change in Aggregate Demand on Income and Output",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "formula_4b3dc413",
+      "figure_9731c686",
+      "formula_331bc465",
+      "formula_2d892c3a",
+      "table_268150cd",
+      "formula_11e29c38",
+      "formula_d306d2bc",
+      "figure_48ca039a",
+      "formula_d523fc27",
+      "formula_b4888578",
+      "figure_167a9d5a"
+    ],
+    "enriched_text": "This chunk explains the paradox of thrift, where increased saving leads to decreased aggregate demand and potentially lower overall savings due to a multiplier effect. What is the paradox of thrift? How does an increase in the marginal propensity to save (mps) affect aggregate demand in the short term? Explain the process by which increased thriftiness can lead to a reduction in overall output and income."
+  },
+  {
+    "chunk_id": "ce948621-8cd5-433f-b03b-76ae468deba6",
+    "text": "be inferred from the dwindling values of the successive round effects, the process is convergent. What is the total decrease in the value of output and aggregate demand? Add up the infinite series 75 + (0.5) 75 + (0.5)<sup>2</sup>75 + ........ ∞ and the total reduction in output turns out to be But that means the new equilibrium output of the economy is only *Y*\\* <sup>2</sup> = 100. People are now saving *S* \\* 2 = *Y* \\* <sup>2</sup>– *C* \\* 2 = *Y* \\* 2 – (*C* + *c*<sup>2</sup> .*Y* \\* 2 ) = 100 – (40 + 0.5 × 100) = 10 in aggregate, whereas under the previous equilibrium they were saving *S* \\* 1 = *Y* \\* 1 – *C*\\* 1 = *Y* \\* 1 – (*C* + *c*<sup>1</sup> .*Y*\\* 1 ) = 250 – (40 + 0.8 × 250) = 10 at the previous mpc, *c*<sup>1</sup> = 0.8. Total value of savings in the economy has, therefore, remained unchanged. When *A* changes the line shifts upwards or downwards in parallel. When *c* changes, however, the line swings up or down. An increase in mps, or a decline in mpc, reduces the slope of the *AD* line and it swings downwards. We depict the situation in Fig. 4.8. At the initial values of the parameters, *A* = 50 and *c* = 0.8, the equilibrium value of the output and aggregate demand from equation (4.4) was Under the changed value of the parameter *c* = 0.5, the new equilibrium value of output and aggregate demand is *Paradox of Thrift – Downward Swing of AD Line* The equilibrium output and aggregate demand have declined by 150. As explained above, this, in turn, implies that there is no change in the total value of savings.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "4.3.2 Effect of an Autonomous Change in Aggregate Demand on Income and Output",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "formula_4b3dc413",
+      "figure_9731c686",
+      "formula_331bc465",
+      "formula_2d892c3a",
+      "table_268150cd",
+      "formula_11e29c38",
+      "formula_d306d2bc",
+      "figure_48ca039a",
+      "formula_d523fc27",
+      "formula_b4888578",
+      "figure_167a9d5a"
+    ],
+    "enriched_text": "This chunk explains the concept of the Paradox of Thrift, demonstrating how a decrease in marginal propensity to consume (MPC) leads to a downward swing in the Aggregate Demand (AD) line, a reduction in equilibrium output, and an unchanged total value of savings. How does a change in the marginal propensity to consume (MPC) affect the slope and position of the Aggregate Demand (AD) line? What is the Paradox of Thrift, and how does it relate to changes in savings and equilibrium output? Calculate the total reduction in output and aggregate demand when the MPC changes from 0.8 to 0.5, given an initial autonomous spending of 50."
+  },
+  {
+    "chunk_id": "2b2496cf-4bff-4097-9176-f3be6827f35a",
+    "text": "The equilibrium output in the economy also determines the level of employment, given the quantities of other factors of production (think of a production function at aggregate level). This means that the level of output determined by the equality of *Y* with *AD* does not necessarily mean the level of output at which everyone is employed. *Full employment level of income* is that level of income where all the factors of production are fully employed in the production process. Recall that equilibrium attained at the point of equality of *Y* and *AD* by itself does not signify full employment of resources. Equilibrium only means that if left to itself the level of income in the economy will not change even when there is unemployment in the economy. The equilibrium level of output may be more or less than the full employment level of output. If it is less than the full employment of output, it is due to the fact that demand is not enough to employ all factors of production. This situation is called the situation of deficient demand. It leads to decline in prices in the long run. On the other hand, if the equilibrium level of output is more than the full employment level, it is due to the fact that the demand is more than the level of output produced at full employment level. This situation is called the situation of excess demand. It leads to rise in prices in the long run. Aggregate demand Aggregate supply Equilibrium Ex ante Ex post Ex ante consumption Marginal propensity to consume Ex ante investment Unintended changes in inventories Autonomous change Parametric shift Effective demand principle Paradox of thrift Autonomous expenditure multiplier ? - 1. What is marginal propensity to consume? How is it related to marginal propensity to save? - 2. What is the difference between ex ante investment and ex post investment? - 3. What do you understand by 'parametric shift of a line'? How does a line shift when its (i) slope decreases, and (ii) its intercept increases? - 4. What is 'effective demand'? How will you derive the autonomous expenditure multiplier when price of final goods and the rate of interest are given? - 5. Measure the level of ex-ante aggregate demand when autonomous investment and consumption expenditure (A) is Rs 50 crores, and MPS is 0.2 and level of income (Y) is Rs 4000",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "4.4 SOME MORE CONCEPTS",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "figure_7fc3de9e",
+      "figure_23cca58d",
+      "figure_e477f6ec"
+    ],
+    "enriched_text": "This chunk explains that equilibrium output determines employment levels, and that equilibrium output does not necessarily equate to full employment, defining deficient and excess demand situations and their long-run price implications. What is the full employment level of income? What is the situation called when the equilibrium level of output is less than the full employment of output? What is the situation called when the equilibrium level of output is more than the full employment level?"
+  },
+  {
+    "chunk_id": "08e21d87-a63b-400e-8174-9ce16d860479",
+    "text": "you derive the autonomous expenditure multiplier when price of final goods and the rate of interest are given? - 5. Measure the level of ex-ante aggregate demand when autonomous investment and consumption expenditure (A) is Rs 50 crores, and MPS is 0.2 and level of income (Y) is Rs 4000 crores. State whether the economy is in equilibrium or not (cite reasons). - 6. Explain 'Paradox of Thrift'. #### Suggested Readings 1 . Dornbusch, R. and S. Fischer. 1990. *Macroeconomics*, (fifth edition) pages 63 – 105. McGraw Hill, Paris.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "4.4 SOME MORE CONCEPTS",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "figure_7fc3de9e",
+      "figure_23cca58d",
+      "figure_e477f6ec"
+    ],
+    "enriched_text": "This chunk presents a numerical problem to calculate ex-ante aggregate demand and determine economic equilibrium, along with a question about the Paradox of Thrift. How is the level of ex-ante aggregate demand measured when autonomous investment and consumption expenditure (A) is Rs 50 crores, MPS is 0.2, and the level of income (Y) is Rs 4000 crores? Based on the calculated ex-ante aggregate demand, is the economy in equilibrium when A = Rs 50 crores, MPS = 0.2, and Y = Rs 4000 crores? What is the 'Paradox of Thrift'?"
+  }
+]

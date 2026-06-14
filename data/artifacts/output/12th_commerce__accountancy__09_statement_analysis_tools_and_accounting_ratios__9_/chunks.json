@@ -1,0 +1,103 @@
+[
+  {
+    "chunk_id": "54e3f761-652a-4591-80e0-fc3e61272fb9",
+    "text": "The main purpose of Financial Statements is to provide the accounting information to its users. Financial Statements are used for analysis, comparison and interpretation purpose. Accounting ratios are used to analyse the financial statements for assessing the profitability, solvency, efficiency and liquidity of the business. Accounting ratios are an important tool of financial statements analysis. Accounting ratios help in presenting the data in summarized form and in an effective manner. #### **Classification or types of ratios** Ratios are classified into 4 categories - 1. Liquidity Ratios also called as short term solvency ratios. - 2. Solvency Ratios - 3. Activity ratios also known as Turnover ratios or Performance ratios - 4. Profitability ratios Current Liabilities Current Assets = Current Investments + Inventories (Excluding Spare Parts and Loose Tools) + Trade Receivables + Cash and Cash Equivalents + Short Term Loans and Advances + Other Current Assets Current Liabilities = Short-Term Borrowings + Trade Payables + Other Current Liabilities + Short-term Provisions #### (2) Liquid Ratio = Liquid Assets Current Liabilities Liquid Asset = Current Assets – Inventories – Prepaid expenses. Current Liabilities = Short-Term Borrowings + Trade Payables + Other Current Liabilities + Short-term Provisions",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Introduction**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk covers the purpose and types of financial statements and accounting ratios, including liquidity, solvency, activity, and profitability ratios What is the main purpose of Financial Statements? What are the types of ratios used in financial statement analysis? How are liquidity and liquid ratios calculated?"
+  },
+  {
+    "chunk_id": "db10ae3c-fc36-4507-ac41-93068531b83b",
+    "text": "(1) Debt Equity Ratio = Debt Equity Debt =Long Term Borrowings + Long Term Provisions Equity / Shareholder's Funds = Share Capital + Reserves and Surplus OR Non-Current Assets (Tangible Assets + Intangible Assets + Non-Current Trade Investments + Long-Term Loans & Advances) + Working Capital – Non-Current Liabilities (Long-Term Borrowings + Long-Term Provisions) Where Working Capital = Current Assets – Current Liabilities (2) Total Assets to Debt Ratio = Total Assets Debt Total Assets = Non-Current Assets (Tangible Assets + Intangible Assets + Non-Current Investments + Long-Term Loans & Advances) + Current Assets (Current Investments + Inventories including Spare Parts & Lose Tools + Trade Receivables + Cash & Cash Equivalent + Short-Term Loans & Advances + Other Current Assets). Debt =Long Term Borrowings + Long Term Provisions (3) Proprietary Ratio = Proprietors Funds Total Assets **Proprietors Funds** = Share Capital + Reserves and Surplus OR Non-Current Assets (Tangible Assets + Intangible Assets + Non-Current Trade Investments + Long-Term Loans & Advances) + Working Capital – Non-Current Liabilities (Long-Term Borrowings + Long-Term Provisions) Total Assets = Non-Current Assets (Tangible Assets + Intangible Assets + Non-Current Investments + Long-Term Loans & Advances) + Current Assets (Current Investments + Inventories excluding Spare Parts & Lose Tools + Trade Receivables + Cash & Cash Equivalent + Short-Term Loans & Advances + Other Current Assets). (4)Interest Coverage Ratio = Profit before interest and tax Interest on Long term debt #### **Significance/Objectives/Importance** - This ratio indicates that a firm can pay interest due on long term debts or not. - Higher ratio indicates that firm can pay interest on long term debts without any hurdle. - Low ratio indicates that firm may face problem in paying the interest due on long term debts. #### **Activity Turnover Ratio**",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "(1) Current Ratio = Current Assets",
+    "section": "**Solvency Ratios**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk covers various financial ratios such as Debt Equity Ratio, Total Assets to Debt Ratio, Proprietary Ratio, and Interest Coverage Ratio, which are used to assess a company's financial health and performance What is the formula for calculating the Debt Equity Ratio? How is the Total Assets to Debt Ratio calculated? What does the Interest Coverage Ratio indicate about a company's ability to pay interest on long-term debts?"
+  },
+  {
+    "chunk_id": "47d12cbd-d64b-4d9a-89da-f3ce56f4e9fd",
+    "text": "Cost of Revenue from Operation = Revenue from Operation – Gross Profit OR Opening Inventory + Net Purchases + Direct Expenses (Assume to be given) – Closing Inventories OR > Cost of materials consumed + purchase of stock-in-trade + change in Inventory (Finished Goods; Work in Progress & Stock-in-trade) + Direct Expenses (Assume to be given) Average Inventory = Opening Inventory + Closing Inventory 2 (2) **Trade Receivable Turnover Ratio** = Credit Sales (Net) Average Trade Receivable Net Credit Sales = Total Sales - Cash Sales OR Credit Revenue from Operation = Revenue from Operation – Cash Revenue from Operation Average Trade Receivables = Opening Trade Receivable + Closing trade Receivable 2 Trade Receivable = Debtors + Bills Receivables (3) **Trade payable Turnover Ratio** = Net Credit Purchase Average Trade Payable Net Credit Purchase = Total Purchases – Cash Purchases Average Trade Payables = Opening Trade Payables + Closing trade Payables 2 Trade Payables = Creditors + Bills Payable (4) Working Capital Turnover Ratio = Revenue from Operations Working Capital Working Capital = Current Assets – Current Liabilities Current Asset = Current Investments + Inventories (Excluding Spare Parts and Loose Tools) + trade Receivables + Cash and Cash Equivalents + Short Term Loans and Advances + Other Current Assets Current Liabilities = Short-Term Borrowings + Trade Payables + Other Current Liabilities + Shortterm Provisions",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "(1) Current Ratio = Current Assets",
+    "section": "**(1)Inventory Turnover Ratio =** Cost of Revenue from operations Average Inventory",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk covers various financial ratios and formulas related to revenue, inventory, trade receivables, trade payables, and working capital What is the formula for calculating Cost of Revenue from Operation? How is Trade Receivable Turnover Ratio calculated? What is the formula for Working Capital Turnover Ratio?"
+  },
+  {
+    "chunk_id": "df93060c-fb90-42c9-a7a8-b20aa880a561",
+    "text": "**(1)Gross Profit Ratio =** Gross profit x 100 Revenue from Operations Gross Profit = Revenue from Operation – Cost of Revenue from Operations Cost of Revenue from Operation = Opening Inventory (excluding Spare Parts and Loose Tools) + Net Purchases + Direct Expenses – Closing Inventory (excluding Spare Parts and Loose Tools) OR Revenue from Operation – Gross Profit",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "(1) Current Ratio = Current Assets",
+    "section": "**Profitability Ratios**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk covers the calculation of gross profit ratio and its components How is gross profit ratio calculated? What is the formula for calculating cost of revenue from operations? How is gross profit calculated from revenue from operations?"
+  },
+  {
+    "chunk_id": "d60d33c4-bb35-4d18-8a28-f670bc6c78dd",
+    "text": "Cost of Revenue from Operation = Opening Inventory (excluding Spare Parts and Loose Tools) + Net Purchases + Direct Expenses – Closing Inventory (excluding Spare Parts and Loose Tools) OR Revenue from Operation – Gross Profit Operating Expenses = Office, Administrative, Selling and Distribution Expenses, Employees Benefit expenses, Depreciation & Amortisation",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "(1) Current Ratio = Current Assets",
+    "section": "(2) **Operating Ratio** = Cost of Revenue from operation + Operating cost x 100 Revenue from operations",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk covers the calculation of cost of revenue from operation and operating expenses How is the cost of revenue from operation calculated? What are the components of operating expenses? How is gross profit related to operating expenses?"
+  },
+  {
+    "chunk_id": "8c0b7a14-5fc7-4331-8d5f-237a9930435f",
+    "text": "Operating Profit = Net Profit (After Tax) + Non Operating Expenses / Losses – Non Operating Incomes OR Gross Profit + Operating Income – Operating Expenses Non Operating Expenses = Interest on Long Term Borrowing + Loss on sale of Fixed or Non Current Assets Non Operating Income = Interest received on investments + Profit of sale of Fixed Assets or Non-Current Assets",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "(1) Current Ratio = Current Assets",
+    "section": "(3) **Operating Profit Ratio** = Operating Profit x 100 Revenue from operations",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk covers the calculation of operating profit and the distinction between operating and non-operating expenses and incomes How is operating profit calculated? What are non-operating expenses? What constitutes non-operating income?"
+  },
+  {
+    "chunk_id": "5654bc80-b9a2-40e9-a523-9d6ef5c771a3",
+    "text": "Net Profit before Interest & Tax = Gross Profit + Other Incomes – Indirect Expenses (5) Return on Investment (ROI) = N/P before interest, tax & dividend x 100 Capital Employed Return on Capital Employed Net Profit before Interest, Tax and Dividend = Gross Profit + other Income – Indirect Expenses",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "(1) Current Ratio = Current Assets",
+    "section": "(4) **Net Profit Ratio** = Net Profit x 100 Revenue from operations",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk covers the calculation of Net Profit before Interest and Tax, Return on Investment, and Return on Capital Employed How is Net Profit before Interest and Tax calculated? What is the formula for calculating Return on Investment? How is Return on Capital Employed calculated?"
+  },
+  {
+    "chunk_id": "f67b3b62-740b-42ef-a402-02782805be64",
+    "text": "**Ratio Analysis** : A tool used by individuals to conduct a quantitative analysis of infomation in a company's financial statements.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "(1) Current Ratio = Current Assets",
+    "section": "**Formula of Capital Employed**",
+    "subsection": null,
+    "associated_elements": [
+      "table_de5a149b"
+    ],
+    "enriched_text": "This chunk covers the concept of ratio analysis as a tool for quantitative analysis of a company's financial statements What is ratio analysis? What is the purpose of ratio analysis? How is ratio analysis used in financial statements?"
+  },
+  {
+    "chunk_id": "40be84ed-1e62-4cf2-aaf3-be768cbc7569",
+    "text": "- 1. Pure form like 2:1 al current ratios are expressed in pure form. - 2. Percentage e.g. 15% al profitability ratios are presented in percentage form - 3. Times like 4 times al turnonver ratios are presented in no. of times - 4. Fraction like 3/4 or .75 al solvency ratios are presented in fractions except Interest Coverage Ratio which is presented in Number of times.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "(1) Current Ratio = Current Assets",
+    "section": "**Expression of ratios : Ratios are expressed in :**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk covers the different ways financial ratios are expressed, including pure form, percentage, times, and fractions How are current ratios typically expressed? In what form are profitability ratios usually presented? How are solvency ratios, except Interest Coverage Ratio, typically presented?"
+  }
+]

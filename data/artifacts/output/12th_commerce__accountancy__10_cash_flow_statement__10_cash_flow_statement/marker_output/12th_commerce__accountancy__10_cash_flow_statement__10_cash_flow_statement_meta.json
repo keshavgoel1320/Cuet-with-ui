@@ -1,0 +1,338 @@
+{
+  "table_of_contents": [
+    {
+      "title": "CBSE Quick Revision Notes and Chapter Summary",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          138.00042724609375,
+          128.6845703125
+        ],
+        [
+          459.090087890625,
+          128.6845703125
+        ],
+        [
+          459.090087890625,
+          143.4888916015625
+        ],
+        [
+          138.00042724609375,
+          143.4888916015625
+        ]
+      ]
+    },
+    {
+      "title": "Class-12 Accountancy \nPart \u2013 B \u2013 Cash Flow Statement",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          210.341796875,
+          147.93218994140625
+        ],
+        [
+          385.1921691894531,
+          147.93218994140625
+        ],
+        [
+          385.1921691894531,
+          176.1251220703125
+        ],
+        [
+          210.341796875,
+          176.1251220703125
+        ]
+      ]
+    },
+    {
+      "title": "Introduction",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          44.99993896484375,
+          215.0224609375
+        ],
+        [
+          127.16006469726562,
+          215.0224609375
+        ],
+        [
+          127.16006469726562,
+          229.76885986328125
+        ],
+        [
+          44.99993896484375,
+          229.76885986328125
+        ]
+      ]
+    },
+    {
+      "title": "Meaning and Definition of Cash Flow Statement",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          44.16015625,
+          433.7451171875
+        ],
+        [
+          351.08880615234375,
+          433.7451171875
+        ],
+        [
+          351.08880615234375,
+          450.0887451171875
+        ],
+        [
+          44.16015625,
+          450.0887451171875
+        ]
+      ]
+    },
+    {
+      "title": "OBJECTIVES OF CASH FLOW STATMEMENT",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          44.99998474121094,
+          90.44921875
+        ],
+        [
+          281.87738037109375,
+          90.44921875
+        ],
+        [
+          281.87738037109375,
+          103.4051513671875
+        ],
+        [
+          44.99998474121094,
+          103.4051513671875
+        ]
+      ]
+    },
+    {
+      "title": "LIMITATIONS OF CASH FLOW STATEMENT",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          43.5791015625,
+          321.0947265625
+        ],
+        [
+          280.07476806640625,
+          321.0947265625
+        ],
+        [
+          280.07476806640625,
+          334.52508544921875
+        ],
+        [
+          43.5791015625,
+          334.52508544921875
+        ]
+      ]
+    },
+    {
+      "title": "Calculation of Inflows and outflows from various activities",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          44.16015625,
+          485.13671875
+        ],
+        [
+          421.64825439453125,
+          485.13671875
+        ],
+        [
+          421.64825439453125,
+          500.12872314453125
+        ],
+        [
+          44.16015625,
+          500.12872314453125
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          66
+        ],
+        [
+          "Line",
+          31
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "ListItem",
+          6
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "ListGroup",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          84
+        ],
+        [
+          "Line",
+          42
+        ],
+        [
+          "ListItem",
+          10
+        ],
+        [
+          "TableCell",
+          8
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          179
+        ],
+        [
+          "TableCell",
+          174
+        ],
+        [
+          "Line",
+          64
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          128
+        ],
+        [
+          "Line",
+          62
+        ],
+        [
+          "TableCell",
+          24
+        ],
+        [
+          "Table",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          28
+        ],
+        [
+          "Line",
+          13
+        ],
+        [
+          "TableCell",
+          12
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/12th_commerce__accountancy__10_cash_flow_statement__10_cash_flow_statement"
+}

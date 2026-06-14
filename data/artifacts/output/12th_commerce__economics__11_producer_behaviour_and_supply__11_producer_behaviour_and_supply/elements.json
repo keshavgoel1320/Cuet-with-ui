@@ -1,0 +1,233 @@
+{
+  "table_926fa670": {
+    "elem_id": "table_926fa670",
+    "type": "table",
+    "page": 1,
+    "chapter": null,
+    "section": "**UNIT 3: PRODUCER BEHAVIOUR AND SUPPLY**",
+    "subsection": null,
+    "raw_content": "| Capital | Labor | Output |\n|---------|-------|--------|\n| 10      | 1     | 50     |\n| 10      | 2     | 70     |\n| 10      | 3     | 82     |\n| 10      | 4     | 92     |\n| 10      | 5     | 100    |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_824470d7": {
+    "elem_id": "table_824470d7",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Difference between short run & long run :**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Basis               | Short Run                                      | Long Run                                        |\n|---------------------|------------------------------------------------|-------------------------------------------------|\n| Meaning             | Only variable factors are changed              | All factors are changed                         |\n| Price Determination | Demand is active.                              | Both demand & supply<br>play an important role. |\n| Classification      | Factors are classified as fixed &<br>variable. | All factors are variable.                       |",
+    "caption": null,
+    "file_path": null
+  },
+  "formula_9c65bdea": {
+    "elem_id": "formula_9c65bdea",
+    "type": "formula",
+    "page": 1,
+    "chapter": "**Concepts of product:**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "$$MP_n = TP_n - TP_{n-1}$$",
+    "caption": null,
+    "file_path": null
+  },
+  "table_1823502f": {
+    "elem_id": "table_1823502f",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Concepts of product:**",
+    "section": "**Explanation of law of variable proportion with a schedule and a diagram**",
+    "subsection": null,
+    "raw_content": "| Fixed factor  | Variable factor | Total product | Marginal<br>product | Phase                                 |\n|---------------|-----------------|---------------|---------------------|---------------------------------------|\n| Land in acres | Labour          | Units         | Units               |                                       |\n| 1             | 0               | 0             | -                   |                                       |\n| 1             | 1               | 5             | 5                   | I - Increasing returns                |\n| 1             | 2               | 15            | 10                  | to a factor                           |\n| 1             | 3               | 30            | 15                  |                                       |\n| 1             | 4               | 40            | 10                  |                                       |\n| 1             | 5               | 45            | 5                   | II<br>–<br>diminishing                |\n| 1             | 6               | 45            | 0                   | returns to a factor                   |\n| 1             | 7               | 40            | -5                  | III - Negative returns<br>to a factor |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_e5ca4c8d": {
+    "elem_id": "figure_e5ca4c8d",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Concepts of product:**",
+    "section": "Diagram",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_e5ca4c8d.png"
+  },
+  "table_671a2747": {
+    "elem_id": "table_671a2747",
+    "type": "table",
+    "page": 1,
+    "chapter": "**5. Calculate MP for the following.**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "|            | Variable factor unit |   |   | 0  | 1 | 2  | 3  | 4  | 5  | 6  |\n|------------|----------------------|---|---|----|---|----|----|----|----|----|\n|            | TP (unit)            |   |   | 0  | 5 | 13 | 23 | 28 | 28 | 24 |\n| Ans :- MP: | 0                    | 5 | 8 | 10 |   | 5  | 0  | -4 |    |    |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_6d4cacdc": {
+    "elem_id": "table_6d4cacdc",
+    "type": "table",
+    "page": 1,
+    "chapter": "**COST**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Output | 0  | 1  | 2  | 3  | 4  | 5  |\n|--------|----|----|----|----|----|----|\n| TFC Rs | 20 | 20 | 20 | 20 | 20 | 20 |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_d24284ef": {
+    "elem_id": "figure_d24284ef",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**COST**",
+    "section": "Diagrammatic presentation of TFC",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_d24284ef.png"
+  },
+  "table_10282719": {
+    "elem_id": "table_10282719",
+    "type": "table",
+    "page": 1,
+    "chapter": "**COST**",
+    "section": "Diagrammatic presentation of TFC",
+    "subsection": null,
+    "raw_content": "| Output | 0 | 1  | 2  | 3  | 4  | 5  |\n|--------|---|----|----|----|----|----|\n| TVC    | 0 | 10 | 16 | 25 | 38 | 55 |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_fa7be109": {
+    "elem_id": "figure_fa7be109",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**COST**",
+    "section": "Diagrammatic presentation of TVC",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_fa7be109.png"
+  },
+  "table_c4dc008f": {
+    "elem_id": "table_c4dc008f",
+    "type": "table",
+    "page": 1,
+    "chapter": "**COST**",
+    "section": "**Difference between TVC & TFC**",
+    "subsection": null,
+    "raw_content": "| Basis         | TVC                            | TFC                                  |  |  |  |  |\n|---------------|--------------------------------|--------------------------------------|--|--|--|--|\n| Meaning       | Vary with the level of output  | Do not vary with the level of output |  |  |  |  |\n| Time period   | Can be changed in short period | Remain fixed in short period         |  |  |  |  |\n| Cost at zero  | Zero                           | Can never be zero                    |  |  |  |  |\n| output        |                                |                                      |  |  |  |  |\n| Factors<br>of | Cost incurred on all variable  | Cost incurred on fixed factors of    |  |  |  |  |\n| production    | factors                        | production                           |  |  |  |  |\n| Shape of the  | Upward sloping                 | Parallel to x axis                   |  |  |  |  |\n| cost curve    |                                |                                      |  |  |  |  |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_60a45598": {
+    "elem_id": "figure_60a45598",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**COST**",
+    "section": "**Relation between TC, TFC and TVC**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_60a45598.png"
+  },
+  "figure_a83e521d": {
+    "elem_id": "figure_a83e521d",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**HOTS**",
+    "section": "**Revenue**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_a83e521d.png"
+  },
+  "figure_c5221c15": {
+    "elem_id": "figure_c5221c15",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**HOTS**",
+    "section": "**Revenue**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_c5221c15.png"
+  },
+  "figure_2b038c45": {
+    "elem_id": "figure_2b038c45",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Relationship between TR and MR**. (When price falls with the increase in sale of output)",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_2b038c45.png"
+  },
+  "figure_4645a79f": {
+    "elem_id": "figure_4645a79f",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Relationship between TR and MR**. (When price falls with the increase in sale of output)",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_4645a79f.png"
+  },
+  "figure_bef56d10": {
+    "elem_id": "figure_bef56d10",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Relationship between TR and MR**. (When price falls with the increase in sale of output)",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_bef56d10.png"
+  },
+  "figure_7fc5fbe6": {
+    "elem_id": "figure_7fc5fbe6",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**17. Can there be Break- even point with AR = AC**",
+    "section": "**CONCEPT OF SUPPLY**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_7fc5fbe6.png"
+  },
+  "figure_39b3689e": {
+    "elem_id": "figure_39b3689e",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**17. Can there be Break- even point with AR = AC**",
+    "section": "**CONCEPT OF SUPPLY**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_39b3689e.png"
+  },
+  "figure_6dbfa7fd": {
+    "elem_id": "figure_6dbfa7fd",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**17. Can there be Break- even point with AR = AC**",
+    "section": "**CONCEPT OF SUPPLY**",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_6dbfa7fd.png"
+  },
+  "table_286a0600": {
+    "elem_id": "table_286a0600",
+    "type": "table",
+    "page": 1,
+    "chapter": "**17. Can there be Break- even point with AR = AC**",
+    "section": "*Three OR Four Marks Questions (3M/4M)*",
+    "subsection": null,
+    "raw_content": "| Units    | 1  | 2  | 3  | 4  | 5 | 6 |\n|----------|----|----|----|----|---|---|\n|          |    |    |    |    |   |   |\n| Total    | 20 | -  | -  | 56 | - | - |\n| Revenue  |    |    |    |    |   |   |\n| Average  | -  | 18 | -  | -  | - | - |\n| Revenue  |    |    |    |    |   |   |\n|          |    |    |    |    |   |   |\n| Marginal | -  | -  | 12 | -  | 4 | 0 |\n| Revenue  |    |    |    |    |   |   |\n|          |    |    |    |    |   |   |",
+    "caption": null,
+    "file_path": null
+  }
+}

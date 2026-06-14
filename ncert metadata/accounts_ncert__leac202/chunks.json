@@ -1,0 +1,740 @@
+[
+  {
+    "chunk_id": "364c4feb-fcdd-48c0-b804-b339a6c98f64",
+    "text": "#### **LEARNING OBJECTIVES** *After studying this chapter you will be able to :* - *state the meaning of debenture and explain the difference between debentures and shares;* - *describe various types of debentures;* - *record the journal entries for the issue of debentures at par, at a discount and at premium;* - *explain the concept of debentures issued for consideration other than cash and the accounting thereof;* - *explain the concept of issue of debentures as a collateral security and the accounting thereof;* - *record the journal entries for issue of debentures with various terms of issue, terms of redemption;* - *show the items relating to issue of debentures in company's balance sheet;* - *describe the methods of writing-off discount/loss on issue of debentures;* - *explain the methods of redemption of debentures and the accounting thereof; and* - *explain the concept of sinking fund, its use for redemption of debentures and the accounting thereof.* A company raises its capital by means of issue of shares. But the funds raised by the issue of shares are seldom adequate to meet their long term financial needs of a company. Hence, most companies turn to raising long-term funds also through debentures which are issued either through the route of private placement or by offering the same to the public. The finances raised through debentures are also known as long-term debt. This chapter deals with the accounting treatment of issue and redemption of debentures and other related aspects. #### **SECTION I** #### **2.1 Meaning of Debentures** *Debenture*: The word 'debenture' has been derived from a Latin word 'debere' which means to borrow. Debenture is a written instrument acknowledging a debt under the common seal of the company. It contains a contract for repayment of principal after a specified period or at intervals or at the option of the company and for payment of interest at a fixed rate payable usually either half-yearly or yearly on fixed dates. According to section 2(30) of The Companies Act, 2013 'Debenture' includes Debenture Inventory, Bonds and any other securities of a company whether constituting a charge on the assets of the company or not. *Bond:* Bond is also an instrument of acknowledgement of debt. Traditionally, the Government issued bonds, but these days, bonds are also being issued by semi-government and non-governmental organisations. The terms 'debentures' and 'Bonds' are now being used inter-changeably. #### **2.2 Distinction between Shares and",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This section defines debentures as a written instrument acknowledging debt, derived from the Latin word 'debere' (to borrow), and explains that debentures and bonds are often used interchangeably. What is the origin of the word 'debenture' and what does it mean? What is a debenture according to the Companies Act, 2013? How are debentures and bonds used in modern finance?"
+  },
+  {
+    "chunk_id": "4b6e9f31-1159-4553-bfc7-ad94f0cf7e8a",
+    "text": "assets of the company or not. *Bond:* Bond is also an instrument of acknowledgement of debt. Traditionally, the Government issued bonds, but these days, bonds are also being issued by semi-government and non-governmental organisations. The terms 'debentures' and 'Bonds' are now being used inter-changeably. #### **2.2 Distinction between Shares and Debentures** *Ownership*: A 'share' represents ownership of the company whereas a debenture is only acknowledgement of Debt. A share is a part of the owned capital whereas a debenture is a part of borrowed capital. *Return:* The return on shares is known as dividend while the return on debentures is called interest. The rate of return on shares may vary from year to year depending upon the profits of the company but the rate of interest on debentures is prefixed. The payment of dividend is an appropriation of profits, whereas the payment of interest is a charge on profits and is to be paid even if there is no profit. *Repayment:* Normally, the amount of shares is not returned during the life of the company, whereas, generally, the debentures are issued for a specified period and repayable on the expiry of that period. *Voting Rights:* Shareholders enjoy voting rights whereas debentureholders do not normally enjoy any voting right. *Security :* Shares are not secured by any charge whereas the debentures are generally secured and carry a fixed or floating charge over the assets of the company. *Convertibility:* Shares cannot be converted into debentures whereas debentures can be converted into shares if the terms of issue so provide, and in that case these are known as convertible debentures. #### **2.3 Types of Debentures** A company may issue different kinds of debentures which can be classified as under: #### *2.3.1 From the Point of view of Security* *(a) Secured Debentures*: Secured debentures refer to those debentures where a charge is created on the assets of the company for the purpose of payment in case of default. The charge may be fixed or floating. A fixed charge is created on a specific asset whereas a floating charge is - on the general assets of the company. The fixed charge is created against those assets which are held by a company for use in operations not meant for sale whereas floating charge involves all assets excluding those assigned to the secured creditors. - *(b) Unsecured Debentures*: Unsecured debentures do not have a specific charge",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This section distinguishes between shares and debentures by detailing differences in ownership, return, repayment, voting rights, security, and convertibility, and also categorizes debentures based on security. What is the primary difference between a share and a debenture in terms of ownership and capital? How do the returns on shares (dividends) and debentures (interest) differ, particularly concerning profit appropriation and charges? What are the key distinctions between secured and unsecured debentures, and what types of charges can be created on assets for secured debentures?"
+  },
+  {
+    "chunk_id": "94b4c7d2-4abb-4525-9eed-784a4d2a8b6e",
+    "text": "of the company. The fixed charge is created against those assets which are held by a company for use in operations not meant for sale whereas floating charge involves all assets excluding those assigned to the secured creditors. - *(b) Unsecured Debentures*: Unsecured debentures do not have a specific charge on the assets of the company. However, a floating charge may be created on these debentures by default. Normally, these kinds of debentures are not issued. #### *2.3.2 From the Point of view of Tenure* - *(a) Redeemable Debentures:* Redeemable debentures are those which are payable on the expiry of the specific period either in lump sum or in Instalments during the life time of the company. Debentures can be redeemed either at par or at premium. - *(b) Irredeemable Debentures:* Irredeemable debentures are also known as *Perpetual Debentures* because the company does not give any undertaking for the repayment of money borrowed by issuing such debentures. These debentures are repayable on the winding-up of a company or on the expiry of a long period. #### *2.3.3 From the Point of view of Convertibility* - *(a) Convertible Debentures:* Debentures which are convertible into equity shares or in any other security either at the option of the company or the debentureholders are called convertible debentures. These debentures are either fully convertible or partly convertible. - *(b) Non-Convertible Debentures:* The debentures which cannot be converted into shares or in any other securities are called nonconvertible debentures. Most debentures issued by companies fall in this category.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This section categorizes debentures based on security, tenure, and convertibility, explaining the characteristics of each type. What is the difference between a fixed charge and a floating charge on company assets? What are redeemable debentures and how can they be repaid? What is the defining characteristic of irredeemable debentures, and when are they typically repaid?"
+  },
+  {
+    "chunk_id": "ba33e56f-8c82-4592-a817-766628ee2b67",
+    "text": "- *(a) Specific Coupon Rate Debentures*: These debentures are issued with a specified rate of interest, which is called the coupon rate. The specified rate may either be fixed or floating. The floating interest rate is usually tagged with the bank rate. - *(b) Zero Coupon Rate Debentures*: These debentures do not carry a specific rate of interest. In order to compensate the investors, such debentures are issued at substantial discount and the difference between the nominal value and the issue price is treated as the amount of interest related to the duration of the debentures. #### *2.3.5 From the view Point of Registration* - *(a) Registered Debentures*: Registered debentures are those debentures in respect of which all details including names, addresses and particulars of holding of the debentureholders are entered in a register kept by the company. Such debentures can be transferred only by executing a regular transfer deed. - *(b) Bearer Debentures*: Bearer debentures are the debentures which can be transferred by way of delivery and the company does not keep any record of the debentures Interest on debentures is paid to a person who produces the interest coupon attached to such debentures. #### **Types of Debenture/Bond** #### **2.4 Issue of Debentures** The procedure for the issue of debentures is the same as that for the issue of shares. The intending investors apply for debentures on the basis of the prospectus issued by the company. The company may either ask for the entire amount to be paid on application or by means of instalments on application, on allotment and on various calls. Debentures can be issued at par, at a premium or at a discount. They can also be issued for consideration other than cash or as a collateral security. #### *2.4.1 Issue of Debentures for Cash* Debentures are said to be issued at par when their issue price is equal to the face value. The journal entries recorded for such issue are as under: - (a) *If whole amount is received in one instalment:* - (i) On receipt of the application money Bank A/c Dr. To Debenture Application & Allotment A/c (ii) On Allotment of debentures Debenture Application & Allotment A/c Dr. To Debentures A/c - (b) *If debenture amount is received in two instalments:* - (i) On receipt of application money Bank A/c Dr. To Debenture Application A/c (ii) For adjustment of applications money on allotment",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "*2.3.4 From Coupon Rate Point of view*",
+    "subsection": null,
+    "associated_elements": [
+      "figure_26e071e4",
+      "table_b7f4e968",
+      "table_87e8eee3",
+      "table_1316a3af"
+    ],
+    "enriched_text": "This chunk details different types of debentures based on coupon rate and registration, and outlines the general procedure for issuing debentures, including methods of payment and pricing. What are the two main types of debentures based on their coupon rate? How are registered debentures different from bearer debentures? What are the different ways a company can issue debentures in terms of price and payment?"
+  },
+  {
+    "chunk_id": "fa1767e9-8d24-4c50-b7ec-e95cd0c44fd1",
+    "text": "Application & Allotment A/c (ii) On Allotment of debentures Debenture Application & Allotment A/c Dr. To Debentures A/c - (b) *If debenture amount is received in two instalments:* - (i) On receipt of application money Bank A/c Dr. To Debenture Application A/c (ii) For adjustment of applications money on allotment Debenture Application A/c Dr. To Debentures A/c (iii) For allotment money due Debenture Allotment A/c Dr. To Debentures A/c (iv) On receipt of allotment money Bank A/c Dr. To Debenture Allotment A/c - (c) *If debenture money is received in more than two instalments Additional entries:* - (i) On making the first call Debenture First Call A/c Dr. To Debentures A/c (ii) On the receipt of the first call Bank A/c Dr. To Debenture First Call A/c *Note:* Similar entries may be made for the second call and final call. However, normally the whole amount is collected on application or in two instalments, i.e., on application and allotment. #### *Illustration 1* ABC Lmited issued 10,000, 12% debentures of Rs. 100 each payable Rs. 30 on application and remaining amount on allotment. The public applied for 9,000 debentures which were fully allotted, and all the relevant allotment money was duly received. Give journal entries in the books of ABC Ltd., and exhibit the relevent information in the balance sheet. #### *Solution:* #### **Books of ABC Limited Journal** #### **ABC Limited** #### **\\*Balance Sheet as at .................** #### \\* Relevant data only #### Notes to Accounts #### *2.4.2 Issue of Debentures at a Discount* When a debenture is issued at a price below its nominal value, it is said to be issued at a discount. For example, the issue of Rs. 100 debentures at Rs. 95, Rs. 5 being the amount of discount. The discount on issue of debentures can be written off either by debiting it to or out of Securities Premium Reserve, if any, during the life time of debentures. Discount on issue of debentures to be written off within 12 months of the balance sheet date or the period of operating cycle is shown under 'Other Current Assets' and the part which is to be written off after 12 months of balance sheet is shown under 'Other Non-Current Assets'. The Companies Act, 2013 does not impose any restrictions upon the issue of debentures at a discount. #### *Illustration 2* TV Components Ltd., issued 10,000, 12% debentures of Rs. 100",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "*2.3.4 From Coupon Rate Point of view*",
+    "subsection": null,
+    "associated_elements": [
+      "figure_26e071e4",
+      "table_b7f4e968",
+      "table_87e8eee3",
+      "table_1316a3af"
+    ],
+    "enriched_text": "This section details the journal entries for the allotment of debentures when the amount is received in two installments or more than two installments, and introduces the concept of issuing debentures at a discount. What are the journal entries for the allotment of debentures when the amount is received in two installments? What are the journal entries for the allotment of debentures when the amount is received in more than two installments? How is discount on the issue of debentures treated and presented in the balance sheet?"
+  },
+  {
+    "chunk_id": "6186b8be-7d65-4cb9-95b0-500b97f02483",
+    "text": "the part which is to be written off after 12 months of balance sheet is shown under 'Other Non-Current Assets'. The Companies Act, 2013 does not impose any restrictions upon the issue of debentures at a discount. #### *Illustration 2* TV Components Ltd., issued 10,000, 12% debentures of Rs. 100 each at a discount of 5% payable as follows: On application Rs. 40 On allotment Rs. 55 Show the journal entries including those for cash, assuming that all the instalments were duly collected. Also show the relevant portion of the balance sheet. #### *Solution:*",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "*2.3.4 From Coupon Rate Point of view*",
+    "subsection": null,
+    "associated_elements": [
+      "figure_26e071e4",
+      "table_b7f4e968",
+      "table_87e8eee3",
+      "table_1316a3af"
+    ],
+    "enriched_text": "This section explains the accounting treatment for debentures issued at a discount, including journal entries and balance sheet presentation, with a practical illustration. Where is the part of a discount on debentures to be written off after 12 months shown in the balance sheet? Does the Companies Act, 2013 restrict the issue of debentures at a discount? What are the journal entries required for issuing debentures at a discount, including cash transactions and balance sheet presentation, as demonstrated in Illustration 2?"
+  },
+  {
+    "chunk_id": "d4864c2e-cbb3-40f9-8262-51bdf9430a87",
+    "text": "#### Notes to Accounts #### Notes: #### *2.4.3 Debentures issued at Premium* A debenture is said to be issued at a premium when the price charged is more than its nominal value. For example, the issue of Rs. 100 debentures for Rs. 110, (Rs. 10 is being the premium). The amount of premium is credited to Securities Premium Reserve account and is shown on the liabilities side of the balance sheet under the head \"Reserves and Surpluses\". #### *Illustration 3* XYZ Industries Ltd., issued 2,000, 10% debentures of Rs. 100 each, at a premium of Rs. 10 per debenture payable as follows: On application Rs. 50 On allotment Rs. 60 The debentures were fully subscribed and all money was duly received. Record the journal entries in the books of a company. Show how the amounts will appear in the balance sheet. <sup>1</sup> It is presumed that debentures are redeemable after 10 years. <sup>\\*</sup>Relevant data only. #### *Solution:*",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "**TV Components Limited Balance Sheet as at..................**",
+    "subsection": null,
+    "associated_elements": [
+      "table_6b4c7cf0",
+      "table_28c4343c"
+    ],
+    "enriched_text": "This section explains the accounting treatment for debentures issued at a premium, including journal entries and balance sheet presentation, illustrated with an example. What is meant by issuing debentures at a premium? Where is the premium amount on debenture issue credited and shown in the balance sheet? How are journal entries recorded and how do amounts appear in the balance sheet when debentures are issued at a premium, as shown in Illustration 3?"
+  },
+  {
+    "chunk_id": "045ac988-fc9a-4030-9559-1df6e2d437a2",
+    "text": "#### Notes to Accounts #### *Illustration 4* *A Limited* issued 5,000, 10% debentures of Rs. 100 each, at a premium of Rs. 10 per debenture payable as follows: On application Rs. 25 On allotment Rs. 45 (including premium) On first and final call Rs. 40 The debentures were fully subscribed and all money was duly received. Record the necessary entries in the books of the company. Show how the amounts will appear in the balance sheet. #### *Solution:*",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "**XYZ Industries Limited Balance Sheet as at ———**",
+    "subsection": null,
+    "associated_elements": [
+      "table_22903a14",
+      "table_1b38e1b3"
+    ],
+    "enriched_text": "This section illustrates the accounting entries and balance sheet presentation for a company issuing debentures at a premium, with a detailed breakdown of payment installments. What is the total number of debentures issued by A Limited and their face value? How are the payments for the debentures structured in terms of installments and amounts? How would the debentures and related premium be presented in the balance sheet of A Limited?"
+  },
+  {
+    "chunk_id": "338f1613-d25f-4a40-aa8a-c2d5f73e5ac2",
+    "text": "#### Notes to Accounts #### **2.5 Over Subscription** When the number of debentures applied for is more than the number of debentures offered to the public, the issue is said to be over subscribed. A company, however, cannot allot more debentures than it has invited for subscription. The excess money received on over subscription may, however, be retained for adjustment towards allotment and the respective calls to be made. But the money received from applicants to whom no debentures have been allotted, will be refunded to them. X Limited Issued 10,000, 12% debentures of Rs. 100 each payable Rs. 40 on application and Rs. 60 on allotment. The public applied for 14,000 debentures. Applications for 9,000 debentures were accepted in full; applications for 2,000 debentures were allotted 1,000 debentures and the remaining applications, were rejected. All money was duly received. Journalise the transactions. #### *Solution:* #### **Books of X Limited Journal** #### **2.6 Issue of Debentures for Consideration other than Cash** Sometimes a company purchased assets from vendors and instead of making payment in cash issues debentures for consideration thereof. Such issue of debentures is called debentures issued for consideration other than cash. In that case also, the debentures may be issued at par, at a premium or at a discount then entries made in such a situation are similar to those of the shares issued for consideration other than cash, which are as follows : *1. On purchase of assets* Sundry Assets A/c Dr. To Vendor's *2. On issue of debentures* *(a) At par* Vendors Dr. To Debentures A/c *(b) At premium* Vendors Dr. To Debentures A/c To Securities Premium Reserve A/c *(c) At a discount* Vendors Dr. Discount on Issue of Debenture A/c Dr. To Debentures A/c",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "**A Limited Balance Sheet as at ———**",
+    "subsection": null,
+    "associated_elements": [
+      "table_6b30d077",
+      "table_666f52b2",
+      "table_e7b7c28b"
+    ],
+    "enriched_text": "This section explains oversubscription of debentures, including how to handle excess funds and allot debentures, and also details the process of issuing debentures for considerations other than cash, such as for purchased assets, at par, premium, or discount. What is meant by oversubscription of debentures? How can a company adjust excess money received during an oversubscribed debenture issue? What are the journal entries for issuing debentures for consideration other than cash at a discount?"
+  },
+  {
+    "chunk_id": "33db7238-e0a9-4879-bb3f-64da847c95b5",
+    "text": "Aashirward Company Limited purchased assets of the book value of Rs. 2,00,000 from another company and agreed to make the payment of purchase consideration by issuing 2,000, 10% debentures of Rs. 100 each. Record the necessary journal entries. #### *Solution:* #### **Books of Aashirwad Company Limited Journal** Rai Company purchased assets of the book value of Rs. 2,20,000 from another company and agreed to make the payment of purchase consideration by issuing 2,000, 10% debentures of Rs. 100 each at a premium of 10%. Record necessary journal entries. #### *Solution:*",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "*Illustration 6*",
+    "subsection": null,
+    "associated_elements": [
+      "table_24a55575"
+    ],
+    "enriched_text": "This section provides journal entries for recording the purchase of assets by issuing debentures, including scenarios with and without a premium. What is the journal entry to record the purchase of assets for Rs. 2,00,000 by issuing 2,000, 10% debentures of Rs. 100 each? How do you record the purchase of assets worth Rs. 2,20,000 by issuing 2,000, 10% debentures of Rs. 100 each at a 10% premium? What is the accounting treatment for purchasing assets and paying with debentures at a premium?"
+  },
+  {
+    "chunk_id": "e64362ec-c38f-430e-b289-43c67b86d0b7",
+    "text": "#### *Illustration 8* National Packaging Company purchased assets of the value of Rs. 1,90,000 from another company and agreed to make the payment of purchase consideration by issuing 2,000, 10% debentures of Rs. 100 each at a discount of 5%. Record necessary journal entries. #### *Solution:*",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "**Books of Rai Company Limited Journal**",
+    "subsection": null,
+    "associated_elements": [
+      "table_9fb75a3f"
+    ],
+    "enriched_text": "This illustration demonstrates how to record journal entries when a company purchases assets and pays for them by issuing debentures at a discount. What is the total value of assets purchased by National Packaging Company? How is the purchase consideration paid by National Packaging Company? What is the discount rate at which the debentures were issued?"
+  },
+  {
+    "chunk_id": "9bde6e68-1334-4829-b83c-7aa84342cb06",
+    "text": "G.S. Rai company ltd. purchased assets of the book value of Rs. 99,000 from another firm. It was agreed that purchase consideration be paid by issuing 11% debentures of Rs. 100 each. Assume debentures have been issued. - 1. At par - 2. At discount of 10%, and - 3. At a premium of 10%. Record necessary journal entries. #### *Solution:* **Books of G.S. Rai Company Limited Journal** Sometimes a company may purchase the assets as well as takeover its liabilities of another concern. It happens usually in case of purchase of the whole business of the other concern. In such a situation, the purchase consideration will be equal to the value of net assets (Assets - Liabilities) taken over, and if the whole amount of the consideration is paid by issue of debentures, the journal entry for purchase of business will be: Sundry Assets A/c Dr. To Sundry Liabilities A/c To Vendors (Purchase of the Vendors' business) #### *Illustration 10* Romi Ltd. acquired assets of Rs. 20 lakh and took over creditors of Rs. 2 lakh from Kapil Enterprises. Romi Ltd., issued 8% debentures of Rs 100 each at par as purchase consideration. Record necessary journal entries in the books of Romi Ltd.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "**Books of National Packaging Company Journal**",
+    "subsection": null,
+    "associated_elements": [
+      "table_62bee0ba",
+      "table_f43b57e5"
+    ],
+    "enriched_text": "This chunk explains how to record journal entries for purchasing assets and liabilities, and specifically how to account for issuing debentures at par, discount, or premium as purchase consideration, illustrated with examples. What is the journal entry for purchasing a business when the purchase consideration is paid by issuing debentures? How are journal entries recorded when debentures are issued at par as purchase consideration? What are the journal entries for issuing debentures at a discount or premium when acquiring assets and liabilities?"
+  },
+  {
+    "chunk_id": "1514f041-46bb-4f41-bf27-ac8bdcceb495",
+    "text": "In case of the whole business being taken over if the amount of debentures issued is more than the amount of the net assets taken over, the difference (excess) will be treated as value of goodwill and the same shall also be debited while passing the journal entry for the purchase of vender's business (see Illustration 11). But if it is the other way round, i.e., the value of debentures is less than the value of the net assets taken over the difference will be credited to capital Reserve accounts (See Illustration 12). #### *Illustration 11* Blue Prints Ltd., purchased building worth Rs.1,50,000, machinery worth Rs.1,40,000 and furniture worth Rs.10,000 from XYZ Co., and took over its liabilities of Rs. 20,000 for a purchase consideration of Rs. 3,15,000. Blue Prints Ltd., paid the purchase consideration by issuing 12% debentures of Rs.100 each at a premium of 5%. Record necessary journal entries. #### *Solution:* #### **Books of Blue Prints Limited Journal** - Note: 1. Since the purchase consideration is more than net assets taken over, the difference has been debited to goodwill account. - - 2. No. of debentures issued = Purchase Consideration Issue Price of a Debenture - = Rs. 3,15,000 = 3,000 105 #### *Illustration 12* *A Limited* took over the assets of Rs. 3,00,000 and liabilities of Rs.10,000 from B & Co. Ltd., for an agreed purchase consideration of Rs. 2,70,000 to be satisfied by issue of 15% debentures of Rs. 100 at 20% premium. Show the journal entries in the journal of *A Limited*. #### *Solution:*",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "**Books of Romi Ltd. Journal**",
+    "subsection": null,
+    "associated_elements": [
+      "table_24ee07da",
+      "table_85363364"
+    ],
+    "enriched_text": "This section explains how to account for the difference between the purchase consideration and net assets when a business is taken over, specifically addressing scenarios where debentures issued exceed or fall short of the net asset value, and provides illustrations for each case. How is the excess amount treated when the value of debentures issued is more than the net assets taken over in a business acquisition? What is the accounting treatment when the value of debentures issued is less than the value of net assets taken over? In Illustration 11, why is the difference between the purchase consideration and net assets debited to the goodwill account?"
+  },
+  {
+    "chunk_id": "6c5dfaee-0704-46b7-a274-7a90620a3130",
+    "text": "#### **Do it Yourself** - 1. Amrit Company Limited purchased assets of the value of Rs. 2,20,000 from another company and agreed to make the payment of purchase consideration by issuing 2,000, 10% debentures of Rs.100 each at a premium of 10%. Record necessary journal entries. - 2. A company purchased assets of the value of Rs.1,90,000 from another company and agreed to make the payment of purchase consideration by issuing 2,000, 10% debentures of Rs. 100 each at a discount of 5%. Record necessary journal entries. - 3. Rose Bond Limited purchased a business for Rs. 22,00,000. Purchase Price was paid by 6% debentures. Debentures of Rs. 20,00,000 were issued at a premium of 10% for the purpose. Record necessary journal entries. - 4. Nikhil and Ashwin Limited bought business of Agarwal Limited consisting sundry assts of Rs. 3,60,000, sundry creditors Rs.1,00,000 for a consideration of Rs. 3,07,200. It issued 14% debentures of Rs. 100 each fully paid at a discount of 4% in satisfaction of purchase consideration. Record necessary journal entries. #### *Illustration 13* Suvidha Ltd. purchased machinery worth Rs.1,98,000 from Suppliers Ltd. The payment was made by issue of 12% debentures of Rs.100 each. Pass the necessary journal entries for the purchase of machinery and issue of debentures when: - (i) Debentures are issued at par; - (ii) Debentures are issued at 10% discount; and - (iii) Debentures are issued at 10% premium #### *Solution:*",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "**Books of** *A Limited* **Journal**",
+    "subsection": null,
+    "associated_elements": [
+      "table_d177c49c",
+      "table_47c6f7be"
+    ],
+    "enriched_text": "This section provides practice problems and an illustration on recording journal entries for the purchase of assets or businesses and the subsequent issuance of debentures at par, discount, or premium. What journal entries are required when Amrit Company Limited purchases assets and pays with debentures issued at a premium? How would you record the journal entries for a company purchasing assets and paying with debentures issued at a discount? What are the necessary journal entries for Rose Bond Limited when purchasing a business and paying with debentures issued at a premium?"
+  },
+  {
+    "chunk_id": "039512f6-b487-4bc4-9348-080160145dd4",
+    "text": "*Workings:* (a) #### **2.7 Issue of Debentures as a Collateral Security** A collateral security may be defined as a subsidiary or secondary or additional security besides the primary security when a company obtains a loan or overdraft from a bank or any other financial Institution. It may pledge or mortgage some assets as a secured loan against the said loan. But the lending institutions may insist on additional assets as collateral security so that the amount of loan can be realised in full with the help of collateral security in case the amount from the sale of principal security falls short of the loan money. In such situation, the company may issue its own debentures to the lenders in addition to some other assets already pledged. Such an issue of debentures is known as 'Debentures issued as Collateral Security'. If the company fails to repay the loan along with interest, the lender is free to receive his money from the sale of primary security and if the realisable value of the primary security falls short to cover the entire amount, the lender has the right to invoke the benefit of collateral security whereby debentures may either be presented for redemption or sold in the open market. Debentures issued as collateral security can be dealt within two ways in the books of the company: #### *First Method* No entry is made in the books of accounts since no liability is created by such issue. However, on the liability side of the balance sheet, below the item of loan, a note to the effect that it has been secured by issue of debentures as a collateral security is appended. For example, X Company has issued 9%, 10,000 debentures of Rs.100 each for a loan of Rs.10, 00,000 taken from a bank. This fact may be shown in the balance sheet as under: **X Company Balance Sheet as at \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_** #### Notes to Accounts #### *Second Method* The issue of debentures as a collateral security may be recorded by means of journal entry as follows: #### *Journal Entries* *i. Issue of 10,000, 9% debentures of Rs. 100 each as collateral security for bank loan of Rs. 10,00,000.* Debenture Suspense A/c Dr. 10,00,000 To 9% Debentures A/c 10,00,000 *ii. For cancellation of 9% debentures as collateral security on repayment of bank loan.* Debenture Suspense account will appear as a deduction from the debentures in",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "**Books of Suvidha Ltd. Journal**",
+    "subsection": null,
+    "associated_elements": [
+      "table_025254e0",
+      "table_5673a6e9",
+      "table_45c1a08f",
+      "table_2dda4b8d",
+      "table_20278b60",
+      "table_09eb7b62",
+      "table_3a3b7a67"
+    ],
+    "enriched_text": "This section explains the concept of issuing debentures as collateral security, detailing its purpose and two methods of accounting for it in a company's books. What is collateral security in the context of a company obtaining a loan? What are the two methods for accounting for debentures issued as collateral security? Under the first method of accounting for collateral debentures, how is the issue reflected in the balance sheet?"
+  },
+  {
+    "chunk_id": "8d601438-6c10-443b-a97c-88c3fdcd24ad",
+    "text": "debentures of Rs. 100 each as collateral security for bank loan of Rs. 10,00,000.* Debenture Suspense A/c Dr. 10,00,000 To 9% Debentures A/c 10,00,000 *ii. For cancellation of 9% debentures as collateral security on repayment of bank loan.* Debenture Suspense account will appear as a deduction from the debentures in notes to accounts of long-term borrowings. When loan is repaid the above entry will be cancelled by a reverse entry : 9% Debentures A/c Dr. 10,00,000 To Debenture Suspense A/c 10,00,000 #### **Balance Sheet of X Co. \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ (Extract)** #### Notes to Accounts #### *Illustration 14* A company took a loan of Rs. 10,00,000 from Punjab National Bank and issued 10% debentures of Rs. 12,00,000 of Rs. 100 each as a collateral security. Explain how you will deal with the issue of debentures in the books of the company. #### *Solution:* #### *First Method:*",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "**Books of Suvidha Ltd. Journal**",
+    "subsection": null,
+    "associated_elements": [
+      "table_025254e0",
+      "table_5673a6e9",
+      "table_45c1a08f",
+      "table_2dda4b8d",
+      "table_20278b60",
+      "table_09eb7b62",
+      "table_3a3b7a67"
+    ],
+    "enriched_text": "This chunk explains the accounting treatment for issuing debentures as collateral security for a bank loan and the subsequent cancellation of these debentures upon loan repayment. How are debentures issued as collateral security for a bank loan recorded in the company's books? What is the accounting entry for the cancellation of debentures that were issued as collateral security when the bank loan is repaid? Where does the Debenture Suspense Account appear in the financial statements when debentures are issued as collateral security?"
+  },
+  {
+    "chunk_id": "cb9c7e75-c0a8-4978-830d-95bf001a546c",
+    "text": "#### Notes to Accounts #### *Second Method:* #### **Journal Entries** **Balance Sheet (Extract)** #### Notes to Accounts #### **Do it Yourself** 1. Raghuveer Limited issued Rs. 10,00,000, 8% debentures as follows to: Rs. - 1. Sundry Subscribers for Cash at 90% 5,50,000 2. Vendor of Machinery for Rs. 2,00,000 2,00,000 in satisfaction of his claim - 3. Bankers as Collateral Security for a bank loan 2,50,000 worth Rs. 20,00,000 for which principal security is Business Premises worth Rs. 22,50,000. The issue (1) and (2) are redeemable at the end of 10 years at par. State how the debenture will be dealt with while preparing the balance sheet of a company. - 2. Hassan Limited took a loan of Rs. 30,00,000 from a bank against primary security worth Rs. 40,00,000 and issued 4,000, 6% debentures of Rs. 100 each as a collateral security. The company again after one year took a loan of Rs. 50,00,000 from bank against Plant as primary security and deposited 6,000, 6% debentures of Rs. 100 each as collateral security. Record necessary journal entries and prepare balance sheet of the company. - 3. Meghnath Limited took a loan of Rs. 1,20,000 from a bank and deposited 1,400, 8% debentures of Rs. 100 each as collateral security along with primary security worth Rs. 2 lakh. Company again took a loan of Rs. 80,000 after two months from a bank and deposited 1,000, 8% debentures of Rs. 100 each as collateral security. Record necessary journal entries and prepare balance sheet of the company. #### **2.8 Terms of Issue of Debentures** When a company issues debentures, it usually mentions the terms on which they will be redeemed on their maturity. Redemption of debentures means discharge of liability on account of debentures by repayment made to the debenture holders. Debentures can be redeemed either at par or at a premium. Depending upon the terms and conditions of issue and redemption of debentures, the following six situations are commonly found in practice. - (i) Issued at par and redeemable at par - (ii) Issued at discount and redeemable at par - (iii) Issued at a premium and redeemable at par - (iv) Issued at par and redeemable at a premium - (v) Issued at a discount and redeemable at a premium - (vi) Issued at a premium and redeemable at a premium In all the above six cases, the following journal entries",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "**Balance Sheet (Extract)**",
+    "subsection": null,
+    "associated_elements": [
+      "table_ac8e808e",
+      "table_c6c08f34",
+      "table_199ec94e",
+      "table_406103fe",
+      "table_f256f9d2"
+    ],
+    "enriched_text": "This section details the second method for accounting for debenture issues, including journal entries and balance sheet presentation, and outlines six common scenarios for the terms of debenture issue and redemption. What are the six common situations for the terms of issue and redemption of debentures? What does redemption of debentures mean in the context of a company's liabilities? How are debentures typically dealt with when preparing a company's balance sheet, especially when issued as collateral security?"
+  },
+  {
+    "chunk_id": "972f5476-ea60-4d5f-890a-8162577f9c67",
+    "text": "Issued at a premium and redeemable at par - (iv) Issued at par and redeemable at a premium - (v) Issued at a discount and redeemable at a premium - (vi) Issued at a premium and redeemable at a premium In all the above six cases, the following journal entries will be passed: (Allotment of debentures at par and redeemade at a premium) of Debenture A/c Loss on Issue of Debentures A/c Dr. (with premium on redemption) To Debentures A/c (with nominal value of debenture) To Premium on Redemption (with premium on redemption) *5. Issue at discount and redemption at premium* Bank A/c Dr. To Debenture Application & Allotment A/c (Receipt of application money) Debenture Application & Allotment A/c Dr. Loss on Issue of Debentures A/c Dr. (with discount on issue plus premium on redemption) To Premium on Redemption (with premium on redemption) of Debentures A/c (Allotment of debentures at a discount and redeemable at premium) To Debentures A/c (with nominal value of debenture) *6. Issued at a premium and redeemable at premium* Bank A/c Dr. To Debenture Application & Allotment A/c (Receipt of application money) Debenture Application & Allotment A/c Dr. Debentures A/c Loss on Issue of Debentures A/c Dr. (with premium on redemption) To Debentures A/c (with nominal value of debenture) To Securities Premium Reserve A/c (with premium on issue) To Premium on Redemption of (with premium on redemption) - *Notes:* 1. When debentures are redeemable at a premium, the premium payable on redemption is debited to 'Loss on Issue of Debentures A/c'. It may be noted that when debentures are issued at a discount and are redeemable at a premium, the amount of discount on issue is also debited to 'Loss on Issue of Debentures'. It may be noted that when the debentures are issued at a discount and are redeemable at par, the amount debited to 'Discount on Issue of Debentures A/c' as usual. - 2. Premium on redemption is a liability of a company payable in future. It is a provision and is shown under the head Non-current liabilities under subhead 'Long-term Borrowings' until debentures are redeemed. #### *Illustration 15* Give Journal entries for the following: 1. Issue of Rs. 1,00,000, 9% debentures of Rs. 100 each at par and redeemable at par. - 2. Issue of Rs. 1,00,000, 9% debentures of Rs. 100 each at premium of 5% but redeemable at par. - 3.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "**Balance Sheet (Extract)**",
+    "subsection": null,
+    "associated_elements": [
+      "table_ac8e808e",
+      "table_c6c08f34",
+      "table_199ec94e",
+      "table_406103fe",
+      "table_f256f9d2"
+    ],
+    "enriched_text": "This chunk details the journal entries for issuing debentures at various combinations of par, premium, and discount, with specific notes on accounting for premium on redemption and discount on issue. What journal entry is passed when debentures are issued at a discount and redeemable at a premium? How is the premium payable on redemption of debentures accounted for when debentures are issued at a premium and redeemable at a premium? Where is the premium on redemption of debentures shown in the balance sheet until the debentures are redeemed?"
+  },
+  {
+    "chunk_id": "7e95f047-e20d-4e6b-91b7-083fb4a56674",
+    "text": "are redeemed. #### *Illustration 15* Give Journal entries for the following: 1. Issue of Rs. 1,00,000, 9% debentures of Rs. 100 each at par and redeemable at par. - 2. Issue of Rs. 1,00,000, 9% debentures of Rs. 100 each at premium of 5% but redeemable at par. - 3. Issue of Rs. 1,00,000, 9% debentures of Rs. 100 each at discount of 5% repayable at par. - 4. Issue of Rs. 1,00,000, 9% debentures of Rs. 100 each at par but repayable at a premium of 5%. - 5. Issue of Rs. 1,00,000, 9% debentures of Rs. 100 each at discount of 5% but redeemable at premium of 5%. - 6. Issue of Rs. 1,00,000, 9% debentures of Rs. 100 each at premium of 5% and redeemable at premium of 5%.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "**Balance Sheet (Extract)**",
+    "subsection": null,
+    "associated_elements": [
+      "table_ac8e808e",
+      "table_c6c08f34",
+      "table_199ec94e",
+      "table_406103fe",
+      "table_f256f9d2"
+    ],
+    "enriched_text": "This chunk provides journal entries for the issue of debentures under various scenarios including par, premium, discount, and redemption at par or premium. What are the journal entries for issuing debentures at par and redeemable at par? How are journal entries recorded when debentures are issued at a premium but redeemable at par? What is the journal entry for issuing debentures at a discount and repaying them at par?"
+  },
+  {
+    "chunk_id": "bccc1fbe-14da-4015-80b3-af38804338f1",
+    "text": "#### **Journal** You are required to pass the journal entries relating to the issue of the debentures in the books of X Ltd., under the following cases: (a) 120, 8% debentures of Rs. 1,000 each are issued at 5% discount and repayable at par. Balance in Securities Premium Reserve is Rs. 10,000. - (b) 150, 7% debentures of Rs. 1,000 each are issued at 5% discount and repayable at premium of 10%. Balance in Securities Premium Reserve is Rs. 20,000. - (c) 80, 9% debentures of Rs. 1,000 each are issued at 5% premium. - (d) Another 400, 8% debentures of Rs. 100 each are issued as collateral security against a loan of Rs. 40,000. #### *Solution:*",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "*Solution:*",
+    "subsection": null,
+    "associated_elements": [
+      "table_b67592ef",
+      "table_36173f48"
+    ],
+    "enriched_text": "This section details the journal entries required for issuing debentures under various scenarios including discounts, premiums, and repayment terms, as well as issuing debentures as collateral security. What are the journal entries for issuing debentures at a discount and repayable at par when there is a balance in Securities Premium Reserve? How are journal entries recorded for issuing debentures at a discount and repayable at a premium, considering the existing balance in Securities Premium Reserve? What is the journal entry for issuing debentures at a premium, and how does it differ from issuing at a discount?"
+  },
+  {
+    "chunk_id": "20bb54a9-36d1-46b2-8fe3-5cf3443aa02c",
+    "text": "#### **Do it Yourself** - 1. Nena Limited issued 50,000, 10% debentures of Rs. 100 each on the basis of the following conditions: - a. Debentures issued at par and redeemable at par. - b. Debentures issued at discount @ 5% and redeemable at par. - c. Debentures issued at premium @ 10% and redeemable at par. - d. Debentures issued at par and redeemable at premium @ 10%. - e. Debentures issued at discount of 5% and redeemable at a premium of10%. - f. Debentures issued at premium of 6% and redeemable at a premium of 4%. Record necessary journal entries in the above mentioned cases at the time of issue and redemption of debentures. - 2. Record necessary journal entries in each of the following cases: - a. 27,000, 7% debentures of Rs. 100 each issued at par, redeemable atpar. - b. 25,000, 7% debentures of Rs. 100 each issued at par redeemable at 4% premium. - c. 20,000, 7% debentures of Rs. 100 each issued at 5% discount and redeemable at par. - d. 30,000, 7% debentures of Rs. 100 each issued at 5% discount and redeemable at 2½ % premium. - e. 35,000, 7% debentures of Rs. 100 each issued at 4% premium and redeemable at premium of 5%. #### **2.9 Interest on Debentures** When a company issues debentures, it is under an obligation to pay interest thereon at fixed percentage (half yearly) periodically until debentures are repaid. This percentage is usually as part of the name of debentures like 8% debentures, 10% debentures, etc., and interest payable is calculated at the nominal value of debentures. Interest on debenture is a charge against the profit of the company and must be paid whether the company has earned any profit or not. According to Income Tax Act, 1961, a company must deduct income tax at a prescribed rate from the interest payable on debentures if it exceeds the prescribed limit. It is called Tax Deducted at Source (TDS) and is to be deposited with the tax authorities. Of course, the debentureholders can adjust this amount against the tax due from them. #### *2.9.1 Accounting Treatment* The following journal entries are recorded in the books of a company in connection with the interest on debentures: 1. *When interest is due* Debenture Interest A/c Dr. To Income Tax payable A/c To Debentureholders A/c (Amount of interest due on debenture",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "**Books of X Ltd.**",
+    "subsection": null,
+    "associated_elements": [
+      "table_43014316"
+    ],
+    "enriched_text": "This section explains the concept of interest on debentures, including the company's obligation to pay it, how it's calculated, its nature as a charge against profits, and the requirement for Tax Deducted at Source (TDS). It also outlines the journal entry for recording interest due on debentures. What is the company's obligation regarding debentures? How is interest on debentures calculated? What is Tax Deducted at Source (TDS) on debenture interest?"
+  },
+  {
+    "chunk_id": "ac4739eb-6bd9-4562-b82d-3b351be272c0",
+    "text": "tax due from them. #### *2.9.1 Accounting Treatment* The following journal entries are recorded in the books of a company in connection with the interest on debentures: 1. *When interest is due* Debenture Interest A/c Dr. To Income Tax payable A/c To Debentureholders A/c (Amount of interest due on debenture and tax deducted at source ) 2. *For payment of interest to debentureholders* Debentureholders A/c Dr. To Bank A/c (Amount of interest paid to debentureholders) 3. *On transfer debenture Interest Account to statement of Profit and Loss* Statement of Profit and Loss Dr. To Debenture Interest A/c (Debenture interest transferred to profit and loss A/c) 4. *On payment of tax deducted at source to the Government* Income Tax Payable A/c Dr. To Bank A/c (Payment of tax deducted at source on interest on debentures) #### *Illustration 17* A Ltd., issued 2,000, 10% debentures of Rs. 100 each on April 01, 2016 at a discount of 10% redeemable at a premium of 10%. Give journal entries relating to the issue of debentures and debenture interest for the period ending March 31, 2017 assuming that interest was paid half yearly on September 30 and March 31 and tax deducted at source is 10%. #### *Solution:*",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "**Books of X Ltd.**",
+    "subsection": null,
+    "associated_elements": [
+      "table_43014316"
+    ],
+    "enriched_text": "This section details the accounting treatment for interest on debentures, including journal entries for when interest is due, payment to debentureholders, transfer to the profit and loss statement, and payment of tax deducted at source. What are the journal entries recorded in the books of a company for debenture interest when it is due? How is the payment of interest to debentureholders recorded in the journal? What is the journal entry for transferring the debenture interest account to the statement of profit and loss?"
+  },
+  {
+    "chunk_id": "51cebe15-e9f0-45e8-b853-10efdd085fac",
+    "text": "#### **Do it Yourself** - 1. Diwakar enterprises Ltd. Issued 10,00,000, 6% debentures on April 1, 2016. Interest is paid on September 30, 2016 and March 31, 2017. - Record necessary journal entries assuming that income tax is deducted @10% of the amount of interest. - 2. Laser India Ltd. Issued 7,00,000, 8% debentures of Rs. 100 each at par. Interest is to be paid on these debentures half-yearly on September 30 and March 31, every year. Record necessary journal entries asuming that income tax is deducted @ 10% of the amount of interest. #### **2.10 Writing off Discount/Loss on Issue of Debentures** Discount or Loss on issue of debentures is a capital loss and is written-off in the year when debentures are issued. Discount or loss can be written-off from securities premium reserve [section 52(2)]. In case, capital profit do not exist or are inadequate, the amount should be written off against revenue profits of the year. The journal entry passed is— Securities Premium Reserve A/c Dr. [If exists to the extent of balance] Statement of Profit and Loss Dr. To Discount/Loss on Issue of Debentures A/c (Discount/Loss on issue of debentures written-off) For example, on July 01, 2019 a company issued 15,000, 9% debentures of Rs. 100 each at 10% discount. It has a balance of Rs. 1, 00,000 in a securities premium reserve account. The discount on issue of debentures of Rs. 1,50,000 will be written-off in the year ending March 31, 2020 as follows: Securities Premium Reserve A/c Dr. 1,00,000 Statement of Profit and Loss Dr. 50,000 To Discount on Issue of Debentures A/c 1,50,000 (Discount on Issue of debentures written-off) #### **Do it Yourself** - 1. X Ltd. issued 2,000, 10% debentures of Rs. 100 each at a discount of 8% on April 01, 2019 which are redeemable. It has balance in Securities Premium Reserve of Rs. 30, 000. Calculate the amount to be written-off from securities Premium Reserve. - 2. Z Ltd. issued 15,00,000, 10% debentures of Rs. 50 each at premium of 10% payable as Rs. 20 on application and balance on allotment. Debentures are redeemable at par after 6 years All the amount due on allotment was called and duly received. Record necessary entries when premium money is included: - (i) in application money - (ii) in allotment money - 3. Z Ltd. issued 5,000, 10% debentures of Rs. 100 each at",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "**Book of A Ltd. Journal**",
+    "subsection": null,
+    "associated_elements": [
+      "table_4cea2193",
+      "table_049e1568",
+      "table_81d943f1"
+    ],
+    "enriched_text": "This section explains how to write off discount or loss on the issue of debentures, detailing the journal entry and providing an example of its application using Securities Premium Reserve and Statement of Profit and Loss. How is discount or loss on the issue of debentures written off? From which accounts can discount or loss on the issue of debentures be written off? What is the journal entry to write off discount or loss on the issue of debentures?"
+  },
+  {
+    "chunk_id": "1d9a510e-00e3-41b3-8db0-accc3db64f3f",
+    "text": "Debentures are redeemable at par after 6 years All the amount due on allotment was called and duly received. Record necessary entries when premium money is included: - (i) in application money - (ii) in allotment money - 3. Z Ltd. issued 5,000, 10% debentures of Rs. 100 each at a discount of 10% on 1.4.2019. The debentures are to be redeemed every year by draw of lots – 1,000 debentures to be redeemed every year starting on 31.03.2021. Record the necessary journal entries including the payment of interest and writing off the discount on issue of debentures. The interest is payable on September 30 and March 31. Z Ltd. closes its books of accounts on March 31 every year. - 4. M Ltd. issued 10,000, 8% debentures of Rs. 100 each at a premium of 10% on 1.1.2019. It purchased sundry assets of the value of Rs. 2,50,000 and took over the liabilities of Rs. 60,000 and issued 8% debentures at a discount of 5% to the vendor. On the same date, it took loan from the Bank for Rs. 1,00,000 and issued 8% debentures as Collateral Security. Record the necessary journal entries in the books of M Ltd. and prepare the extract of balance sheet on 31.03.2020. Ignore interest. - 5. On 1.4.2019, Fast Computers Ltd. issued 20,00,000, 6% debentures of Rs. 100 each at a discount of 4%, redeemable at a premium of 5% after three years. The amount was payable as follows: - On application Rs. 50 per debenture, Balance on allotment, Record the necessary journal entries for issue of debentures. - 6. D Ltd. purchased machinery worth Rs. 2,00,000 from E Ltd. on 1.4.2016. Rs. 50,000 were paid immediately and the balance was paid by issue of Rs. 1,60,000, 12% Debentures in D Ltd. Record the necessary journal entries for recording the transactions in the books of D Ltd. Rohit Ltd. has issued 50,000, 8% debentures of Rs. 100 each at a discount of 9% on July 1, 2019. The company has balance of Rs. 5,00,000 in securities premium reserve. Pass necessary journal entries for issue of debentures and to write-off discount/Loss on issue of debentures. The debentures are redeemable after 5 years at a premium of 7%. #### **JOURNAL** Fiza Ltd. has issued 15,00,000, 9% debentures of Rs. 20 each at a discount of Rs. 6 per debenture on October 01, 2019. Te company",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "**Book of A Ltd. Journal**",
+    "subsection": null,
+    "associated_elements": [
+      "table_4cea2193",
+      "table_049e1568",
+      "table_81d943f1"
+    ],
+    "enriched_text": "This chunk provides several practical examples of journal entries for the issuance of debentures under various scenarios, including discounts, premiums, redemption, interest payments, and collateral security. What are the necessary journal entries for issuing debentures at a discount and writing off the discount? How are journal entries recorded when debentures are issued for the purchase of assets and for collateral security? What journal entries are required for the issue of debentures when the amount is payable in installments and redeemable at a premium?"
+  },
+  {
+    "chunk_id": "b72dc902-8db1-4d8f-bd0f-ea1568ef29da",
+    "text": "issue of debentures and to write-off discount/Loss on issue of debentures. The debentures are redeemable after 5 years at a premium of 7%. #### **JOURNAL** Fiza Ltd. has issued 15,00,000, 9% debentures of Rs. 20 each at a discount of Rs. 6 per debenture on October 01, 2019. Te company has a balance of Rs. 1,00,000 in securities premium reserve account on the same date. Pass necessary journal entries for issue of debentures and to write off discount on issue of debentures.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "**Book of A Ltd. Journal**",
+    "subsection": null,
+    "associated_elements": [
+      "table_4cea2193",
+      "table_049e1568",
+      "table_81d943f1"
+    ],
+    "enriched_text": "This chunk explains how to pass journal entries for the issue of debentures at a discount and the subsequent write-off of that discount, utilizing the Securities Premium Reserve. What is the total discount on the issue of debentures by Fiza Ltd.? How is the discount on the issue of debentures written off using the Securities Premium Reserve? What is the journal entry to record the issue of debentures at a discount?"
+  },
+  {
+    "chunk_id": "a1515b88-3b13-4951-9cf2-eef8a9271c63",
+    "text": "#### *Illustration-20* On May 01, 2019 Amrit Ltd. issued 10,000, 8% debentures of Rs. 100 each of a discount of 10% redeemable of a premium of 10%. The issue was subscribed and amount was duly received. The company had balance of Rs. 70,000 is securities premium reserve on that date. On January 01, 2020, it issued 1,00,000, equity shares of Rs. 10 each at a premium of Rs. 1 per share. Issue was also fully subscribed. Pass the necessary journal entries. #### **Test your Understanding-I** #### **State whether the following statements are True (T) or False (F):** - 1. Debenture is a part of owned capital. - 2. The payment of interest on debentures is a charge on the profits of the company. - 3. The debentures cannot be issued at a discount of more than 10% of the face value. - 4. Redeemable debentures are those debentures, which are payable on the expiry of the specific period. - 5. Perpetual debentures are also known as irredeemable debentures. - 6. Debentures cannot be converted into shares. - 7. Debentures cannot be issued at a premium. - 8. A collateral security is a subsidiary security. - 9. Debentures cannot be issued at a premium and redeemable at par. - 10. Loss on issue of debentures account is a revenue loss. - 11. Premium on redemption of debentures account is shown under the 'Securities Premium' in the balance sheet. #### **SECTION II** #### **2.11 Redemption of Debentures** Redemption of debentures refers to extinguishing or discharging the liability on account of debentures in accordance with the terms of issue. In other words redemption of debentures means repayment of the amount of debentures by the company. There are four ways by which the debentures can be redeemed. These are : - 1. Payment in lump sum - 2. Payment in instalments - 3. Purchase in the open market - 4. By conversion into shares or new debentures. *Payment in lump sum :* The company redeems the debentures by paying the amount in lump sum to the debentureholders at the maturity thereof as per terms of issue. *Payment in instalments* **:** Under this method, normally redemption of debentures is made in instalments on the specified date during the tenure of the debentures. The total amount of debenture liability is divided by the number of years. It is to note that the actual debentures redeemable are",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "JOURNAL",
+    "subsection": null,
+    "associated_elements": [
+      "table_debc487c",
+      "table_4550cf6c",
+      "figure_d8567f27",
+      "table_0126917a",
+      "table_f7e7a140",
+      "table_fc71511b",
+      "table_d3e4dc9e",
+      "table_5640b933",
+      "table_02883db0"
+    ],
+    "enriched_text": "This section defines the redemption of debentures and outlines four methods for their redemption: lump sum payment, installment payment, open market purchase, and conversion into shares or new debentures. What does redemption of debentures mean? What are the four ways debentures can be redeemed? How are debentures redeemed through payment in lump sum?"
+  },
+  {
+    "chunk_id": "130b3e62-64e0-40c5-a0df-054fc61eed5a",
+    "text": "of issue. *Payment in instalments* **:** Under this method, normally redemption of debentures is made in instalments on the specified date during the tenure of the debentures. The total amount of debenture liability is divided by the number of years. It is to note that the actual debentures redeemable are identified by means of drawing the requisite number of lots out of the debentures outstanding for payment. *Purchase in open market:* When a company purchases its own debentures for the purposes of cancellation, such an act of purchasing and cancelling the debentures constitutes redemption of debentures by purchase in the open market. *Conversion into shares or new debentures :* A company can redeem its debentures by converting them into shares or new class of debentures. If debentureholders find that the offer is beneficial to them, they can exercise their right of converting their debentures into shares or new class of debentures. These new shares or debentures can be issued at par, at a discount or at a premium. It should be noted that only the actual proceeds of debentures are to be taken into account for ascertaining the number of shares to be issued in lieu of the debentures to be converted. If debentures were originally issued at discount, the actual amount realised from them at the time of issue would be used as the basis for computing the actual number of shares to be issued. It may be noted that this method is applicable only to convertible debentures. The following factors should be taken into consideration by the company at the time of redemption of debentures : - **1. Time of redemption of debentures :-** Generally, debentures are redeemed on due date but a company may redeem its debentures before maturity date, if its articles provides for such. - **2. Sources of Redemption of debentures :-** A company may source its redemption of debentures either out of capital or out of profits. As per the Act, all India financial institutions registered by Reserve Bank of India, banking companies, NFBCs registered with Reserve bank of India, Housing Finance companies registered to the National Housing bank and the companies listed on stock exchange and unlisted companies are exempted from creating Debenture Redemption Reserve and may redeem debentures out of capital. Whereas for \"other unlisted companies\", the adequacy of Debenture Redemption Reserve shall be ten percent of the value of the outstanding",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "JOURNAL",
+    "subsection": null,
+    "associated_elements": [
+      "table_debc487c",
+      "table_4550cf6c",
+      "figure_d8567f27",
+      "table_0126917a",
+      "table_f7e7a140",
+      "table_fc71511b",
+      "table_d3e4dc9e",
+      "table_5640b933",
+      "table_02883db0"
+    ],
+    "enriched_text": "This chunk explains various methods of redeeming debentures, including payment in installments, purchase in the open market, and conversion into shares or new debentures, along with factors to consider like the timing and sources of redemption. What are the different methods a company can use to redeem its debentures? How does a company redeem debentures through payment in installments? Under what circumstances can a company redeem its debentures before the maturity date?"
+  },
+  {
+    "chunk_id": "5a967360-00b6-4801-a02a-2dd4494396a6",
+    "text": "to the National Housing bank and the companies listed on stock exchange and unlisted companies are exempted from creating Debenture Redemption Reserve and may redeem debentures out of capital. Whereas for \"other unlisted companies\", the adequacy of Debenture Redemption Reserve shall be ten percent of the value of the outstanding debentures. However companies are required to invest or deposit a sum on or before April 30 which shall not be less than 15% of the amount of debentures maturing during the year ending on March 31 of the next year in anyone or more methods of investments or deposits given below: - (i) Deposit with any scheduled bank, free from any charge or line; - (ii) Securities of the Central Government or of any State Government; - (iii) Securities mentioned in sub clauses (a) to (d) and (ee) of section 20 of the Indian Trusts Act, 1982; - (iv) Bonds issued by any other company which is notified under subclause (f) of section 20 of the Indian Trusts Act, 1982; - (v) The amount invested or deposited as above shall not be used for any purpose other than for redemption of debentures maturing during the year referred above; In case the debentures are redeemed in lump sum a company will invest 15% of the of the value of debentures. However, if the debentures are to be redeemed in installment, over a period, investment shall not be realised but carried forward to meet the requirement of debenture Redemption Investment for the next redemption. It must be at least 15% of the value of the debentures to be redeemed in the next year. However, if debenture redemption investment is more or less than 15% of the value of debentures to be redeemed, Debenture Redemption Investment shall be realised to the extent they are excess and further amount shall be invested to meet the shortfall in the investment. For example, Kays Ltd. has 10,000, 60% debentures to be redeemed as follows: The amount will be invested or realised during the above 4 years as: - (i) Kays Ltd., will invest Rs. 30,000 on or before April 30, 2016 for redemption of 2,000 debentures on January 31, 2017. - (ii) It will further invest Rs. 15,000 on or before April 30, 2017 to make the investment equal to Rs. 15,000 on or before April 30, 2017 to make the investment equal to Rs. 45,000,",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "JOURNAL",
+    "subsection": null,
+    "associated_elements": [
+      "table_debc487c",
+      "table_4550cf6c",
+      "figure_d8567f27",
+      "table_0126917a",
+      "table_f7e7a140",
+      "table_fc71511b",
+      "table_d3e4dc9e",
+      "table_5640b933",
+      "table_02883db0"
+    ],
+    "enriched_text": "This chunk details the requirements for Debenture Redemption Reserve (DRR) and Debenture Redemption Investment (DRI) for various types of companies, including exemptions and specific investment methods and calculations. Which companies are exempted from creating a Debenture Redemption Reserve? What is the minimum adequacy requirement for the Debenture Redemption Reserve for 'other unlisted companies'? What are the acceptable methods for investing the sum for debenture redemption?"
+  },
+  {
+    "chunk_id": "fc7ebeb5-66b7-4acc-86ae-4b21fbce2aa4",
+    "text": "or before April 30, 2016 for redemption of 2,000 debentures on January 31, 2017. - (ii) It will further invest Rs. 15,000 on or before April 30, 2017 to make the investment equal to Rs. 15,000 on or before April 30, 2017 to make the investment equal to Rs. 45,000, i.e., 15% of Rs. 3,00,000 the debentures to be redeemed on January 31, 2018. - (iii) Investment in debenture redemption as on April 20, 2018 will be Rs. 45,000 which meets the criteria of investment being 15% of debentures (Rs. 3,00,000) to be redeemed during the year. At the time of redemption of debentures on January 31, 2019 it will realise debentures redemption investments of Rs, 15,000. After realisation of investments, balance investments will be Rs. 30,000 which is equal to 15% Rs. 200,000. - (iv) At the time of redemption of 2,000 debentures on January 31, 2020 all the investments will be realised. #### **2.12 Redemption by Payment in Lump Sum** When the company pays the whole amount in lump sum, the following journal entries are recorded in the books of the company: (b) Debentureholders Dr. To Bank A/c #### *Illustration 21* Give the necessary journal entries at the time of redemption of debentures in each of the following cases. - 1. X Ltd. issued 5,000, 9% debentures of Rs. 100 each at par and redeemable at par at the end of 5 years out of capital. - 2. X Ltd. issued 1,000, 12% debentures of Rs. 100 each at par. These debentures are redeemable at 10% premium at the end of 4 years. - 3. X Ltd. issued 12% debentures of the total face value of Rs. 1,00,000 at premium of 5% to be redeemed at par at the end of 4 years. - 4. X Ltd. issued Rs. 1,00,000, 12% debentures at a discount of 5% but redeemable at a premium of 5% at the end of 5 years. #### *Solution:* #### **Journal** XYZ Ltd. issued 200, 15% debentures of Rs. 100 each on April 01, 2013 at discount of 10% redeemable at premium of 10% out of profits. Give journal entries at the time of issue and redemption of debentures if debentures are to be redeemed in lump sum at the end of 4th year. The company has invested the requisite amount as stipulated in the Act for the redemption of debentures. Pass the necessary journal",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "JOURNAL",
+    "subsection": null,
+    "associated_elements": [
+      "table_debc487c",
+      "table_4550cf6c",
+      "figure_d8567f27",
+      "table_0126917a",
+      "table_f7e7a140",
+      "table_fc71511b",
+      "table_d3e4dc9e",
+      "table_5640b933",
+      "table_02883db0"
+    ],
+    "enriched_text": "This chunk details the process of redeeming debentures by making a lump sum payment and provides illustrations and journal entries for various redemption scenarios, including those issued at par, premium, or discount. What journal entry is recorded when a company pays the whole amount of debentures in a lump sum? What are the journal entries required for the issue and redemption of debentures if they are redeemed in a lump sum at the end of the 4th year, considering the company has invested the requisite amount? How are debentures issued at a discount and redeemable at a premium accounted for at the time of issue and redemption?"
+  },
+  {
+    "chunk_id": "c0c3c11c-7c27-46bf-b8f3-031231f70e64",
+    "text": "of profits. Give journal entries at the time of issue and redemption of debentures if debentures are to be redeemed in lump sum at the end of 4th year. The company has invested the requisite amount as stipulated in the Act for the redemption of debentures. Pass the necessary journal entries if (a) XYZ Ltd. is a listed company (b) XYZ is \"other unlisted\" company. #### *Solution:* (a) XYZ Ltd. is a listed company. #### **Books of XYZ Ltd. JOURNAL** #### (b) XYZ is \"other unlisted\" company.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "JOURNAL",
+    "subsection": null,
+    "associated_elements": [
+      "table_debc487c",
+      "table_4550cf6c",
+      "figure_d8567f27",
+      "table_0126917a",
+      "table_f7e7a140",
+      "table_fc71511b",
+      "table_d3e4dc9e",
+      "table_5640b933",
+      "table_02883db0"
+    ],
+    "enriched_text": "This section provides journal entries for the issue and redemption of debentures for both listed and unlisted companies, assuming redemption in a lump sum at the end of the 4th year and compliance with investment requirements. What are the journal entries for the issue and redemption of debentures when redeemed in a lump sum at the end of the 4th year for a listed company? What are the journal entries for the issue and redemption of debentures when redeemed in a lump sum at the end of the 4th year for an unlisted company? What are the specific journal entries required if a company invests the requisite amount for debenture redemption as stipulated by the Act?"
+  },
+  {
+    "chunk_id": "88878d13-51b2-4a52-9408-781c0d3324a1",
+    "text": "When, as per terms of the issue, the debentures are to be redeemed in instalments beginning from a particular year, the actual debentures to be redeemed are selected usually by draw of lots. At the time of redemption, the following journal enries will be recorded. > (a) Debentures A/c Dr. To Debentureholders A/c (b) Debentureholders A/c Dr. To Bank A/c JK Ltd., a listed company, issued 6,000, 12% Debentures of 50 each at a premium of 5% on April 1, 2014. Interest on these debentures is payable annually on 31st March each year. The debentures are redeemable at par in four equal installments at the end of third, fourth, fifth and sixth year at a premium of 10%. The company invested in specified securities as investment for the redemption of debentures. You are required to pass journal entries at the time of issue and redemption of debentures in the books of the company. #### *Solution:* #### **Books of JK Ltd. JOURNAL** XYZ Ltd. a listed company issued 6,000, 12% Debentures of Rs. 50 each at a premium of 5% on April 1, 2014. Interest on these debenture is payable annually on 31st March each year. The debentures are redeemable in four equal installments at the end of third, fourth, fifth and sixth year at a premium of 10%. The company invested in specified securities as investment for the redemption of debentures. You are required to pass journal entries at the time of issue and redemption of debentures in the books of the company. #### *Solution:*",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "*2.12.2 Redemption by Payment in Instalments*",
+    "subsection": null,
+    "associated_elements": [
+      "table_b20dd9de",
+      "table_9bcbe522",
+      "table_1e50bab5"
+    ],
+    "enriched_text": "This section explains the journal entries for redeeming debentures in installments and provides an example of passing journal entries for the issue and redemption of debentures for JK Ltd. What are the journal entries to be recorded at the time of redemption of debentures when they are redeemed in installments? What is the total amount of debentures issued by JK Ltd. and at what price were they issued? When are the debentures of JK Ltd. redeemable and at what premium?"
+  },
+  {
+    "chunk_id": "bf458d3e-a7f3-40da-a896-266f101b6843",
+    "text": "ABC Ltd., other unlisted company, issued 6,000, 12% Debentures of Rs. 50 each at a discount of 5% on April 1, 2014. Interest on these debenture is payable annually on 31st March each year. The debentures are redeemable at a premium of 10% in four equal instalments at the end of third, fourth, fifth and sixth year. The company invested in specified securities as investment for the redemption of debentures. You are required to pass journal entries at the time of issue and redemption of debentures in the books of the company. #### *Solution:*",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "Books of XYZ Ltd. JOURNAL",
+    "subsection": null,
+    "associated_elements": [
+      "table_fb40fd04",
+      "table_5c1e638e",
+      "table_a2e9db04"
+    ],
+    "enriched_text": "This chunk details the journal entries required for the issue and redemption of debentures at a discount and premium, respectively, including the investment in specified securities for redemption. What are the journal entries for the issue of debentures at a discount? What are the journal entries for the redemption of debentures at a premium? What is the purpose of investing in specified securities for debenture redemption?"
+  },
+  {
+    "chunk_id": "fb1a6662-9a7a-40b3-82ec-6aef3dd6a417",
+    "text": "ABC Ltd., issued 3,000, 14% Debentures of Rs. 100 each at a discount of 5% on April 1, 2012. Interest on these debentures is payable annually on March 31 each year. The debentures are redeemable at par in three equal instalments at the end of the third, fourth and fifth year. Prepare 14% Debentures Account, Discount on Issue of Debentures Account, and Debenture Interest Account in the books of the company. #### *Solution:* #### **14% Debentures Account**",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "**Books of ABC Ltd. JOURNAL**",
+    "subsection": null,
+    "associated_elements": [
+      "table_03f93c2d",
+      "table_218ee7c4",
+      "table_83e799af",
+      "table_4b8aa2f2"
+    ],
+    "enriched_text": "This section details the accounting treatment for issuing debentures at a discount and their subsequent redemption, specifically focusing on the preparation of the 14% Debentures Account, Discount on Issue of Debentures Account, and Debenture Interest Account. What is the total amount of debentures issued by ABC Ltd. and their face value? At what discount were the debentures issued, and when was the issue date? How and when are the debentures redeemable, and what is the redemption price?"
+  },
+  {
+    "chunk_id": "a4f623f3-8d18-4647-8803-a3bd16da9029",
+    "text": "#### Discount on Issue Debentures Account *Dr. Cr.* #### *Illustration 27* Vishwas Ltd. has outstanding 20,000 7% debentures of Rs. 100 each redeemable as follows: March 31, 2017 3,000 March 31, 2018 6,000 March 31, 2019 5,000 March 31, 2020 Balance Debentures It decided to create Debentures Redemption Reserve on March 31, 2016. It made investments in Debenture Redemption Investments to meet the requirement of law. Investment wherever required were made on April 01, of the financial year. Pass the necessary journal entries and prepare the ledger accounts. The company made investments in Debenture Redemption Investments to meet the requirement of law. Investment wherever required were made on April 01, of the financial year. Pass necessary journal entries and prepare the ledger accounts. #### *Solution:* #### Books of Vishwas Ltd. JOURNAL #### **7% Debentures Account** #### **Debenture Redemption Investment Account** #### **2.13 Redemption by Purchase in Open Market** When a company purchases its own debentures in the open market for the purpose of immediate cancellation, the purchase and cancellation of such debentures are termed as redemption by purchase in the open market. The advantage of such an option is that a company can redeem the debentures at its convenience whenever it has surplus funds. Secondly, the company can purchase them when they are available in market at a discount. When the debentures are purchased from the market at a discount and cancelled, the journal entries are recorded as follows : 1. *On purchase of own debentures for immediate cancellation* Debentures A/c Dr. To Bank A/c To Profit on Redemption of Debentures A/c 2. *On transfer of Profit on Redemption* Profit on Redemption of Debenture A/c Dr. To Capital Reserve In case, the debentures are purchased from the market at a price which is above the nominal value of debenture, the excess will be debited to loss on redemption of debentures. The journal entry in that case will be 1. Debentures A/c Dr. Loss on Redemption of Debentures A/c Dr. To Bank A/c 2. Statement of profit and loss Dr. To Loss on Redemption of Debentures A/c #### *Illustration 28* X Ltd. purchased its own debentures of Rs. 100 each of the face value of Rs. 20,000 from the open market for cancellation at Rs. 92. Record necessary journal entries. #### *Solution:* #### **Books of X Limited Journal** <sup>\\*</sup> Alternatively, the following two journal entries may be passed: X Ltd. decided",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "Debentures Interest Account",
+    "subsection": null,
+    "associated_elements": [
+      "table_68e04bb9",
+      "table_8df9c025",
+      "table_db7abba1",
+      "table_91aa0f1f",
+      "table_47e3b0ac",
+      "table_1b2c3875",
+      "table_edaea981",
+      "table_a74997d1",
+      "table_4344eed3",
+      "table_d161bdea",
+      "table_d272604d",
+      "table_09d7e672",
+      "table_125a587d",
+      "table_002e752c",
+      "table_a2e75fb2"
+    ],
+    "enriched_text": "This section explains the process and journal entries for redeeming debentures by purchasing them in the open market, especially when bought at a discount or premium. What is meant by redemption by purchase in the open market? What are the journal entries when debentures are purchased from the market at a discount for immediate cancellation? What journal entry is passed if debentures are purchased from the market at a price above their nominal value?"
+  },
+  {
+    "chunk_id": "31bc349f-47fb-42ee-b70d-a328372649e8",
+    "text": "Ltd. purchased its own debentures of Rs. 100 each of the face value of Rs. 20,000 from the open market for cancellation at Rs. 92. Record necessary journal entries. #### *Solution:* #### **Books of X Limited Journal** <sup>\\*</sup> Alternatively, the following two journal entries may be passed: X Ltd. decided to redeem 250, 12% debentures of Rs. 100 each amounting to Rs. 25,000. For this purpose, the company purchased debentures amounting to Rs. 20000 in the open market at Rs. 98.50 each. Expenses of Rs. 100 was incurred on it. The balance of debentures amounting to Rs. 5,000 were reedemed by draw of lots. Journalise. #### *Solution:* #### **Books of X Ltd. Journal** On April 01, 2013, a company made an issue of 1,000, 6% debentures of Rs. 1,000 each at Rs. 960 per debenture. The terms of issue provided for the redemption of 200 debentures every year starting from 31 March 2015 either by purchase or by draw of lot at par at the company's option. On 31.03.2015, the company purchased for cancellation debentures of the face value of Rs. 80,000 at Rs. 950 per debenture and of the face value of Rs. 1,20,000 at Rs. 900 per debenture. Journalise the above transaction, and show how the profit on redemption would be treated. #### *Solution:* #### **2.14 Redemption by Conversion** As stated earlier the debentures can also be redeemed by converting them into shares or new debentures. If debentureholders find that the offer is beneficial to them, they will take advantage of this offer. The new shares or debentures may be issued at par, at a discount or at a premium. #### *Illustration 31* Arjun Plastics Limited redeemed 1,000, 15% debentures of Rs. 100 each by converting them into equity shares of Rs. 10 each at a premium of Rs. 2.50 per share. The company also redeemed 500 debentures by utilising Rs. 50,000 out of profit. Give the necessary journal entries. #### *Solution:* #### **Books of Arjun Plastic Limited Journal** On April 01, 2013, a company made an issue of 10,000, 9% Debentures of Rs. 100 each at Rs. 92 per debenture. The terms of issue provided for the redemption of 2,000 debentures every year starting from the March 31, 2016 either by conversion in to equity shares of Rs. 20 each or by draw of lot at per at the company's option. On March 31, 2016, company redemption,",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "Debentures Interest Account",
+    "subsection": null,
+    "associated_elements": [
+      "table_68e04bb9",
+      "table_8df9c025",
+      "table_db7abba1",
+      "table_91aa0f1f",
+      "table_47e3b0ac",
+      "table_1b2c3875",
+      "table_edaea981",
+      "table_a74997d1",
+      "table_4344eed3",
+      "table_d161bdea",
+      "table_d272604d",
+      "table_09d7e672",
+      "table_125a587d",
+      "table_002e752c",
+      "table_a2e75fb2"
+    ],
+    "enriched_text": "This section explains the redemption of debentures through conversion into shares or new debentures, providing journal entries for various scenarios including purchase for cancellation, redemption by draw of lots, and conversion. What are the journal entries required when a company purchases its own debentures for cancellation at a price lower than the face value? How is the profit on redemption of debentures treated when debentures are purchased at a discount? What are the journal entries for redeeming debentures by converting them into equity shares at a premium?"
+  },
+  {
+    "chunk_id": "66c57d60-d8cc-45dd-bd52-d187220b7814",
+    "text": "92 per debenture. The terms of issue provided for the redemption of 2,000 debentures every year starting from the March 31, 2016 either by conversion in to equity shares of Rs. 20 each or by draw of lot at per at the company's option. On March 31, 2016, company redemption, 2,000, 9% debentures by converting them into Equity shares of Rs. 20 each. Give the necessary Journal entries.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "Debentures Interest Account",
+    "subsection": null,
+    "associated_elements": [
+      "table_68e04bb9",
+      "table_8df9c025",
+      "table_db7abba1",
+      "table_91aa0f1f",
+      "table_47e3b0ac",
+      "table_1b2c3875",
+      "table_edaea981",
+      "table_a74997d1",
+      "table_4344eed3",
+      "table_d161bdea",
+      "table_d272604d",
+      "table_09d7e672",
+      "table_125a587d",
+      "table_002e752c",
+      "table_a2e75fb2"
+    ],
+    "enriched_text": "This chunk explains how to record the journal entries for the redemption of debentures by conversion into equity shares. What is the total number of debentures to be redeemed annually? What are the options available for the redemption of debentures? What is the journal entry required when 2,000 debentures are redeemed by conversion into equity shares at par?"
+  },
+  {
+    "chunk_id": "95b796a5-b2f8-4ad7-a5a9-cc1a5508a807",
+    "text": "#### *Illustration 33* LCM Ltd. purchased for cancellation of its own 10,00,000, 9% Debentures of Rs. 500 each at Rs. 480 each. Record necessary journal entries.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "**Books of a Company Journal**",
+    "subsection": null,
+    "associated_elements": [
+      "table_947bed4a"
+    ],
+    "enriched_text": "This illustration demonstrates the journal entries required when a company purchases its own debentures for cancellation. What is the total nominal value of the debentures purchased by LCM Ltd. for cancellation? At what price did LCM Ltd. purchase its own debentures? What are the necessary journal entries to record the purchase of own debentures for cancellation?"
+  },
+  {
+    "chunk_id": "f896696d-1eef-4a1b-bcfb-8353f292dacb",
+    "text": "#### **Test your Understanding – II** #### **Select the correct answer for the following multiple choice questions:** (a) Registered debentures, (b) First debentures, (c) Bearer debentures. 2. The following journal entry appears in the books of X Co. Ltd. Bank a/c Dr. 4,75,000 Loss on issue of debenture a/c Dr. 75,000 To 12% Debentures a/c 5,00,000 To Premium on Redemption of Debenture A/c 50,000 Debentures have been issued at a discount of: (a) 15%, (b) 5%, (c) 10%. - 3. X Co. Ltd. purchased assets worth Rs. 28,80,000. It issued debentures of Rs. 100 each at a discount of 4 per cent in full satisfaction of the purchase consideration. The number of debentures issued to vendor is: - (a) 30,000, (b) 28,800, (c) 32,000. - 4. Convertible debentures cannot be issued at a discount if: - (a) They are to be immediately converted, - (b) They are not to be immediately converted, - (c) None of the above. - 5. When debentures are issued at par and are redeemable at a premium, the loss on such an issues debited to : - (a) Statement of profit and loss, - (b) Debentures applications and allotment account, - (c) Loss on issue of debentures account. - 6. Excess value of net assets over purchase consideration at the time of purchase of business is credited to : - (a) General reserve, - (b) Capital reserve, - (c) Vendors' account. - 7. Own debentures are those debentures of the company which: - (a) The company allots to its own promoters, - (b) The company allots to its Director, - (c) The company purchases from the market and keeps them as investments. - 8. Profit on cancellation of own debentures is transferred to : - (a) Statement of profit and loss, - (b) Debenture redemption reserve, - (c) Capital reserve. #### **Test your Understanding – III** - 1. Issue of debentures to a vendor in consideration of business purchase. - 2. Issue of debentures at a discount. - 3. Issue of debentures issued at a discount redeemable at a premium. - 4. Purchase of own debentures by a company. - 5. Writing off discount on issue of debentures. #### **Identify the account to be credited in case of following transactions** - 1. Debentures issued at a discount and are redeemable at par. - 2. Issue of debentures at a premium. - 3. Issue of debentures",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "**Books of LCM Ltd. Journal**",
+    "subsection": null,
+    "associated_elements": [
+      "table_2ba82f37",
+      "table_601e8019"
+    ],
+    "enriched_text": "This chunk covers multiple-choice questions and short answer questions related to the accounting treatment of debenture issues, including discounts, premiums, redemption, and the purchase of own debentures. What is the journal entry for issuing debentures at a discount and redeemable at a premium? How is the number of debentures issued to a vendor calculated when assets are purchased for debentures issued at a discount? To which account is the profit on the cancellation of own debentures transferred?"
+  },
+  {
+    "chunk_id": "2d44bf54-24e3-4eef-8d20-8870d6137185",
+    "text": "debentures by a company. - 5. Writing off discount on issue of debentures. #### **Identify the account to be credited in case of following transactions** - 1. Debentures issued at a discount and are redeemable at par. - 2. Issue of debentures at a premium. - 3. Issue of debentures at a discount redeemable at a premium. - 4. Issue of debentures at a premium redeemable at a premium. - 5. Writing off discount on issue of debentures. #### **Do it Yourself** - 1. G. Ltd., has Rs. 800 lakh, 10% debentures of Rs. 100 each due for redemption on March 31, 2017. Give journal entries for issue and redemption of debentures. - 2. R. Ltd., issued 88,00,000, 8% debenture of Rs. 50 each at a premium of 5 % on July 1, 2014 redeemable at par by conversion of debentures into shares of Rs. 20 each at a premium of Rs. 2 per share on June 30, 2017. Record necessary entries for redemption of debentures. - 3. C. Ltd. has outstanding 11,00,000, 10% debentures of Rs. 200 each, on April 1, 2017. The Board of Directors have decided to purchase 20% of own - debentures for cancellation at Rs. 200 each. Record necessary entries for the same. - 4. Record necessary journal entries in the books of the Company in each of the following cases for redemption of 1,000, 12% Debentures of Rs. 10 each issued at par: - (a) Debentures redeemed at par by conversion into 12% Preference Shares of Rs. 100 each. - (b) Debentures redeemed at a premium of 10% by conversion into Equity Shares issued at par. - (c) Debentures redeemed at a premium of 10% by conversion into Equity Shares issued at a premium of 25%. - 5. On 31 March, 2017 Janta Ltd. converted its Rs. 88,00,000, 6% debentures into equity shares of Rs. 20 each at a premium of Rs. 2 per share. Record necessary journal entries in the books of the company for redemption of debentures. - 6. Anirudh Ltd. has 4,000, 8% debentures of Rs. 100 each due for redemption on March 31, 2017. The company has a debenture redemption reserve of Rs. 50,000 on that date. Assuming that no interest is due, record the necessary journal entries at the time of redemption of debentures.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "**Books of LCM Ltd. Journal**",
+    "subsection": null,
+    "associated_elements": [
+      "table_2ba82f37",
+      "table_601e8019"
+    ],
+    "enriched_text": "This chunk covers the accounting entries for the issue and redemption of debentures, including scenarios involving discounts, premiums, and conversion into shares. What are the journal entries for issuing debentures at a discount and redeeming them at par? How are debentures issued at a premium and redeemed at a premium accounted for? What journal entries are required when debentures are redeemed by conversion into shares at a premium?"
+  },
+  {
+    "chunk_id": "a446a18d-ce65-44cc-b971-a08564d9851b",
+    "text": "- 1. X Ltd. were to redeem 8,000, 10% debentures of Rs. 100 each on April 1, 2017 at a premium of 5%. The company has a surplus of Rs. 9,00,000 in the statement of profit and loss. The company closes its books on December 31 every year. What journal entries the company will be recording to redeem the above debentures ? - 2. G Ltd. issued 5,00,000, 12% debentures of Rs. 100 each on April 1, 2013 redeemable at par on July 1, 2017. The company received applications for 6,00,000 debentures and the allotment was made to all the applicants on pro-rata basis. The debentures were redeemed on due date. How much amount of Debenture Redemption Reserve is to be created before the redemption is carried out? Also record necessary journal entries regarding issue and redemption of debenture. Ignore tax deducted at source.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "**Do it Yourself**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk presents two accounting problems related to the redemption of debentures, including scenarios with premium redemption and pro-rata allotment, requiring journal entries and the calculation of Debenture Redemption Reserve. What journal entries are required for X Ltd. to redeem 8,000, 10% debentures of Rs. 100 each at a premium of 5% on April 1, 2017? How much Debenture Redemption Reserve is to be created by G Ltd. before redeeming 5,00,000, 12% debentures of Rs. 100 each issued on April 1, 2013, redeemable at par on July 1, 2017, given applications for 6,00,000 debentures and pro-rata allotment? What are the necessary journal entries for G Ltd. regarding the issue and redemption of debentures, ignoring tax deducted at source?"
+  },
+  {
+    "chunk_id": "3feb98c6-46f4-4be1-9afc-4a0b85a06a06",
+    "text": "- 1. Debenture 14. Principal - 5. Zero Coupon Rate Debenture 18. Draw of Lots - 6. Specific Coupon Rate Debenture 19. Own Debentures - 2. Bond 15. Discount/Loss on Issue of Debenture - 3. Mortgaged Debenture 16. Purchase Consideration - 4. Perpetual Debenture 17. Redemption of Debenture - 7. Registered Debenture 20. Redemption out of Capital - 8. Bearer Debenture 21. Redemption out of Profits - 9. Charge 22. Redemption of Convertible Debenture - 10. Fixed Charge 23. Debentures Sinking Fund - 11. Floating Charge 24. Collateral Security - 12. First Charge 25. Second Charge - 13. Maturity Date 26. Purchase of Debenture from Open Market #### *Summary* *Debenture:* Debenture is the acknowledgements of debt. It is a loan capital raised by the company from general public. A person/holder of such a written acknowledgement is called 'debenture holder'. *Bond:* Bond is similar to debenture in terms of contents and texture. The only difference is with respect of issue condition, i.e, bonds can be issued without pre-determined rate of interest as it is in case of deep discount bonds. *Charge:* Charge is an incumbrance to meet the obligation under trust deed on certain assets which company agrees to mortgage either by way of first or second charge. First charge implies the priority in repayment of loan. Those who hold first charge against any specific asset will realise their claim from the net realisable value of such assets. Any amount of surplus from such assets given under first charge will be utilised for setting the claims for holder of second charge. *Types of Debenture:* Debentures are of various types such as: secured and unsecured debentures redeemable and perpetual debentures, convertible and non-convertible debentures, zero coupon rate and specific rate, registered and bearer debentures. *Issue of Debenture:* Debentures are said to be issued at par when the amount to be collected on them is equal to their nominal or face value. If the issue price is more than nominal or face value, it is said to be issued at a premium. If the issue price is less than the nominal or face value, it is said to be issued on discount. The amount received as premium is credited to 'securities premium account' whereas amount of discount allowed is debited to \"loss/discount on issue\" and is written-off over the years *Issue of Debentures for consideration other than Cash:* Sometimes debentures can be issued",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "*Terms Introduced in the Chapter*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk defines debentures and bonds as forms of debt capital raised by companies, explains the concept of charges on assets for security, and categorizes debentures by various features like security, redeemability, convertibility, interest rate, and registration. What is a debenture and who is a debenture holder? How does a bond differ from a debenture? What is the difference between a first charge and a second charge on an asset?"
+  },
+  {
+    "chunk_id": "71c2ffe2-d6d7-4de1-bce5-419efeb64726",
+    "text": "value, it is said to be issued on discount. The amount received as premium is credited to 'securities premium account' whereas amount of discount allowed is debited to \"loss/discount on issue\" and is written-off over the years *Issue of Debentures for consideration other than Cash:* Sometimes debentures can be issued to vendor or suppliers of patents, copyrights and for transfer of intellectual property rights on preferential basis without receiving money in cash. *Purchase Consideration:* Purchase consideration is amount paid by purchasing company in consideration for purchase of assets/business firm, another enterprise/vendor. *Collateral Security:* Any security in addition to primary security is called 'collateral security'. *Redemption of Debenture:* Means discharge of liability on account of debenture/bond by repayment made to debenture holders Normally, the redemption takes place on the expiry of period for which they have been issued, depending upon the terms and conditions of issue. #### *Questions for Practice* #### **Short Answer Questions** - 1. What is meant by a Debenture? - 2. What does a Bearer Debenture mean? - 3. State the meaning of 'Debentures issued as a collateral security'. - 4. What is meant by 'Issue of debentures for consideration other than cash'? - 5. What is meant by Issue of debenture at discount and redeemable at premium? - 6. What is 'Capital Reserve'? - 7. What is meant by a 'Irredeemable Debenture'? - 8. What is a 'Convertible Debenture'? - 9. What is meant by 'Mortgaged Debentures'? - 10. What is discount on issue of debentures? - 11. What is meant by 'Premium on Redemption of Debentures'? - 12. How debentures are different from shares? Give two points. - 13. What is meant by redemption of debentures? - 14. Can the company purchase its own debentures? - 15. What is meant by redemption of debentures by conversion? - 16. How would you deal with 'Premium on Redemption of Debentures? - 17. What is meant by redemption of debentures by \"Parchase in Open Market\"? #### **Long Answer Questions** - 1. Explain the different types of debentures? - 2. Distinguish between a debenture and a share. Why debenture is known as loan capital? Explain. - 3. Describe the meaning of 'Debenture Issued as Collateral Securities'. What accounting treatment is given to the issue of debentures in the books of accounts? - 4. Explain the different terms for the issue of debentures with reference to their redemption. - 5. Differentiate",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "*Terms Introduced in the Chapter*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk defines various terms related to debentures, including issue at discount, issue for consideration other than cash, purchase consideration, collateral security, and redemption of debentures, and also includes practice questions. What is the accounting treatment for the amount received as premium when debentures are issued at a discount? What is meant by issuing debentures for consideration other than cash? What is collateral security in the context of debentures?"
+  },
+  {
+    "chunk_id": "bfe411eb-e18b-4947-8929-de5d33674b69",
+    "text": "known as loan capital? Explain. - 3. Describe the meaning of 'Debenture Issued as Collateral Securities'. What accounting treatment is given to the issue of debentures in the books of accounts? - 4. Explain the different terms for the issue of debentures with reference to their redemption. - 5. Differentiate between redemption of debentures out of capital and out of profits. - 6. Explain the guidelines of SEBI for creating Debenture Redemption Reserve. - 7. Describe the steps for creating Sinking Fund for redemption of debentures. - 8. Can a company purchase its own debentures in the open market? Explain. - 9. What is meant by conversion of debentures? Describe the method of such a conversion. #### *Numerical Questions* - 1. G. Ltd. a listed company issued 75,00,000, 6% debentures of Rs. 50 each at par payable Rs. 15 on application and Rs. 35 on allotment, redeemable at par after 7 years from the date of issue of debentures. Record necessary entries in the books of Company. - 2. Y. Ltd. issued 2,000, 6% debentures of Rs. 100 each payable as follows: Rs. 25 on application; Rs. 50 on allotment and Rs. 25 on first and final call. Record necessary entries in the books of the company. - 3. A. Ltd. issued 10,000, 10% debentures of Rs. 100 each at a premium of 5% payable as follows: - Rs. 10 on Application; - Rs. 20 along with premium on allotment and balance on first and final call. - The debentuers were fully subscribed and all money was duly received. - Record necessary Journal entries. Also show how the amount will appear in the balance sheet. - 4. A. Ltd. issued 90,00,000, 9% debenture of Rs. 50 each at a of 8%, redeemable at par any time after 9 years Record necessary entries in the books of A. Ltd., for issue of debentures. - 5. A. Ltd. issued 4,000, 9% debentures of Rs. 100 each on the following terms: Rs. 20 on Application; Rs. 20 on Allotment; Rs. 30 on First call; and Rs. 30 on Final call. The public applied for 4,800 debentures. Applications for 3,600 debentures were accepted in full. Applications for 800 Debentures were allotted 400 debentures and applications for 400 Debentures were rejected. All money called and duly received. Record necessary journal entries. - 6. T. Ltd. offered 2,00,000, 8% debenture of Rs. 500 each on June",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "*Terms Introduced in the Chapter*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This section covers the accounting treatment for the issue of debentures, including debentures issued as collateral, redemption of debentures, SEBI guidelines for Debenture Redemption Reserve, sinking funds, purchase of own debentures, and conversion of debentures, along with several numerical problems for practice. What is the accounting treatment for debentures issued as collateral securities? What are the SEBI guidelines for creating a Debenture Redemption Reserve? Describe the steps involved in creating a Sinking Fund for the redemption of debentures."
+  },
+  {
+    "chunk_id": "fe179973-113d-4835-a34d-d6472d0d199f",
+    "text": "for 4,800 debentures. Applications for 3,600 debentures were accepted in full. Applications for 800 Debentures were allotted 400 debentures and applications for 400 Debentures were rejected. All money called and duly received. Record necessary journal entries. - 6. T. Ltd. offered 2,00,000, 8% debenture of Rs. 500 each on June 30, 2014 at a premium of 10% payable as Rs. 200 on application (including premium) and balance on allotment, redeemable at par after 8 years But application are received for 3,00,000 debentures and the allotment is made on pro-rata basis. All the money due on application and allotment was received. Record necessary entries regarding issue of debentures. - 7. X. Ltd. invited applications for the issue of 10,000, 14% debentures of Rs. 100 each payable as to Rs. 20 on application, Rs. 60 on allotment and the balance on call. The company receives applications for 13,500 debentures, out of which applications for 8,000 debentures are allotted in full, applications for 5000 debentures were alloted 40% of received application, and the remaining applications were rejected. The surplus money on partially allotted applications is utilised towards allotment. All the sums due are duly received. Record necessary journal entries regarding issue of debentures. - 8. R. Ltd. offered 20,00,000, 10% debentures of Rs. 200 each at a discount of 7% redeemable at premium of 8% after 9 years Record necessary entries in the books of R. Ltd. - 9. M. Ltd. took over assets of Rs. 9,00,00,000 and liabilities of Rs. 70,00,000 of S.Ltd. and issued 8% debentures of Rs. 100 each. Record necessary entries in the books of M. Ltd. - 10. B. Ltd. purchased assets of the book value of Rs. 4,00,000 and took over the liability of Rs. 50,000 from Mohan Bros. It was agreed that the purchase consideration, settled at Rs. 3,80,000, be paid by issuing debentures of Rs. 100 each. What Journal entries will be made in the following three cases, if debentures are issued: (a) at par; (b) at 10% discount; (c) at premium of 10%? It was agreed that any fraction of debentures be paid in cash. (Note: Goodwill Rs. 30,000) Answer: No. of debuntures issued: (a) 3,800 (b) 4,222 (c) 3,454 11. X. Ltd. purchased a Machinery from Y. Ltd. at an agreed purchase consideration of Rs. 4,40,000 to be satisfied by the issue of 12% debentures of Rs. 100 each at a premium of",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "*Terms Introduced in the Chapter*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk covers journal entries for the issue of debentures under various scenarios including oversubscription, pro-rata allotment, rejection of applications, issue at premium and discount, and redemption at premium, as well as business purchase settled by debenture issue. What are the journal entries for the issue of debentures when applications are received for more debentures than offered, with some applications accepted in full, some on a pro-rata basis, and others rejected? How are journal entries recorded when debentures are issued at a premium and redeemable at par, with specific payment terms for application and allotment? What journal entries are required for the purchase of assets and assumption of liabilities, settled by issuing debentures at par, discount, or premium?"
+  },
+  {
+    "chunk_id": "8ee8d18c-69a8-4a8d-90f2-6589c7d8b64a",
+    "text": "cash. (Note: Goodwill Rs. 30,000) Answer: No. of debuntures issued: (a) 3,800 (b) 4,222 (c) 3,454 11. X. Ltd. purchased a Machinery from Y. Ltd. at an agreed purchase consideration of Rs. 4,40,000 to be satisfied by the issue of 12% debentures of Rs. 100 each at a premium of Rs. 10 per debenture. Journalise the transactions. Answer: No. of debuntures issued 4,000 - 12. X. Ltd. issued 15,000, 10% debentures of Rs. 100 each. Give journal entries and present it in the balance sheet in each of the following cases: - (i) The debentures are issued at a premium of 10%; - (ii) The debentures are issued at a discount of 5%; - (iii) The debentures are issued as a collateral security to bank against a loan of Rs. 12,00,000; and - (iv) The debentures are issued to a supplier of machinery costing Rs. 13,50,000. - 13. Journalise the following: - (i) A debenture issued at Rs. 95, repayable at Rs. 100; - (ii) A debenture issued at Rs. 95, repayable at Rs. 105; and - (iii) A debenture issued at Rs. 100, repayable at Rs. 105; The face value of debenture in each of the above cases is Rs. 100. - 14. A. Ltd. issued 50,00,000, 8% debentures of Rs. 100 at a discount of 6% on April 01, 2018, redeemable at premium of 4% by draw of lots as under: 20,00,000 debentures on March, 2020 10,00,000 debentures on March, 2021 20,00,000 debentures on March, 2022 Record journal entries for issue of debuntures. Prepare discount/loss on issue of debenture account. - 15. A listed company issues the following debentures: - (i) 10,000, 12% debentures of Rs. 100 each at par but redeemable at premium of 5% after 5 years; - (ii) 10,000, 12% debentures of Rs. 100 each at a discount of 10% but redeemable at par after 5 years; - (iii) 5,000, 12% debentures of Rs. 1000 each at a premium of 5% but redeemable at par after 5 years; - (iv) 1,000, 12% debentures of Rs. 100 each issued to a supplier of machinery costing Rs. 95,000. The debentures are repayable after 5 years; and - (v) 300, 12% debentures of Rs. 100 each as a collateral security to a bank which has advanced a loan of Rs. 25,000 to the company for a period of 5 years Pass the journal entries to record the: (a)",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "*Terms Introduced in the Chapter*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk covers various scenarios of issuing debentures, including at par, premium, discount, and as collateral security, along with journal entries and balance sheet presentation. How are debentures issued at a premium accounted for in the journal? What are the journal entries required when debentures are issued at a discount? How should debentures issued as collateral security be presented in the balance sheet?"
+  },
+  {
+    "chunk_id": "5ba54028-6dca-4ee3-9d58-fd3a39440ce8",
+    "text": "95,000. The debentures are repayable after 5 years; and - (v) 300, 12% debentures of Rs. 100 each as a collateral security to a bank which has advanced a loan of Rs. 25,000 to the company for a period of 5 years Pass the journal entries to record the: (a) issue of debentures; and (b) repayment of debentures after the given period. - 16. A listed company issued debentures of the face value of Rs. 5,00,000 at a discount of 6% on April 01, 2014. These debentures are redeemable by annual drawings of Rs.1,00,000 made on March 31 each year starting from March 31, 2016. - Give journal entries for issue of debuntures, writing-off discount and regarding redemption of debentures. - 17. B. Ltd. a listed company issued debentures at 94% for Rs. 4,00,000 on April 01, 2011 repayable by five equal drawings of Rs. 80,000 each. The company prepares its final accounts on March 31 every year. Give Journal entries for issues and redemption of debentures. - 18. B. Ltd. issued 1,000, 12% debentures of Rs. 100 each on April 01, 2014 at a discount of 5% redeemable at a premium of 10%. - Give journal entries relating to the issue of debentures and debentures interest for the period ending March 31, 2015 assuming that interest is paid half-yearly on September 30 and March 31 and tax deducted at source is 10%. - 19. Jay Kay Ltd. an 'other listed company' issued 60,000 12% debentures of Rs. 100 each at par redeemable at the end of 5 years at a premium of 20%. On this date, there existed a balance of Rs. 5,00,000 in securities premium reserve account. The company created the required amount of debenture redemption reserve in 3 equal instalments on March 31, 2017, 2018 and 2019. It invested in specified securities (DRI) the required amount on April, 01 of the financial year Debentures were duly redeemed on the record necessary journal entries for : - (i) Issue of debentures - (ii) Writing off loss on issue of debentures. - (iii) Interest and debentures for 2015-16 assuring if is paid annually & tax deducted at service is 10%. - (iv) Regarding redemption of debentures. - 20. Madhur Ltd., has outstanding 9% debentures of Rs. 50,00,000 redeemable at par on January 01, 2020. Debenture Redemption Reserve of Rs. 2,00,000 on March 31, 2018 and balance of required amount",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "*Terms Introduced in the Chapter*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk provides several accounting problems related to the issuance and redemption of debentures, including scenarios with discounts, premiums, collateral security, and debenture redemption reserves. What are the journal entries for the issue and repayment of debentures when they are issued as collateral security? How are journal entries passed for the issue of debentures at a discount and their subsequent redemption by annual drawings? What journal entries are required for the issue of debentures at a discount and redeemable at a premium, including the recording of debenture interest?"
+  },
+  {
+    "chunk_id": "e0d44fe1-58fc-4d41-9567-d9d981da5f48",
+    "text": "if is paid annually & tax deducted at service is 10%. - (iv) Regarding redemption of debentures. - 20. Madhur Ltd., has outstanding 9% debentures of Rs. 50,00,000 redeemable at par on January 01, 2020. Debenture Redemption Reserve of Rs. 2,00,000 on March 31, 2018 and balance of required amount of DRR was created on March 31, 2019. The company invested in specified securities (DRI) the required amount on April 01, 2019. Debentures were redeemed on the due date. Record necessary journal entries in the books of the company and also prepare the ledger accounts (ignore interest). - 21. MK Ltd. has outstanding Rs. 30,000 11% debentures of Rs. 100 each redeemable at 10% premium as follows : March 31, 2018 - 10,000 debentures March 31, 2019 - 12,000 debentures March 31, 2020 - Remaining debentures Pass necessary journal entries in the books of the company. - 22. X Ltd. had outstanding 20,000 12% debentures of Rs. 100 each redeemable on June 30, 2019. Record necessary journal entries at the time of redemption. - 23. XYZ Ltd. Issued 6,000, 12% Debentures of ? 50 each on April 1, 2014. Interest on these debenture is payable annually 3151 March each year. The debentures are redeemable in four equal installments at end of third, fourth, fifth and sixth year. You are required to pan journal entries at the time of issue and redemption of debentures in the books of the company under following cases: - (i) Debentures are issued at par and redeemable at par. - (ii) Debentures are issued at a premium of 10% and redeemable at par. - (iii) Debentures are issued at a discount of 10% and redeemable at par. - (iv) Debenture are issued at par but redeemable at a premium of 10%. - (v) Debentures are issued at a premium of 10% and redeemable at premium of 10%. - (vi) Debenture are issued at a discount of 10% and redeemable at a premium of 10%. #### **Answers to Test your Understanding** #### **Test your Understanding – I** 1. False, 2. True, 3. False, 4. True, 5. True, 6. False, 7. False, 8. True, 9. False, 10. False, 11. False. #### **Test your Understanding – II** 1 (c), 2 (b), 3 (a), 4 (a), 5 (b), 6 (c), 7 (b), 8 (b), 9 (a), 10 (c), 11 (c), 12 (b), 13 (a), 14 (c), 15 (c). #### **Test",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "*Terms Introduced in the Chapter*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk provides practice problems and answers related to the accounting treatment of debenture redemption under various scenarios, including redemption at par, premium, and discount, as well as different issuance conditions. What are the necessary journal entries for Madhur Ltd. when redeeming debentures at par, considering Debenture Redemption Reserve and investment in specified securities? How would you record the journal entries for MK Ltd. for the redemption of debentures at a 10% premium over three years? What are the journal entries required for XYZ Ltd. when debentures are issued at a discount of 10% and redeemable at a premium of 10%?"
+  },
+  {
+    "chunk_id": "19afe699-6e69-4892-9f94-9b008e15b63b",
+    "text": "6. False, 7. False, 8. True, 9. False, 10. False, 11. False. #### **Test your Understanding – II** 1 (c), 2 (b), 3 (a), 4 (a), 5 (b), 6 (c), 7 (b), 8 (b), 9 (a), 10 (c), 11 (c), 12 (b), 13 (a), 14 (c), 15 (c). #### **Test your Understanding – III** - (I) Vendors Account, (2) Surplus i.e, Balance in Statement of Profit and Loss (3) Debenture Redemption Reserve Account, (4) Own Debentures Account, (5) Statement of Profit and Loss. - (II) (1) Debenture Account, (2) Sinking Fund Account, (3) General Reserve Account, (4) Sinking Fund Account, (5) Loss on Issue of Debentures Account.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Issue and Redemption of Debentures 2**",
+    "section": "*Terms Introduced in the Chapter*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk provides answers to True/False questions, multiple-choice questions, and fill-in-the-blanks related to accounting concepts. What are the answers to the True/False questions from 6 to 11? What are the correct options for the multiple-choice questions from 1 to 15? Which accounts are involved in the first set of fill-in-the-blanks for Test your Understanding – III?"
+  }
+]

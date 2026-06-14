@@ -1,0 +1,13 @@
+{
+  "table_de5a149b": {
+    "elem_id": "table_de5a149b",
+    "type": "table",
+    "page": 1,
+    "chapter": "(1) Current Ratio = Current Assets",
+    "section": "**Formula of Capital Employed**",
+    "subsection": null,
+    "raw_content": "| Liabilities side approach                                                                                                                                              | Assets Side Approach                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |\n|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| Shareholder's<br>Fund<br>(<br>Share<br>Capital<br>+<br>Reserves<br>&<br>surpluses)<br>+<br>Non-Current<br>liabilities ( Long term-borrowing + long<br>term Provisions, | Non-Current Assets (Tangible Assets +<br>Intangible<br>Assets<br>+<br>Non-Current<br>investment<br>+<br>Long-term<br>Loans<br>&<br>Advances) + Working Capital<br>Working Capital = Current Assets -<br>Current Liabilities<br>(It<br>is<br>Assumed<br>that<br>all<br>Non-Current<br>Investments are Trade Investments only)<br>(Interest<br>on<br>Non-Trade<br>Investments<br>should be Deducted from Profit before<br>Interest, Tax and Dividend. Therefore it<br>can<br>not<br>be<br>a<br>part<br>of<br>Non-Current<br>Investments). |",
+    "caption": null,
+    "file_path": null
+  }
+}

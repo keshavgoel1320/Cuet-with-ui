@@ -497,7 +497,8 @@ export default function AskPage() {
                             answer_support_confidence: metadataObj.answer_support_confidence,
                             word_target: metadataObj.word_target,
                             selected_rewrite: metadataObj.selected_rewrite,
-                          }
+                          },
+                          sources: metadataObj.sources,
                         });
                       }
                     } else if (parsed.type === 'token') {

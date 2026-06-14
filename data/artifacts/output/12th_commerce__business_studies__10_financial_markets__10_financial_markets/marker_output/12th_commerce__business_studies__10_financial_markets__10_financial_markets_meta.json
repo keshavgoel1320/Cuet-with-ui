@@ -1,0 +1,940 @@
+{
+  "table_of_contents": [
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          260.60302734375,
+          187.8876953125
+        ],
+        [
+          334.39697265625,
+          187.8876953125
+        ],
+        [
+          334.39697265625,
+          198.5771484375
+        ],
+        [
+          260.60302734375,
+          198.5771484375
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          194.6533203125,
+          232.2900390625
+        ],
+        [
+          400.3466796875,
+          232.2900390625
+        ],
+        [
+          400.3466796875,
+          244.6240234375
+        ],
+        [
+          194.6533203125,
+          244.6240234375
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          107.20458984375,
+          275.0478515625
+        ],
+        [
+          184.48486328125,
+          275.0478515625
+        ],
+        [
+          184.48486328125,
+          284.0927734375
+        ],
+        [
+          107.20458984375,
+          284.0927734375
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          107.4951171875,
+          373.7197265625
+        ],
+        [
+          280.6494140625,
+          373.7197265625
+        ],
+        [
+          280.6494140625,
+          382.7646484375
+        ],
+        [
+          107.4951171875,
+          382.7646484375
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          106.9140625,
+          360.974609375
+        ],
+        [
+          204.53125,
+          360.974609375
+        ],
+        [
+          204.53125,
+          372.486328125
+        ],
+        [
+          106.9140625,
+          372.486328125
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          105.751953125,
+          270.525390625
+        ],
+        [
+          198.720703125,
+          270.525390625
+        ],
+        [
+          198.720703125,
+          282.037109375
+        ],
+        [
+          105.751953125,
+          282.037109375
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          106.9140625,
+          380.708984375
+        ],
+        [
+          204.53125,
+          380.708984375
+        ],
+        [
+          204.53125,
+          392.220703125
+        ],
+        [
+          106.9140625,
+          392.220703125
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          107.4951171875,
+          478.55859375
+        ],
+        [
+          217.8955078125,
+          478.55859375
+        ],
+        [
+          217.8955078125,
+          488.42578125
+        ],
+        [
+          107.4951171875,
+          488.42578125
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          108.076171875,
+          550.91796875
+        ],
+        [
+          442.763671875,
+          550.91796875
+        ],
+        [
+          442.763671875,
+          560.78515625
+        ],
+        [
+          108.076171875,
+          560.78515625
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          105.751953125,
+          408.666015625
+        ],
+        [
+          291.689453125,
+          408.666015625
+        ],
+        [
+          291.689453125,
+          420.177734375
+        ],
+        [
+          105.751953125,
+          420.177734375
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          108.076171875,
+          188.298828125
+        ],
+        [
+          342.822265625,
+          188.298828125
+        ],
+        [
+          342.822265625,
+          199.810546875
+        ],
+        [
+          108.076171875,
+          199.810546875
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          107.4951171875,
+          485.13671875
+        ],
+        [
+          336.4306640625,
+          485.13671875
+        ],
+        [
+          336.4306640625,
+          495.00390625
+        ],
+        [
+          107.4951171875,
+          495.00390625
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          106.3330078125,
+          143.896484375
+        ],
+        [
+          393.3740234375,
+          143.896484375
+        ],
+        [
+          393.3740234375,
+          155.408203125
+        ],
+        [
+          106.3330078125,
+          155.408203125
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          107.4951171875,
+          240.923828125
+        ],
+        [
+          366.6455078125,
+          240.923828125
+        ],
+        [
+          366.6455078125,
+          252.435546875
+        ],
+        [
+          107.4951171875,
+          252.435546875
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          107.4951171875,
+          485.5478515625
+        ],
+        [
+          313.1884765625,
+          485.5478515625
+        ],
+        [
+          313.1884765625,
+          494.5927734375
+        ],
+        [
+          107.4951171875,
+          494.5927734375
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          106.3330078125,
+          180.8984375
+        ],
+        [
+          346.8896484375,
+          180.8984375
+        ],
+        [
+          346.8896484375,
+          192.41015625
+        ],
+        [
+          106.3330078125,
+          192.41015625
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          107.20458984375,
+          262.302734375
+        ],
+        [
+          227.48291015625,
+          262.302734375
+        ],
+        [
+          227.48291015625,
+          273.814453125
+        ],
+        [
+          107.20458984375,
+          273.814453125
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          107.4951171875,
+          508.5712890625
+        ],
+        [
+          206.2744140625,
+          508.5712890625
+        ],
+        [
+          206.2744140625,
+          517.6162109375
+        ],
+        [
+          107.4951171875,
+          517.6162109375
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          107.4951171875,
+          564.4853515625
+        ],
+        [
+          266.7041015625,
+          564.4853515625
+        ],
+        [
+          266.7041015625,
+          573.5302734375
+        ],
+        [
+          107.4951171875,
+          573.5302734375
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          106.9140625,
+          143.4853515625
+        ],
+        [
+          371.875,
+          143.4853515625
+        ],
+        [
+          371.875,
+          155.8193359375
+        ],
+        [
+          106.9140625,
+          155.8193359375
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          106.9140625,
+          211.322265625
+        ],
+        [
+          374.19921875,
+          211.322265625
+        ],
+        [
+          374.19921875,
+          222.833984375
+        ],
+        [
+          106.9140625,
+          222.833984375
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          106.9140625,
+          306.705078125
+        ],
+        [
+          213.828125,
+          306.705078125
+        ],
+        [
+          213.828125,
+          318.216796875
+        ],
+        [
+          106.9140625,
+          318.216796875
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          106.9140625,
+          143.896484375
+        ],
+        [
+          239.39453125,
+          143.896484375
+        ],
+        [
+          239.39453125,
+          155.408203125
+        ],
+        [
+          106.9140625,
+          155.408203125
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          105.751953125,
+          468.69140625
+        ],
+        [
+          280.068359375,
+          468.69140625
+        ],
+        [
+          280.068359375,
+          478.55859375
+        ],
+        [
+          105.751953125,
+          478.55859375
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          105.751953125,
+          144.71875
+        ],
+        [
+          266.123046875,
+          144.71875
+        ],
+        [
+          266.123046875,
+          156.23046875
+        ],
+        [
+          105.751953125,
+          156.23046875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "ListItem",
+          4
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "ListItem",
+          4
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "ListItem",
+          6
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "ListGroup",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "TableCell",
+          16
+        ],
+        [
+          "ListItem",
+          3
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "TableCell",
+          12
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "ListItem",
+          9
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "TableCell",
+          10
+        ],
+        [
+          "ListItem",
+          7
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "ListItem",
+          10
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "ListGroup",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "ListItem",
+          21
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 9,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "ListItem",
+          24
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 10,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "ListItem",
+          16
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/12th_commerce__business_studies__10_financial_markets__10_financial_markets"
+}

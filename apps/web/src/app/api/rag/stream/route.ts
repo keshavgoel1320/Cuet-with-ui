@@ -30,7 +30,7 @@ export const maxDuration = 120;
 
 /** Daily question limits per tier */
 const DAILY_LIMITS = {
-  FREE: 10,
+  FREE: 20,
   PRO: 100,
 } as const;
 

@@ -372,11 +372,17 @@ async def serve_artifact(book_slug: str, file_path: str):
     Mirrors webapp.py's /artifact/<book_slug>/<path> endpoint so the
     PWA can display figures, tables, and diagrams embedded in sources.
     """
-    root = Path(config.ARTIFACT_OUTPUT_FOLDER).resolve()
-    target = (root / book_slug / file_path).resolve()
+    root1 = Path(config.ARTIFACT_OUTPUT_FOLDER).resolve()
+    target1 = (root1 / book_slug / file_path).resolve()
 
-    # Path-traversal guard
-    if not str(target).startswith(str(root)) or not target.exists():
+    root2 = (Path(config.REPO_ROOT).parent.parent / "ncert metadata").resolve()
+    target2 = (root2 / book_slug / file_path).resolve()
+
+    if str(target1).startswith(str(root1)) and target1.exists():
+        target = target1
+    elif str(target2).startswith(str(root2)) and target2.exists():
+        target = target2
+    else:
         raise HTTPException(status_code=404, detail="Artifact not found")
 
     content_type, _ = mimetypes.guess_type(str(target))

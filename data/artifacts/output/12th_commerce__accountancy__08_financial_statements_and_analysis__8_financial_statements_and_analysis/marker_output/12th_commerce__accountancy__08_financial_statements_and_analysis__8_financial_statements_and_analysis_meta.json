@@ -1,0 +1,1647 @@
+{
+  "table_of_contents": [
+    {
+      "title": "CBSE Quick Revision Notes and Chapter Summary \nClass-12 Accountancy",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          160.37109375,
+          138.962890625
+        ],
+        [
+          435.8404235839844,
+          138.962890625
+        ],
+        [
+          435.8404235839844,
+          168.564453125
+        ],
+        [
+          160.37109375,
+          168.564453125
+        ]
+      ]
+    },
+    {
+      "title": "Part \u2013 B \u2013 Financial Statement Analysis",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          186.48048400878906,
+          171.853515625
+        ],
+        [
+          410.0352783203125,
+          171.853515625
+        ],
+        [
+          410.0352783203125,
+          184.14056396484375
+        ],
+        [
+          186.48048400878906,
+          184.14056396484375
+        ]
+      ]
+    },
+    {
+      "title": "Introduction",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          44.7412109375,
+          220.7476806640625
+        ],
+        [
+          118.07949829101562,
+          220.7476806640625
+        ],
+        [
+          118.07949829101562,
+          232.74053955078125
+        ],
+        [
+          44.7412109375,
+          232.74053955078125
+        ]
+      ]
+    },
+    {
+      "title": "MEANING OF FINANCIAL STATEMENTS",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          43.5791015625,
+          332.9476318359375
+        ],
+        [
+          259.43951416015625,
+          332.9476318359375
+        ],
+        [
+          259.43951416015625,
+          344.9405517578125
+        ],
+        [
+          43.5791015625,
+          344.9405517578125
+        ]
+      ]
+    },
+    {
+      "title": "Some Important definitions of Financial Statements:",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          44.7412109375,
+          449.3681640625
+        ],
+        [
+          334.5591125488281,
+          449.3681640625
+        ],
+        [
+          334.5591125488281,
+          462.0604553222656
+        ],
+        [
+          44.7412109375,
+          462.0604553222656
+        ]
+      ]
+    },
+    {
+      "title": "OBJECTIVES OF FINANCIAL STATEMENTS",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          44.16015625,
+          685.6274719238281
+        ],
+        [
+          272.8805847167969,
+          685.6274719238281
+        ],
+        [
+          272.8805847167969,
+          697.6203918457031
+        ],
+        [
+          44.16015625,
+          697.6203918457031
+        ]
+      ]
+    },
+    {
+      "title": "Balance sheet",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          44.45068359375,
+          159.1083984375
+        ],
+        [
+          123.71710205078125,
+          159.1083984375
+        ],
+        [
+          123.71710205078125,
+          171.78057861328125
+        ],
+        [
+          44.45068359375,
+          171.78057861328125
+        ]
+      ]
+    },
+    {
+      "title": "Users of Financial Statements",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          44.16015625,
+          447.9075927734375
+        ],
+        [
+          210.11976623535156,
+          447.9075927734375
+        ],
+        [
+          210.11976623535156,
+          459.9005126953125
+        ],
+        [
+          44.16015625,
+          459.9005126953125
+        ]
+      ]
+    },
+    {
+      "title": "Internal Users",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          44.45068359375,
+          474.0675354003906
+        ],
+        [
+          120.4798583984375,
+          474.0675354003906
+        ],
+        [
+          120.4798583984375,
+          486.0604553222656
+        ],
+        [
+          44.45068359375,
+          486.0604553222656
+        ]
+      ]
+    },
+    {
+      "title": "External Users",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          44.7412109375,
+          90.8603515625
+        ],
+        [
+          128.1599578857422,
+          90.8603515625
+        ],
+        [
+          128.1599578857422,
+          103.26055908203125
+        ],
+        [
+          44.7412109375,
+          103.26055908203125
+        ]
+      ]
+    },
+    {
+      "title": "Limitations of Financial Statements",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          75.537109375,
+          589.6275177001953
+        ],
+        [
+          273.72186279296875,
+          589.6275177001953
+        ],
+        [
+          273.72186279296875,
+          601.6204376220703
+        ],
+        [
+          75.537109375,
+          601.6204376220703
+        ]
+      ]
+    },
+    {
+      "title": "Balance Sheet as per the Revised Schedule VI",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          75.537109375,
+          587.5087890625
+        ],
+        [
+          325.31951904296875,
+          587.5087890625
+        ],
+        [
+          325.31951904296875,
+          600.5404357910156
+        ],
+        [
+          75.537109375,
+          600.5404357910156
+        ]
+      ]
+    },
+    {
+      "title": "Proforma of Balance Sheet",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          44.7412109375,
+          201.8662109375
+        ],
+        [
+          193.4401397705078,
+          201.8662109375
+        ],
+        [
+          193.4401397705078,
+          214.02056884765625
+        ],
+        [
+          44.7412109375,
+          214.02056884765625
+        ]
+      ]
+    },
+    {
+      "title": "Equity and Liability",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          44.99998474121094,
+          519.5475463867188
+        ],
+        [
+          155.39479064941406,
+          519.5475463867188
+        ],
+        [
+          155.39479064941406,
+          531.5404663085938
+        ],
+        [
+          44.99998474121094,
+          531.5404663085938
+        ]
+      ]
+    },
+    {
+      "title": "(1) Shareholder's Fund",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          44.99998474121094,
+          544.7509765625
+        ],
+        [
+          174.95994567871094,
+          544.7509765625
+        ],
+        [
+          174.95994567871094,
+          557.700439453125
+        ],
+        [
+          44.99998474121094,
+          557.700439453125
+        ]
+      ]
+    },
+    {
+      "title": "(2) Non Current Liabilities",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          44.99998474121094,
+          650.4674835205078
+        ],
+        [
+          192.95989990234375,
+          650.4674835205078
+        ],
+        [
+          192.95989990234375,
+          662.4604034423828
+        ],
+        [
+          44.99998474121094,
+          662.4604034423828
+        ]
+      ]
+    },
+    {
+      "title": "(3) Current Liabilities",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          44.7412109375,
+          90.8603515625
+        ],
+        [
+          168.1199188232422,
+          90.8603515625
+        ],
+        [
+          168.1199188232422,
+          103.38055419921875
+        ],
+        [
+          44.7412109375,
+          103.38055419921875
+        ]
+      ]
+    },
+    {
+      "title": "ASSETS",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          43.86962890625,
+          228.54766845703125
+        ],
+        [
+          88.55997467041016,
+          228.54766845703125
+        ],
+        [
+          88.55997467041016,
+          240.54052734375
+        ],
+        [
+          43.86962890625,
+          240.54052734375
+        ]
+      ]
+    },
+    {
+      "title": "(1) Non Current Assets",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          44.99998474121094,
+          254.4912109375
+        ],
+        [
+          172.91734313964844,
+          254.4912109375
+        ],
+        [
+          172.91734313964844,
+          266.70050048828125
+        ],
+        [
+          44.99998474121094,
+          266.70050048828125
+        ]
+      ]
+    },
+    {
+      "title": "(2) Current Assets",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          44.99998474121094,
+          428.1075744628906
+        ],
+        [
+          148.0799560546875,
+          428.1075744628906
+        ],
+        [
+          148.0799560546875,
+          440.1004943847656
+        ],
+        [
+          44.99998474121094,
+          440.1004943847656
+        ]
+      ]
+    },
+    {
+      "title": "Note-",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          43.28857421875,
+          636.8447265625
+        ],
+        [
+          74.84159088134766,
+          636.8447265625
+        ],
+        [
+          74.84159088134766,
+          649.6204223632812
+        ],
+        [
+          43.28857421875,
+          649.6204223632812
+        ]
+      ]
+    },
+    {
+      "title": "I. ITEMS APPEARING UNDER THE HEAD EQUITY AND LIABILITIES IN THE BALANCE SHEET \n(1) Shareholders Funds",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          44.99998474121094,
+          365.4970703125
+        ],
+        [
+          538.3201293945312,
+          365.4970703125
+        ],
+        [
+          538.3201293945312,
+          391.7405090332031
+        ],
+        [
+          44.99998474121094,
+          391.7405090332031
+        ]
+      ]
+    },
+    {
+      "title": "1. Non-Current Assets:",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          44.16015625,
+          168.7877197265625
+        ],
+        [
+          170.6409454345703,
+          168.7877197265625
+        ],
+        [
+          170.6409454345703,
+          180.78057861328125
+        ],
+        [
+          44.16015625,
+          180.78057861328125
+        ]
+      ]
+    },
+    {
+      "title": "2. Current Assets",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          44.16015625,
+          613.8212890625
+        ],
+        [
+          140.28009033203125,
+          613.8212890625
+        ],
+        [
+          140.28009033203125,
+          626.9404144287109
+        ],
+        [
+          44.16015625,
+          626.9404144287109
+        ]
+      ]
+    },
+    {
+      "title": "Preparation of Statement of Profit and Loss or Income Statement as per Revised Schedule \nVI",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          44.16015625,
+          225.30078125
+        ],
+        [
+          537.8411865234375,
+          225.30078125
+        ],
+        [
+          537.8411865234375,
+          251.94049072265625
+        ],
+        [
+          44.16015625,
+          251.94049072265625
+        ]
+      ]
+    },
+    {
+      "title": "Proforma of Statement of Profit & Loss or Income Statement",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          45.000885009765625,
+          282.18768310546875
+        ],
+        [
+          377.40142822265625,
+          282.18768310546875
+        ],
+        [
+          377.40142822265625,
+          294.1805419921875
+        ],
+        [
+          45.000885009765625,
+          294.1805419921875
+        ]
+      ]
+    },
+    {
+      "title": "Tool of Financial Analysis",
+      "heading_level": null,
+      "page_id": 11,
+      "polygon": [
+        [
+          216.15234375,
+          266.0029296875
+        ],
+        [
+          361.5571594238281,
+          266.0029296875
+        ],
+        [
+          361.5571594238281,
+          278.46051025390625
+        ],
+        [
+          216.15234375,
+          278.46051025390625
+        ]
+      ]
+    },
+    {
+      "title": "Comparative Balance Sheet",
+      "heading_level": null,
+      "page_id": 11,
+      "polygon": [
+        [
+          43.5791015625,
+          621.5475006103516
+        ],
+        [
+          197.88108825683594,
+          621.5475006103516
+        ],
+        [
+          197.88108825683594,
+          633.5404205322266
+        ],
+        [
+          43.5791015625,
+          633.5404205322266
+        ]
+      ]
+    },
+    {
+      "title": "Steps Involved",
+      "heading_level": null,
+      "page_id": 12,
+      "polygon": [
+        [
+          43.5791015625,
+          90.8603515625
+        ],
+        [
+          128.1599578857422,
+          90.8603515625
+        ],
+        [
+          128.1599578857422,
+          103.38055419921875
+        ],
+        [
+          43.5791015625,
+          103.38055419921875
+        ]
+      ]
+    },
+    {
+      "title": "Proforma of Comparative Balance Sheet",
+      "heading_level": null,
+      "page_id": 12,
+      "polygon": [
+        [
+          43.5791015625,
+          517.2675476074219
+        ],
+        [
+          266.99951171875,
+          517.2675476074219
+        ],
+        [
+          266.99951171875,
+          529.2604675292969
+        ],
+        [
+          43.5791015625,
+          529.2604675292969
+        ]
+      ]
+    },
+    {
+      "title": "COMPARATIVE INCOME STATEMENT",
+      "heading_level": null,
+      "page_id": 14,
+      "polygon": [
+        [
+          43.5791015625,
+          597.1875152587891
+        ],
+        [
+          249.59991455078125,
+          597.1875152587891
+        ],
+        [
+          249.59991455078125,
+          609.1804351806641
+        ],
+        [
+          43.5791015625,
+          609.1804351806641
+        ]
+      ]
+    },
+    {
+      "title": "Importance of Comparative Statement",
+      "heading_level": null,
+      "page_id": 14,
+      "polygon": [
+        [
+          44.99998092651367,
+          682.0274810791016
+        ],
+        [
+          260.634765625,
+          682.0274810791016
+        ],
+        [
+          260.634765625,
+          694.0204010009766
+        ],
+        [
+          44.99998092651367,
+          694.0204010009766
+        ]
+      ]
+    },
+    {
+      "title": "Steps involved in preparation of Comparative Income Statement",
+      "heading_level": null,
+      "page_id": 15,
+      "polygon": [
+        [
+          44.16015625,
+          117.54766845703125
+        ],
+        [
+          400.31964111328125,
+          117.54766845703125
+        ],
+        [
+          400.31964111328125,
+          129.54052734375
+        ],
+        [
+          44.16015625,
+          129.54052734375
+        ]
+      ]
+    },
+    {
+      "title": "Percentage Change = Absolute Change x 100 \n Previous year's Figure",
+      "heading_level": null,
+      "page_id": 15,
+      "polygon": [
+        [
+          44.99998474121094,
+          354.396484375
+        ],
+        [
+          366.2401428222656,
+          354.396484375
+        ],
+        [
+          366.2401428222656,
+          381.06048583984375
+        ],
+        [
+          44.99998474121094,
+          381.06048583984375
+        ]
+      ]
+    },
+    {
+      "title": "Proforma of Comparative Income Statement",
+      "heading_level": null,
+      "page_id": 15,
+      "polygon": [
+        [
+          43.5791015625,
+          409.0771484375
+        ],
+        [
+          290.3958740234375,
+          409.0771484375
+        ],
+        [
+          290.3958740234375,
+          421.260498046875
+        ],
+        [
+          43.5791015625,
+          421.260498046875
+        ]
+      ]
+    },
+    {
+      "title": "Comparative Income Statement",
+      "heading_level": null,
+      "page_id": 15,
+      "polygon": [
+        [
+          44.99998474121094,
+          461.7075500488281
+        ],
+        [
+          324.23974609375,
+          461.7075500488281
+        ],
+        [
+          324.23974609375,
+          473.7004699707031
+        ],
+        [
+          44.99998474121094,
+          473.7004699707031
+        ]
+      ]
+    },
+    {
+      "title": "Common Size Statement Preparation",
+      "heading_level": null,
+      "page_id": 16,
+      "polygon": [
+        [
+          185.3564453125,
+          333.4287109375
+        ],
+        [
+          392.39959716796875,
+          333.4287109375
+        ],
+        [
+          392.39959716796875,
+          346.5005798339844
+        ],
+        [
+          185.3564453125,
+          346.5005798339844
+        ]
+      ]
+    },
+    {
+      "title": "STEPS",
+      "heading_level": null,
+      "page_id": 16,
+      "polygon": [
+        [
+          44.16015625,
+          358.9189453125
+        ],
+        [
+          81.95970916748047,
+          358.9189453125
+        ],
+        [
+          81.95970916748047,
+          372.6605224609375
+        ],
+        [
+          44.16015625,
+          372.6605224609375
+        ]
+      ]
+    },
+    {
+      "title": "Importance of Common Size Statements",
+      "heading_level": null,
+      "page_id": 16,
+      "polygon": [
+        [
+          43.5791015625,
+          582.5475463867188
+        ],
+        [
+          266.5196533203125,
+          582.5475463867188
+        ],
+        [
+          266.5196533203125,
+          594.5404510498047
+        ],
+        [
+          43.5791015625,
+          594.5404510498047
+        ]
+      ]
+    },
+    {
+      "title": "Proforma of Common Size Statements",
+      "heading_level": null,
+      "page_id": 16,
+      "polygon": [
+        [
+          44.16015625,
+          686.1806640625
+        ],
+        [
+          255.2380828857422,
+          686.1806640625
+        ],
+        [
+          255.2380828857422,
+          699.3003997802734
+        ],
+        [
+          44.16015625,
+          699.3003997802734
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          78
+        ],
+        [
+          "Line",
+          32
+        ],
+        [
+          "ListItem",
+          7
+        ],
+        [
+          "SectionHeader",
+          6
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          80
+        ],
+        [
+          "Line",
+          35
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          104
+        ],
+        [
+          "Line",
+          39
+        ],
+        [
+          "ListItem",
+          10
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          79
+        ],
+        [
+          "Line",
+          34
+        ],
+        [
+          "ListItem",
+          9
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          86
+        ],
+        [
+          "Line",
+          40
+        ],
+        [
+          "TableCell",
+          18
+        ],
+        [
+          "ListItem",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Form",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          65
+        ],
+        [
+          "TableCell",
+          60
+        ],
+        [
+          "Line",
+          33
+        ],
+        [
+          "ListItem",
+          6
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          52
+        ],
+        [
+          "Line",
+          27
+        ],
+        [
+          "ListItem",
+          16
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "ListGroup",
+          4
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          82
+        ],
+        [
+          "Line",
+          30
+        ],
+        [
+          "ListItem",
+          16
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          75
+        ],
+        [
+          "Line",
+          31
+        ],
+        [
+          "ListItem",
+          17
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 9,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          84
+        ],
+        [
+          "Line",
+          39
+        ],
+        [
+          "ListItem",
+          26
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Text",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 10,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          158
+        ],
+        [
+          "TableCell",
+          104
+        ],
+        [
+          "Line",
+          72
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 11,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          88
+        ],
+        [
+          "Line",
+          40
+        ],
+        [
+          "TableCell",
+          33
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 12,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          62
+        ],
+        [
+          "Line",
+          28
+        ],
+        [
+          "TableCell",
+          12
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 13,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "TableCell",
+          150
+        ],
+        [
+          "Span",
+          143
+        ],
+        [
+          "Line",
+          71
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 14,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          195
+        ],
+        [
+          "TableCell",
+          175
+        ],
+        [
+          "Line",
+          98
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 15,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          168
+        ],
+        [
+          "Line",
+          81
+        ],
+        [
+          "TableCell",
+          36
+        ],
+        [
+          "ListItem",
+          7
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 16,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          78
+        ],
+        [
+          "Line",
+          37
+        ],
+        [
+          "TableCell",
+          35
+        ],
+        [
+          "ListItem",
+          7
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "Text",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 17,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          192
+        ],
+        [
+          "TableCell",
+          114
+        ],
+        [
+          "Line",
+          91
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/12th_commerce__accountancy__08_financial_statements_and_analysis__8_financial_statements_and_analysis"
+}

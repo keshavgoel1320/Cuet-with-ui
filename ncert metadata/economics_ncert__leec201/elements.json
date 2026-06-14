@@ -1,0 +1,101 @@
+{
+  "figure_46958e78": {
+    "elem_id": "figure_46958e78",
+    "type": "figure",
+    "page": 1,
+    "chapter": "Chapter 1",
+    "section": "*Introduction IntroductionIntroduction*",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_46958e78.png"
+  },
+  "table_188051da": {
+    "elem_id": "table_188051da",
+    "type": "table",
+    "page": 1,
+    "chapter": "Chapter 1",
+    "section": "*Introduction IntroductionIntroduction*",
+    "subsection": "**1.2 CENTRAL PROBLEMS OF AN ECONOMY**",
+    "raw_content": "| Possibilities | Corn | Cotton |\n|---------------|------|--------|\n| A             | 0    | 10     |\n| B             | 1    | 9      |\n| C             | 2    | 7      |\n| D             | 3    | 4      |\n| E             | 4    | 0      |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_0596a725": {
+    "elem_id": "figure_0596a725",
+    "type": "figure",
+    "page": 1,
+    "chapter": "Chapter 1",
+    "section": "*Introduction IntroductionIntroduction*",
+    "subsection": "**1.2 CENTRAL PROBLEMS OF AN ECONOMY**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_0596a725.png"
+  },
+  "figure_7259f324": {
+    "elem_id": "figure_7259f324",
+    "type": "figure",
+    "page": 1,
+    "chapter": "Chapter 1",
+    "section": "*Introduction IntroductionIntroduction*",
+    "subsection": "**1.2 CENTRAL PROBLEMS OF AN ECONOMY**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_7259f324.png"
+  },
+  "figure_aac85f47": {
+    "elem_id": "figure_aac85f47",
+    "type": "figure",
+    "page": 1,
+    "chapter": "Chapter 1",
+    "section": "*Introduction IntroductionIntroduction*",
+    "subsection": "**1.2 CENTRAL PROBLEMS OF AN ECONOMY**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_aac85f47.png"
+  },
+  "figure_6c42a173": {
+    "elem_id": "figure_6c42a173",
+    "type": "figure",
+    "page": 1,
+    "chapter": "Chapter 1",
+    "section": "*Introduction IntroductionIntroduction*",
+    "subsection": "**1.2 CENTRAL PROBLEMS OF AN ECONOMY**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_6c42a173.png"
+  },
+  "figure_cc08af6e": {
+    "elem_id": "figure_cc08af6e",
+    "type": "figure",
+    "page": 1,
+    "chapter": "Chapter 1",
+    "section": "*Introduction IntroductionIntroduction*",
+    "subsection": "**1.2 CENTRAL PROBLEMS OF AN ECONOMY**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_cc08af6e.png"
+  },
+  "figure_1036485d": {
+    "elem_id": "figure_1036485d",
+    "type": "figure",
+    "page": 1,
+    "chapter": "Chapter 1",
+    "section": "*Introduction IntroductionIntroduction*",
+    "subsection": "**1.2 CENTRAL PROBLEMS OF AN ECONOMY**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_1036485d.png"
+  },
+  "figure_1eee4b71": {
+    "elem_id": "figure_1eee4b71",
+    "type": "figure",
+    "page": 1,
+    "chapter": "Chapter 1",
+    "section": "*Introduction IntroductionIntroduction*",
+    "subsection": "**1.2 CENTRAL PROBLEMS OF AN ECONOMY**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_1eee4b71.png"
+  }
+}

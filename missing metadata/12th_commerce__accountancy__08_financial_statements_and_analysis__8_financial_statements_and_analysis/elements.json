@@ -1,0 +1,134 @@
+{
+  "table_b7e7a754": {
+    "elem_id": "table_b7e7a754",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Balance Sheet as per the Revised Schedule VI**",
+    "section": null,
+    "subsection": "**Proforma of Balance Sheet**",
+    "raw_content": "| Name of the Company |         |\n|---------------------|---------|\n| Balance Sheet as at |         |\n|                     | (in Rs) |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_2e4de2df": {
+    "elem_id": "table_2e4de2df",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Balance Sheet as per the Revised Schedule VI**",
+    "section": null,
+    "subsection": "**Proforma of Balance Sheet**",
+    "raw_content": "|                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  | No. | at<br>the end of<br>current<br>reporting<br>period | at<br>the end of<br>previous<br>reporting<br>period |\n|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----|----------------------------------------------------|-----------------------------------------------------|\n| A.<br>EQUITY AND LIABILITIES                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |     |                                                    |                                                     |\n| (1) Shareholders' Funds<br>(a) Share capital<br>(b) Reserves and surplus<br>(c) Money received against share Warrants<br>(2) Share application money pending<br>Allotment<br>(3) Non – current liabilities<br>(a) Long term borrowings<br>(b) Deferred tax liabilities (net)<br>(c) Other long term liabilities<br>(d) Long term provisions<br>(4) Current liabilities<br>(a) Short term borrowings<br>(b) Trade payables<br>(c) Other current liabilities<br>(d) Short term provisions<br>Total |     |                                                    |                                                     |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_79744343": {
+    "elem_id": "table_79744343",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Balance Sheet as per the Revised Schedule VI**",
+    "section": null,
+    "subsection": "**Proforma of Balance Sheet**",
+    "raw_content": "| B.<br>Assets                      |  |  |\n|-----------------------------------|--|--|\n| 1) Non-Current Assets             |  |  |\n| (a) Fixed assets                  |  |  |\n| (i) Tangible assets               |  |  |\n| (ii) Intangible assets            |  |  |\n| (iii) Capital work in progress    |  |  |\n| (iv) Intangible assets under      |  |  |\n| development                       |  |  |\n| (b) Non-current investments       |  |  |\n| (c) Deferred tax assets (net)     |  |  |\n| (d) Long term loans and advances  |  |  |\n| (e) Other non-current assets      |  |  |\n| (2) Current Assets                |  |  |\n| (a) Current investments           |  |  |\n| (b) Inventories                   |  |  |\n| (c) Trade receivables             |  |  |\n| (d) Cash and cash equivalents     |  |  |\n| (e) Short term loans and advances |  |  |\n| (f) Other current assets          |  |  |\n| Total                             |  |  |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_93207616": {
+    "elem_id": "table_93207616",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Preparation of Statement of Profit and Loss or Income Statement as per Revised Schedule VI**",
+    "section": null,
+    "subsection": "**Proforma of Statement of Profit & Loss or Income Statement**",
+    "raw_content": "| Particulars                                                               | Note | Figures for<br>the current | Figures for the<br>previous |\n|---------------------------------------------------------------------------|------|----------------------------|-----------------------------|\n|                                                                           | No.  | reporting<br>period        | reporting<br>period         |\n| I. Revenue from operations                                                |      | xxxx                       | xxxx                        |\n| II. Other Income                                                          |      | xxxx                       | xxxx                        |\n| III. Total Revenue (I + II)                                               |      | xxxx                       | xxxx                        |\n| IV. Expenses                                                              |      |                            |                             |\n| <br>Cost of Material Consumed                                             |      | xxxx                       | xxxx                        |\n| <br>Purchases of Stock-in-Trade                                           |      | xxxx                       | xxxx                        |\n| <br>Changes in Inventories of finished<br>goods,                          |      | xxxx                       | xxxx                        |\n| Work-in-progress and Stock-in-Trade                                       |      | xxxx                       | xxxx                        |\n| <br>Employee benefits expense                                             |      | xxxx                       | xxxx                        |\n| <br>Finance Costs                                                         |      | xxxx                       | xxxx                        |\n| <br>Depreciation and Amortisation                                         |      | xxxx                       | xxxx                        |\n| expenses                                                                  |      | xxxx                       | xxxx                        |\n| <br>Other expenses                                                        |      |                            |                             |\n| <br>Total expenses                                                        |      |                            |                             |\n| V. Profit before exceptional and extraordinary<br>items and tax (III –IV) |      | xxxx                       | xxxx                        |\n| VI. Exceptional items                                                     |      | xxxx                       | xxxx                        |\n| VII. Profit before extraordinary items and tax                            |      | xxxx                       | xxxx                        |\n| (V –VI)                                                                   |      |                            |                             |\n| VIII. Extraordinary items                                                 |      | xxxx                       | xxxx                        |\n| IX. Profit Before Tax (VII – VIII)                                        |      | xxxx                       | xxxx                        |\n| X. Tax Expense:                                                           |      |                            |                             |\n| (1) Current Tax                                                           |      | xxxx                       | xxxx                        |\n| (2) Deferred Tax                                                          |      | xxxx                       | xxxx                        |\n|                                                                           |      |                            |                             |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_7c0e7ce2": {
+    "elem_id": "table_7c0e7ce2",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Preparation of Statement of Profit and Loss or Income Statement as per Revised Schedule VI**",
+    "section": null,
+    "subsection": "**Proforma of Statement of Profit & Loss or Income Statement**",
+    "raw_content": "| XI. Profit (Loss) for the period from continuing | xxxx | xxxx |\n|--------------------------------------------------|------|------|\n| operations (VII –VIII)                           |      |      |\n| XII. Profit (Loss) from discounting operations   | xxxx | xxxx |\n| XIII. Tax expense of discontinuing operations    | xxxx | xxxx |\n| XIV. Profit (Loss) from discounting operations   | xxxx | xxxx |\n| (after Tax) (XII –XIII)                          |      |      |\n| XV. Profit (Loss) for the period (XI – XIV)      | xxxx | xxxx |\n| XVI. Earnings per Equity Share :                 |      |      |\n| (i) Basic                                        | xxxx | xxxx |\n| (ii) Diluted                                     | xxxx | xxxx |\n|                                                  |      |      |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_0510f623": {
+    "elem_id": "figure_0510f623",
+    "type": "figure",
+    "page": 1,
+    "chapter": "**Preparation of Statement of Profit and Loss or Income Statement as per Revised Schedule VI**",
+    "section": null,
+    "subsection": "**Steps Involved**",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_0510f623.png"
+  },
+  "table_b257b2d1": {
+    "elem_id": "table_b257b2d1",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Preparation of Statement of Profit and Loss or Income Statement as per Revised Schedule VI**",
+    "section": null,
+    "subsection": "**Proforma of Comparative Balance Sheet**",
+    "raw_content": "| Particulars                     | Note<br>No. | Current<br>Year<br>(Rs.) | Previous<br>Year<br>(Rs.) | Absolute Change<br>(increase/decrease) | % Change<br>(%<br>increase<br>OR %<br>decrease) |\n|---------------------------------|-------------|--------------------------|---------------------------|----------------------------------------|-------------------------------------------------|\n| I.<br>EQUITY AND<br>LIABILITIES |             |                          |                           |                                        |                                                 |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_b9ab4d8f": {
+    "elem_id": "table_b9ab4d8f",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Preparation of Statement of Profit and Loss or Income Statement as per Revised Schedule VI**",
+    "section": null,
+    "subsection": "**Proforma of Comparative Balance Sheet**",
+    "raw_content": "| (1) Shareholders'   |      |      |      |      |\n|---------------------|------|------|------|------|\n| Funds               |      |      |      |      |\n| (a) Share capital   | xxxx | xxxx | xxxx | xxxx |\n| (i) Equity Share    | xxxx | xxxx | xxxx | xxxx |\n| Capital             | xxxx | xxxx | xxxx | xxxx |\n| (ii) Pref. Share    |      |      |      |      |\n| Capital             |      |      |      |      |\n| (b) Reserves and    | xxxx | xxxx | xxxx | xxxx |\n| surplus             | xxxx | xxxx | xxxx | xxxx |\n| (See note given     | xxxx | xxxx | xxxx | xxxx |\n| below)              |      |      |      |      |\n| (2) Non – current   | xxxx | xxxx | xxxx | xxxx |\n| Liabilities         | xxxx | xxxx | xxxx | xxxx |\n| (a) Long term       | xxxx | xxxx | xxxx | xxxx |\n| borrowings          | xxxx | xxxx | xxxx | xxxx |\n| (b) Other long term | xxxx | xxxx | xxxx | xxxx |\n| liabilities         |      |      |      |      |\n| (c) Long term       |      |      |      |      |\n| provisions          |      |      |      |      |\n| (4) Current         |      |      |      |      |\n| liabilities         |      |      |      |      |\n| (a) Short term      |      |      |      |      |\n| borrowings          |      |      |      |      |\n| (b) Trade payables  |      |      |      |      |\n| (c) Other current   |      |      |      |      |\n| liabilities         |      |      |      |      |\n| (d) Short term      |      |      |      |      |\n| provisions          |      |      |      |      |\n| Total               |      |      |      |      |\n| II.<br>Assets       |      |      |      |      |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_178867f6": {
+    "elem_id": "table_178867f6",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Preparation of Statement of Profit and Loss or Income Statement as per Revised Schedule VI**",
+    "section": null,
+    "subsection": "**Proforma of Comparative Balance Sheet**",
+    "raw_content": "| (1) Non-Current      |      |      |      |      |\n|----------------------|------|------|------|------|\n| Assets               |      |      |      |      |\n| (a) Fixed assets     | xxxx | xxxx | xxxx | xxxx |\n| (i) Tangible         | xxxx | xxxx | xxxx | xxxx |\n| assets               | xxxx | xxxx | xxxx | xxxx |\n| (ii) Intangible      |      |      |      |      |\n| assets               | xxxx | xxxx | xxxx | xxxx |\n| (iii) Capital        |      |      |      |      |\n| work in progress     | xxxx | xxxx | xxxx | xxxx |\n| (iv) Intangible      | xxxx | xxxx | xxxx | xxxx |\n| assets under         | xxxx | xxxx | xxxx | xxxx |\n| development          |      |      |      |      |\n| (b) Non-current      | xxxx | xxxx | xxxx | xxxx |\n| investments          |      |      |      |      |\n| (c) Deferred tax     | xxxx | xxxx | xxxx | xxxx |\n| assets (net)         | xxxx | xxxx | xxxx | xxxx |\n| (d) Long term loans  | xxxx | xxxx | xxxx | xxxx |\n| and advances         | xxxx | xxxx | xxxx | xxxx |\n| (e) Other non        | xxxx | xxxx | xxxx | xxxx |\n| current assets       |      |      |      |      |\n| (2) Current Assets   | xxxx | xxxx | xxxx | xxxx |\n| (a) Current          |      |      |      |      |\n| investments          | xxxx | xxxx | xxxx | xxxx |\n| (b) Inventories      |      |      |      |      |\n| (c) Trade            |      |      |      |      |\n| receivables          |      |      |      |      |\n| (d) Cash and cash    |      |      |      |      |\n| equivalents          |      |      |      |      |\n| (e) Short term loans |      |      |      |      |\n| and advances         |      |      |      |      |\n| (f) Other current    |      |      |      |      |\n| assets               |      |      |      |      |\n|                      |      |      |      |      |\n| Total                |      |      |      |      |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_c2db4fdf": {
+    "elem_id": "table_c2db4fdf",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Percentage Change = Absolute Change x 100 Previous year's Figure**",
+    "section": null,
+    "subsection": "**Comparative Income Statement**",
+    "raw_content": "| Particulars                                                                                                                                                                                        | Note<br>No. | Current<br>Year's<br>Figures                                 | Previous<br>Year's<br>Figures                                | Absolute<br>Change                                           | %<br>Change                                                  |\n|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|--------------------------------------------------------------|--------------------------------------------------------------|--------------------------------------------------------------|--------------------------------------------------------------|\n| I. Revenue from Operations                                                                                                                                                                         |             | xxxx                                                         | xxxx                                                         | xxxx                                                         | xxxx                                                         |\n| II. Other Income                                                                                                                                                                                   |             | xxxx                                                         | xxxx                                                         | xxxx                                                         | xxxx                                                         |\n| III. Total Revenue (I + II)                                                                                                                                                                        |             | xxxx                                                         | xxxx                                                         | xxxx                                                         | xxxx                                                         |\n| IV. Expenses :                                                                                                                                                                                     |             |                                                              |                                                              |                                                              |                                                              |\n| <br>Cost of Material Consumed<br><br>Purchase of Stock-in-Trade<br><br>Changes in Inventories of<br>Finished Goods<br><br>Work-in-Progress and Stock-in<br>Trade<br><br>Employee Benefits Expenses |             | xxxx<br>xxxx<br>xxxx<br>xxxx<br>xxxx<br>xxxx<br>xxxx<br>xxxx | xxxx<br>xxxx<br>xxxx<br>xxxx<br>xxxx<br>xxxx<br>xxxx<br>xxxx | xxxx<br>xxxx<br>xxxx<br>xxxx<br>xxxx<br>xxxx<br>xxxx<br>xxxx | xxxx<br>xxxx<br>xxxx<br>xxxx<br>xxxx<br>xxxx<br>xxxx<br>xxxx |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_b45440c6": {
+    "elem_id": "table_b45440c6",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Percentage Change = Absolute Change x 100 Previous year's Figure**",
+    "section": null,
+    "subsection": "**Comparative Income Statement**",
+    "raw_content": "| <br>Finance Costs<br><br>Depreciation and Amortisation<br>Expenses<br><br>Other Expenses | xxxx | xxxx | xxxx | xxxx |\n|------------------------------------------------------------------------------------------|------|------|------|------|\n| Total Expenses                                                                           |      |      |      |      |\n| V. Profit Before Tax (III – IV)                                                          |      |      |      |      |\n| Less : Income Tax                                                                        | xxxx | xxxx | xxxx | xxxx |\n| VI. Profit After Tax                                                                     |      |      |      |      |\n|                                                                                          | xxxx | xxxx | xxxx | xxxx |\n|                                                                                          | xxxx | xxxx | xxxx | xxxx |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_1ebfa70a": {
+    "elem_id": "table_1ebfa70a",
+    "type": "table",
+    "page": 1,
+    "chapter": "**Proforma of Common Size Statements**",
+    "section": null,
+    "subsection": null,
+    "raw_content": "| Particulars                                                 | Note<br>No. | Year<br>2012 | Year<br>2013 | %<br>Change<br>2012 | %<br>Change<br>2013 |\n|-------------------------------------------------------------|-------------|--------------|--------------|---------------------|---------------------|\n| I. Revenue from Operations                                  |             | xxxx         | xxxx         | xxxx                | xxxx                |\n| II. Other Income                                            |             | xxxx         | xxxx         | xxxx                | xxxx                |\n| III. Total Revenue (I + II)                                 |             | xxxx         | xxxx         | xxxx                | xxxx                |\n| IV. Expenses :                                              |             |              |              |                     |                     |\n|                                                             |             | xxxx         | xxxx         | xxxx                | xxxx                |\n| Cost of Material Consumed<br><br>Purchase of Stock-in-Trade |             | xxxx         | xxxx         | xxxx                | xxxx                |\n| <br>Changes in Inventories of                               |             | xxxx         | xxxx         | xxxx                | xxxx                |\n| Finished Goods<br>                                          |             | xxxx         | xxxx         | xxxx                | xxxx                |\n| Work-in-Progress and Stock-in<br>Trade                      |             | xxxx         | xxxx         | xxxx                | xxxx                |\n| <br>Employee Benefits Expenses                              |             | xxxx         | xxxx         | xxxx                | xxxx                |\n| <br>Finance Costs                                           |             | xxxx         | xxxx         | xxxx                | xxxx                |\n| <br>Depreciation and Amortisation                           |             |              |              |                     |                     |\n| Expenses                                                    |             | xxxx         | xxxx         | xxxx                | xxxx                |\n| <br>Other Expenses                                          |             | xxxx         | xxxx         | xxxx                | xxxx                |\n| Total Expenses                                              |             | xxxx         | xxxx         | xxxx                | xxxx                |\n| V. Profit Before Tax (III – IV)                             |             | xxxx         | xxxx         | xxxx                | xxxx                |\n| Less : Income Tax                                           |             | xxxx         | xxxx         | xxxx                | xxxx                |\n| VI. Profit After Tax                                        |             |              |              |                     |                     |",
+    "caption": null,
+    "file_path": null
+  }
+}

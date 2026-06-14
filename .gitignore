@@ -64,5 +64,3 @@ Thumbs.db
 
 # Project specific
 tmp_prisma_home/
-data/artifacts/
-*.npy

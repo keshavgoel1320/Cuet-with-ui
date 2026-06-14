@@ -1,0 +1,233 @@
+{
+  "figure_a7f54c84": {
+    "elem_id": "figure_a7f54c84",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_a7f54c84.png"
+  },
+  "figure_8d3fe71b": {
+    "elem_id": "figure_8d3fe71b",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_8d3fe71b.png"
+  },
+  "table_7a87e6f2": {
+    "elem_id": "table_7a87e6f2",
+    "type": "table",
+    "page": 1,
+    "chapter": null,
+    "section": "Marketing Management Philosophies",
+    "subsection": "The Selling Concept",
+    "raw_content": "| Philosophies/<br>Bases |                   | Production<br>Concept C                            | Product S<br>oncept C                                | elling<br>oncept C                   | Marketing S<br>oncept C                       | ocietal<br>oncept                                |\n|------------------------|-------------------|----------------------------------------------------|------------------------------------------------------|--------------------------------------|-----------------------------------------------|--------------------------------------------------|\n| 1.                     | Starting<br>Point | Factory                                            | Factory                                              | Factory                              | Market                                        | Market,<br>Society                               |\n| 2.                     | Main<br>Focus     | Quantity of<br>product                             | Quality, E<br>performance,<br>features of<br>product | xisting<br>product                   | Customer<br>needs                             | Customer<br>needs and<br>society's<br>well being |\n| 3.                     | Means             | Availability<br>and<br>affordability<br>of product | Product<br>improve-<br>ments                         | Selling<br>and<br>promoting          | Integrated<br>marketing                       | Integrated<br>marketing                          |\n| 4.                     | Ends              | Profit through<br>volume of<br>production          | Profit through<br>product<br>quality                 | Profit<br>through<br>sales<br>volume | Profit<br>through<br>customer<br>satisfaction | Profit<br>through<br>customer                    |\n|                        | satisfaction      |                                                    |                                                      |                                      |                                               | and social<br>welfare                            |",
+    "caption": null,
+    "file_path": null
+  },
+  "table_c1af4f5f": {
+    "elem_id": "table_c1af4f5f",
+    "type": "table",
+    "page": 1,
+    "chapter": null,
+    "section": "Marketing Management Philosophies",
+    "subsection": "Elements of Marketing Mix",
+    "raw_content": "| Product                | Price              |\n|------------------------|--------------------|\n| Product Mix            | Price Level        |\n| Product Quality        | Margins            |\n| New Product            | Pricing Policy     |\n| Design and Development | Pricing Strategies |\n| Packaging              | Price Change       |\n| Labelling              |                    |\n| Branding               |                    |\n| Place                  | Promotion          |\n| Channel Strategy       | Promotion Mix      |\n| Channel Selection      | Advertising        |\n| Channel Conflict       | Personal Selling   |",
+    "caption": null,
+    "file_path": null
+  },
+  "figure_34cec835": {
+    "elem_id": "figure_34cec835",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": "Product",
+    "subsection": "Consumer Products",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_34cec835.png"
+  },
+  "figure_58b69390": {
+    "elem_id": "figure_58b69390",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": "Product",
+    "subsection": "Consumer Products",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_58b69390.png"
+  },
+  "figure_ab9b6b20": {
+    "elem_id": "figure_ab9b6b20",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": "Product",
+    "subsection": "Consumer Products",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_ab9b6b20.png"
+  },
+  "figure_9476e407": {
+    "elem_id": "figure_9476e407",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": "Product",
+    "subsection": "Consumer Products",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_9476e407.png"
+  },
+  "figure_703b3d93": {
+    "elem_id": "figure_703b3d93",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": "Product",
+    "subsection": "Consumer Products",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_703b3d93.png"
+  },
+  "figure_9ba8cccd": {
+    "elem_id": "figure_9ba8cccd",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": "Product",
+    "subsection": "Consumer Products",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_9ba8cccd.png"
+  },
+  "figure_ea18f50f": {
+    "elem_id": "figure_ea18f50f",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": "Product",
+    "subsection": "Industrial Products",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_ea18f50f.png"
+  },
+  "figure_005b94ea": {
+    "elem_id": "figure_005b94ea",
+    "type": "figure",
+    "page": 1,
+    "chapter": null,
+    "section": "Branding",
+    "subsection": "Packaging",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_005b94ea.png"
+  },
+  "figure_129cc20a": {
+    "elem_id": "figure_129cc20a",
+    "type": "figure",
+    "page": 1,
+    "chapter": "Factors Affecting Price Determination",
+    "section": "Channels of Distribution",
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_129cc20a.png"
+  },
+  "figure_1692af26": {
+    "elem_id": "figure_1692af26",
+    "type": "figure",
+    "page": 1,
+    "chapter": "Factors Affecting Price Determination",
+    "section": "Channels of Distribution",
+    "subsection": "Functions of Distribution Channels",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_1692af26.png"
+  },
+  "figure_a40e512c": {
+    "elem_id": "figure_a40e512c",
+    "type": "figure",
+    "page": 1,
+    "chapter": "Factors Affecting Price Determination",
+    "section": "Channels of Distribution",
+    "subsection": "Functions of Distribution Channels",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_a40e512c.png"
+  },
+  "figure_46fdb21a": {
+    "elem_id": "figure_46fdb21a",
+    "type": "figure",
+    "page": 1,
+    "chapter": "Factors Affecting Price Determination",
+    "section": "Channels of Distribution",
+    "subsection": "Functions of Distribution Channels",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_46fdb21a.png"
+  },
+  "figure_e1cfac52": {
+    "elem_id": "figure_e1cfac52",
+    "type": "figure",
+    "page": 1,
+    "chapter": "Factors Affecting Price Determination",
+    "section": "Channels of Distribution",
+    "subsection": "Functions of Distribution Channels",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_e1cfac52.png"
+  },
+  "figure_4ae0aeb5": {
+    "elem_id": "figure_4ae0aeb5",
+    "type": "figure",
+    "page": 1,
+    "chapter": "Factors Affecting Price Determination",
+    "section": "Channels of Distribution",
+    "subsection": "Functions of Distribution Channels",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_4ae0aeb5.png"
+  },
+  "figure_8c2f3ef5": {
+    "elem_id": "figure_8c2f3ef5",
+    "type": "figure",
+    "page": 1,
+    "chapter": "Factors Affecting Price Determination",
+    "section": "Promotion",
+    "subsection": "Promotion Mix",
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_8c2f3ef5.png"
+  },
+  "figure_407f1f46": {
+    "elem_id": "figure_407f1f46",
+    "type": "figure",
+    "page": 1,
+    "chapter": "Commonly used Sales Promotion Activities",
+    "section": null,
+    "subsection": null,
+    "raw_content": null,
+    "caption": "",
+    "file_path": "figures/figure_407f1f46.png"
+  },
+  "table_8b98253d": {
+    "elem_id": "table_8b98253d",
+    "type": "table",
+    "page": 1,
+    "chapter": "Commonly used Sales Promotion Activities",
+    "section": null,
+    "subsection": "Role of Public Relations",
+    "raw_content": "| Difference between Advertising and Personal Selling |                                                                                                                                                                             |                                                                                                                                                                                 |  |  |  |  |\n|-----------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--|--|--|--|\n| S.<br>No.                                           | Advertising                                                                                                                                                                 | Personal Selling                                                                                                                                                                |  |  |  |  |\n| 1.<br>2.                                            | Advertising is an impersonal form of<br>communication.<br>Advertising involves transmission of<br>standardised messages, i.e., same<br>message is sent to all the customers | Personal selling is a personal form of<br>communication.<br>In personal selling, the sales talk is<br>adjusted keeping view customer's<br>background and needs.                 |  |  |  |  |\n| 3.                                                  | in a market segment.<br>Advertising is inflexible as the message<br>can' t be adjusted to the needs of the<br>buyer.                                                        | Personal selling is highly flexible. as<br>the message can be adjusted.                                                                                                         |  |  |  |  |\n| 4.                                                  | It reaches masses, i.e., a large number<br>of people can be approached.                                                                                                     | Only a limited number of people can<br>be contacted because of time and cost<br>considerations.                                                                                 |  |  |  |  |\n| 5.                                                  | In advertising the cost per person<br>reached is very low.                                                                                                                  | The cost per person is quite high in<br>the case of personal selling.                                                                                                           |  |  |  |  |\n| 6.                                                  | Advertising can cover the market in a<br>short time.                                                                                                                        | Personal selling efforts take a lot of<br>time to cover the entire market.                                                                                                      |  |  |  |  |\n| 7.                                                  | Advertising makes use of mass media<br>such television, radio, newspaper, and<br>magazines.                                                                                 | Personal selling makes use of sales<br>staff, which has limited reach.                                                                                                          |  |  |  |  |\n| 8.                                                  | Advertising lacks direct feedback.<br>Marketing research efforts are needed<br>to judge customers' reactions to<br>advertising.                                             | Personal selling provides direct and<br>immediate feed back. Sales persons<br>come to know about the customers'<br>reactions immediately.                                       |  |  |  |  |\n| 9.                                                  | Advertising is more useful in creating<br>and building interest of the consumers<br>in the firms products.                                                                  | Personal selling plays important role<br>at the awareness stage of decision<br>making.                                                                                          |  |  |  |  |\n| 10.                                                 | Advertising is more useful in marketing<br>to the ultimate consumer's who are<br>large in numbers.                                                                          | Personal selling is more helpful in<br>selling products to the industrial<br>buyers or to imtermediaries such as<br>dealers and retailers who are relatively<br>few in numbers. |  |  |  |  |",
+    "caption": null,
+    "file_path": null
+  }
+}

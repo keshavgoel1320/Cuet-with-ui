@@ -1,0 +1,694 @@
+{
+  "table_of_contents": [
+    {
+      "title": "UNIT 9",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          264.52770780856423,
+          187.44434550311664
+        ],
+        [
+          331.97103274559197,
+          187.44434550311664
+        ],
+        [
+          331.97103274559197,
+          199.3994140625
+        ],
+        [
+          264.52770780856423,
+          199.3994140625
+        ]
+      ]
+    },
+    {
+      "title": "FINANCIAL MANAGEMENT",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          167.8589420654912,
+          231.68121104185218
+        ],
+        [
+          427.89042821158694,
+          231.68121104185218
+        ],
+        [
+          427.89042821158694,
+          244.6240234375
+        ],
+        [
+          167.8589420654912,
+          244.6240234375
+        ]
+      ]
+    },
+    {
+      "title": "Introduction :-",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          106.62353515625,
+          273.6687444345503
+        ],
+        [
+          190.34005037783376,
+          273.6687444345503
+        ],
+        [
+          190.34005037783376,
+          284.1656277827248
+        ],
+        [
+          106.62353515625,
+          284.1656277827248
+        ]
+      ]
+    },
+    {
+      "title": "1. Investment Decision :-",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          107.4951171875,
+          498.7041015625
+        ],
+        [
+          258.53274559193954,
+          498.7041015625
+        ],
+        [
+          258.53274559193954,
+          509.0988423864648
+        ],
+        [
+          107.4951171875,
+          509.0988423864648
+        ]
+      ]
+    },
+    {
+      "title": "2. Financing Decison:",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          106.3330078125,
+          611.8183437221727
+        ],
+        [
+          248.79093198992445,
+          611.8183437221727
+        ],
+        [
+          248.79093198992445,
+          623.0650044523597
+        ],
+        [
+          106.3330078125,
+          623.0650044523597
+        ]
+      ]
+    },
+    {
+      "title": "3. Dividend Decision :-",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          107.4951171875,
+          209.93766696349064
+        ],
+        [
+          249.54030226700252,
+          209.93766696349064
+        ],
+        [
+          249.54030226700252,
+          220.43455031166516
+        ],
+        [
+          107.4951171875,
+          220.43455031166516
+        ]
+      ]
+    },
+    {
+      "title": "Financial Planning:-",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          128.994140625,
+          308.349609375
+        ],
+        [
+          249.54030226700252,
+          308.349609375
+        ],
+        [
+          249.54030226700252,
+          320.1549421193232
+        ],
+        [
+          128.994140625,
+          320.1549421193232
+        ]
+      ]
+    },
+    {
+      "title": "Importance of Financial Planning",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          129.5751953125,
+          392.8833481745325
+        ],
+        [
+          322.22921914357687,
+          392.8833481745325
+        ],
+        [
+          322.22921914357687,
+          405.376953125
+        ],
+        [
+          129.5751953125,
+          405.376953125
+        ]
+      ]
+    },
+    {
+      "title": "Factors affecting Investment Decisions / Capital Budgeting decisions",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          105.751953125,
+          456.6144256455921
+        ],
+        [
+          487.8400503778338,
+          456.6144256455921
+        ],
+        [
+          487.8400503778338,
+          468.2802734375
+        ],
+        [
+          105.751953125,
+          468.2802734375
+        ]
+      ]
+    },
+    {
+      "title": "Factors Affecting Financing Decision",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          106.41057934508817,
+          621.5654496883348
+        ],
+        [
+          317.7329974811083,
+          621.5654496883348
+        ],
+        [
+          317.7329974811083,
+          632.8121104185218
+        ],
+        [
+          106.41057934508817,
+          632.8121104185218
+        ]
+      ]
+    },
+    {
+      "title": "Factors affecting Dividend Decision:",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          106.41057934508817,
+          383.8860195903829
+        ],
+        [
+          319.23173803526447,
+          383.8860195903829
+        ],
+        [
+          319.23173803526447,
+          395.509765625
+        ],
+        [
+          106.41057934508817,
+          395.509765625
+        ]
+      ]
+    },
+    {
+      "title": "Capital Structure",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          106.41057934508817,
+          144.70703472840606
+        ],
+        [
+          204.57808564231738,
+          144.70703472840606
+        ],
+        [
+          204.57808564231738,
+          156.23046875
+        ],
+        [
+          106.41057934508817,
+          156.23046875
+        ]
+      ]
+    },
+    {
+      "title": "Factors affecting Capital Structure.",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          106.41057934508817,
+          267.236328125
+        ],
+        [
+          304.2443324937028,
+          267.236328125
+        ],
+        [
+          304.2443324937028,
+          278.91718610863757
+        ],
+        [
+          106.41057934508817,
+          278.91718610863757
+        ]
+      ]
+    },
+    {
+      "title": "Fixed Capital and Factors affecting Fixed Capital",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          106.41057934508817,
+          612.5681211041851
+        ],
+        [
+          387.4244332493703,
+          612.5681211041851
+        ],
+        [
+          387.4244332493703,
+          623.8147818343722
+        ],
+        [
+          106.41057934508817,
+          623.8147818343722
+        ]
+      ]
+    },
+    {
+      "title": "Working Capital and Factors affecting working capital",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          104.58984375,
+          431.1219946571683
+        ],
+        [
+          418.14861460957184,
+          431.1219946571683
+        ],
+        [
+          418.14861460957184,
+          442.7900390625
+        ],
+        [
+          104.58984375,
+          442.7900390625
+        ]
+      ]
+    },
+    {
+      "title": "Trading on Equity:",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          106.3330078125,
+          356.041015625
+        ],
+        [
+          221.81360201511336,
+          356.041015625
+        ],
+        [
+          221.81360201511336,
+          368.1406945681211
+        ],
+        [
+          106.3330078125,
+          368.1406945681211
+        ]
+      ]
+    },
+    {
+      "title": "One Mark Questions",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          106.41057934508817,
+          455.1148708815672
+        ],
+        [
+          228.55793450881612,
+          455.1148708815672
+        ],
+        [
+          228.55793450881612,
+          466.36153161175423
+        ],
+        [
+          106.41057934508817,
+          466.36153161175423
+        ]
+      ]
+    },
+    {
+      "title": "Three / Four Marks Questions",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          106.41057934508817,
+          617.06678539626
+        ],
+        [
+          282.5125944584383,
+          617.06678539626
+        ],
+        [
+          282.5125944584383,
+          627.5636687444345
+        ],
+        [
+          106.41057934508817,
+          627.5636687444345
+        ]
+      ]
+    },
+    {
+      "title": "Five / Six Marks Questions",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          106.41057934508817,
+          188.1941228851291
+        ],
+        [
+          266.02644836272043,
+          188.1941228851291
+        ],
+        [
+          266.02644836272043,
+          200.1905609973286
+        ],
+        [
+          106.41057934508817,
+          200.1905609973286
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          41
+        ],
+        [
+          "Span",
+          11
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "SectionHeader",
+          5
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          64
+        ],
+        [
+          "Span",
+          30
+        ],
+        [
+          "ListItem",
+          7
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "ListGroup",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          60
+        ],
+        [
+          "Span",
+          29
+        ],
+        [
+          "ListItem",
+          11
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          58
+        ],
+        [
+          "Span",
+          30
+        ],
+        [
+          "ListItem",
+          7
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          55
+        ],
+        [
+          "Span",
+          27
+        ],
+        [
+          "ListItem",
+          8
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Text",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          57
+        ],
+        [
+          "Span",
+          25
+        ],
+        [
+          "ListItem",
+          13
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "Text",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          38
+        ],
+        [
+          "Span",
+          14
+        ],
+        [
+          "ListItem",
+          13
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/12th_commerce__business_studies__09_financial_management__9_financial_management"
+}

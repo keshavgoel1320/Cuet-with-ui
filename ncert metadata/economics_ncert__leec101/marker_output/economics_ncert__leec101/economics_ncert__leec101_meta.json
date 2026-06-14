@@ -1,0 +1,530 @@
+{
+  "table_of_contents": [
+    {
+      "title": "IntroductionIntroduction Introduction",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          251.56082153320312,
+          152.2169189453125
+        ],
+        [
+          388.177734375,
+          152.2169189453125
+        ],
+        [
+          388.177734375,
+          183.116943359375
+        ],
+        [
+          251.56082153320312,
+          183.116943359375
+        ]
+      ]
+    },
+    {
+      "title": "Chapter 1",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          434.197265625,
+          79.9044189453125
+        ],
+        [
+          542.0508422851562,
+          79.9044189453125
+        ],
+        [
+          542.0508422851562,
+          119.91839599609375
+        ],
+        [
+          434.197265625,
+          119.91839599609375
+        ]
+      ]
+    },
+    {
+      "title": "Economic Agents",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          204.697265625,
+          366.80419921875
+        ],
+        [
+          303.1202087402344,
+          366.80419921875
+        ],
+        [
+          303.1202087402344,
+          379.1663513183594
+        ],
+        [
+          204.697265625,
+          379.1663513183594
+        ]
+      ]
+    },
+    {
+      "title": "Adam Smith",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          329.90625,
+          93.8056640625
+        ],
+        [
+          408.2427978515625,
+          93.8056640625
+        ],
+        [
+          408.2427978515625,
+          105.69134521484375
+        ],
+        [
+          329.90625,
+          105.69134521484375
+        ]
+      ]
+    },
+    {
+      "title": "1.1 EMERGENCE OF MACROECONOMICS",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          60.0,
+          82.5810546875
+        ],
+        [
+          261.8435974121094,
+          82.5810546875
+        ],
+        [
+          261.8435974121094,
+          95.6234130859375
+        ],
+        [
+          60.0,
+          95.6234130859375
+        ]
+      ]
+    },
+    {
+      "title": "John Maynard Keynes",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          269.244140625,
+          209.2587890625
+        ],
+        [
+          406.0892333984375,
+          209.2587890625
+        ],
+        [
+          406.0892333984375,
+          221.8524169921875
+        ],
+        [
+          269.244140625,
+          221.8524169921875
+        ]
+      ]
+    },
+    {
+      "title": "1.2 CONTEXT OF THE PRESENT BOOK OF MACROECONOMICS",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          155.390625,
+          368.40771484375
+        ],
+        [
+          462.00360107421875,
+          368.40771484375
+        ],
+        [
+          462.00360107421875,
+          380.744384765625
+        ],
+        [
+          155.390625,
+          380.744384765625
+        ]
+      ]
+    },
+    {
+      "title": "Key Concepts ey Conceptsey",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          115.646484375,
+          405.2956848144531
+        ],
+        [
+          134.173828125,
+          405.2956848144531
+        ],
+        [
+          134.173828125,
+          475.377685546875
+        ],
+        [
+          115.646484375,
+          475.377685546875
+        ]
+      ]
+    },
+    {
+      "title": "Suggested Readings",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          299.42578125,
+          668.4543151855469
+        ],
+        [
+          405.60870361328125,
+          668.4543151855469
+        ],
+        [
+          405.60870361328125,
+          677.9543151855469
+        ],
+        [
+          299.42578125,
+          677.9543151855469
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          87
+        ],
+        [
+          "Line",
+          43
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          106
+        ],
+        [
+          "Line",
+          54
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          106
+        ],
+        [
+          "Line",
+          51
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          96
+        ],
+        [
+          "Line",
+          48
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          111
+        ],
+        [
+          "Line",
+          49
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          89
+        ],
+        [
+          "Line",
+          31
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          114
+        ],
+        [
+          "Line",
+          54
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          165
+        ],
+        [
+          "Line",
+          55
+        ],
+        [
+          "ListItem",
+          9
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/economics_ncert__leec101"
+}

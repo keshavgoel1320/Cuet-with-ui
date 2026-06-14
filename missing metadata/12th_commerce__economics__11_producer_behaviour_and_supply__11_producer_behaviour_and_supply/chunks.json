@@ -1,0 +1,374 @@
+[
+  {
+    "chunk_id": "994a7f9e-07d1-4cb4-8779-dc121b38107e",
+    "text": "**Production:** Combining inputs in order to get the output is production. **Production Function:** It is the functional relationship between inputs and output in a given state of technology. Q= f(L,K) Q is the output, L: Labor, K: Capital **Fixed Factor:** The factor whose quantity remains fixed with the level of output. **Variable Factor:** Those inputs which change with the level of output. Here units of capital used remain the same for all levels of output. Hence it is the fixed factor. Amount of labor increases as output increases. Hence it is a variable factor.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": null,
+    "section": "**UNIT 3: PRODUCER BEHAVIOUR AND SUPPLY**",
+    "subsection": null,
+    "associated_elements": [
+      "table_926fa670"
+    ],
+    "enriched_text": "This chunk covers the concept of production, production function, and the distinction between fixed and variable factors in the context of labor and capital What is the definition of production in economics? What is the production function and how is it represented? What is the difference between a fixed factor and a variable factor in production?"
+  },
+  {
+    "chunk_id": "fd402836-80c6-4407-b842-f83b650c0645",
+    "text": "- 1. Production function is a long period production function if all the inputs are varied. - 2. Production function is a short period production function if few variable factors are combined with few fixed factors.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": null,
+    "section": "**PRODUCTION FUNCTION AND TIME PERIOD**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk covers the definitions of long period and short period production functions What is a long period production function? What is a short period production function? How do long and short period production functions differ?"
+  },
+  {
+    "chunk_id": "2cae5ce6-3672-4289-b96c-fd3e0dec70a3",
+    "text": "- 1. Very short period or market period - 2. Short period / short run - 3. Long period / long run **Market period** : is that period where supply / output cannot be altered or changed. **Short period /run** : is that period where supply / output can be altered / changed by changing only variable factors of production. In other words fixed factors of production remain fixed. **Long period** : is that period where all factors of production are changed to bring about changes in output / supply. No factor is fixed.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": null,
+    "section": "**Time period, can be classified as**:",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk covers the definitions of market period, short period, and long period in the context of production and supply What is the market period in economics? How does the short period differ from the long period in terms of production factors? What characterizes the long period in terms of factors of production?"
+  },
+  {
+    "chunk_id": "52a515bb-070c-45ef-8a99-9d52ca1371f9",
+    "text": "Concept of product :- Refers to volume of goods produced by a firm or an industry during a specific period of time. Total Product- Total quantity of goods produced by a firm / industry during a given period of time with given number of inputs. Average product = output per unit of variable input. APP = TPP / units of variable factor Average product is also known as average physical product. Marginal product (MP): refers to addition to the total product, when one more unit of variable factor is employed. MPn = Marginal product of nth unit of variable factor TPn = Total product of n units of variable factor TPn-1= Total product of (n-1) unit of variable factor. n=no. of units of variable factor MP = ∆TP / ∆n We derive TP by summing up MP TP = ∑MP",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Difference between short run & long run :**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "table_824470d7",
+      "formula_9c65bdea"
+    ],
+    "enriched_text": "This chunk covers the concept of product in economics, including total product, average product, and marginal product What is the definition of total product in economics? How is average product calculated? What is the formula for calculating marginal product?"
+  },
+  {
+    "chunk_id": "778be8a4-e578-4c82-bc8e-47cb0c775167",
+    "text": "**Statement of law of variable proportion**: In short period, when only one variable factor is increased, keeping other factors constant, the total product (TP) initially increases at an increasing rate, then increases at a decreasing rate and finally TP decreases. **MPP initially increase then falls but remains positive then 3rd phase becomes negative.**",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Concepts of product:**",
+    "section": "**LAW OF VARIABLE PROPORTION OR RETURNS TO A VARIABLE FACTOR**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "The law of variable proportions describes how total product changes when one variable factor is increased while keeping other factors constant in the short period What happens to the total product when one variable factor is increased in the short period? How does the marginal product of a variable factor change as its quantity is increased? What are the three phases of total product change according to the law of variable proportions?"
+  },
+  {
+    "chunk_id": "702b3d7c-e283-4448-bde5-4ad8edac80f1",
+    "text": "- TPP increases at decreasing rate - MPP decreases / falls - This phase ends when MPP is zero & TPP is maximum",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Concepts of product:**",
+    "section": "Phase II / Stage II / Diminishing returns to a factor",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk covers the relationship between Total Physical Product and Marginal Physical Product in the context of production phases What happens to TPP as production increases How does MPP change as production increases When does the production phase end"
+  },
+  {
+    "chunk_id": "9da4fd3a-5cce-4c23-a4dc-90a0eb740524",
+    "text": "- Better utilization of fixed factor - Increase in efficiency of variable factor. - Optimum combination of factors",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Concepts of product:**",
+    "section": "Reasons for increasing returns to a factor",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk covers the concepts of better utilization of fixed factors, increase in efficiency of variable factors, and optimum combination of factors What is meant by better utilization of fixed factors? How can the efficiency of variable factors be increased? What is the importance of optimum combination of factors?"
+  },
+  {
+    "chunk_id": "a5a39d3a-f1b2-495b-8f60-05f9cf5391ed",
+    "text": "- Limitation of fixed factors - Poor coordination between variable and fixed factor - Decrease in efficiency of variable factors.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "Reasons for diminishing returns to a factor",
+    "section": "Reasons for negative returns to a factor",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk covers the limitations of fixed factors in production, including poor coordination with variable factors and decreased efficiency What are the limitations of fixed factors in production? How do fixed factors affect the efficiency of variable factors? What happens when there is poor coordination between variable and fixed factors?"
+  },
+  {
+    "chunk_id": "a5d06146-14a1-4a80-9704-8692425ee659",
+    "text": "- As long as MPP increases, TPP increases at an increasing rate. - When MPP decreases, TPP increases diminishing rate. - When MPP is Zero, TPP is maximum. - When MPP is negative, TPP starts decreasing.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "Reasons for diminishing returns to a factor",
+    "section": "Relation between MPP and TPP",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "The relationship between Marginal Physical Product and Total Physical Product is described What happens to TPP when MPP increases? What is the relationship between MPP and TPP when MPP is negative? At what point is TPP maximum?"
+  },
+  {
+    "chunk_id": "2e930b88-f1fe-41ad-a50a-d3c24e1fa95f",
+    "text": "**.** 6 Marks 5. **What are the reasons for** 6 Marks - **a) Increasing returns to a factor** - **b) Diminishing returns to a factor** - **c) Negative returns to a factor**",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "4. **Explain the law of variable proportions with the help of a schedule and a diagram**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk covers the reasons for increasing, diminishing, and negative returns to a factor in economics What are the reasons for increasing returns to a factor What are the reasons for diminishing returns to a factor What are the reasons for negative returns to a factor"
+  },
+  {
+    "chunk_id": "c3050602-4d88-40b9-bb8a-6413bb0a90c4",
+    "text": "Giving reasons, state whether the following statements are true or false : **1. When there are diminishing returns to a factor, total product always decreases.** Ans :- False. When there is diminishing returns to a factor, TPP increases at a decreasing rate. **2. TPP increases only when MPP increases.** Ans :- False. TPP also increases when MPP decreases but remains positive. **3. Increase in TPP always indicates that there are increasing returns to a factor.** Ans :- False. TPP increases even when there are diminishing returns to a factor. **4. When there are diminishing returns to a factor marginal and total products always fall.** Ans: - False. Only MPP falls, not TPP. In case of diminishing returns to a factor, TPP increase at diminishing rate.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "4. **Explain the law of variable proportions with the help of a schedule and a diagram**",
+    "section": "**HOTS**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk covers the concept of diminishing returns to a factor and its effect on total product and marginal product What happens to total product when there are diminishing returns to a factor? Does TPP increase only when MPP increases? Does an increase in TPP always indicate increasing returns to a factor?"
+  },
+  {
+    "chunk_id": "1809c778-bc42-4d5c-9c9d-0abb006b43cd",
+    "text": "**Cost of production :** Expenditure incurred on various inputs to produce goods and services. **Cost function :** Functional relationship between cost and output. C=f(q) Where f=functional relationship c= cost of production q=quantity of product **Money cost** : Money expenses incurred by a firm for producing a commodity or service. **Explicit cost** : Actual payment made on hired factors of production. For example wages paid to the hired labourers, rent paid for hired accommodation, cost of raw material etc. **Implicit cost** : Cost incurred on the self - owned factors of production. For example, interest on owners capital, rent of own building, salary for the services of entrepreneur etc. **Opportunity cost** : is the cost of next best alternative foregone / sacrificed. **Fixed cost** : are the cost which are incurred on the fixed factors of production. These costs remain fixed whatever may be the scale of output. These costs are present even when the output is zero. These costs are present in short run but disappear in the long run. *Numerical example of fixed cost* TFC = Total Fixed Cost",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**COST**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "table_6d4cacdc"
+    ],
+    "enriched_text": "This chunk covers the various types of costs incurred by a firm in producing goods and services, including cost of production, cost function, money cost, explicit cost, implicit cost, opportunity cost, and fixed cost. What is the difference between explicit and implicit costs? What is an opportunity cost and how is it related to production decisions? What are fixed costs and how do they differ from other types of costs?"
+  },
+  {
+    "chunk_id": "05db396a-90cc-428c-af3f-5522026ae2ec",
+    "text": "TFC is also called as \"overhead cost\", \"supplementary cost\", and \"unavoidable cost\". variation in the output. These costs are incurred on the variable factors of production. **Total Variable Cost** : TVC or variable cost – are those costs which vary directly with the These costs are also called \"prime costs\", \"Direct cost\" or \"avoidable cost\". These costs are zero when output is zero. Numerical example,",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**COST**",
+    "section": "Diagrammatic presentation of TFC",
+    "subsection": null,
+    "associated_elements": [
+      "figure_d24284ef",
+      "table_10282719"
+    ],
+    "enriched_text": "This chunk covers the concept of Total Fixed Cost and Total Variable Cost in economics What is the other name for Total Fixed Cost? What are the characteristics of Total Variable Cost? How does Total Variable Cost change with output?"
+  },
+  {
+    "chunk_id": "8dc9c420-e5b4-454c-9b15-5c8389c74927",
+    "text": "**Total cost** : is the total expenditure incurred on the factors and non-factor inputs in the production of goods and services. It is obtained by summing TFC and TVC at various levels of output.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**COST**",
+    "section": "**Difference between TVC & TFC**",
+    "subsection": null,
+    "associated_elements": [
+      "table_c4dc008f"
+    ],
+    "enriched_text": "This chunk covers the concept of total cost in production, which is the sum of total fixed cost and total variable cost What is the total cost in production? How is total cost calculated? What are the components of total cost?"
+  },
+  {
+    "chunk_id": "7ca6fce9-8dc7-4210-9477-eb869dfcd49d",
+    "text": "- 1. TFC is horizontal to x axis. - 2. TC and TVC are S shaped (they rise initially at a decreasing rate, then at a constant rate & finally at an increasing rate) due to law of variable proportions. - 3. At zero level of output TC is equal to TFC. - 4. TC and TVC curves parallel to each other. - TC=TFC + TVC - TFC=TC-TVC - TVC=TC-TFC **Average cost** : are the \"cost per unit\" of output produced. **Average fixed cost** is the per unit fixed cost of production. AFC declines with every increase in output. It's a rectangular hyperbola. It goes very close to x axis but never touches the x axis as TFC can never be zero. **Average variable cost** is the cost per unit of the variable cost of production. AVC = TVC / output. AVC falls with every increase in output initially. Once the optimum level of output is reached AVC starts rising. Average total cost (ATC) or Average cost (AC) : refers to the per unit total cost of production. ATC = TC / Output AC = AFC + AVC",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**COST**",
+    "section": "**Relation between TC, TFC and TVC**",
+    "subsection": null,
+    "associated_elements": [
+      "figure_60a45598"
+    ],
+    "enriched_text": "This chunk covers the concepts of total cost, total fixed cost, total variable cost, average cost, average fixed cost, and average variable cost in the context of production and the law of variable proportions What is the relationship between TC and TVC curves? How does the average fixed cost change with an increase in output? What is the formula for calculating the average total cost or average cost of production?"
+  },
+  {
+    "chunk_id": "c6a933b6-0cbc-434d-8069-ccfa7311e675",
+    "text": "*I phase :* When both AFC and AVC fall , AC also fall *II phase :* When AFC continue to fall , AVC remaining constant AC falls till it reaches minimum. *III phase* : AC rises when rise in AVC is more than fall in AVC.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Phases of AC**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "The behavior of Average Cost (AC) in relation to Average Fixed Cost (AFC) and Average Variable Cost (AVC) in three phases What happens to AC when both AFC and AVC fall? How does AC change when AFC continues to fall and AVC remains constant? What happens to AC when the rise in AVC is more than the fall in AFC?"
+  },
+  {
+    "chunk_id": "e45ac2c3-6fe4-43dd-9865-15ed839cdde7",
+    "text": "- 1. AC curve always lie above AVC (because AC includes AVC & AFC at all levels of output). - 2. AVC reaches its minimum point at an output level lower than that of AC because when AVC is at its minimum AC is still falling because of fall in AFC. - 3. As output increases, the gap between AC and AVC curves decreases but they never intersect. **Marginal cost:** refers to the addition made to total cost when an additional unit of output is produced. MCn= TCn-TCn-1 MC = ∆TC / ∆Q Note : MC is not affected by TFC.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Phases of AC**",
+    "section": "**Important observations of AC , AVC & AFC**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk covers the relationship between average cost and marginal cost curves in economics What is the relationship between AC and AVC curves? How does the output level affect the minimum point of AVC and AC? What is the formula for calculating marginal cost?"
+  },
+  {
+    "chunk_id": "97efc2bb-3940-430b-a614-430f7f52fadb",
+    "text": "- Both AC & MC are derived from TC - Both AC & MC are \"U\" shaped (Law of variable proportion) - When AC is falling MC also falls & lies below AC curve. - When AC is rising MC also rises & lies above AC - MC cuts AC at its minimum where MC = AC",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Phases of AC**",
+    "section": "**Relationship between AC and MC**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk covers the relationship between average cost and marginal cost in the context of the law of variable proportions What is the relationship between average cost and marginal cost when average cost is falling? What is the relationship between average cost and marginal cost when average cost is rising? At what point do marginal cost and average cost intersect?"
+  },
+  {
+    "chunk_id": "24751e95-6862-4967-9e6f-658701414cac",
+    "text": "- 1. TFC = TC TVC or TFC=AFC x output or TFC = TC at 0 output. - 2. TVC = TC TFC or TVC = AVC x output or TVC =∑MC - 3. TC = TVC + TFC or TC = AC x output or TC = ∑ MC + TFC - 4. MCn=TCn TCn-1 or MCn= TVCn TVCn-1 - 5. AFC = TFC / Output or AFC = AC-AVC or ATC AVC - 6. AVC = TVC / Output or AVC = AC-AFC - 7. AC = TC / Output or AC=AVC + AFC",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Phases of AC**",
+    "section": "**Important formulae at a glance**",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk covers various formulas related to costs in economics, including total fixed cost, total variable cost, total cost, marginal cost, average fixed cost, average variable cost, and average cost. What is the formula for total fixed cost? How is total variable cost calculated? What is the relationship between average cost and average fixed cost and average variable cost?"
+  },
+  {
+    "chunk_id": "7e09b773-562e-4310-b451-7a530cd2d02e",
+    "text": "- 1. What is cost of production? - 2. Define cost function. - 3. What are money costs? - 4. Distinguish between explicit and implicit costs. - 5. How do you define an opportunity cost? - 6. What difference you find between fixed and variable costs? - 7. Why the fixed cost curve is a horizontal straight line to the X axis? - 8. Why variable costs are variable? - 9. What is average cost? How do you derive it? - 10. Explain AVC, AFC & ATC and explain the relationship between these costs. - 11. Explain the relationship TC, TFC & TVC. - 12. With a diagram describe the various phases of AC. - 13. Bring out the relationship between AC & MC **1. Why AFC curve never touches 'x' axis though it lies very close to x axis?** Ans :- Because TFC can never be zero. **2. Why AVC and AFC always lie below AC?** Ans:- AC is the summation of AVC & AFC so AC always lies above AVC & AFC. **3. Why TVC curve start from origin?** Ans:- TVC is zero at zero level of output. **4. When TVC is zero at zero level of output, what happens to TFC or Why TFC is not zero at zero level of output?** Ans:- Fixed cost are to be incurred even at zero level of output.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Short answers and Long Answer questions**:",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk covers the concepts of cost of production, cost function, and various types of costs such as explicit, implicit, fixed, and variable costs, as well as the relationships between them What is the difference between fixed and variable costs? How do you define an opportunity cost? What is the relationship between AC and MC?"
+  },
+  {
+    "chunk_id": "82d5a945-25c9-4fbe-9da0-087e6759a442",
+    "text": "**Revenue**:- Money received by a firm from the sale of a given output in the market. **Total Revenue**: Total sale receipts or receipts from the sale of given output. TR = Quantity sold **×** Price (or) output sold **×** price **Average Revenue**: Revenue or Receipt received per unit of output sold. - o AR = TR / Output sold - o AR and price are the same. - o TR = Quantity sold **×** price or output sold **×** price - o AR = (output / quantity **×** price) / Output/ quantity - o AR= price AR and demand curve are the same. Shows the various quantities demanded at various prices. **Marginal Revenue**: Additional revenue earned by the seller by selling an additional unit of output. - MRn = TR n TR n-1 - MR n = ∆ TR n/ ∆ Q - TR = ∑ MR **Relationship between AR and MR** (when price remains constant or perfect competition) Under perfect competition, the sellers are price takers. Single price prevails in the market. Since all the goods are homogeneous and are sold at the same price AR = MR. As a result AR and MR curve will be horizontal straight line parallel to OX axis. (When price is constant or perfect competition) **Relation between TR and MR** (When price remains constant or in perfect competition) When there exists single price, the seller can sell any quantity at that price, the total revenue increases at a constant rate (MR is horizontal to X axis) **Relationships between AR and MR under monopoly and monopolistic competition** (Price changes or under imperfect competition) - AR and MR curves will be downward sloping in both the market forms. - AR lies above MR. - AR can never be negative. - AR curve is less elastic in monopoly market form because of no substitutes. - AR curve is more elastic in monopolistic market because of the presence of substitutes.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**HOTS**",
+    "section": "**Revenue**",
+    "subsection": null,
+    "associated_elements": [
+      "figure_a83e521d",
+      "figure_c5221c15"
+    ],
+    "enriched_text": "This chunk covers the concepts of revenue, total revenue, average revenue, marginal revenue, and their relationships under perfect competition and imperfect competition What is the difference between total revenue and average revenue? How do average revenue and marginal revenue curves behave under perfect competition? What is the relationship between average revenue and marginal revenue under monopoly and monopolistic competition?"
+  },
+  {
+    "chunk_id": "2feb22e7-d37f-4cbc-b36f-1e62e52c7a7e",
+    "text": "- Under imperfect market AR will be downward sloping which shows that more units can be sold only at a less price. - MR falls with every fall in AR / price and lies below AR curve. - TR increases as long as MR is positive. - TR falls when MR is negative. - TR will be maximum when MR is zero. **Break-even point**: It is that point where TR = TC or AR=AC. Firm will be earning normal profit. **Shut down point :** A situation when a firm is able to cover only variable costs or TR = TVC Output <sup>O</sup>",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Relationship between TR and MR**. (When price falls with the increase in sale of output)",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [
+      "figure_2b038c45",
+      "figure_4645a79f",
+      "figure_bef56d10"
+    ],
+    "enriched_text": "This chunk covers the concepts of imperfect market, average revenue, marginal revenue, total revenue, break-even point, and shut down point in relation to a firm's profitability What happens to the average revenue when the market is imperfect? How does the total revenue change when the marginal revenue is positive or negative? At what point does a firm earn normal profit and what is the condition for a firm to shut down?"
+  },
+  {
+    "chunk_id": "4a434f76-7e56-4f5d-a87e-248abe038d5d",
+    "text": "- TR = price or AR **×** Output sold or TR = ∑ MR - AR (price) = TR ÷ units sold - MR n = MR n MR n-1",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**Relationship between TR and MR**. (When price falls with the increase in sale of output)",
+    "section": "**Formulae at a glance**:",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk covers the concept of total revenue and its relationship with average revenue and marginal revenue What is the formula for calculating total revenue? How is average revenue related to total revenue and output sold? What is the relationship between marginal revenue and average revenue?"
+  },
+  {
+    "chunk_id": "a13b275b-8b8d-4bf4-adbb-be37fdbeb92c",
+    "text": "Ans:- Price line is the same as AR line and is horizontal to X-axis in perfect competition. Ans:- Yes, when MR is zero. - **5. What do you mean by revenue?** - **6. Explain the concept of revenue ( TR, AR and MR)** - **7. Define AR** - **8. Prove that AR = price** - **9. Prove that AR is nothing but demand curve.** - **10. Explain the relationships between AR and MR when price is constant and when price falls.** - **11. Explain the relationships between TR and MR when price is constant.** - **12. What is break- even point? Explain with a diagram.** - **13. When the situation of 'shut down' point arises for a firm?** - **14. What happens to TR when a) MR is increasing, b) decreasing but remains positive and c) MR is negative?** Ans:- a) TR increases at an increasing rate. - b) TR increases at a diminishing rate. - c) TR decreases. Ans:- Monopolistic competition market has close substitutes. Monopoly market does not have close substitutes. #### **16. Why TR is 45 <sup>0</sup> angle in perfect competition market?** Ans:- In perfect competition market the goods are sold at the same price so AR= MR and the TR increases at a constant rate.",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**3. What is price line?**",
+    "section": null,
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk covers the concepts of revenue, average revenue, marginal revenue, and their relationships in different market structures, including perfect competition and monopolistic competition What is the relationship between average revenue and marginal revenue in perfect competition? How does total revenue change when marginal revenue is increasing, decreasing, or negative? What is the difference between monopolistic competition and monopoly markets in terms of close substitutes?"
+  },
+  {
+    "chunk_id": "ea385345-4233-4bd3-9a41-15b67e2e515b",
+    "text": "- 1. Individual supply refers to quantity of a commodity that an individual firm is willing and able to offer for sale at each possible price during a given period of time. - 2. Market supply: It refers to quantity of a commodity that all the firms are willing and able to offer for sale at each possible price during a given period of time. - 3. The supply curve of a firm shows the quantity of commodity (Plotted on the X-axis) that the firm chooses to produce corresponding to two different prices in the market (plotted on the Y-axis) - 4. Supply Schedule refers to a table which shows various quantity of a commodity that a producer is willing to sell at different prices during a given period of time. - 5. Determinants of supply are a) state of technology b) input prices c) Government taxation policy. - 6. Law of supply: It states direct relationship between price and quantity supplied keeping other factors constant. - 7. Movement along the supply curve: It occurs when quantity supplied changes due to change in its price, keeping other factors constant. - 8. Shift in supply curve: It occurs when supply changes due to factors other than price. - 9. Reasons for shift in supply curves: Change in price of other goods, change in price of factors of production, change in state of technology, change in taxation policy. - 10. Expansion in supply: It occurs when quantity supplied rises due to increase in price keeping other factors constant. - 11. Contraction of supply: It means fall in the quantity supplied due to fall in price keeping other factors constant. - 12. Increase in supply refers to rise in the supply of a commodity due to favorable changes in other factors at the same price. - 13. Decrease in supply: It refers to fall in the supply of a commodity due to unfavorable change in other factors at the same price. - 14. Price elasticity of supply: The price elasticity of supply of a good measures the responsiveness of quantity supplied to changes in the price of a good. - 15. Price elasticity of supply = %change in qty supplied/ %change in price. - 16. Geometric method: Fig. 1 Fig. 2 Fig.3 Es at a point on the supply curve = Horizontal segment of the supply curve Quantity supplied **Fig.1**: BC/OC>1 **fig. 2**:",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**17. Can there be Break- even point with AR = AC**",
+    "section": "**CONCEPT OF SUPPLY**",
+    "subsection": null,
+    "associated_elements": [
+      "figure_7fc5fbe6",
+      "figure_39b3689e",
+      "figure_6dbfa7fd"
+    ],
+    "enriched_text": "This chunk covers the concepts of individual and market supply, supply curves, determinants of supply, law of supply, and price elasticity of supply What is the difference between individual supply and market supply? What are the determinants of supply? How is price elasticity of supply calculated?"
+  },
+  {
+    "chunk_id": "362a56c6-9d0b-439e-a18c-3184992bc57c",
+    "text": "in the price of a good. - 15. Price elasticity of supply = %change in qty supplied/ %change in price. - 16. Geometric method: Fig. 1 Fig. 2 Fig.3 Es at a point on the supply curve = Horizontal segment of the supply curve Quantity supplied **Fig.1**: BC/OC>1 **fig. 2**: BC/OC=1 **fig 3**. BC/OC<1",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**17. Can there be Break- even point with AR = AC**",
+    "section": "**CONCEPT OF SUPPLY**",
+    "subsection": null,
+    "associated_elements": [
+      "figure_7fc5fbe6",
+      "figure_39b3689e",
+      "figure_6dbfa7fd"
+    ],
+    "enriched_text": "This chunk covers the concept of price elasticity of supply and its calculation using the geometric method What is the formula for calculating price elasticity of supply? How is price elasticity of supply measured using the geometric method? What do the different values of BC/OC represent in the geometric method of measuring price elasticity of supply?"
+  },
+  {
+    "chunk_id": "2d11298c-4647-4618-b5cf-2c892f52ff0e",
+    "text": "- 1. Define the law of supply. - 2. Define market supply. - 3. What do you understand by supply curve of a firm? - 4. What do you mean by elasticity of supply? - 5. Define supply schedule. - 6. Define revenue of a firm? OR give meaning of revenue? - 7. Define Marginal Revenue? - 8. What is Average revenue? - 9. When will the marginal revenue become negative? - 10. What happens to total revenue when Marginal revenue is zero? - 11. In which market the Average revenue is equal to marginal Revenue?",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**17. Can there be Break- even point with AR = AC**",
+    "section": "*One Mark Questions (1M)*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk covers various concepts related to supply and revenue in economics, including definitions and relationships between different economic terms What is the law of supply? What is market supply? What is the supply curve of a firm?"
+  },
+  {
+    "chunk_id": "6c144f3f-cdbb-40a5-b9f4-8d6ee28198d7",
+    "text": "- 1. Give reasons for the rightward shift in supply curve? - 2. Give reasons for the leftward shift in supply curve? - 3. If the price of the commodity falls by 10 % and consequently the quantity supply decreases by 20 % what will be elasticity of supply?",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**17. Can there be Break- even point with AR = AC**",
+    "section": "*Three Marks Questions (3M)*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk covers the concept of supply curve shifts and elasticity of supply What are the reasons for a rightward shift in the supply curve? What are the reasons for a leftward shift in the supply curve? How is the elasticity of supply calculated when the price of a commodity falls and the quantity supply decreases?"
+  },
+  {
+    "chunk_id": "585c56bf-123f-45cd-80e2-2c34d440f782",
+    "text": "- 1. Briefly explain the geometric method of measuring price elasticity of supply? - 2. Distinguish between change in supply and change in quantity supplied? - 3. Explain the movement along the supply curve?",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**17. Can there be Break- even point with AR = AC**",
+    "section": "*Four Marks Questions (4 M)*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk covers the concepts of measuring price elasticity of supply, distinguishing between change in supply and change in quantity supplied, and explaining movement along the supply curve What is the geometric method of measuring price elasticity of supply What is the difference between change in supply and change in quantity supplied What is meant by movement along the supply curve"
+  },
+  {
+    "chunk_id": "f0a6d419-5765-4359-9fbf-98b803793c96",
+    "text": "- 1) What changes will take place in marginal Revenue when: - a) TR increase at an increasing rate? - b) TR increases at a diminishing rate? - 2) Complete the following table:",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**17. Can there be Break- even point with AR = AC**",
+    "section": "*Three OR Four Marks Questions (3M/4M)*",
+    "subsection": null,
+    "associated_elements": [
+      "table_286a0600"
+    ],
+    "enriched_text": "This chunk covers the relationship between total revenue and marginal revenue What happens to marginal revenue when total revenue increases at an increasing rate? What happens to marginal revenue when total revenue increases at a diminishing rate? How do changes in total revenue affect marginal revenue?"
+  },
+  {
+    "chunk_id": "cce9a701-a1c0-4eaf-93d5-d357e92a8d0a",
+    "text": "- 1. Explain the determinants of supply? - 2. Explain the relationship between Total Revenue and marginal Revenue using a Schedule and diagram? \\*\\*\\*\\*\\*\\*\\*\\*\\*\\*",
+    "page_start": 1,
+    "page_end": 1,
+    "chapter": "**17. Can there be Break- even point with AR = AC**",
+    "section": "*Six Marks Questions (6 M)*",
+    "subsection": null,
+    "associated_elements": [],
+    "enriched_text": "This chunk covers the determinants of supply and the relationship between total revenue and marginal revenue What are the determinants of supply? How does total revenue relate to marginal revenue? How can the relationship between total revenue and marginal revenue be represented using a schedule and diagram?"
+  }
+]
