@@ -652,7 +652,8 @@ Format EACH question EXACTLY like this:
         {/* Chat header */}
         <div className={styles.chatHeader}>
           <div className={styles.chatHeaderTitle}>
-            <span>🤖</span>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/icons/book-buddy-logo.png" alt="Book Buddy" width={20} height={20} style={{ borderRadius: '4px' }} />
             <span>Ask AI</span>
             <span className={styles.chatHeaderBadge}>AI</span>
           </div>

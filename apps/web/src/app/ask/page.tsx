@@ -594,9 +594,6 @@ export default function AskPage() {
       {/* Header */}
       <div className={styles.chatHeader}>
         <div className={styles.headerLeft}>
-          <div className={styles.headerIconWrap}>
-            <span style={{ fontSize: '20px' }}>🤖</span>
-          </div>
           <div>
             <h1 className={styles.headerTitle}>Ask NCERT</h1>
             <p className={styles.headerSub}>AI-powered NCERT explanations</p>

@@ -149,7 +149,7 @@ def invoke_llm(
     prompt: str,
     *,
     model: str = "",
-    temperature: float = 0.1,
+    temperature: float = 0.5,
     max_tokens: int = 1024,
     max_retries: int = 3,
     system_prompt: str | None = None,
@@ -255,7 +255,7 @@ async def invoke_llm_stream(
     prompt: str,
     *,
     model: str = "",
-    temperature: float = 0.1,
+    temperature: float = 0.5,
     max_tokens: int = 2048,
     system_prompt: str | None = None,
 ):

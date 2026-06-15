@@ -7,6 +7,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import katex from 'katex';
 import 'katex/dist/katex.min.css';
 import styles from './chapter-detail.module.css';
+import askStyles from '@/app/ask/ask.module.css';
 
 import GlobalChatMessage from '@/app/ask/components/ChatMessage';
 import type { ChatMessageData } from '@/lib/chat-store';
@@ -220,7 +221,7 @@ export default function ChapterDetailPage() {
           className={`${styles.tab} ${activeTab === 'ask' ? styles.tabActive : ''}`}
           onClick={() => setActiveTab('ask')}
         >
-          🤖 Ask AI
+          📖 Ask AI
         </button>
       </div>
 
@@ -264,43 +265,47 @@ export default function ChapterDetailPage() {
             exit={{ opacity: 0, x: -10 }}
             transition={{ duration: 0.25 }}
           >
-            <div className={styles.chatArea}>
-              {messages.length === 0 && !askLoading && (
-                <div className={styles.chatWelcome}>
-                  <div className={styles.welcomeIconWrap}>
-                    <div className={styles.welcomeIconGlow} />
-                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className={styles.welcomeIconSvg}>
-                      <path d="M12 2L2 7l10 5 10-5-10-5z" />
-                      <path d="M2 17l10 5 10-5" />
-                      <path d="M2 12l10 5 10-5" />
-                    </svg>
+            <div className={askStyles.messagesContainer}>
+              <div className={askStyles.messagesInner}>
+                {messages.length === 0 && !askLoading && (
+                  <div className={styles.chatWelcome}>
+                    <div className={styles.welcomeIconWrap}>
+                      <div className={styles.welcomeIconGlow} />
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img src="/icons/book-buddy-logo.png" alt="Book Buddy" width={40} height={40} style={{ borderRadius: '8px' }} />
+                    </div>
+                    <h2 className={styles.welcomeTitle}>Ask about this chapter</h2>
+                    <p className={styles.welcomeSubtitle}>Ask any question about <strong>{chapterName}</strong> and get answers backed by NCERT textbook content.</p>
                   </div>
-                  <h2 className={styles.welcomeTitle}>Ask about this chapter</h2>
-                  <p className={styles.welcomeSubtitle}>Ask any question about <strong>{chapterName}</strong> and get answers backed by NCERT textbook content.</p>
-                </div>
-              )}
+                )}
 
-              {messages.map((msg, idx) => (
-                <GlobalChatMessage
-                  key={msg.id}
-                  message={msg}
-                  renderMarkdown={renderMarkdown}
-                  allMessages={messages}
-                  messageIndex={idx}
-                />
-              ))}
+                {messages.map((msg, idx) => (
+                  <GlobalChatMessage
+                    key={msg.id}
+                    message={msg}
+                    renderMarkdown={renderMarkdown}
+                    allMessages={messages}
+                    messageIndex={idx}
+                  />
+                ))}
 
-              {askLoading && (
-                <div className={`${styles.message} ${styles.messageAi}`}>
-                  <div className={styles.messageAvatar}>🤖</div>
-                  <div className={styles.messageBubble}>
-                    <div className={styles.typingDots}>
-                      <span /><span /><span />
+                {askLoading && (
+                  <div className={`${askStyles.messageRow} ${askStyles.messageRowAssistant}`}>
+                    <div className={askStyles.avatarAssistant}>
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img src="/icons/book-buddy-logo.png" alt="Book Buddy" width={24} height={24} style={{ borderRadius: '4px' }} />
+                    </div>
+                    <div className={askStyles.assistantBubble}>
+                      <div className={askStyles.typingDots}>
+                        <span className={askStyles.dot} />
+                        <span className={askStyles.dot} />
+                        <span className={askStyles.dot} />
+                      </div>
                     </div>
                   </div>
-                </div>
-              )}
-              <div ref={messagesEndRef} />
+                )}
+                <div ref={messagesEndRef} />
+              </div>
             </div>
 
             <div className={styles.inputBarWrap}>

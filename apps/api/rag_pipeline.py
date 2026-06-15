@@ -1110,6 +1110,24 @@ class RAGEngine:
                 if chunk.chunk_id and chunk.chunk_id in sources_content:
                     cited_chunk_ids.add(chunk.chunk_id)
 
+        # Fallback: strip plaintext "Sources: ..." at the end of the answer
+        plaintext_src_match = re.search(r'\n\s*(?:\*\*|__)?Sources?:?(?:\*\*|__)?(.*)', answer_text, re.IGNORECASE | re.DOTALL)
+        if plaintext_src_match:
+            sources_content = plaintext_src_match.group(1)
+            for chunk in best_candidate.chunks:
+                if chunk.chunk_id and chunk.chunk_id in sources_content:
+                    cited_chunk_ids.add(chunk.chunk_id)
+            answer_text = answer_text[:plaintext_src_match.start()].rstrip()
+
+        # Fallback: strip plaintext "Figures: None" or "Figures: ..." at end
+        plaintext_fig_fallback = re.search(r'\n\s*(?:\*\*|__)?Figures?:?(?:\*\*|__)?(.*)', answer_text, re.IGNORECASE | re.DOTALL)
+        if plaintext_fig_fallback:
+            fig_content = plaintext_fig_fallback.group(1).strip()
+            if fig_content.lower() != 'none':
+                plaintext_fig_ids = re.findall(r'figure_[a-f0-9]+', fig_content, re.IGNORECASE)
+                cited_figure_ids.update(plaintext_fig_ids)
+            answer_text = answer_text[:plaintext_fig_fallback.start()].rstrip()
+
         # Collect and deduplicate figures from cited chunks AND explicitly requested
         seen_figures: set[str] = set()
         for chunk in best_candidate.chunks:
@@ -2173,6 +2191,24 @@ class RAGEngine:
             for chunk in best_candidate.chunks:
                 if chunk.chunk_id and chunk.chunk_id in sources_content:
                     cited_chunk_ids.add(chunk.chunk_id)
+
+        # Fallback: strip plaintext "Sources: ..." at the end of the answer
+        plaintext_src_match = re.search(r'\n\s*(?:\*\*|__)?Sources?:?(?:\*\*|__)?(.*)', answer_text, re.IGNORECASE | re.DOTALL)
+        if plaintext_src_match:
+            sources_content = plaintext_src_match.group(1)
+            for chunk in best_candidate.chunks:
+                if chunk.chunk_id and chunk.chunk_id in sources_content:
+                    cited_chunk_ids.add(chunk.chunk_id)
+            answer_text = answer_text[:plaintext_src_match.start()].rstrip()
+
+        # Fallback: strip plaintext "Figures: None" or "Figures: ..." at end
+        plaintext_fig_fallback = re.search(r'\n\s*(?:\*\*|__)?Figures?:?(?:\*\*|__)?(.*)', answer_text, re.IGNORECASE | re.DOTALL)
+        if plaintext_fig_fallback:
+            fig_content = plaintext_fig_fallback.group(1).strip()
+            if fig_content.lower() != 'none':
+                plaintext_fig_ids = re.findall(r'figure_[a-f0-9]+', fig_content, re.IGNORECASE)
+                cited_figure_ids.update(plaintext_fig_ids)
+            answer_text = answer_text[:plaintext_fig_fallback.start()].rstrip()
 
         # Collect and deduplicate figures from cited chunks
         seen_figures: set[str] = set()
