@@ -4,11 +4,6 @@ import { SUBJECTS } from '@/lib/constants';
 import ChapterList from './ChapterList';
 import styles from './subject.module.css';
 
-// Generate chapter icons dynamically
-const CHAPTER_ICONS = [
-  '📐', '📏', '🔬', '📊', '💡', '🧮', '📈', '⚡', '🌿', '🌍',
-  '🏛️', '📋', '🏗️', '📌', '🎯', '📝', '💰', '🏭', '🧾', '🔧',
-];
 
 interface PageProps {
   params: Promise<{ subject: string }>;
@@ -34,7 +29,6 @@ export default async function SubjectPage({ params }: PageProps) {
   if (!subject) notFound();
 
   const totalChapters = subject.chapters.length;
-  const mockYearCounts: Record<string, { [year: string]: number }> = {};
 
   return (
     <div className={styles.chapterPage}>
@@ -96,7 +90,6 @@ export default async function SubjectPage({ params }: PageProps) {
           chapters={subject.chapters}
           subjectSlug={subjectSlug}
           subjectBgColor={subject.bgColor}
-          mockYearCounts={mockYearCounts}
         />
 
         {/* Bottom actions */}
