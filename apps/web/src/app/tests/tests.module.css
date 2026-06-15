@@ -87,5 +87,41 @@
 
 @media (max-width: 768px) {
   .page { padding: var(--space-5) var(--space-4); }
-  .grid { grid-template-columns: 1fr; }
+  .grid { grid-template-columns: 1fr 1fr; gap: var(--space-4); }
+
+  .header h1 { font-size: 1.4rem; }
+
+  .card {
+    padding: var(--space-5);
+  }
+
+  .card h3 { font-size: 1rem; }
+  .card p { font-size: 0.88rem; }
+}
+
+@media (max-width: 480px) {
+  .page { padding: var(--space-4) var(--space-3); }
+  .grid { grid-template-columns: 1fr; gap: var(--space-3); }
+
+  .header h1 { font-size: 1.25rem; }
+  .header p { font-size: 0.92rem; }
+
+  .card {
+    padding: var(--space-4);
+    gap: var(--space-3);
+  }
+
+  .cardIconWrap {
+    width: 48px;
+    height: 48px;
+  }
+
+  .card h3 { font-size: 0.95rem; }
+  .card p { font-size: 0.85rem; }
+
+  .section h2 { font-size: 1.05rem; }
+
+  .emptyState {
+    padding: var(--space-8) var(--space-4);
+  }
 }

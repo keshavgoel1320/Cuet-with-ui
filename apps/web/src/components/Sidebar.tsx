@@ -343,6 +343,7 @@ export default function Sidebar() {
                 className={styles.signOutBtn}
                 title="Profile Settings"
                 id="profile-btn"
+                onClick={handleLinkClick}
               >
                 ⚙️
               </Link>

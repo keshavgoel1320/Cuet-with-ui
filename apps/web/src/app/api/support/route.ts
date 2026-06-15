@@ -6,20 +6,22 @@ export async function POST(req: Request) {
   try {
     const session = await auth();
     const userId = session?.user?.id;
-    
-    const body = await req.json();
-    const { type, subject, description, metadata } = body;
 
-    if (!type || !subject || !description) {
+    const body = await req.json();
+    const { type, subject, message, metadata } = body;
+
+    if (!type || !subject || !message) {
       return NextResponse.json({ error: 'Missing required fields' }, { status: 400 });
     }
 
     const ticket = await prisma.supportTicket.create({
       data: {
         userId: userId || null,
-        type,
+        name: session?.user?.name || null,
+        email: session?.user?.email || null,
+        issueType: type,
         subject,
-        description,
+        message,
         metadata: metadata || {},
       },
     });

@@ -156,15 +156,40 @@
 /* ── Mobile ────────────────────────────────────────────── */
 @media (max-width: 640px) {
   .container {
-    padding: var(--space-5) var(--space-4) var(--space-8);
+    padding: var(--space-4) var(--space-3) var(--space-8);
   }
 
   .title {
     font-size: 1.5rem;
   }
 
+  .subtitle {
+    font-size: 0.92rem;
+  }
+
   .formCard {
-    padding: var(--space-5);
+    padding: var(--space-4);
     border-radius: var(--radius-lg);
+  }
+
+  .label {
+    font-size: 1rem;
+  }
+
+  .input,
+  .select,
+  .textarea {
+    font-size: 1rem;
+    padding: 0.875rem 1rem;
+  }
+
+  .submitBtn {
+    padding: 1rem;
+    font-size: 1rem;
+    min-height: 52px;
+  }
+
+  .formGroup {
+    margin-bottom: var(--space-5);
   }
 }

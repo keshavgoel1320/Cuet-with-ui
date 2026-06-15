@@ -11,7 +11,7 @@ export default function SupportPage() {
   const [formData, setFormData] = useState({
     type: 'suggestion',
     subject: '',
-    description: '',
+    message: '',
   });
 
   const handleSubmit = async (e: React.FormEvent) => {
@@ -25,7 +25,9 @@ export default function SupportPage() {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          ...formData,
+          type: formData.type,
+          subject: formData.subject,
+          message: formData.message,
           metadata: {
             userAgent: navigator.userAgent,
             timestamp: new Date().toISOString(),
@@ -36,7 +38,7 @@ export default function SupportPage() {
       if (!res.ok) throw new Error('Failed to submit ticket');
 
       setSuccess(true);
-      setFormData({ type: 'suggestion', subject: '', description: '' });
+      setFormData({ type: 'suggestion', subject: '', message: '' });
     } catch (err: unknown) {
       setError(err instanceof Error ? err.message : 'Something went wrong. Please try again.');
     } finally {
@@ -97,11 +99,11 @@ export default function SupportPage() {
             </div>
 
             <div className={styles.formGroup}>
-              <label htmlFor="description" className={styles.label}>Description</label>
+              <label htmlFor="message" className={styles.label}>Description</label>
               <textarea
-                id="description"
-                value={formData.description}
-                onChange={(e) => setFormData({ ...formData, description: e.target.value })}
+                id="message"
+                value={formData.message}
+                onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                 placeholder="Please provide as much detail as possible..."
                 className={styles.textarea}
                 required

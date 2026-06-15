@@ -392,10 +392,68 @@
 
 @media (max-width: 480px) {
   .chapterContent {
-    padding: var(--space-3) var(--space-2);
+    padding: var(--space-3);
+  }
+
+  .chapterHeaderTitle h1 {
+    font-size: 1.05rem;
+  }
+
+  .chapterHeaderIcon {
+    width: 34px;
+    height: 34px;
+    font-size: 1rem;
+  }
+
+  .chapterMeta {
+    font-size: 0.78rem;
+    gap: var(--space-2);
   }
 
   .chapterRow {
     padding: var(--space-3);
+    min-height: 52px;
+    gap: var(--space-2);
+  }
+
+  .chapterRowName {
+    font-size: 0.85rem;
+    white-space: normal;
+  }
+
+  .chapterRowIcon {
+    width: 30px;
+    height: 30px;
+    font-size: 0.85rem;
+  }
+
+  .chapterRowTotal {
+    font-size: 0.75rem;
+  }
+
+  .filterBtn {
+    font-size: 0.78rem;
+    padding: var(--space-2) var(--space-3);
+    min-height: 36px;
+  }
+
+  .sortBtn {
+    font-size: 0.78rem;
+    min-height: 36px;
+  }
+
+  .chapterCount {
+    font-size: 0.8rem;
+  }
+
+  .backLink {
+    font-size: 0.8rem;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .bottomActions {
+    gap: var(--space-2);
   }
 }

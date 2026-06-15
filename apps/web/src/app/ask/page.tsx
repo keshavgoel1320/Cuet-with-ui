@@ -87,10 +87,10 @@ export function renderMarkdown(md: string): string {
       images.push({ alt: imgMatch[1], url: imgMatch[2] });
     }
     
-    const hostname = typeof window !== 'undefined' ? window.location.hostname : 'localhost';
-    
+    const origin = typeof window !== 'undefined' ? window.location.origin : 'http://localhost:3000';
+
     if (images.length === 1) {
-      const fullUrl = images[0].url.startsWith('/') ? `http://${hostname}:8001${images[0].url}` : images[0].url;
+      const fullUrl = images[0].url.startsWith('/') ? `${origin}${images[0].url}` : images[0].url;
       return `<img src="${fullUrl}" alt="${escapeHtml(images[0].alt || 'Figure')}" class="${styles.elementImage}" style="max-width:100%;border-radius:8px;margin:12px 0;display:block;" />\n`;
     }
     
@@ -100,7 +100,7 @@ export function renderMarkdown(md: string): string {
     carouselHtml += `<div class="image-carousel" style="display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 16px; padding-bottom: 8px; scrollbar-width: thin; -webkit-overflow-scrolling: touch;">`;
     
     for (const img of images) {
-      const fullUrl = img.url.startsWith('/') ? `http://${hostname}:8001${img.url}` : img.url;
+      const fullUrl = img.url.startsWith('/') ? `${origin}${img.url}` : img.url;
       carouselHtml += `
         <div style="flex: 0 0 85%; scroll-snap-align: center; border-radius: 8px; overflow: hidden; background: #fff; border: 1px solid rgba(0,0,0,0.1); box-shadow: 0 4px 12px rgba(0,0,0,0.05); display: flex; flex-direction: column;">
           <div style="padding: 8px 12px; border-bottom: 1px solid rgba(0,0,0,0.05); font-size: 0.85rem; color: #444; font-weight: 600; background: #fafafa; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
