@@ -441,7 +441,6 @@ Format EACH question EXACTLY like this:
       setCurrentIdx(aiQuestionIdx);
       setSelectedOption(null);
       setIsRevealed(false);
-      setAiExplanation(null);
     }
     setStudySummary(null);
   };
@@ -538,7 +537,7 @@ Format EACH question EXACTLY like this:
                 </span>
                 <span 
                   className={styles.optionText} 
-                  dangerouslySetInnerHTML={{ __html: renderInlineMarkdown(option) }} 
+                  dangerouslySetInnerHTML={{ __html: renderMarkdown(option) }} 
                 />
               </button>
             ))}

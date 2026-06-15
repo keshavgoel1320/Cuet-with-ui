@@ -1,56 +1,51 @@
 .container {
-  max-width: 800px;
+  max-width: 720px;
   margin: 0 auto;
-  padding: 2rem;
-  animation: fadeIn 0.3s ease;
-}
-
-@keyframes fadeIn {
-  from { opacity: 0; transform: translateY(10px); }
-  to { opacity: 1; transform: translateY(0); }
+  padding: var(--space-8) var(--space-6) var(--space-12);
 }
 
 .header {
-  text-align: center;
-  margin-bottom: 2.5rem;
+  margin-bottom: var(--space-8);
 }
 
 .title {
-  font-size: 2.5rem;
+  font-size: 2rem;
   font-weight: 700;
-  color: var(--text-primary, #1a1a1a);
-  margin-bottom: 0.5rem;
+  color: var(--text-primary);
+  margin-bottom: var(--space-2);
+  letter-spacing: -0.02em;
 }
 
 .subtitle {
-  font-size: 1.1rem;
-  color: var(--text-secondary, #666);
+  color: var(--text-muted);
+  font-size: 1rem;
 }
 
-.formContainer {
-  background: var(--bg-card, #ffffff);
-  border-radius: 16px;
-  padding: 2rem;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
-  border: 1px solid var(--border-color, #eaeaea);
+/* ── Form card ─────────────────────────────────────────── */
+.formCard {
+  background: var(--bg-card);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-xl);
+  padding: var(--space-8);
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow var(--transition-base);
 }
 
-.form {
-  display: flex;
-  flex-direction: column;
-  gap: 1.5rem;
+.formCard:hover {
+  box-shadow: var(--shadow-md);
 }
 
 .formGroup {
+  margin-bottom: var(--space-6);
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
+  gap: var(--space-2);
 }
 
 .label {
+  font-size: 0.875rem;
   font-weight: 500;
-  font-size: 0.95rem;
-  color: var(--text-primary, #333);
+  color: var(--text-primary);
 }
 
 .input,
@@ -58,119 +53,118 @@
 .textarea {
   width: 100%;
   padding: 0.75rem 1rem;
-  border: 1px solid var(--border-color, #ccc);
-  border-radius: 8px;
-  font-size: 1rem;
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-md);
+  background: var(--bg-primary);
+  color: var(--text-primary);
   font-family: inherit;
-  background: var(--bg-input, #fff);
-  color: var(--text-primary, #333);
-  transition: all 0.2s;
+  font-size: 1rem;
+  transition: all var(--transition-fast);
+}
+
+.textarea {
+  resize: vertical;
+  min-height: 140px;
 }
 
 .input:focus,
 .select:focus,
 .textarea:focus {
   outline: none;
-  border-color: var(--primary-color, #0070f3);
-  box-shadow: 0 0 0 3px rgba(0, 112, 243, 0.1);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent-soft);
 }
 
-.textarea {
-  resize: vertical;
-  min-height: 120px;
+.input::placeholder,
+.textarea::placeholder {
+  color: var(--text-muted);
 }
 
-.submitButton {
-  background: var(--primary-color, #0070f3);
+/* ── Submit button ─────────────────────────────────────── */
+.submitBtn {
+  width: 100%;
+  padding: 0.875rem;
+  background: var(--accent);
   color: white;
   border: none;
-  border-radius: 8px;
-  padding: 1rem;
-  font-size: 1.05rem;
+  border-radius: var(--radius-md);
+  font-size: 0.95rem;
   font-weight: 600;
   cursor: pointer;
-  transition: background 0.2s;
-  margin-top: 1rem;
-}
-
-.submitButton:hover:not(:disabled) {
-  background: var(--primary-hover, #0051a8);
-}
-
-.submitButton:disabled {
-  opacity: 0.7;
-  cursor: not-allowed;
-}
-
-.errorAlert {
-  background: #fee2e2;
-  color: #b91c1c;
-  padding: 1rem;
-  border-radius: 8px;
-  font-size: 0.95rem;
-  border: 1px solid #fecaca;
-}
-
-.successMessage {
-  text-align: center;
-  padding: 3rem 1rem;
-}
-
-.successIcon {
-  width: 64px;
-  height: 64px;
-  background: #dcfce7;
-  color: #16a34a;
-  border-radius: 50%;
+  transition: all var(--transition-fast);
   display: flex;
-  align-items: center;
   justify-content: center;
-  font-size: 2rem;
-  margin: 0 auto 1.5rem;
+  align-items: center;
+  gap: var(--space-2);
 }
 
-.successMessage h3 {
-  font-size: 1.5rem;
-  color: var(--text-primary, #1a1a1a);
-  margin-bottom: 0.5rem;
+.submitBtn:hover:not(:disabled) {
+  background: var(--accent-hover);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-glow);
 }
 
-.successMessage p {
-  color: var(--text-secondary, #666);
-  margin-bottom: 2rem;
+.submitBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
 }
 
-.resetButton {
-  background: transparent;
-  border: 1px solid var(--border-color, #ccc);
-  color: var(--text-primary, #333);
-  padding: 0.75rem 1.5rem;
-  border-radius: 8px;
+/* ── Status messages ───────────────────────────────────── */
+.message {
+  margin-top: var(--space-5);
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  text-align: center;
+  font-size: 0.9rem;
   font-weight: 500;
-  cursor: pointer;
-  transition: all 0.2s;
+  animation: fadeIn 0.3s ease;
 }
 
-.resetButton:hover {
-  background: var(--bg-hover, #f5f5f5);
+.success {
+  background: var(--success-soft);
+  color: var(--success);
+  border: 1px solid rgba(34, 197, 94, 0.2);
 }
 
-/* Dark mode overrides if variables are missing */
-:global(.dark) .input,
-:global(.dark) .select,
-:global(.dark) .textarea {
-  background: var(--bg-secondary, #1a1a1a);
-  border-color: var(--border-color, #333);
-  color: var(--text-primary, #fff);
+.error {
+  background: var(--error-soft);
+  color: var(--error);
+  border: 1px solid rgba(239, 68, 68, 0.2);
 }
 
-:global(.dark) .errorAlert {
-  background: rgba(220, 38, 38, 0.1);
-  border-color: rgba(220, 38, 38, 0.2);
-  color: #fca5a5;
+/* ── Spinner ───────────────────────────────────────────── */
+.spinner {
+  width: 18px;
+  height: 18px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  flex-shrink: 0;
 }
 
-:global(.dark) .successIcon {
-  background: rgba(22, 163, 74, 0.1);
-  color: #4ade80;
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Mobile ────────────────────────────────────────────── */
+@media (max-width: 640px) {
+  .container {
+    padding: var(--space-5) var(--space-4) var(--space-8);
+  }
+
+  .title {
+    font-size: 1.5rem;
+  }
+
+  .formCard {
+    padding: var(--space-5);
+    border-radius: var(--radius-lg);
+  }
 }

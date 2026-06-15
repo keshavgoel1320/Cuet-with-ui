@@ -1,11 +1,9 @@
 'use client';
 
 import { useState } from 'react';
-import { useSession } from 'next-auth/react';
-import styles from './Support.module.css';
+import styles from './support.module.css';
 
 export default function SupportPage() {
-  const { data: session } = useSession();
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [success, setSuccess] = useState(false);
   const [error, setError] = useState('');
@@ -25,9 +23,7 @@ export default function SupportPage() {
     try {
       const res = await fetch('/api/support', {
         method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
+        headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           ...formData,
           metadata: {
@@ -37,14 +33,12 @@ export default function SupportPage() {
         }),
       });
 
-      if (!res.ok) {
-        throw new Error('Failed to submit ticket');
-      }
+      if (!res.ok) throw new Error('Failed to submit ticket');
 
       setSuccess(true);
       setFormData({ type: 'suggestion', subject: '', description: '' });
-    } catch (err: any) {
-      setError(err.message || 'Something went wrong. Please try again.');
+    } catch (err: unknown) {
+      setError(err instanceof Error ? err.message : 'Something went wrong. Please try again.');
     } finally {
       setIsSubmitting(false);
     }
@@ -54,32 +48,27 @@ export default function SupportPage() {
     <div className={styles.container}>
       <header className={styles.header}>
         <h1 className={styles.title}>Support & Feedback</h1>
-        <p className={styles.subtitle}>
-          Found a bug? Have a suggestion? We'd love to hear from you.
-        </p>
+        <p className={styles.subtitle}>Found a bug? Have a suggestion? We&apos;d love to hear from you.</p>
       </header>
 
-      <div className={styles.formContainer}>
+      <div className={styles.formCard}>
         {success ? (
-          <div className={styles.successMessage}>
-            <div className={styles.successIcon}>✓</div>
-            <h3>Thank you!</h3>
-            <p>Your feedback has been submitted successfully. We'll look into it right away.</p>
-            <button
-              className={styles.resetButton}
-              onClick={() => setSuccess(false)}
-            >
+          <div style={{ textAlign: 'center', padding: 'var(--space-8) 0' }}>
+            <div style={{ fontSize: '2.5rem', marginBottom: 'var(--space-4)' }}>✅</div>
+            <h3 style={{ color: 'var(--text-primary)', marginBottom: 'var(--space-2)' }}>Thank you!</h3>
+            <p style={{ color: 'var(--text-muted)', marginBottom: 'var(--space-6)' }}>
+              Your feedback has been submitted. We&apos;ll look into it right away.
+            </p>
+            <button className={styles.submitBtn} onClick={() => setSuccess(false)} style={{ maxWidth: '200px', margin: '0 auto' }}>
               Submit another
             </button>
           </div>
         ) : (
-          <form onSubmit={handleSubmit} className={styles.form}>
-            {error && <div className={styles.errorAlert}>{error}</div>}
+          <form onSubmit={handleSubmit}>
+            {error && <div className={`${styles.message} ${styles.error}`}>{error}</div>}
 
             <div className={styles.formGroup}>
-              <label htmlFor="type" className={styles.label}>
-                What is this regarding?
-              </label>
+              <label htmlFor="type" className={styles.label}>What is this regarding?</label>
               <select
                 id="type"
                 value={formData.type}
@@ -95,9 +84,7 @@ export default function SupportPage() {
             </div>
 
             <div className={styles.formGroup}>
-              <label htmlFor="subject" className={styles.label}>
-                Subject
-              </label>
+              <label htmlFor="subject" className={styles.label}>Subject</label>
               <input
                 id="subject"
                 type="text"
@@ -110,9 +97,7 @@ export default function SupportPage() {
             </div>
 
             <div className={styles.formGroup}>
-              <label htmlFor="description" className={styles.label}>
-                Description
-              </label>
+              <label htmlFor="description" className={styles.label}>Description</label>
               <textarea
                 id="description"
                 value={formData.description}
@@ -124,12 +109,10 @@ export default function SupportPage() {
               />
             </div>
 
-            <button
-              type="submit"
-              className={styles.submitButton}
-              disabled={isSubmitting}
-            >
-              {isSubmitting ? 'Submitting...' : 'Submit'}
+            <button type="submit" className={styles.submitBtn} disabled={isSubmitting}>
+              {isSubmitting ? (
+                <><span className={styles.spinner} />Submitting...</>
+              ) : 'Submit Feedback'}
             </button>
           </form>
         )}

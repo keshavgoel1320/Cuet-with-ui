@@ -229,3 +229,48 @@
   color: #ef4444;
   border: 1px solid rgba(239, 68, 68, 0.2);
 }
+
+@media (max-width: 640px) {
+  .container {
+    padding: 1rem 1rem;
+  }
+
+  .title {
+    font-size: 1.5rem;
+  }
+
+  .card {
+    padding: 1.25rem;
+    border-radius: 12px;
+  }
+
+  .premiumBanner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.25rem;
+    gap: 1rem;
+  }
+
+  .premiumBanner .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .premiumInfo h3 {
+    font-size: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .btnGroup {
+    flex-direction: column;
+  }
+
+  .btnGroup .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .btnDanger {
+    margin-top: 0.5rem;
+  }
+}

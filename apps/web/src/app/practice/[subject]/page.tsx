@@ -34,6 +34,7 @@ export default async function SubjectPage({ params }: PageProps) {
   if (!subject) notFound();
 
   const totalChapters = subject.chapters.length;
+  const mockYearCounts: Record<string, { [year: string]: number }> = {};
 
   return (
     <div className={styles.chapterPage}>
