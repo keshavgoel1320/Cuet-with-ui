@@ -22,11 +22,7 @@ export default function ChatWelcome({ onSuggestionClick }: ChatWelcomeProps) {
         {/* AI Icon */}
         <div className={styles.welcomeIconWrap}>
           <div className={styles.welcomeIconGlow} />
-          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className={styles.welcomeIconSvg}>
-            <path d="M12 2L2 7l10 5 10-5-10-5z" />
-            <path d="M2 17l10 5 10-5" />
-            <path d="M2 12l10 5 10-5" />
-          </svg>
+          <span style={{ fontSize: '40px' }} className={styles.welcomeIconSvg}>🤖</span>
         </div>
 
         <h2 className={styles.welcomeTitle}>What would you like to learn?</h2>

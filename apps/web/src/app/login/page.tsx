@@ -33,11 +33,10 @@ function LoginContent() {
         {/* Left: Hero / Marketing */}
         <div className={styles.hero}>
           <div className={styles.heroContent}>
-            <div className={styles.examBadge}>🎓 CUET UG 2026</div>
             <h1 className={styles.heroTitle}>
               Your AI-Powered
               <br />
-              <span className={styles.gradient}>CUET Companion</span>
+              <span className={styles.gradient}>Book Buddy</span>
             </h1>
             <p className={styles.heroSub}>
               Practice with previous year questions, get AI-powered NCERT
@@ -97,7 +96,7 @@ function LoginContent() {
           <div className={styles.loginCard}>
             <div className={styles.loginBrand}>
               <div className={styles.loginLogo}>🎓</div>
-              <h2>Welcome to CUET Prep</h2>
+              <h2>Welcome to Book Buddy</h2>
               <p>Sign in to start your preparation journey</p>
             </div>
 

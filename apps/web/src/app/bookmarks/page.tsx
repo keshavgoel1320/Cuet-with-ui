@@ -3,7 +3,7 @@ import { prisma } from '@/lib/prisma';
 import BookmarksClient from './BookmarksClient';
 
 export const metadata = {
-  title: 'Bookmarks — CUET Prep',
+  title: 'Bookmarks — Book Buddy',
   description: 'Review your saved practice questions and AI-generated questions.',
 };
 

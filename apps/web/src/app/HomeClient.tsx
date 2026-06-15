@@ -21,10 +21,8 @@ const fadeUp = {
 /* ── Goal milestones ────────────────────────────────────── */
 const MILESTONES = ['0', '10', '20', '30'];
 
-/* ── CUET Exam countdown target ─────────────────────── */
-const CUET_EXAM_DATE = new Date('2027-05-15T09:00:00+05:30');
-
-function getCountdown() {
+function getCountdown(targetYear: number) {
+  const CUET_EXAM_DATE = new Date(`${targetYear}-05-15T09:00:00+05:30`);
   const now = new Date();
   const diff = CUET_EXAM_DATE.getTime() - now.getTime();
   if (diff <= 0) return { months: 0, days: 0, hours: 0, minutes: 0, totalDays: 0 };
@@ -37,15 +35,15 @@ function getCountdown() {
   return { months, days, hours, minutes, totalDays };
 }
 
-export default function HomeClient({ stats, isLoggedIn }: { stats: any, isLoggedIn: boolean }) {
+export default function HomeClient({ stats, isLoggedIn, targetYear }: { stats: any, isLoggedIn: boolean, targetYear: number }) {
   const percent = Math.min(Math.round((stats.dailyProgress / 30) * 100), 100);
 
   /* ── Live countdown state ── */
-  const [countdown, setCountdown] = useState(getCountdown);
+  const [countdown, setCountdown] = useState(() => getCountdown(targetYear));
   useEffect(() => {
-    const timer = setInterval(() => setCountdown(getCountdown()), 60_000);
+    const timer = setInterval(() => setCountdown(getCountdown(targetYear)), 60_000);
     return () => clearInterval(timer);
-  }, []);
+  }, [targetYear]);
 
   const STATS = [
     { icon: <Target size={18} />, value: stats.questionsSolved.toString(), label: 'Questions Solved', bg: 'var(--accent-soft)', color: 'var(--accent)' },
@@ -64,7 +62,7 @@ export default function HomeClient({ stats, isLoggedIn }: { stats: any, isLogged
       >
         <div className={styles.countdownGlow} />
         <div className={styles.countdownContent}>
-          <span className={styles.countdownLabel}>⏳ CUET 2027 Exam Countdown</span>
+          <span className={styles.countdownLabel}>⏳ {targetYear} Exam Countdown</span>
           <div className={styles.countdownCenter}>
             <span className={styles.countdownValue}>{countdown.months}</span>
             <span className={styles.countdownUnitLabel}>months left</span>
@@ -76,8 +74,8 @@ export default function HomeClient({ stats, isLoggedIn }: { stats: any, isLogged
             />
           </div>
           <div className={styles.countdownRange}>
-            <span>Jun 2026</span>
-            <span>May 2027</span>
+            <span>Jun {targetYear - 1}</span>
+            <span>May {targetYear}</span>
           </div>
         </div>
       </motion.div>
@@ -91,12 +89,12 @@ export default function HomeClient({ stats, isLoggedIn }: { stats: any, isLogged
       >
         <motion.div className={styles.greetingLeft} variants={fadeUp}>
           <h1 className={styles.greetingTitle}>Hey, Student! 👋</h1>
-          <p className={styles.greetingSubtitle}>Let&apos;s crush your CUET prep today</p>
+          <p className={styles.greetingSubtitle}>Let&apos;s crush your prep today</p>
         </motion.div>
 
         <motion.div className={styles.greetingRight} variants={fadeUp}>
           <span className={styles.examBadge}>
-            🎓 {EXAM_INFO.name} 2026
+            🎓 Book Buddy
           </span>
         </motion.div>
       </motion.section>

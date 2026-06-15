@@ -30,6 +30,19 @@ from vectorstore import build_bm25_index, build_faiss_index, create_embeddings
 from math_validator import validate_and_correct_math
 
 
+def _is_ncert_source(book_slug: str) -> bool:
+    """Return True if the book_slug belongs to an NCERT textbook artifact.
+
+    NCERT artifacts have slugs like 'economics_ncert__leec101',
+    'accounts_ncert__leac201', 'bst_ncert__lebs103', etc.
+    Notes artifacts start with '11th_' or '12th_'.
+
+    Images from NCERT sources are decorative/page-furniture and should
+    NOT be shown alongside answers.
+    """
+    return "_ncert__" in book_slug
+
+
 ANSWER_PROMPT = """
 You are a friendly, approachable teacher helping a student prepare for their CUET exam.
 You teach Class 11 and 12 NCERT subjects — Economics, Accountancy, Mathematics, and Business Studies.
@@ -1102,6 +1115,8 @@ class RAGEngine:
         for chunk in best_candidate.chunks:
             if chunk.chunk_id not in cited_chunk_ids:
                 continue
+            if _is_ncert_source(chunk.book_slug):
+                continue
             for el in chunk.elements:
                 if el.get('type') not in ('image', 'figure'):
                     continue
@@ -2163,6 +2178,8 @@ class RAGEngine:
         seen_figures: set[str] = set()
         for chunk in best_candidate.chunks:
             if chunk.chunk_id not in cited_chunk_ids:
+                continue
+            if _is_ncert_source(chunk.book_slug):
                 continue
             for el in chunk.elements:
                 if el.get('type') not in ('image', 'figure'):

@@ -5,25 +5,25 @@ import ThemeProvider from '@/components/ThemeProvider';
 import AuthProvider from '@/components/AuthProvider';
 
 export const metadata: Metadata = {
-  title: 'CUET Prep — Practice Questions & AI Study',
+  metadataBase: new URL('https://bookbuddy.pepperlabsai.com'),
+  title: 'Book Buddy — Practice with AI',
   description:
-    'Chapter-wise practice questions, AI-powered NCERT explanations, and analytics for CUET UG entrance exam preparation. Free, fast, and built for serious aspirants.',
+    'Chapter-wise practice questions, AI-powered NCERT explanations, and analytics for entrance exam preparation. Free, fast, and built for serious aspirants.',
   manifest: '/manifest.json',
   keywords: [
-    'CUET',
-    'CUET UG',
-    'CUET preparation',
-    'CUET Practice Questions',
-    'Previous Year Questions',
+    'Book Buddy',
+    'Practice with AI',
     'NCERT',
+    'Practice Questions',
+    'Previous Year Questions',
     'entrance exam',
     'NTA',
   ],
-  authors: [{ name: 'CUET Prep Team' }],
+  authors: [{ name: 'Book Buddy Team' }],
   appleWebApp: {
     capable: true,
     statusBarStyle: 'black-translucent',
-    title: 'CUET Prep',
+    title: 'Book Buddy',
   },
 };
 
@@ -43,7 +43,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" data-theme="dark" suppressHydrationWarning>
+    <html lang="en" data-theme="light" suppressHydrationWarning>
       <head>
         <link rel="apple-touch-icon" href="/icons/icon-192.png" />
       </head>

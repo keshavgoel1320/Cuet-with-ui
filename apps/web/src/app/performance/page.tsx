@@ -1,6 +1,6 @@
 export const metadata = {
-  title: 'Performance Dashboard — CUET Prep',
-  description: 'Track your CUET preparation progress, accuracy, and weak areas.',
+  title: 'Performance Dashboard — Book Buddy',
+  description: 'Track your preparation progress, accuracy, and weak areas.',
 };
 
 import { auth } from '@/auth';
