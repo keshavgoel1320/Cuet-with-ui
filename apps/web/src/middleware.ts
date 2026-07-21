@@ -10,7 +10,7 @@ import { auth } from '@/auth';
 import { NextResponse } from 'next/server';
 import { logger } from '@/lib/logger';
 
-const PROTECTED_PATHS = ['/ask', '/tests', '/practice', '/analytics', '/bookmarks', '/profile', '/support'];
+const PROTECTED_PATHS = ['/ask', '/tests', '/practice', '/analytics', '/bookmarks'];
 
 
 export default auth((req) => {

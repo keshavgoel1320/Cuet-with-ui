@@ -100,13 +100,19 @@ export default function ChatMessage({ message, renderMarkdown, allMessages, mess
   /* ── Assistant message ── */
   const meta = message.metadata;
 
+  // Strip the trailing "Sources: #uuid, #uuid, ..." line the LLM appends
+  const cleanContent = (text: string) =>
+    text.replace(/\n*\*{0,2}Sources:?\*{0,2}\s*#[\s\S]*/i, '').trimEnd();
+
   return (
     <div className={`${styles.messageRow} ${styles.messageRowAssistant}`} id={`msg-${message.id}`}>
       <div className={styles.avatarAssistant}>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/icons/book-buddy-logo.png" alt="Book Buddy" width={24} height={24} style={{ borderRadius: '4px' }} />
+        <span>🤖</span>
       </div>
       <div className={styles.assistantBubble}>
+
+
+
 
         {/* Rendered markdown body or Interactive MCQ */}
         {meta?.question_type_label === 'MCQ Generation' ? (
@@ -114,7 +120,7 @@ export default function ChatMessage({ message, renderMarkdown, allMessages, mess
         ) : (
           <div
             className={styles.responseBody}
-            dangerouslySetInnerHTML={{ __html: renderMarkdown(message.content) }}
+            dangerouslySetInnerHTML={{ __html: renderMarkdown(cleanContent(message.content)) }}
           />
         )}
 
@@ -130,6 +136,8 @@ export default function ChatMessage({ message, renderMarkdown, allMessages, mess
             }
           />
         )}
+
+
       </div>
     </div>
   );

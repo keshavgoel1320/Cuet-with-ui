@@ -391,17 +391,11 @@ async def serve_artifact(book_slug: str, file_path: str):
     Mirrors webapp.py's /artifact/<book_slug>/<path> endpoint so the
     PWA can display figures, tables, and diagrams embedded in sources.
     """
-    root1 = Path(config.ARTIFACT_OUTPUT_FOLDER).resolve()
-    target1 = (root1 / book_slug / file_path).resolve()
+    root = Path(config.ARTIFACT_OUTPUT_FOLDER).resolve()
+    target = (root / book_slug / file_path).resolve()
 
-    root2 = (Path(config.REPO_ROOT).parent.parent / "ncert metadata").resolve()
-    target2 = (root2 / book_slug / file_path).resolve()
-
-    if str(target1).startswith(str(root1)) and target1.exists():
-        target = target1
-    elif str(target2).startswith(str(root2)) and target2.exists():
-        target = target2
-    else:
+    # Path-traversal guard
+    if not str(target).startswith(str(root)) or not target.exists():
         raise HTTPException(status_code=404, detail="Artifact not found")
 
     content_type, _ = mimetypes.guess_type(str(target))
@@ -544,103 +538,4 @@ Rules:
     except Exception as exc:
         raise HTTPException(status_code=500, detail=str(exc))
 
-
-# ── Chapter-scoped endpoints ───────────────────────────
-
-class ChapterAskRequest(BaseModel):
-    """Request for chapter-scoped RAG query."""
-    subject_slug: str
-    class_level: int
-    chapter_slug: str
-    query: str
-    image_data: str = ""
-    conversation_context: str = ""
-
-
-@app.get("/api/chapters")
-def get_chapters():
-    """Return the full NCERT chapter list for all subjects."""
-    from chapter_index import CHAPTERS, SUBJECT_DISPLAY
-    return {
-        "subjects": {
-            slug: {
-                "name": SUBJECT_DISPLAY.get(slug, slug),
-                "classes": {
-                    str(cls): chapters
-                    for cls, chapters in classes.items()
-                },
-            }
-            for slug, classes in CHAPTERS.items()
-        }
-    }
-
-
-@app.get("/api/chapter/summary")
-async def chapter_summary(
-    subject: str,
-    chapter: str,
-    class_level: int = 12,
-):
-    """Generate a summary for a specific NCERT chapter using preloaded chunks."""
-    try:
-        loop = asyncio.get_event_loop()
-        result = await loop.run_in_executor(
-            _rag_pool,
-            lambda: _get_engine().get_chapter_summary(subject, class_level, chapter),
-        )
-        if "error" in result:
-            raise HTTPException(status_code=404, detail=result["error"])
-        return result
-    except HTTPException:
-        raise
-    except Exception as exc:
-        log.error(f"Chapter summary error: {exc}", exc_info=True)
-        raise HTTPException(status_code=500, detail=str(exc))
-
-
-@app.post("/api/chapter/ask")
-async def chapter_ask(req: ChapterAskRequest, request: Request):
-    """Answer a question using only a chapter's preloaded chunks."""
-    user_id = request.headers.get("x-user-id", "anonymous")
-
-    if not req.query.strip() and not req.image_data.strip():
-        raise HTTPException(status_code=400, detail="Query or image is required")
-
-    # ── OCR processing (same logic as _run_ask) ──
-    ocr_text = ""
-    if req.image_data.strip():
-        raw = req.image_data.strip()
-        # Strip data URI prefix if present
-        if "," in raw and raw.startswith("data:"):
-            raw = raw.split(",", 1)[1]
-        try:
-            img_bytes = base64.b64decode(raw)
-            rag_log.info("Running OCR on chapter ask image...")
-            ocr_text = extract_text_from_image(img_bytes)
-            rag_log.info(
-                "Chapter ask OCR complete",
-                extra={"extra_data": {"chars_extracted": len(ocr_text)}},
-            )
-        except Exception as e:
-            rag_log.error(f"Failed to decode chapter ask image: {e}")
-
-    try:
-        result = await scheduler.submit(
-            work_fn=lambda: _get_engine().answer_chapter_question(
-                req.subject_slug,
-                req.class_level,
-                req.chapter_slug,
-                req.query,
-                image_data=ocr_text,
-                conversation_context=req.conversation_context,
-            ),
-            user_id=user_id,
-            priority=Priority.FREE,
-        )
-        return result
-    except RateLimitExceeded:
-        raise HTTPException(status_code=429, detail="Rate limit exceeded")
-    except Exception as exc:
-        log.error(f"Chapter ask error: {exc}", exc_info=True)
-        raise HTTPException(status_code=500, detail=str(exc))
 

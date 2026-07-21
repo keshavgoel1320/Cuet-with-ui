@@ -269,8 +269,8 @@
   }
 
   .breadcrumb {
-    font-size: 0.78rem;
-    margin-bottom: var(--space-3);
+    font-size: 0.75rem;
+    margin-bottom: var(--space-4);
     gap: var(--space-1);
   }
 
@@ -281,34 +281,16 @@
   }
 
   .questionHeaderLeft h1 {
-    font-size: 1.15rem;
+    font-size: 1.1rem;
   }
 
   .questionBody {
-    padding: var(--space-5);
+    padding: var(--space-4);
   }
 
   .questionText {
-    font-size: 1rem;
-    line-height: 1.7;
-    margin-bottom: var(--space-5);
-  }
-
-  .options {
-    gap: var(--space-3);
-  }
-
-  .option {
-    padding: var(--space-4) var(--space-4);
-    gap: var(--space-3);
-    font-size: 1rem;
-    min-height: 52px;
-  }
-
-  .optionLabel {
-    width: 30px;
-    height: 30px;
-    font-size: 0.85rem;
+    font-size: 0.95rem;
+    margin-bottom: var(--space-4);
   }
 
   .solutionPanel {
@@ -316,8 +298,20 @@
   }
 
   .solutionText {
-    font-size: 0.92rem;
+    font-size: 0.88rem;
     line-height: 1.7;
+  }
+
+  .option {
+    padding: var(--space-3) var(--space-4);
+    gap: var(--space-3);
+    font-size: 0.9rem;
+  }
+
+  .optionLabel {
+    width: 26px;
+    height: 26px;
+    font-size: 0.78rem;
   }
 
   .questionNav {
@@ -325,33 +319,12 @@
   }
 
   .actionBar {
-    flex-direction: column;
     gap: var(--space-2);
   }
 
-  .actionBarLeft {
-    width: 100%;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: var(--space-2);
-  }
-
-  .actionBarLeft button {
-    width: 100%;
-    justify-content: center;
-    min-height: 44px;
-    font-size: 0.92rem;
-  }
-
+  .actionBarLeft,
   .actionBarRight {
-    width: 100%;
-  }
-
-  .actionBarRight button {
-    width: 100%;
-    justify-content: center;
-    min-height: 44px;
-    font-size: 0.92rem;
+    flex-wrap: wrap;
   }
 
   .progressSection {
@@ -361,15 +334,16 @@
 
 @media (max-width: 480px) {
   .questionPage {
-    padding: var(--space-3) var(--space-3);
+    padding: var(--space-3) var(--space-2);
   }
 
   .questionBody {
-    padding: var(--space-4);
+    padding: var(--space-3);
   }
 
   .option {
-    padding: var(--space-4) var(--space-3);
+    padding: var(--space-3);
+    gap: var(--space-2);
   }
 
   .solutionPanel {

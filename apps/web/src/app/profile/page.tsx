@@ -6,7 +6,7 @@ import { useRouter } from 'next/navigation';
 import styles from './profile.module.css';
 
 export default function ProfilePage() {
-  const { data: session, status, update } = useSession();
+  const { data: session, update } = useSession();
   const router = useRouter();
 
   const [name, setName] = useState('');
@@ -68,16 +68,8 @@ export default function ProfilePage() {
     }
   };
 
-  if (status === 'loading') {
-    return (
-      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', minHeight: '60vh', color: 'var(--text-muted)' }}>
-        Loading...
-      </div>
-    );
-  }
-
   if (!session) {
-    return null;
+    return null; // or a loading spinner
   }
 
   const user = session.user;

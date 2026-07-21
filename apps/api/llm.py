@@ -71,7 +71,7 @@ def get_client() -> OpenAI:
         base_url=LLM_BASE_URL,
         timeout=httpx.Timeout(
             connect=5.0,    # 5s to establish connection
-            read=120.0,     # 120s for generation (fail fast)
+            read=30.0,      # 30s for generation (fail fast)
             write=10.0,     # 10s to send request
             pool=5.0,       # 5s waiting for a connection from pool
         ),
@@ -96,7 +96,7 @@ def get_async_client() -> AsyncOpenAI:
     _async_client = AsyncOpenAI(
         api_key=LLM_API_KEY,
         base_url=LLM_BASE_URL,
-        timeout=httpx.Timeout(connect=5.0, read=120.0, write=10.0, pool=5.0),
+        timeout=httpx.Timeout(connect=5.0, read=60.0, write=10.0, pool=5.0),
         max_retries=0,
     )
     return _async_client
@@ -149,7 +149,7 @@ def invoke_llm(
     prompt: str,
     *,
     model: str = "",
-    temperature: float = 0.5,
+    temperature: float = 0.1,
     max_tokens: int = 1024,
     max_retries: int = 3,
     system_prompt: str | None = None,
@@ -255,7 +255,7 @@ async def invoke_llm_stream(
     prompt: str,
     *,
     model: str = "",
-    temperature: float = 0.5,
+    temperature: float = 0.1,
     max_tokens: int = 2048,
     system_prompt: str | None = None,
 ):

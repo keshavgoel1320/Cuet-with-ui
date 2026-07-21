@@ -135,30 +135,17 @@
 
 @media (max-width: 480px) {
   .practice {
-    padding: var(--space-3);
+    padding: var(--space-3) var(--space-2);
   }
 
   .subjectRow {
     padding: var(--space-3);
     gap: var(--space-3);
-    min-height: 64px;
   }
 
   .subjectIcon {
-    width: 40px;
-    height: 40px;
+    width: 38px;
+    height: 38px;
     font-size: 1.1rem;
-  }
-
-  .subjectInfo h3 {
-    font-size: 0.92rem;
-  }
-
-  .subjectInfo p {
-    font-size: 0.78rem;
-  }
-
-  .arrow {
-    font-size: 1.2rem;
   }
 }

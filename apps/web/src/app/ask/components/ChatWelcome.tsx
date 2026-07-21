@@ -22,8 +22,7 @@ export default function ChatWelcome({ onSuggestionClick }: ChatWelcomeProps) {
         {/* AI Icon */}
         <div className={styles.welcomeIconWrap}>
           <div className={styles.welcomeIconGlow} />
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/icons/book-buddy-logo.png" alt="Book Buddy" width={48} height={48} style={{ borderRadius: '10px' }} className={styles.welcomeIconSvg} />
+          <span style={{ fontSize: '40px' }} className={styles.welcomeIconSvg}>🤖</span>
         </div>
 
         <h2 className={styles.welcomeTitle}>What would you like to learn?</h2>

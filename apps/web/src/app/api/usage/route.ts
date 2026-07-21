@@ -14,7 +14,7 @@ import { isNewDayIST, getISTDateKey, getISTMidnight } from '@/lib/ist-date';
 
 /** Daily question limits per tier */
 const DAILY_LIMITS = {
-  FREE: 20,
+  FREE: 10,
   PRO: 100,
 } as const;
 

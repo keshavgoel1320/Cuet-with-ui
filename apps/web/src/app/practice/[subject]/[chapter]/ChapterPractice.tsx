@@ -49,10 +49,10 @@ function renderMarkdown(md: string): string {
       images.push({ alt: imgMatch[1], url: imgMatch[2] });
     }
     
-    const origin = typeof window !== 'undefined' ? window.location.origin : 'http://localhost:3000';
-
+    const hostname = typeof window !== 'undefined' ? window.location.hostname : 'localhost';
+    
     if (images.length === 1) {
-      const fullUrl = images[0].url.startsWith('/') ? `${origin}${images[0].url}` : images[0].url;
+      const fullUrl = images[0].url.startsWith('/') ? `http://${hostname}:8001${images[0].url}` : images[0].url;
       return `<img src="${fullUrl}" alt="${escapeHtml(images[0].alt || 'Figure')}" class="practice-element-image" style="max-width:100%;border-radius:8px;margin:12px 0;display:block;" />\n`;
     }
     
@@ -62,7 +62,7 @@ function renderMarkdown(md: string): string {
     carouselHtml += `<div class="image-carousel" style="display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 16px; padding-bottom: 8px; scrollbar-width: thin; -webkit-overflow-scrolling: touch;">`;
     
     for (const img of images) {
-      const fullUrl = img.url.startsWith('/') ? `${origin}${img.url}` : img.url;
+      const fullUrl = img.url.startsWith('/') ? `http://${hostname}:8001${img.url}` : img.url;
       carouselHtml += `
         <div style="flex: 0 0 85%; scroll-snap-align: center; border-radius: 8px; overflow: hidden; background: #fff; border: 1px solid rgba(0,0,0,0.1); box-shadow: 0 4px 12px rgba(0,0,0,0.05); display: flex; flex-direction: column;">
           <div style="padding: 8px 12px; border-bottom: 1px solid rgba(0,0,0,0.05); font-size: 0.85rem; color: #444; font-weight: 600; background: #fafafa; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
@@ -111,6 +111,8 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
   const [selectedOption, setSelectedOption] = useState<number | null>(null);
   const [isRevealed, setIsRevealed] = useState(false);
   const [score, setScore] = useState({ correct: 0, incorrect: 0, total: 0 });
+  const [aiExplanation, setAiExplanation] = useState<string | null>(null);
+  const [aiExplainLoading, setAiExplainLoading] = useState(false);
   const [isBookmarked, setIsBookmarked] = useState(false);
   const [bookmarkLoading, setBookmarkLoading] = useState(false);
 
@@ -238,6 +240,7 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
       setCurrentIdx((prev) => prev + 1);
       setSelectedOption(null);
       setIsRevealed(false);
+      setAiExplanation(null);
     }
   }, [currentIdx, questions.length]);
 
@@ -246,9 +249,38 @@ export default function ChapterPractice({ subject, chapter }: ChapterPracticePro
       setCurrentIdx((prev) => prev - 1);
       setSelectedOption(null);
       setIsRevealed(false);
+      setAiExplanation(null);
     }
   }, [currentIdx]);
 
+  /* ── Fetch Inline AI Explanation ───────────────────────── */
+  const fetchAiExplanation = useCallback(async () => {
+    if (selectedOption === null || aiExplainLoading) return;
+    setAiExplainLoading(true);
+    setAiExplanation(null);
+    
+    try {
+      const response = await fetch('/api/explain', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          question: currentQ.questionText,
+          correctAnswer: OPTION_LABELS[currentQ.correctOption],
+          studentAnswer: OPTION_LABELS[selectedOption],
+          reasoning: currentQ.solutionText,
+        }),
+      });
+
+      if (!response.ok) throw new Error('Failed to fetch explanation');
+      
+      const data = await response.json();
+      setAiExplanation(data.explanation);
+    } catch {
+      setAiExplanation('Failed to load AI explanation. Please check the official reasoning above.');
+    } finally {
+      setAiExplainLoading(false);
+    }
+  }, [currentQ, selectedOption, aiExplainLoading, OPTION_LABELS]);
 
   /* ── Build question context for the AI ──────────────── */
   const buildQuestionContext = useCallback(() => {
@@ -441,6 +473,7 @@ Format EACH question EXACTLY like this:
       setCurrentIdx(aiQuestionIdx);
       setSelectedOption(null);
       setIsRevealed(false);
+      setAiExplanation(null);
     }
     setStudySummary(null);
   };
@@ -558,6 +591,25 @@ Format EACH question EXACTLY like this:
               </span>
             </div>
             <p className={styles.solutionText}>{currentQ.solutionText}</p>
+            <div style={{ marginTop: 'var(--space-4)' }}>
+              {!aiExplanation && (
+                <button 
+                  className={`btn btn-secondary btn-sm ${aiExplainLoading ? 'loading' : ''}`}
+                  onClick={fetchAiExplanation}
+                  disabled={aiExplainLoading}
+                >
+                  {aiExplainLoading ? 'Thinking...' : '🤖 Explain with AI'}
+                </button>
+              )}
+              {aiExplanation && (
+                <div style={{ marginTop: 'var(--space-3)', padding: 'var(--space-4)', background: 'var(--bg-tertiary)', borderRadius: 'var(--radius-md)', borderLeft: '3px solid var(--accent)' }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '8px', fontWeight: 'bold', color: 'var(--accent)' }}>
+                    <span>🤖</span> AI Tutor
+                  </div>
+                  <div className="markdown-body" dangerouslySetInnerHTML={{ __html: renderMarkdown(aiExplanation) }} />
+                </div>
+              )}
+            </div>
           </div>
         )}
       </div>
@@ -594,6 +646,14 @@ Format EACH question EXACTLY like this:
           </button>
         </div>
         <div className={styles.actionBarRight}>
+          <button
+            className={`btn btn-secondary btn-sm`}
+            id="study-with-ai-btn"
+            onClick={() => setStudyModalOpen(true)}
+            style={{ marginRight: '8px' }}
+          >
+            📚 Study with AI
+          </button>
           <button
             className={`btn btn-secondary btn-sm ${chatOpen ? styles.askBtnActive : ''}`}
             id="ask-ai-btn"
@@ -644,8 +704,7 @@ Format EACH question EXACTLY like this:
         {/* Chat header */}
         <div className={styles.chatHeader}>
           <div className={styles.chatHeaderTitle}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/icons/book-buddy-logo.png" alt="Book Buddy" width={20} height={20} style={{ borderRadius: '4px' }} />
+            <span>🤖</span>
             <span>Ask AI</span>
             <span className={styles.chatHeaderBadge}>AI</span>
           </div>

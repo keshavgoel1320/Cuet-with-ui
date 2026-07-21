@@ -576,16 +576,10 @@
 .copyBtn:hover { background: rgba(255,255,255,0.1); color: #cdd6f4; }
 
 /* ── Tables ── */
-.mdTableWrap {
-  width: 100%;
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
-  margin: var(--space-4) 0;
-}
-
 .mdTable {
   width: 100%;
   border-collapse: collapse;
+  margin: var(--space-4) 0;
   font-size: 0.85rem;
 }
 
@@ -593,17 +587,10 @@
   padding: var(--space-2) var(--space-3);
   border: 1px solid var(--border-primary);
   text-align: left;
-  word-break: normal;
-  overflow-wrap: normal;
 }
 
 .mdTable th {
   background: var(--bg-tertiary);
-  font-weight: 600;
-  white-space: nowrap;
-}
-
-.mdTable td:first-child {
   font-weight: 600;
 }
 

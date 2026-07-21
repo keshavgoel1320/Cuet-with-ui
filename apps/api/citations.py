@@ -34,16 +34,24 @@ def _clean_element_text(text: str | None) -> str:
 
 
 def _element_context(element: dict) -> str:
+    elem_type = element.get("type", "element")
+    elem_id = element.get("elem_id", "")
+    page = element.get("page")
+    label = f"{elem_type} {elem_id}".strip()
+    if page:
+        label = f"{label}, page {page}"
 
-    """Format one linked element for the LLM."""
-    label = element.get("type", "element").upper()
-    elem_id = element.get("elem_id", "unknown_id")
-    if label in ("IMAGE", "FIGURE"):
+    if elem_type in {"table", "formula"}:
+        raw = _clean_element_text(element.get("raw_content"))
+        if not raw:
+            return f"[{label}] (content unavailable)"
+        return f"[{label}]\n{raw}"
+    if elem_type == "figure":
         caption = element.get("caption") or ""
         file_path = element.get("file_path") or ""
-        return f"[{label} | elem_id: {elem_id}]\ncaption: {caption}\nfigure_path: {file_path}".strip()
+        return f"[{label}]\ncaption: {caption}\nfigure_path: {file_path}".strip()
     raw = _clean_element_text(element.get("raw_content"))
-    return f"[{label} | elem_id: {elem_id}]\n{raw or str(element)}".strip()
+    return f"[{label}]\n{raw or str(element)}".strip()
 
 
 def format_doc_for_context(doc) -> str:

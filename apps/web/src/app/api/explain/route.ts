@@ -21,7 +21,7 @@ export const maxDuration = 120;
 
 /** Daily question limits per tier for Non-RAG */
 const DAILY_LIMITS = {
-  FREE: 20,
+  FREE: 10,
   PRO: 100,
 } as const;
 
