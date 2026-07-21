@@ -1,39 +1,34 @@
-import { NextRequest, NextResponse } from 'next/server';
-import { prisma } from '@/lib/prisma';
+import { NextResponse } from 'next/server';
 import { auth } from '@/auth';
+import { prisma } from '@/lib/prisma';
 
-export async function POST(request: NextRequest) {
+export async function POST(req: Request) {
   try {
     const session = await auth();
-    const userId = session?.user?.id || null;
+    const userId = session?.user?.id;
 
-    const data = await request.json();
-    const { user_name, user_email, issue_type, subject, message } = data;
+    const body = await req.json();
+    const { type, subject, message, metadata } = body;
 
-    if (!user_name || !user_email || !issue_type || !subject || !message) {
-      return NextResponse.json(
-        { error: 'All fields are required.' },
-        { status: 400 }
-      );
+    if (!type || !subject || !message) {
+      return NextResponse.json({ error: 'Missing required fields' }, { status: 400 });
     }
 
     const ticket = await prisma.supportTicket.create({
       data: {
-        name: user_name,
-        email: user_email,
-        issueType: issue_type,
+        userId: userId || null,
+        name: session?.user?.name || null,
+        email: session?.user?.email || null,
+        issueType: type,
         subject,
         message,
-        userId,
+        metadata: metadata || {},
       },
     });
 
-    return NextResponse.json({ success: true, ticket });
+    return NextResponse.json(ticket, { status: 201 });
   } catch (error) {
-    console.error('Failed to create support ticket:', error);
-    return NextResponse.json(
-      { error: 'Internal server error' },
-      { status: 500 }
-    );
+    console.error('Support ticket creation error:', error);
+    return NextResponse.json({ error: 'Internal Server Error' }, { status: 500 });
   }
 }

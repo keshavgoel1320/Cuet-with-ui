@@ -37,7 +37,7 @@ FORMAT_TEMPLATES: dict[str, str] = {
         "- **Detailed Explanation:** Provide a comprehensive explanation of the concept, "
         "its features, or importance, using NCERT terminology. Make sure a student "
         "fully understands the 'why' and 'how'.\n"
-        "- Keep total answer under 100 words.\n"
+        "- Keep total answer under 150 words.\n"
     ),
     "statement": (
         "Answer format instructions:\n"
@@ -62,12 +62,12 @@ FORMAT_TEMPLATES: dict[str, str] = {
     ),
     "numerical": (
         "Answer format instructions:\n"
-        "- **Answer:** State the correct numerical answer concisely.\n"
-        "- **Formula:** You MUST show the relevant formula inside a fenced code block tagged `formula`. Example:\n"
+        "- **Answer:** State the final computed answer or result concisely.\n"
+        "- **Formula:** (Skip entirely if no formula is relevant). You MUST show the relevant formula inside a fenced code block tagged `formula`. Example:\n"
         "  ```formula\n"
         "  Total Received = Number of Shares × Issue Price\n"
         "  ```\n"
-        "- **Working:** Show step-by-step calculations inside a fenced code block tagged `calculation`. Example:\n"
+        "- **Working:** (Skip entirely if no calculations are required). Show step-by-step calculations inside a fenced code block tagged `calculation`. Example:\n"
         "  ```calculation\n"
         "  Issue Price = 10 + 2 = ₹12\n"
         "  1000 × 12 = ₹12,000\n"
@@ -77,6 +77,8 @@ FORMAT_TEMPLATES: dict[str, str] = {
         "  - ALWAYS explicitly use '×' or '*' for multiplication (e.g., write '2 × 4' or '2 * 4', NEVER '(2)(4)' or '2(4)').\n"
         "  - Never merge adjacent numbers together (e.g. '1×2' must not become '12').\n"
         "  - Preserve multiple lines for derivations.\n"
+        "  - ALWAYS verify your final total by re-adding each component before stating it. For example: if items are ₹50,000 + ₹4,50,000 + ₹25,00,000, compute each addition step explicitly: 50,000 + 4,50,000 = 5,00,000; 5,00,000 + 25,00,000 = 30,00,000. Never skip this verification step.\n"
+        "  - NEVER state a total that differs from the sum of the individual components you listed. Double-check every total.\n"
         "- **Journal Entry (if applicable):** If this is an accounting question, provide the related journal entry inside a fenced code block tagged `journal`. Use this EXACT alignment format:\n"
         "  ```journal\n"
         "  Bank A/c                Dr.   ₹12,000\n"
@@ -87,6 +89,7 @@ FORMAT_TEMPLATES: dict[str, str] = {
         "  - Debit entries: Name on the left, then Dr., then amount. NO indentation.\n"
         "  - Credit entries: Indent with 4 spaces, start with 'To', then account name, then amount aligned right.\n"
         "  - When a company RECEIVES money, Bank/Cash is DEBITED. When it PAYS, Bank/Cash is CREDITED.\n"
+        "  - The total of all debit amounts MUST equal the total of all credit amounts. Verify this before finalizing.\n"
         "- Fix any grammar issues from the user's prompt in your explanation (e.g., use 'issued' instead of 'issue').\n"
         "- There is NO strict word limit for numericals. Show ALL steps, ALL intermediate \n"
         "  calculations, and the COMPLETE solution. Completeness is more important than brevity.\n"
@@ -154,7 +157,7 @@ FORMAT_TEMPLATES: dict[str, str] = {
         "- **Detailed Explanation:** Provide a comprehensive, educational explanation "
         "using NCERT concepts. Walk the student through the concept so they fully understand it. "
         "Use bullet points if helpful.\n"
-        "- Keep total answer under 150 words.\n"
+        "- Keep total answer under 300 words.\n"
     ),
     "comparison": (
         "Answer format instructions:\n"
@@ -228,6 +231,33 @@ def get_format_instructions(profile: QuestionProfile) -> str:
         else:
             # No existing line found — append before the last newline
             template = template.rstrip("\n") + "\n" + user_limit
+
+    elif profile.length_modifier:
+        # Student asked for longer/shorter without a specific word count
+        import re
+        if profile.length_modifier == "longer":
+            length_instruction = (
+                "- **LENGTH ADJUSTMENT:** The student has asked for a **more detailed / longer** answer. "
+                "You MUST provide a significantly more thorough and elaborate response than usual. "
+                "Expand on each point, add more examples, explain the 'why' behind each step, "
+                "and cover edge cases. Aim for roughly **double** the normal length.\n"
+            )
+        else:  # shorter
+            length_instruction = (
+                "- **LENGTH ADJUSTMENT:** The student has asked for a **shorter / more concise** answer. "
+                "You MUST be significantly more brief than usual. Get straight to the point. "
+                "State the answer, give the essential reasoning only, and skip elaboration. "
+                "Aim for roughly **half** the normal length.\n"
+            )
+        replaced = re.sub(
+            r"- (?:Keep total answer under|There is NO word limit|There is NO strict word limit)[^\n]*\n",
+            length_instruction,
+            template,
+        )
+        if replaced != template:
+            template = replaced
+        else:
+            template = template.rstrip("\n") + "\n" + length_instruction
 
     # Always append math rules — the classifier can't reliably detect math
     # from OCR text, and the token cost is minimal (~200 tokens)

@@ -377,6 +377,31 @@
 
 /* ── Responsive ── */
 @media (max-width: 768px) {
+  .page {
+    padding: var(--space-4) var(--space-3);
+  }
+
+  .header h1 {
+    font-size: 1.4rem;
+  }
+
+  .header p {
+    font-size: 0.95rem;
+  }
+
+  .summaryGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-3);
+  }
+
+  .cardValue {
+    font-size: 1.6rem;
+  }
+
+  .section h2 {
+    font-size: 1.1rem;
+  }
+
   .chartBars {
     gap: 3px;
     height: 120px;
@@ -403,18 +428,48 @@
   .dailyTableHeader .dailyColSubjects {
     display: none;
   }
+
+  .subjectGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .showMoreBtn {
+    min-height: 44px;
+    font-size: 0.88rem;
+  }
 }
 
 @media (max-width: 480px) {
+  .page {
+    padding: var(--space-3);
+  }
+
+  .header h1 {
+    font-size: 1.25rem;
+  }
+
   .summaryGrid {
     grid-template-columns: repeat(2, 1fr);
     gap: var(--space-3);
+  }
+
+  .cardTitle {
+    font-size: 0.82rem;
+  }
+
+  .cardValue {
+    font-size: 1.4rem;
   }
 
   .dailyTableHeader,
   .dailyRow {
     grid-template-columns: 1.2fr 0.7fr 0.7fr 0.8fr;
     gap: 2px;
+    font-size: 0.75rem;
+  }
+
+  .dailyRow {
+    padding: var(--space-3) var(--space-3);
   }
 
   .dailyColStat:nth-child(4) {
@@ -423,5 +478,17 @@
 
   .dailyTableHeader .dailyColStat:nth-child(4) {
     display: none;
+  }
+
+  .subjectName {
+    font-size: 0.95rem;
+  }
+
+  .chapterRow {
+    font-size: 0.85rem;
+  }
+
+  .chapterName {
+    font-size: 0.85rem;
   }
 }

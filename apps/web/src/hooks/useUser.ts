@@ -32,8 +32,8 @@ export interface UserInfo {
 const DEFAULT_MEMBERSHIP: MembershipInfo = {
   tier: 'FREE',
   queriesToday: 0,
-  dailyLimit: 10,
-  remaining: 10,
+  dailyLimit: 20,
+  remaining: 20,
   subscriptionStatus: 'inactive',
 };
 

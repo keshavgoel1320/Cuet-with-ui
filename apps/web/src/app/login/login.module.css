@@ -342,6 +342,7 @@
 
   .heroSub {
     max-width: none;
+    font-size: 1rem;
   }
 
   .features {
@@ -357,17 +358,57 @@
 @media (max-width: 480px) {
   .container {
     padding: var(--space-4);
+    gap: var(--space-4);
   }
 
   .heroTitle {
     font-size: 1.6rem;
   }
 
+  .heroSub {
+    font-size: 0.95rem;
+  }
+
   .loginCard {
-    padding: var(--space-6) var(--space-5);
+    padding: var(--space-6) var(--space-4);
+    border-radius: var(--radius-lg);
+  }
+
+  .loginBrand h2 {
+    font-size: 1.25rem;
+  }
+
+  .loginBrand p {
+    font-size: 0.88rem;
+  }
+
+  .googleBtn {
+    min-height: 44px;
+    font-size: 0.95rem;
+    padding: var(--space-3) var(--space-4);
   }
 
   .stats {
-    gap: var(--space-6);
+    gap: var(--space-5);
+  }
+
+  .statNum {
+    font-size: 1.3rem;
+  }
+
+  .statLabel {
+    font-size: 0.72rem;
+  }
+
+  .perks li {
+    font-size: 0.85rem;
+  }
+
+  .terms {
+    font-size: 0.72rem;
+  }
+
+  .examBadge {
+    font-size: 0.8rem;
   }
 }

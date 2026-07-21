@@ -143,6 +143,30 @@ export default function HomeClient({ stats, isLoggedIn, targetYear }: { stats: a
         ))}
       </motion.section>
 
+      {/* ─── Features ─────────────────────────────────── */}
+      <motion.section className={styles.featuresSection} variants={fadeUp} initial="hidden" animate="show">
+        <div className={styles.featuresHeading}>
+          <div className={styles.featuresTitle}>AI-powered CUET prep, built different</div>
+          <div className={styles.featuresSubtitle}>Not just questions — understand every concept deeply with AI at every step</div>
+        </div>
+        <div className={styles.featuresGrid}>
+          {[
+            { icon: '🧠', bg: 'var(--accent-soft)', color: 'var(--accent)', title: 'AI Explanation on Every Question', desc: 'Stuck on a question? Get a detailed, step-by-step AI explanation instantly — no more guessing why you got it wrong.' },
+            { icon: '💬', bg: 'var(--success-soft)', color: 'var(--success)', title: 'Follow-up Until You Get It', desc: 'Ask follow-up questions on any explanation. The AI keeps going until you actually understand the concept.' },
+            { icon: '📖', bg: 'var(--warning-soft)', color: 'var(--warning)', title: 'Chapter Summaries', desc: 'Before you practice, read an AI-generated summary of the entire chapter — key concepts, formulas, and what CUET loves to ask.' },
+            { icon: '🔍', bg: 'var(--accent-soft)', color: 'var(--accent)', title: 'Ask AI Anything', desc: 'Ask any CUET topic question and get answers grounded in your actual NCERT textbooks, with sources cited.' },
+            { icon: '📚', bg: 'var(--success-soft)', color: 'var(--success)', title: 'Chapter-wise Practice', desc: 'Solve previous year CUET questions organised by chapter, so you can focus on exactly what needs work.' },
+            { icon: '📊', bg: 'var(--warning-soft)', color: 'var(--warning)', title: 'Track What You\'re Weak At', desc: 'See your accuracy chapter-by-chapter and question-by-question so you know exactly where to focus.' },
+          ].map((f, i) => (
+            <div key={i} className={styles.featureCard}>
+              <div className={styles.featureIcon} style={{ background: f.bg, color: f.color }}>{f.icon}</div>
+              <div className={styles.featureTitle}>{f.title}</div>
+              <div className={styles.featureDesc}>{f.desc}</div>
+            </div>
+          ))}
+        </div>
+      </motion.section>
+
     </div>
   );
 }

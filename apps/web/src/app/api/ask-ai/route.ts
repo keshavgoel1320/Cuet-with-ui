@@ -35,7 +35,7 @@ export const maxDuration = 120;
 
 /** Daily question limits per tier for Non-RAG */
 const DAILY_LIMITS = {
-  FREE: 10,
+  FREE: 20,
   PRO: 100,
 } as const;
 
@@ -138,6 +138,8 @@ function rateLimitResponse(
     }
   );
 }
+
+const QUERY_COST = 5;
 
 export async function POST(request: NextRequest) {
   try {
@@ -271,11 +273,11 @@ export async function POST(request: NextRequest) {
 
       // LAYER 5: Daily tier limit (in-memory from cache)
       const limit = DAILY_LIMITS[tier];
-      if (currentQueries >= limit) {
-        return NextResponse.json(
-          {
+      if (currentQueries + QUERY_COST > limit) {
+        return NextResponse.json({
             error: 'Daily limit reached',
-            detail: `Your ${tier} plan allows ${limit} questions/day. Upgrade to PRO for more.`,
+            detail: `Your ${tier} plan allows ${limit} questions/day. Upgrade to PRO for more. This request requires ${QUERY_COST} units.`,
+
             queriesToday: currentQueries,
             dailyLimit: limit,
           },
@@ -356,7 +358,7 @@ export async function POST(request: NextRequest) {
         Promise.all([
           prisma.membership.update({
             where: { userId },
-            data: { nonRagQueriesToday: { increment: 1 } },
+            data: { nonRagQueriesToday: { increment: QUERY_COST } },
           }),
           prisma.usageLog.create({
             data: {

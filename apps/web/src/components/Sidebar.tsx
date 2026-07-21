@@ -288,9 +288,9 @@ export default function Sidebar() {
             {[...SUBJECTS].sort((a, b) => a.name.localeCompare(b.name)).map((subject) => (
               <Link
                 key={subject.slug}
-                href={`/practice/${subject.slug}`}
+                href={`/subjects/${subject.slug}`}
                 className={`${styles.subjectItem} ${
-                  pathname.includes(`/practice/${subject.slug}`)
+                  pathname.includes(`/subjects/${subject.slug}`)
                     ? styles.subjectItemActive
                     : ''
                 }`}
@@ -343,6 +343,7 @@ export default function Sidebar() {
                 className={styles.signOutBtn}
                 title="Profile Settings"
                 id="profile-btn"
+                onClick={handleLinkClick}
               >
                 ⚙️
               </Link>

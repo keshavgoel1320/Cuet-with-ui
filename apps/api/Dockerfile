@@ -18,12 +18,13 @@ COPY --from=ghcr.io/astral-sh/uv:latest /uv /usr/local/bin/uv
 COPY pyproject.toml uv.lock ./
 RUN uv sync --frozen --no-dev
 
-# Copy application code
-COPY . .
-
 # Pre-download the embedding model during build so it's baked into the image
 # (avoids ~400MB download on first request at runtime)
+# Done BEFORE copying application code so Docker caches this heavy layer!
 RUN uv run python -c "from sentence_transformers import SentenceTransformer; SentenceTransformer('BAAI/bge-base-en-v1.5')"
+
+# Copy application code
+COPY . .
 
 EXPOSE 8001
 

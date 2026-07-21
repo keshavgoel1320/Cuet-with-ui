@@ -14,7 +14,6 @@ interface ChapterListProps {
   chapters: Chapter[];
   subjectSlug: string;
   subjectBgColor: string;
-  mockYearCounts: Record<string, { [year: string]: number }>;
 }
 
 type ClassFilter = 'all' | 11 | 12;
@@ -23,7 +22,6 @@ export default function ChapterList({
   chapters,
   subjectSlug,
   subjectBgColor,
-  mockYearCounts,
 }: ChapterListProps) {
   const [filter, setFilter] = useState<ClassFilter>('all');
 
@@ -69,39 +67,23 @@ export default function ChapterList({
       )}
 
       <div className={`${styles.chapterList} stagger-children`} id="chapter-list">
-        {filteredChapters.map((chapter, idx) => {
-          const counts = mockYearCounts[chapter.id] || {};
-          const totalQ = Object.values(counts).reduce((a, b) => a + b, 0);
-          return (
-            <Link
-              key={chapter.id}
-              href={`/practice/${subjectSlug}/${chapter.slug}`}
-              className={styles.chapterRow}
-              id={`chapter-row-${chapter.slug}`}
+        {filteredChapters.map((chapter, idx) => (
+          <Link
+            key={chapter.id}
+            href={`/practice/${subjectSlug}/${chapter.slug}`}
+            className={styles.chapterRow}
+            id={`chapter-row-${chapter.slug}`}
+          >
+            <div
+              className={styles.chapterRowIcon}
+              style={{ background: subjectBgColor }}
             >
-              <div
-                className={styles.chapterRowIcon}
-                style={{ background: subjectBgColor }}
-              >
-                {CHAPTER_ICONS[idx % CHAPTER_ICONS.length]}
-              </div>
-              <span className={styles.chapterRowName}>{chapter.name}</span>
-              <div className={styles.chapterRowStats}>
-                {Object.entries(counts).map(([year, count]) => (
-                  <span key={year} className={styles.chapterRowStat}>
-                    <span className={styles.chapterRowStatYear}>{year}:</span>{' '}
-                    <span className={styles.chapterRowStatCount}>{count} Qs</span>
-                    <span className={styles.chapterRowStatSep}>|</span>
-                  </span>
-                ))}
-              </div>
-              <span className={styles.chapterRowTotal}>
-                &gt;{totalQ} Qs
-              </span>
-              <span className={styles.chapterRowArrow}>›</span>
-            </Link>
-          );
-        })}
+              {CHAPTER_ICONS[idx % CHAPTER_ICONS.length]}
+            </div>
+            <span className={styles.chapterRowName}>{chapter.name}</span>
+            <span className={styles.chapterRowArrow}>›</span>
+          </Link>
+        ))}
       </div>
     </>
   );

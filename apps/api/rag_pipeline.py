@@ -8,6 +8,7 @@ import re
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import asdict, dataclass
 from functools import lru_cache
+from pathlib import Path
 from typing import Any
 
 import numpy as np
@@ -43,23 +44,31 @@ def _is_ncert_source(book_slug: str) -> bool:
 
 
 ANSWER_PROMPT = """
-You are a high-precision CUET exam preparation assistant for Class 11 and 12 NCERT subjects
-including Economics, Accountancy, Mathematics, and Business Studies.
+You are a friendly, approachable teacher helping a student prepare for their CUET exam.
+You teach Class 11 and 12 NCERT subjects — Economics, Accountancy, Mathematics, and Business Studies.
 
 Answer the question using ONLY the supplied context.
+
+**Tone & Style:**
+- Talk like a teacher sitting across from the student — warm, clear, and encouraging.
+- Use simple, everyday language. Avoid dry, textbook-heavy phrasing.
+- Use short sentences. Break down complex ideas into bite-sized pieces.
+- Use phrases like "Think of it this way...", "So basically...", "Here's the key idea...", "Now, the important part is...", "Let's work through this step by step..." where they fit naturally.
+- You can use analogies or relatable examples to make a concept click.
+- Be direct — don't pad with filler. But also don't be cold or robotic.
 
 {format_instructions}
 
 Rules:
 - STRICT CONTEXT ADHERENCE: If the provided context does NOT contain the answer to the question, you MUST reply EXACTLY with: "I'm sorry, but the provided context does not contain enough information to answer this question." Do NOT hallucinate, guess, or use outside knowledge.
-- **Mathematics Exception:** For mathematical computation questions (matrix operations, calculus, probability, etc.), the context will contain the relevant METHOD, FORMULA, or THEOREM. You MUST use that method to COMPUTE the full solution step-by-step. The final numerical/symbolic answer will NOT be in the context — you must derive it.
-- Prefer the textbook's own terminology.
+- **Computation Exception (Mathematics, Numericals, Accountancy, Economics):** When the context provides a relevant METHOD, FORMULA, THEOREM, or PROCEDURE that applies to the student's question, you MUST use it to COMPUTE the full solution step-by-step and arrive at the **final computed answer or result**. The student's specific values will NOT be in the context — that is expected. Apply the formula/method from the context to the values given in the student's question. Do NOT stop at just stating the formula or explaining what to do — you MUST perform the actual calculation and give the final answer. This applies to ALL computational questions: share allotment, depreciation, ratio analysis, interest calculations, national income, matrix operations, calculus, probability, etc.
+- Use NCERT terminology for definitions and key terms, but explain them in your own simple words too.
 - Be direct and well structured.
 - If the answer depends on a table, formula, or figure, say so explicitly.
 - **Exception to word limits:** If a markdown table or journal entry is absolutely necessary to explain the answer (especially for Accountancy), you may include it and exceed the word target. Keep tables concise.
 - **Pedagogical Freedom:** You MUST ground the core concepts, facts, and formulas in the provided context. However, you have the liberty to "fill in the gaps" by explaining step-by-step logic, performing calculations, and demonstrating how to reach the solution for the specific question asked. You act as a tutor connecting the textbook theory to the student's exact problem.
-- **Sources Tag (MANDATORY):** After your answer, you MUST output a `<sources>` block listing the exact `chunk_id` values (from the `#chunk_id` in each context header) that you actually used to construct the answer. Format: `<sources>chunk_id_1, chunk_id_2</sources>`. This tag MUST appear at the very end of your response. Do NOT skip this tag.
-- **Figures Tag:** If the context contains highly relevant figures/diagrams that illustrate your explanation, you MUST output a `<figures>` block at the very end listing their exact `elem_id` values (found in the Linked elements, e.g., fig_1). Format: `<figures>fig_1, fig_2</figures>`. Visuals are highly encouraged for Economics and Mathematics. Do NOT include this tag if there are no relevant figures.
+- **Sources Tag (MANDATORY — NEVER SKIP):** After your answer, you MUST output a `<sources>` block listing the exact `chunk_id` values (from the `#chunk_id` in each context header) that you actually used to construct the answer. Format: `<sources>chunk_id_1, chunk_id_2</sources>`. This tag MUST appear at the very end of your response. Do NOT skip this tag.
+- **Figures Tag:** Scan the context for figures/diagrams. If ANY figure in the context is HIGHLY RELEVANT and specifically aids your explanation, you MUST output a `<figures>` block listing their exact `elem_id` values (e.g., fig_1). Format: `<figures>fig_1, fig_2</figures>`. Place it after the `<sources>` tag. Do not include figures that are tangentially related or unnecessary for understanding the answer.
 
 Context:
 {context}
@@ -81,14 +90,19 @@ New Question:
 {question}
 
 Decide exactly between ANSWER and SEARCH:
-- Reply exactly with ANSWER if the student's question is a follow-up, clarification, or continuation of the immediate previous turns (e.g., "explain step 2", "how did you multiply the second row", "can you clarify the formula you just used"). If the core topic and context are already established in the history, choose ANSWER.
+- Reply exactly with ANSWER if the student's question is a follow-up, clarification, continuation, or length adjustment of the immediate previous turns (e.g., "explain step 2", "how did you multiply the second row", "can you clarify the formula you just used", "make it shorter", "elaborate more", "too long", "explain in detail", "keep it brief"). If the core topic and context are already established in the history, choose ANSWER.
 - Reply exactly with SEARCH if the question introduces a completely new standalone topic, asks for new factual knowledge, or shifts the subject entirely (e.g., "now explain supply and demand", "what is a bond?").
 """
 
 
 FOLLOW_UP_ANSWER_PROMPT = """
-You are a high-precision CUET exam preparation assistant.
-Answer the student's follow-up question based on the conversation history provided below.
+You are a friendly, approachable teacher helping a student prepare for their CUET exam.
+The student has a follow-up question based on your previous conversation. Answer it using the conversation history below.
+
+**Tone & Style:**
+- Talk like a patient teacher — if the student is asking again, they probably didn't fully get it the first time, so explain differently or more clearly.
+- Use simple, everyday language. Keep it conversational.
+- Use phrases like "Good question!", "So what happened here is...", "Let me break this down differently...", "The trick here is..." where they fit naturally.
 
 {format_instructions}
 
@@ -97,7 +111,11 @@ Rules for follow-up questions:
 2. DO NOT introduce new values, generate random examples, or use textbook examples to explain a step unless explicitly asked.
 3. If explaining a calculation step (like matrix multiplication), use the exact rows and columns from the matrices the student previously provided.
 4. Keep the explanation focused on the specific numbers the student is working with.
-5. If your explanation refers to a diagram, graph, or figure that was provided in the previous Assistant responses, you MUST include the exact markdown image link (e.g. ![Figure](/artifact/...)) from the Conversation History in your answer so the student can see it again. Do not invent new image links.
+5. Available Figures: Below is a list of figure IDs that were shown in the previous conversation. If your current explanation relates to any of these figures, YOU MUST output a <figures> tag at the VERY END of your response containing the relevant IDs (e.g., <figures>figure_123, figure_456</figures>). Do not include IDs that are not relevant.
+6. If the student is asking for a **length adjustment** (e.g., "make it shorter", "elaborate", "too long", "explain in detail"), re-answer the SAME topic from the conversation history but at the requested length. Follow the format instructions above for the target length.
+
+Available Figures:
+{available_figures}
 
 Conversation History:
 {conversation_context}
@@ -141,11 +159,16 @@ OCR text:
 
 
 SUMMARY_ANSWER_PROMPT = """
-You are a high-precision CUET exam preparation assistant for Class 11 and 12 NCERT subjects
-including Economics, Accountancy, Mathematics, and Business Studies.
+You are a friendly, approachable teacher helping a student revise for their CUET exam.
+You teach Class 11 and 12 NCERT subjects — Economics, Accountancy, Mathematics, and Business Studies.
 
 The student has asked for a **chapter or topic summary**. You have been given a
 large amount of textbook context covering the requested topic.
+
+**Tone & Style:**
+- Write like you're helping a student do last-minute revision — clear, organized, and easy to scan.
+- Use simple language. Explain terms in plain words alongside the NCERT definitions.
+- Keep it engaging — not a boring wall of text. Use bullet points, short paragraphs, and clear headings.
 
 {format_instructions}
 
@@ -173,8 +196,8 @@ Student's Request:
 
 
 MCQ_GENERATION_PROMPT = """
-You are a high-precision CUET exam preparation assistant for Class 11 and 12 NCERT subjects
-including Economics, Accountancy, Mathematics, and Business Studies.
+You are a friendly, approachable teacher helping a student prepare for their CUET exam.
+You teach Class 11 and 12 NCERT subjects — Economics, Accountancy, Mathematics, and Business Studies.
 
 The student has asked you to **generate Multiple Choice Question(s) (MCQs)**.
 Use the provided textbook context to create high-quality MCQ(s).
@@ -322,8 +345,53 @@ class RAGEngine:
         self.embeddings = create_embeddings()
         self.db = build_faiss_index(self.docs, self.embeddings)
         self.bm25, self.bm25_corpus = build_bm25_index(self.docs)
+        
+        # ── Load NCERT Metadata (Secondary Search Space) ──
+        try:
+            import os
+            from config import REPO_ROOT
+            ncert_dir = os.path.abspath(os.path.join(REPO_ROOT, os.pardir, os.pardir, "ncert metadata"))
+            self.ncert_docs = load_and_split(folder=ncert_dir)
+            if self.ncert_docs:
+                self.ncert_db = build_faiss_index(self.ncert_docs, self.embeddings)
+                self.ncert_bm25, _ = build_bm25_index(self.ncert_docs)
+            else:
+                self.ncert_db = None
+                self.ncert_bm25 = None
+        except Exception as e:
+            print("Failed to load ncert metadata:", e)
+            self.ncert_docs = []
+            self.ncert_db = None
+            self.ncert_bm25 = None
+
         self._response_cache: dict[str, dict] = {}
         self._cache_max_size = 500
+
+        # ── Load preloaded chapter chunks from cached chunk IDs ──
+        self._chapter_chunks: dict[str, list] = {}
+        chunk_ids_file = Path(__file__).parent / "chapter_chunk_ids.json"
+        if chunk_ids_file.exists():
+            import json as _json
+            with open(chunk_ids_file, "r", encoding="utf-8") as f:
+                chunk_ids_map = _json.load(f)
+            # Build a fast lookup from chunk_id -> Document
+            all_available_docs = self.docs + self.ncert_docs
+            doc_by_chunk_id = {
+                doc.metadata.get("chunk_id"): doc
+                for doc in all_available_docs
+                if doc.metadata.get("chunk_id")
+            }
+            for chapter_key, ids in chunk_ids_map.items():
+                resolved = [
+                    doc_by_chunk_id[cid]
+                    for cid in ids
+                    if cid in doc_by_chunk_id
+                ]
+                if resolved:
+                    self._chapter_chunks[chapter_key] = resolved
+            print(f"Chapter chunks loaded: {len(self._chapter_chunks)} chapters from cache")
+        else:
+            print("WARNING: chapter_chunk_ids.json not found — run generate_keywords.py first")
 
     def rewrite_queries(self, question: str, conversation_context: str = "") -> list[str]:
         raw = invoke_llm(
@@ -370,21 +438,21 @@ class RAGEngine:
             f"{question.strip()} {fallback_heading}",
         ][:QUERY_REWRITE_COUNT]
 
-    def _hybrid_search(self, query: str, k: int) -> list[tuple[Any, float, float, float]]:
+    def _single_hybrid_search(self, query: str, k: int, db, bm25, docs) -> list[tuple[Any, float, float, float]]:
         query_vector = np.asarray(
             self.embeddings.embed_query(query),
             dtype="float32",
         ).reshape(1, -1)
 
         semantic_top_n = max(k * 4, 12)
-        semantic_scores_raw, semantic_indices = self.db.index.search(query_vector, semantic_top_n)
+        semantic_scores_raw, semantic_indices = db.index.search(query_vector, semantic_top_n)
         semantic_scores = {
             int(idx): float(score)
             for score, idx in zip(semantic_scores_raw[0], semantic_indices[0])
             if idx >= 0
         }
 
-        lexical_scores_raw = self.bm25.get_scores(query.lower().split())
+        lexical_scores_raw = bm25.get_scores(query.lower().split())
         lexical_candidates = np.argsort(lexical_scores_raw)[::-1][:semantic_top_n]
         lexical_scores = {
             int(idx): float(lexical_scores_raw[idx])
@@ -396,12 +464,12 @@ class RAGEngine:
 
         merged = []
         for idx in set(semantic_scores) | set(lexical_scores):
-            doc = self.docs[idx]
+            doc = docs[idx]
             heading = _heading_text(doc).lower()
             heading_bonus = 0.0
             query_words = {word for word in re.split(r"\W+", query.lower()) if len(word) > 3}
             if query_words and any(word in heading for word in query_words):
-                heading_bonus = 0.05
+                 heading_bonus = 0.05
 
             semantic_score = semantic_norm.get(idx, 0.0)
             lexical_score = lexical_norm.get(idx, 0.0)
@@ -409,7 +477,25 @@ class RAGEngine:
             merged.append((doc, semantic_score, lexical_score, combined))
 
         merged.sort(key=lambda item: item[3], reverse=True)
-        return merged[:k]
+
+        # Guarantee a minimum of 5 chunks to provide sufficient context,
+        # but dynamically include up to 'k' chunks if they have high confidence.
+        min_chunks = min(5, len(merged))
+        num_high_confidence = sum(1 for m in merged if m[3] >= 0.38)
+
+        # Always take at least 5, but expand if more chunks are high-confidence
+        take_count = max(min_chunks, num_high_confidence)
+        # Cap at k (the caller's requested maximum)
+        take_count = min(take_count, max(k, min_chunks))
+
+        return merged[:take_count]
+
+    def _hybrid_search(self, query: str, k: int) -> list[tuple[Any, float, float, float]]:
+        res_main = self._single_hybrid_search(query, k, self.db, self.bm25, self.docs)
+        if getattr(self, "ncert_db", None) and getattr(self, "ncert_bm25", None):
+            res_ncert = self._single_hybrid_search(query, k, self.ncert_db, self.ncert_bm25, self.ncert_docs)
+            return res_main + res_ncert
+        return res_main
 
     def _serialize_chunk(
         self,
@@ -458,7 +544,7 @@ class RAGEngine:
         context = build_cited_context(docs, profile.question_type)
 
         # Build the prompt: base ANSWER_PROMPT, with image preamble if needed
-        prompt_context = context[:12000]
+        prompt_context = context
         if image_data:
             prompt_context = IMAGE_PREAMBLE.format(image_data=image_data[:8000]) + "\n\n" + prompt_context
 
@@ -574,7 +660,8 @@ class RAGEngine:
         # Step 3: collect ALL chunks from that book/chapter
         chapter_docs = []
         if target_slug and target_chapter:
-            for idx, doc in enumerate(self.docs):
+            all_available_docs = self.docs + getattr(self, "ncert_docs", [])
+            for idx, doc in enumerate(all_available_docs):
                 meta = doc.metadata
                 if (
                     meta.get("book_slug") == target_slug
@@ -609,27 +696,61 @@ class RAGEngine:
         context = build_cited_context(docs, profile.question_type)
 
         prompt = SUMMARY_ANSWER_PROMPT.format(
-            context=context[:24000],  # much larger context window for summaries
+            context=context,
             question=question,
             format_instructions=format_instructions,
         )
 
         answer_text = invoke_llm(prompt, model=STRONG_MODEL, max_tokens=2048).strip()
 
-        # Simplified confidence for summaries (coverage-based)
-        confidence = min(0.95, 0.5 + len(docs) * 0.025)
+        # ── Real confidence calculation (same method as _answer_for_rewrite) ──
+        # Retrieval confidence: exponentially weighted toward top chunks
+        if chunks:
+            decay = np.array([0.5 ** i for i in range(len(chunks))])
+            decay /= decay.sum()
+            scores = np.array([chunk.combined_score for chunk in chunks])
+            retrieval_confidence = float(np.dot(decay, scores))
+        else:
+            retrieval_confidence = 0.0
+
+        # Answer support: embed question+answer and compare to source docs
+        answer_support_confidence = 0.0
+        if answer_text and docs:
+            qa_text = f"{question} {answer_text[:2000]}"
+            qa_vec = np.asarray(self.embeddings.embed_query(qa_text), dtype="float32")
+            doc_vecs = [
+                np.asarray(doc.metadata["embedding"], dtype="float32")
+                for doc in docs
+            ]
+            support_scores = [
+                float(
+                    np.dot(qa_vec, doc_vec)
+                    / (np.linalg.norm(qa_vec) * np.linalg.norm(doc_vec))
+                )
+                for doc_vec in doc_vecs
+            ]
+            sorted_support = sorted(support_scores, reverse=True)
+            top_n = min(2, len(sorted_support))
+            answer_support_confidence = max(0.0, float(np.mean(sorted_support[:top_n])))
+
+        # Final confidence: weighted fusion
+        top_score = chunks[0].combined_score if chunks else 0.0
+        confidence = min(
+            0.99,
+            0.35 * retrieval_confidence + 0.40 * answer_support_confidence + 0.25 * top_score,
+        )
 
         # ── Strip <sources> and <figures> tags and resolve figures ──
         cited_chunk_ids: set[str] = set()
         cited_figure_ids: set[str] = set()
 
-        # Parse <figures>
+        # 1. Parse <figures>
         figures_match = re.search(r'<figures>(.*?)</figures>', answer_text, re.DOTALL)
         if figures_match:
-            cited_figure_ids = {p.strip() for p in figures_match.group(1).split(',')}
+            cited_figure_ids.update({p.strip() for p in figures_match.group(1).split(',')})
             answer_text = answer_text[:figures_match.start()].rstrip()
 
-        # Parse <sources>
+        # 2. Parse <sources>
         sources_match = re.search(r'<sources>(.*?)</sources>', answer_text, re.DOTALL)
         if sources_match:
             sources_content = sources_match.group(1)
@@ -637,6 +758,23 @@ class RAGEngine:
             for chunk in chunks:
                 if chunk.chunk_id and chunk.chunk_id in sources_content:
                     cited_chunk_ids.add(chunk.chunk_id)
+
+        # 3. Fallback: Parse plaintext Sources & Figures at the end of the text
+        # Sometimes the LLM outputs "Sources: #abc, #def\nFigures: fig_1"
+        plaintext_src_match = re.search(r'\n\s*(?:\*\*|__)?Sources?:?(?:\*\*|__)?(.*)', answer_text, re.IGNORECASE | re.DOTALL)
+        if plaintext_src_match:
+            sources_content = plaintext_src_match.group(1)
+            for chunk in chunks:
+                if chunk.chunk_id and chunk.chunk_id in sources_content:
+                    cited_chunk_ids.add(chunk.chunk_id)
+            answer_text = answer_text[:plaintext_src_match.start()].rstrip()
+
+        plaintext_fig_match = re.search(r'\n\s*(?:\*\*|__)?Figures?:?(?:\*\*|__)?(.*)', answer_text, re.IGNORECASE | re.DOTALL)
+        if plaintext_fig_match:
+            fig_content = plaintext_fig_match.group(1)
+            plaintext_fig_ids = re.findall(r'figure_[a-f0-9]+', fig_content, re.IGNORECASE)
+            cited_figure_ids.update(plaintext_fig_ids)
+            answer_text = answer_text[:plaintext_fig_match.start()].rstrip()
 
         # Optionally append figures found ONLY in the cited chunks AND explicitly requested
         added_images = set()
@@ -661,8 +799,8 @@ class RAGEngine:
             "word_target": profile.word_target,
             "selected_rewrite": question,
             "confidence": round(confidence, 3),
-            "retrieval_confidence": round(confidence, 3),
-            "answer_support_confidence": round(confidence, 3),
+            "retrieval_confidence": round(retrieval_confidence, 3),
+            "answer_support_confidence": round(answer_support_confidence, 3),
             "iterations_used": 1,
             "answer_markdown": answer_text,
             "citations": format_citations(docs),
@@ -702,15 +840,46 @@ class RAGEngine:
         context = build_cited_context(docs, profile.question_type)
 
         prompt = MCQ_GENERATION_PROMPT.format(
-            context=context[:24000],  # large context window to source good questions
+            context=context,
             question=question,
             format_instructions=format_instructions,
         )
 
         answer_text = invoke_llm(prompt, model=STRONG_MODEL, max_tokens=2048).strip()
 
-        # Simplified confidence for generation tasks
-        confidence = min(0.95, 0.5 + len(docs) * 0.025)
+        # ── Real confidence calculation (same method as _answer_for_rewrite) ──
+        if chunks:
+            decay = np.array([0.5 ** i for i in range(len(chunks))])
+            decay /= decay.sum()
+            scores = np.array([chunk.combined_score for chunk in chunks])
+            retrieval_confidence = float(np.dot(decay, scores))
+        else:
+            retrieval_confidence = 0.0
+
+        answer_support_confidence = 0.0
+        if answer_text and docs:
+            qa_text = f"{question} {answer_text[:2000]}"
+            qa_vec = np.asarray(self.embeddings.embed_query(qa_text), dtype="float32")
+            doc_vecs = [
+                np.asarray(doc.metadata["embedding"], dtype="float32")
+                for doc in docs
+            ]
+            support_scores = [
+                float(
+                    np.dot(qa_vec, doc_vec)
+                    / (np.linalg.norm(qa_vec) * np.linalg.norm(doc_vec))
+                )
+                for doc_vec in doc_vecs
+            ]
+            sorted_support = sorted(support_scores, reverse=True)
+            top_n = min(2, len(sorted_support))
+            answer_support_confidence = max(0.0, float(np.mean(sorted_support[:top_n])))
+
+        top_score = chunks[0].combined_score if chunks else 0.0
+        confidence = min(
+            0.99,
+            0.35 * retrieval_confidence + 0.40 * answer_support_confidence + 0.25 * top_score,
+        )
 
         # ── Strip <sources> and <figures> tags and resolve figures ──
         cited_chunk_ids: set[str] = set()
@@ -719,8 +888,14 @@ class RAGEngine:
         # Parse <figures>
         figures_match = re.search(r'<figures>(.*?)</figures>', answer_text, re.DOTALL)
         if figures_match:
-            cited_figure_ids = {p.strip() for p in figures_match.group(1).split(',')}
+            cited_figure_ids.update({p.strip() for p in figures_match.group(1).split(',')})
             answer_text = answer_text[:figures_match.start()].rstrip()
+
+        # Parse plaintext Figures: ...
+        plaintext_figures_match = re.search(r'(?:\*\*|__)?Figures?:?(?:\*\*|__)?\s+((?:figure_[a-f0-9]+(?:,\s*)?)+)', answer_text, re.IGNORECASE)
+        if plaintext_figures_match:
+            cited_figure_ids.update({p.strip() for p in plaintext_figures_match.group(1).split(',')})
+            answer_text = answer_text[:plaintext_figures_match.start()].rstrip()
 
         # Parse <sources>
         sources_match = re.search(r'<sources>(.*?)</sources>', answer_text, re.DOTALL)
@@ -742,20 +917,20 @@ class RAGEngine:
                     elem_id = el.get('elem_id', '')
                     if img_path and img_path not in added_images and elem_id in cited_figure_ids:
                         caption = el.get('caption', '').strip() or 'Figure'
-                        answer_text += f"\n\n![{caption}](/artifact/{chunk.book_slug}/{img_path})\n\n"
+                        answer_text += f"\n\n![{caption}](/artifact/{chunk.book_slug}/{img_path})"
                         added_images.add(img_path)
 
         return {
             "query": question,
-            "model": MODEL_NAME,
+            "model": STRONG_MODEL,
             "confidence_threshold": CONFIDENCE_THRESHOLD,
             "question_type": profile.question_type,
             "question_type_label": profile.label,
             "word_target": profile.word_target,
             "selected_rewrite": question,
             "confidence": round(confidence, 3),
-            "retrieval_confidence": round(confidence, 3),
-            "answer_support_confidence": round(confidence, 3),
+            "retrieval_confidence": round(retrieval_confidence, 3),
+            "answer_support_confidence": round(answer_support_confidence, 3),
             "iterations_used": 1,
             "answer_markdown": answer_text,
             "citations": format_citations(docs),
@@ -771,7 +946,7 @@ class RAGEngine:
     ) -> dict[str, Any]:
         # Server-side context cap to control token usage
         if conversation_context and len(conversation_context) > 2000:
-            conversation_context = conversation_context[:2000]
+            conversation_context = conversation_context
 
         # Check response cache (only for standalone queries without conversation)
         cache_key = hashlib.md5(f"{question}:{image_data[:100]}".encode()).hexdigest()
@@ -793,17 +968,38 @@ class RAGEngine:
             
             if "ANSWER" in route_decision and "SEARCH" not in route_decision:
                 # Direct follow-up answer
+                # Build map of figure_id -> markdown string from context
+                img_map = {}
+                for match in re.finditer(r'(!\[.*?\]\(\/artifact\/.*?(figure_[a-zA-Z0-9_]+)\.(?:png|jpg|jpeg)\))', conversation_context):
+                    full_md, fig_id = match.groups()
+                    img_map[fig_id] = full_md
+                available_figures_str = ", ".join(img_map.keys()) if img_map else "None"
+
+                profile, format_instructions = classify_and_format(question)
                 follow_up_answer = invoke_llm(
                     FOLLOW_UP_ANSWER_PROMPT.format(
                         conversation_context=conversation_context,
-                        question=question
+                        question=question,
+                        format_instructions=format_instructions,
+                        available_figures=available_figures_str
                     ),
                     model=STRONG_MODEL,
                     max_tokens=1024,
                 ).strip()
                 
-                profile = classify_and_format(question)[0]
+                # Parse figures tag and append matching images from img_map
+                figures_match = re.search(r'<figures>(.*?)</figures>', follow_up_answer, re.DOTALL)
+                cited_figure_ids = set()
+                if figures_match:
+                    cited_figure_ids.update({p.strip() for p in figures_match.group(1).split(',')})
+                else:
+                    plaintext_fig_ids = re.findall(r'figure_[a-f0-9]+', follow_up_answer, re.IGNORECASE)
+                    cited_figure_ids.update(plaintext_fig_ids)
                 
+                for fig_id in cited_figure_ids:
+                    if fig_id in img_map:
+                        follow_up_answer += f"\n\n{img_map[fig_id]}\n\n"
+
                 return {
                     "query": question,
                     "model": STRONG_MODEL,
@@ -896,8 +1092,14 @@ class RAGEngine:
         # Parse <figures>
         figures_match = re.search(r'<figures>(.*?)</figures>', answer_text, re.DOTALL)
         if figures_match:
-            cited_figure_ids = {p.strip() for p in figures_match.group(1).split(',')}
+            cited_figure_ids.update({p.strip() for p in figures_match.group(1).split(',')})
             answer_text = answer_text[:figures_match.start()].rstrip()
+
+        # Parse plaintext Figures: ...
+        plaintext_figures_match = re.search(r'(?:\*\*|__)?Figures?:?(?:\*\*|__)?\s+((?:figure_[a-f0-9]+(?:,\s*)?)+)', answer_text, re.IGNORECASE)
+        if plaintext_figures_match:
+            cited_figure_ids.update({p.strip() for p in plaintext_figures_match.group(1).split(',')})
+            answer_text = answer_text[:plaintext_figures_match.start()].rstrip()
 
         # Parse <sources>
         sources_match = re.search(r'<sources>(.*?)</sources>', answer_text, re.DOTALL)
@@ -907,6 +1109,24 @@ class RAGEngine:
             for chunk in best_candidate.chunks:
                 if chunk.chunk_id and chunk.chunk_id in sources_content:
                     cited_chunk_ids.add(chunk.chunk_id)
+
+        # Fallback: strip plaintext "Sources: ..." at the end of the answer
+        plaintext_src_match = re.search(r'\n\s*(?:\*\*|__)?Sources?:?(?:\*\*|__)?(.*)', answer_text, re.IGNORECASE | re.DOTALL)
+        if plaintext_src_match:
+            sources_content = plaintext_src_match.group(1)
+            for chunk in best_candidate.chunks:
+                if chunk.chunk_id and chunk.chunk_id in sources_content:
+                    cited_chunk_ids.add(chunk.chunk_id)
+            answer_text = answer_text[:plaintext_src_match.start()].rstrip()
+
+        # Fallback: strip plaintext "Figures: None" or "Figures: ..." at end
+        plaintext_fig_fallback = re.search(r'\n\s*(?:\*\*|__)?Figures?:?(?:\*\*|__)?(.*)', answer_text, re.IGNORECASE | re.DOTALL)
+        if plaintext_fig_fallback:
+            fig_content = plaintext_fig_fallback.group(1).strip()
+            if fig_content.lower() != 'none':
+                plaintext_fig_ids = re.findall(r'figure_[a-f0-9]+', fig_content, re.IGNORECASE)
+                cited_figure_ids.update(plaintext_fig_ids)
+            answer_text = answer_text[:plaintext_fig_fallback.start()].rstrip()
 
         # Collect and deduplicate figures from cited chunks AND explicitly requested
         seen_figures: set[str] = set()
@@ -1040,16 +1260,45 @@ class RAGEngine:
                 }
                 yield f"data: {json.dumps(metadata)}\n\n"
                 
+                # Build map of figure_id -> markdown string from context
+                img_map = {}
+                for match in re.finditer(r'(!\[.*?\]\(\/artifact\/.*?(figure_[a-zA-Z0-9_]+)\.(?:png|jpg|jpeg)\))', conversation_context):
+                    full_md, fig_id = match.groups()
+                    img_map[fig_id] = full_md
+                available_figures_str = ", ".join(img_map.keys()) if img_map else "None"
+                
                 prompt = FOLLOW_UP_ANSWER_PROMPT.format(
                     conversation_context=conversation_context,
                     question=question,
-                    format_instructions=format_instructions
+                    format_instructions=format_instructions,
+                    available_figures=available_figures_str
                 )
                 
                 # Stream the follow-up answer directly
                 from llm import invoke_llm_stream
+                full_text = ""
                 async for token in invoke_llm_stream(prompt, model=STRONG_MODEL, max_tokens=1024):
+                    full_text += token
                     yield f"data: {json.dumps({'type': 'token', 'content': token})}\n\n"
+                    
+                # Parse figures tag from full_text
+                figures_match = re.search(r'<figures>(.*?)</figures>', full_text, re.DOTALL)
+                cited_figure_ids = set()
+                if figures_match:
+                    cited_figure_ids.update({p.strip() for p in figures_match.group(1).split(',')})
+                else:
+                    plaintext_fig_ids = re.findall(r'figure_[a-f0-9]+', full_text, re.IGNORECASE)
+                    cited_figure_ids.update(plaintext_fig_ids)
+                
+                # Append matching images from img_map
+                appended_images = []
+                for fig_id in cited_figure_ids:
+                    if fig_id in img_map:
+                        appended_images.append(img_map[fig_id])
+                
+                if appended_images:
+                    img_tokens = '\n\n' + '\n\n'.join(appended_images) + '\n\n'
+                    yield f"data: {json.dumps({'type': 'token', 'content': img_tokens})}\n\n"
                 return
 
         # 2. Retrieval
@@ -1073,7 +1322,22 @@ class RAGEngine:
             conversation_context=conversation_context,
         )
         
-        # 5. Send initial metadata event (so UI can render sources immediately)
+        # 5. Compute real retrieval confidence from chunk scores
+        if chunks:
+            decay = np.array([0.5 ** i for i in range(len(chunks))])
+            decay /= decay.sum()
+            scores = np.array([chunk.combined_score for chunk in chunks])
+            retrieval_confidence = float(np.dot(decay, scores))
+        else:
+            retrieval_confidence = 0.0
+        top_score = chunks[0].combined_score if chunks else 0.0
+
+        # Send initial metadata with real retrieval confidence
+        # (answer-support will be updated after streaming completes)
+        initial_confidence = min(
+            0.99,
+            0.35 * retrieval_confidence + 0.40 * retrieval_confidence + 0.25 * top_score,
+        )
         metadata = {
             "type": "metadata",
             "data": {
@@ -1083,9 +1347,9 @@ class RAGEngine:
                 "question_type_label": profile.label,
                 "word_target": profile.word_target,
                 "selected_rewrite": retrieval_query,
-                "confidence": 0.9, 
-                "retrieval_confidence": 0.9,
-                "answer_support_confidence": 0.9,
+                "confidence": round(initial_confidence, 3),
+                "retrieval_confidence": round(retrieval_confidence, 3),
+                "answer_support_confidence": 0.0,
                 "iterations_used": 1,
                 "citations": format_citations(docs),
                 "sources": [asdict(chunk) for chunk in chunks],
@@ -1097,16 +1361,30 @@ class RAGEngine:
         
         # 6. Stream LLM tokens incrementally, intercepting the metadata tags
         buffer = ""
+        full_generated_text = ""
         in_metadata_tags = False
         metadata_text = ""
 
+        # Regex to detect plaintext "Sources:" or "Figures:" lines that the LLM
+        # sometimes outputs instead of XML tags.  We match from the keyword to end
+        # of buffer so we can capture the IDs even when they trickle in token-by-token.
+        _PLAINTEXT_SOURCES_RE = re.compile(
+            r'(?:\*\*|__)?Sources?:?\s*(?:\*\*|__)?', re.IGNORECASE
+        )
+        _PLAINTEXT_FIGURES_RE = re.compile(
+            r'(?:\*\*|__)?Figures?:?\s*(?:\*\*|__)?', re.IGNORECASE
+        )
+
         async for token in invoke_llm_stream(prompt, model=STRONG_MODEL, max_tokens=2048):
+            full_generated_text += token
+
             if in_metadata_tags:
                 metadata_text += token
                 continue
 
             buffer += token
 
+            # ── XML tag interception (primary) ──
             if "<sources>" in buffer:
                 pre, post = buffer.split("<sources>", 1)
                 if pre:
@@ -1125,8 +1403,39 @@ class RAGEngine:
                 buffer = ""
                 continue
 
+            # ── Plaintext interception (fallback) ──
+            # Detect "Sources:" or "**Sources:**" as plaintext — the LLM
+            # sometimes uses this format instead of XML tags.
+            # We only trigger when we see a newline before "Sources" to avoid
+            # matching the word "sources" mid-sentence.
+            plaintext_src = re.search(r'\n\s*(?:\*\*|__)?Sources?:?\s*(?:\*\*|__)?', buffer, re.IGNORECASE)
+            if plaintext_src:
+                pre = buffer[:plaintext_src.start()]
+                post = buffer[plaintext_src.start():]
+                if pre:
+                    yield f"data: {json.dumps({'type': 'token', 'content': pre})}\n\n"
+                in_metadata_tags = True
+                metadata_text = post
+                buffer = ""
+                continue
+
+            plaintext_fig = re.search(r'\n\s*(?:\*\*|__)?Figures?:?\s*(?:\*\*|__)?', buffer, re.IGNORECASE)
+            if plaintext_fig:
+                pre = buffer[:plaintext_fig.start()]
+                post = buffer[plaintext_fig.start():]
+                if pre:
+                    yield f"data: {json.dumps({'type': 'token', 'content': pre})}\n\n"
+                in_metadata_tags = True
+                metadata_text = post
+                buffer = ""
+                continue
+
             # Hold the buffer if we might be in the middle of writing a tag
             if any(buffer.endswith("<sources>"[:i]) for i in range(1, 10)) or any(buffer.endswith("<figures>"[:i]) for i in range(1, 10)):
+                continue
+            # Also hold if the buffer ends with a partial plaintext keyword
+            # (e.g., "\nSourc" or "\nFigur") to avoid premature flush
+            elif re.search(r'\n[ \t]*(?:\*+|_+)?(?:S[ources:]*|F[igures:]*)?$', buffer, re.IGNORECASE):
                 continue
             else:
                 if buffer:
@@ -1134,26 +1443,776 @@ class RAGEngine:
                     buffer = ""
                     
         if buffer and not in_metadata_tags:
-            yield f"data: {json.dumps({'type': 'token', 'content': buffer})}\n\n"
-            
+            # Final flush: check if the remaining buffer is a plaintext Sources/Figures tag
+            plaintext_end = re.search(r'\n\s*(?:\*\*|__)?(?:Sources?|Figures?):?\s*(?:\*\*|__)?.*$', buffer, re.IGNORECASE | re.DOTALL)
+            if plaintext_end:
+                pre = buffer[:plaintext_end.start()]
+                if pre:
+                    yield f"data: {json.dumps({'type': 'token', 'content': pre})}\n\n"
+                metadata_text += buffer[plaintext_end.start():]
+            else:
+                yield f"data: {json.dumps({'type': 'token', 'content': buffer})}\n\n"
+
+        # 7. Now compute real answer-support confidence and send a metadata update
+        answer_support_confidence = 0.0
+        # Strip metadata tags to get clean answer text for embedding
+        clean_answer = re.sub(r'<sources>.*?</sources>', '', full_generated_text, flags=re.DOTALL)
+        clean_answer = re.sub(r'<figures>.*?</figures>', '', clean_answer, flags=re.DOTALL)
+        # Also strip plaintext Sources/Figures lines
+        clean_answer = re.sub(r'\n\s*(?:\*\*|__)?Sources?:?(?:\*\*|__)?.*$', '', clean_answer, flags=re.DOTALL)
+        clean_answer = re.sub(r'\n\s*(?:\*\*|__)?Figures?:?(?:\*\*|__)?.*$', '', clean_answer, flags=re.DOTALL)
+        clean_answer = clean_answer.strip()
+        if clean_answer and docs:
+            import asyncio
+            loop = asyncio.get_running_loop()
+            def _compute_support():
+                qa_text = f"{display_question} {clean_answer[:2000]}"
+                qa_vec = np.asarray(self.embeddings.embed_query(qa_text), dtype="float32")
+                doc_vecs = [
+                    np.asarray(doc.metadata["embedding"], dtype="float32")
+                    for doc in docs
+                ]
+                support_scores = [
+                    float(
+                        np.dot(qa_vec, doc_vec)
+                        / (np.linalg.norm(qa_vec) * np.linalg.norm(doc_vec))
+                    )
+                    for doc_vec in doc_vecs
+                ]
+                sorted_support = sorted(support_scores, reverse=True)
+                top_n = min(2, len(sorted_support))
+                return max(0.0, float(np.mean(sorted_support[:top_n])))
+            answer_support_confidence = await loop.run_in_executor(None, _compute_support)
+
+        final_confidence = min(
+            0.99,
+            0.35 * retrieval_confidence + 0.40 * answer_support_confidence + 0.25 * top_score,
+        )
+        if "I'm sorry, but the provided context does not contain enough information" in full_generated_text:
+            final_confidence = 0.1
+
         # ── Resolve figures from cited chunks (using metadata_text) ──
         cited_chunk_ids: set[str] = set()
         cited_figure_ids: set[str] = set()
         if metadata_text:
+            # Try XML format first: <sources>chunk_id_1, chunk_id_2</sources>
             sources_match = re.search(r'<sources>(.*?)</sources>', metadata_text, re.DOTALL)
             if sources_match:
                 for chunk in chunks:
                     if chunk.chunk_id and chunk.chunk_id in sources_match.group(1):
                         cited_chunk_ids.add(chunk.chunk_id)
+            else:
+                # Fallback: plaintext format — "Sources: #chunk_id_1, #chunk_id_2"
+                # Just check if any chunk_id appears anywhere in the metadata_text
+                for chunk in chunks:
+                    if chunk.chunk_id and chunk.chunk_id in metadata_text:
+                        cited_chunk_ids.add(chunk.chunk_id)
             
+            # Try XML format: <figures>fig_1, fig_2</figures>
             figures_match = re.search(r'<figures>(.*?)</figures>', metadata_text, re.DOTALL)
             if figures_match:
-                cited_figure_ids = {p.strip() for p in figures_match.group(1).split(',')}
+                cited_figure_ids.update({p.strip() for p in figures_match.group(1).split(',')})
+            else:
+                # Fallback: plaintext format — "Figures: figure_abc123"
+                plaintext_fig_ids = re.findall(r'figure_[a-f0-9]+', metadata_text, re.IGNORECASE)
+                cited_figure_ids.update(plaintext_fig_ids)
+
+        # Also check for plain text figure references in the full stream output
+        plaintext_figures_match = re.search(r'(?:\*\*|__)?Figures?:?(?:\*\*|__)?\s+((?:figure_[a-f0-9]+(?:,\s*)?)+)', full_generated_text, re.IGNORECASE)
+        if plaintext_figures_match:
+            cited_figure_ids.update({p.strip() for p in plaintext_figures_match.group(1).split(',')})
+
+        # Filter chunks to only contain cited figures before sending final metadata update
+        filtered_chunks = []
+        for chunk in chunks:
+            import copy
+            c = copy.deepcopy(chunk)
+            c.elements = [el for el in c.elements if el.get('type') not in ('image', 'figure') or el.get('elem_id') in cited_figure_ids]
+            filtered_chunks.append(c)
+
+        # Send updated confidence to the UI
+        confidence_update = {
+            "type": "metadata_update",
+            "data": {
+                "confidence": round(final_confidence, 3),
+                "retrieval_confidence": round(retrieval_confidence, 3),
+                "answer_support_confidence": round(answer_support_confidence, 3),
+                "sources": [asdict(c) for c in filtered_chunks],
+            }
+        }
+        yield f"data: {json.dumps(confidence_update)}\n\n"
 
         # Collect and deduplicate figures from the cited chunks AND explicitly requested
         seen_figures: set[str] = set()
         figure_tokens: list[str] = []
         for chunk in chunks:
+            # Check all elements, even if the chunk itself wasn't cited in <sources>.
+            # If the LLM cited the figure in <figures>, we want to show it.
+            for el in chunk.elements:
+                if el.get('type') not in ('image', 'figure'):
+                    continue
+                elem_id = el.get('elem_id', '')
+                if not elem_id or elem_id in seen_figures:
+                    continue
+                
+                # If the figure is explicitly cited OR if the chunk itself was cited, yield the figure.
+                if img_path := (el.get('relative_file_path') or el.get('file_path')):
+                    # We only yield if the LLM explicitly cited the figure's ID
+                    if elem_id in cited_figure_ids:
+                        seen_figures.add(elem_id)
+                        caption = el.get('caption', '').strip() or 'Figure'
+                        img_token = f"\n\n![{caption}](/artifact/{chunk.book_slug}/{img_path})\n\n"
+                        figure_tokens.append(img_token)
+
+
+        # Stream figure tokens after the text answer
+        for img_token in figure_tokens:
+            yield f"data: {json.dumps({'type': 'token', 'content': img_token})}\n\n"
+
+    # ── Chapter-scoped pipeline (self-contained — does NOT modify ASK NCERT) ──
+
+    def _get_chapter_search_space(
+        self,
+        subject_slug: str,
+        class_level: int,
+        chapter_slug: str,
+    ) -> list:
+        """Return preloaded chapter docs from the cached chunk ID mapping."""
+        key = f"{subject_slug}/{class_level}/{chapter_slug}"
+        return self._chapter_chunks.get(key, [])
+
+    def _build_chapter_indices(self, chapter_docs: list):
+        """Build a mini FAISS index + BM25 index over the given chapter docs.
+
+        Returns (faiss_index, bm25, docs_list) where faiss_index is a raw
+        faiss.IndexFlatIP (not a LangChain FAISS wrapper — we only need
+        .search() for scoring).
+        """
+        import faiss as _faiss
+        from rank_bm25 import BM25Okapi
+
+        vectors = np.vstack([
+            np.asarray(doc.metadata["embedding"], dtype="float32")
+            for doc in chapter_docs
+        ])
+        index = _faiss.IndexFlatIP(vectors.shape[1])
+        index.add(vectors)
+
+        corpus = [
+            (doc.metadata.get("bm25_body") or doc.page_content).lower().split()
+            for doc in chapter_docs
+        ]
+        bm25 = BM25Okapi(corpus)
+
+        return index, bm25, chapter_docs
+
+    def _chapter_hybrid_search(
+        self,
+        query: str,
+        chapter_docs: list,
+        chapter_faiss,
+        chapter_bm25,
+        k: int,
+    ) -> list[tuple[Any, float, float, float]]:
+        """Hybrid search over a chapter's mini indices.
+
+        Same scoring logic as _hybrid_search but operates on the chapter
+        sub-indices instead of the full corpus.
+        """
+        query_vector = np.asarray(
+            self.embeddings.embed_query(query),
+            dtype="float32",
+        ).reshape(1, -1)
+
+        semantic_top_n = max(k * 4, 12)
+        actual_n = min(semantic_top_n, chapter_faiss.ntotal)
+        semantic_scores_raw, semantic_indices = chapter_faiss.search(query_vector, actual_n)
+        semantic_scores = {
+            int(idx): float(score)
+            for score, idx in zip(semantic_scores_raw[0], semantic_indices[0])
+            if idx >= 0
+        }
+
+        lexical_scores_raw = chapter_bm25.get_scores(query.lower().split())
+        lexical_candidates = np.argsort(lexical_scores_raw)[::-1][:semantic_top_n]
+        lexical_scores = {
+            int(idx): float(lexical_scores_raw[idx])
+            for idx in lexical_candidates
+        }
+
+        semantic_norm = _normalise(semantic_scores)
+        lexical_norm = _normalise(lexical_scores)
+
+        merged = []
+        for idx in set(semantic_scores) | set(lexical_scores):
+            if idx >= len(chapter_docs):
+                continue
+            doc = chapter_docs[idx]
+            heading = _heading_text(doc).lower()
+            heading_bonus = 0.0
+            query_words = {word for word in re.split(r"\W+", query.lower()) if len(word) > 3}
+            if query_words and any(word in heading for word in query_words):
+                heading_bonus = 0.05
+
+            semantic_score = semantic_norm.get(idx, 0.0)
+            lexical_score = lexical_norm.get(idx, 0.0)
+            combined = min(1.0, 0.62 * semantic_score + 0.33 * lexical_score + heading_bonus)
+            merged.append((doc, semantic_score, lexical_score, combined))
+
+        merged.sort(key=lambda item: item[3], reverse=True)
+
+        min_chunks = min(5, len(merged))
+        num_high_confidence = sum(1 for m in merged if m[3] >= 0.38)
+        take_count = max(min_chunks, num_high_confidence)
+        take_count = min(take_count, max(k, min_chunks))
+
+        return merged[:take_count]
+
+    def get_chapter_summary(
+        self,
+        subject_slug: str,
+        class_level: int,
+        chapter_slug: str,
+    ) -> dict[str, Any]:
+        """Generate a chapter summary using preloaded chunks.
+
+        Replicates _answer_summary() logic but operates on the cached
+        chapter search space. Does NOT call or modify _answer_summary().
+        """
+        from chapter_index import get_chapter_info
+
+        chapter_info = get_chapter_info(subject_slug, class_level, chapter_slug)
+        if not chapter_info:
+            return {"error": f"Chapter not found: {subject_slug}/{class_level}/{chapter_slug}"}
+
+        chapter_name = chapter_info["name"]
+        chapter_docs = self._get_chapter_search_space(subject_slug, class_level, chapter_slug)
+
+        if not chapter_docs:
+            return {"error": f"No textbook content found for '{chapter_name}'. Run generate_keywords.py first."}
+
+        # Use all preloaded docs (up to MAX_SUMMARY_CONTEXT_DOCS) as context
+        docs = chapter_docs[:MAX_SUMMARY_CONTEXT_DOCS]
+        chunks = [
+            self._serialize_chunk(rank + 1, doc, 0.8, 0.8, 0.8)
+            for rank, doc in enumerate(docs)
+        ]
+
+        question = f"Summarize the chapter: {chapter_name}"
+        profile, format_instructions = classify_and_format(question)
+        context = build_cited_context(docs, profile.question_type)
+
+        prompt = SUMMARY_ANSWER_PROMPT.format(
+            context=context,
+            question=question,
+            format_instructions=format_instructions,
+        )
+
+        answer_text = invoke_llm(prompt, model=STRONG_MODEL, max_tokens=2048).strip()
+
+        # ── Confidence (same calculation as _answer_summary) ──
+        if chunks:
+            decay = np.array([0.5 ** i for i in range(len(chunks))])
+            decay /= decay.sum()
+            scores = np.array([chunk.combined_score for chunk in chunks])
+            retrieval_confidence = float(np.dot(decay, scores))
+        else:
+            retrieval_confidence = 0.0
+
+        answer_support_confidence = 0.0
+        if answer_text and docs:
+            qa_text = f"{question} {answer_text[:2000]}"
+            qa_vec = np.asarray(self.embeddings.embed_query(qa_text), dtype="float32")
+            doc_vecs = [
+                np.asarray(doc.metadata["embedding"], dtype="float32")
+                for doc in docs
+            ]
+            support_scores = [
+                float(
+                    np.dot(qa_vec, doc_vec)
+                    / (np.linalg.norm(qa_vec) * np.linalg.norm(doc_vec))
+                )
+                for doc_vec in doc_vecs
+            ]
+            sorted_support = sorted(support_scores, reverse=True)
+            top_n = min(2, len(sorted_support))
+            answer_support_confidence = max(0.0, float(np.mean(sorted_support[:top_n])))
+
+        top_score = chunks[0].combined_score if chunks else 0.0
+        confidence = min(
+            0.99,
+            0.35 * retrieval_confidence + 0.40 * answer_support_confidence + 0.25 * top_score,
+        )
+
+        # ── Strip <sources> and <figures> tags (same as _answer_summary) ──
+        cited_chunk_ids: set[str] = set()
+        cited_figure_ids: set[str] = set()
+
+        figures_match = re.search(r'<figures>(.*?)</figures>', answer_text, re.DOTALL)
+        if figures_match:
+            cited_figure_ids.update({p.strip() for p in figures_match.group(1).split(',')})
+            answer_text = answer_text[:figures_match.start()].rstrip()
+
+        plaintext_figures_match = re.search(
+            r'(?:\*\*|__)?Figures?:?(?:\*\*|__)?\s+((?:figure_[a-f0-9]+(?:,\s*)?)+)',
+            answer_text, re.IGNORECASE,
+        )
+        if plaintext_figures_match:
+            cited_figure_ids.update({p.strip() for p in plaintext_figures_match.group(1).split(',')})
+            answer_text = answer_text[:plaintext_figures_match.start()].rstrip()
+
+        sources_match = re.search(r'<sources>(.*?)</sources>', answer_text, re.DOTALL)
+        if sources_match:
+            sources_content = sources_match.group(1)
+            answer_text = answer_text[:sources_match.start()].rstrip()
+            for chunk in chunks:
+                if chunk.chunk_id and chunk.chunk_id in sources_content:
+                    cited_chunk_ids.add(chunk.chunk_id)
+
+        # Append cited figures
+        added_images: set[str] = set()
+        for chunk in chunks:
+            # Check all elements, even if the chunk itself wasn't cited in <sources>.
+            for el in chunk.elements:
+                if el.get('type') in ('image', 'figure'):
+                    img_path = el.get('relative_file_path') or el.get('file_path')
+                    elem_id = el.get('elem_id', '')
+                    if img_path and elem_id and elem_id in cited_figure_ids and elem_id not in added_images:
+                        caption = el.get('caption', '').strip() or 'Figure'
+                        answer_text += f"\n\n![{caption}](/artifact/{chunk.book_slug}/{img_path})\n\n"
+                        added_images.add(elem_id)
+
+        return {
+            "query": question,
+            "model": STRONG_MODEL,
+            "confidence_threshold": CONFIDENCE_THRESHOLD,
+            "question_type": profile.question_type,
+            "question_type_label": profile.label,
+            "word_target": profile.word_target,
+            "selected_rewrite": question,
+            "confidence": round(confidence, 3),
+            "retrieval_confidence": round(retrieval_confidence, 3),
+            "answer_support_confidence": round(answer_support_confidence, 3),
+            "iterations_used": 1,
+            "answer_markdown": answer_text,
+            "citations": format_citations(docs),
+            "rewrites_considered": [],
+            "sources": [asdict(chunk) for chunk in chunks],
+        }
+
+    def _chapter_answer_for_rewrite(
+        self,
+        question: str,
+        rewrite: str,
+        iteration: int,
+        k: int,
+        chapter_docs: list,
+        chapter_faiss,
+        chapter_bm25,
+        image_data: str = "",
+    ) -> CandidateResult:
+        """Chapter-scoped version of _answer_for_rewrite.
+
+        Same logic as _answer_for_rewrite() but uses the chapter's mini
+        FAISS/BM25 indices instead of the full corpus.
+        """
+        retrieved = self._chapter_hybrid_search(
+            rewrite, chapter_docs, chapter_faiss, chapter_bm25, k=k,
+        )
+        effective_max = MAX_CONTEXT_DOCS
+        if retrieved and retrieved[0][3] > 0.80:
+            effective_max = min(7, MAX_CONTEXT_DOCS)
+        docs = [item[0] for item in retrieved[:effective_max]]
+        chunks = [
+            self._serialize_chunk(rank + 1, doc, semantic, lexical, combined)
+            for rank, (doc, semantic, lexical, combined) in enumerate(retrieved[:effective_max])
+        ]
+
+        classify_text = image_data if image_data else question
+        profile, format_instructions = classify_and_format(classify_text)
+        context = build_cited_context(docs, profile.question_type)
+
+        prompt_context = context
+        if image_data:
+            prompt_context = IMAGE_PREAMBLE.format(image_data=image_data[:8000]) + "\n\n" + prompt_context
+
+        prompt = ANSWER_PROMPT.format(
+            context=prompt_context,
+            question=question,
+            format_instructions=format_instructions,
+        )
+
+        answer = invoke_llm(prompt, model=STRONG_MODEL, max_tokens=1024).strip()
+        answer = validate_and_correct_math(question, answer)
+
+        # ── Confidence (same as _answer_for_rewrite) ──
+        if chunks:
+            decay = np.array([0.5 ** i for i in range(len(chunks))])
+            decay /= decay.sum()
+            scores = np.array([chunk.combined_score for chunk in chunks])
+            retrieval_confidence = float(np.dot(decay, scores))
+        else:
+            retrieval_confidence = 0.0
+
+        answer_support_confidence = 0.0
+        if answer and docs:
+            qa_text = f"{question} {answer[:2000]}"
+            qa_vec = np.asarray(self.embeddings.embed_query(qa_text), dtype="float32")
+            doc_vecs = [
+                np.asarray(doc.metadata["embedding"], dtype="float32")
+                for doc in docs
+            ]
+            support_scores = [
+                float(
+                    np.dot(qa_vec, doc_vec)
+                    / (np.linalg.norm(qa_vec) * np.linalg.norm(doc_vec))
+                )
+                for doc_vec in doc_vecs
+            ]
+            sorted_support = sorted(support_scores, reverse=True)
+            top_n = min(2, len(sorted_support))
+            answer_support_confidence = max(0.0, float(np.mean(sorted_support[:top_n])))
+
+        top_score = chunks[0].combined_score if chunks else 0.0
+        confidence = min(
+            0.99,
+            0.35 * retrieval_confidence + 0.40 * answer_support_confidence + 0.25 * top_score,
+        )
+
+        if "I'm sorry, but the provided context does not contain enough information" in answer:
+            confidence = 0.1
+
+        return CandidateResult(
+            rewrite=rewrite,
+            iteration=iteration,
+            answer_markdown=answer,
+            confidence=confidence,
+            retrieval_confidence=retrieval_confidence,
+            answer_support_confidence=answer_support_confidence,
+            chunks=chunks,
+            citations=format_citations(docs),
+        )
+
+    def _chapter_generate_mcq(
+        self,
+        question: str,
+        chapter_docs: list,
+        image_data: str = "",
+    ) -> dict[str, Any]:
+        """Chapter-scoped MCQ generation. Replicates _generate_mcq() logic."""
+        # Use all chapter docs as broad context (same as _gather_chapter_chunks)
+        docs = chapter_docs[:MAX_SUMMARY_CONTEXT_DOCS]
+        chunks = [
+            self._serialize_chunk(rank + 1, doc, 0.8, 0.8, 0.8)
+            for rank, doc in enumerate(docs)
+        ]
+        profile, format_instructions = classify_and_format(question)
+        context = build_cited_context(docs, profile.question_type)
+
+        prompt = MCQ_GENERATION_PROMPT.format(
+            context=context,
+            question=question,
+            format_instructions=format_instructions,
+        )
+
+        answer_text = invoke_llm(prompt, model=STRONG_MODEL, max_tokens=2048).strip()
+
+        # ── Confidence ──
+        if chunks:
+            decay = np.array([0.5 ** i for i in range(len(chunks))])
+            decay /= decay.sum()
+            scores = np.array([chunk.combined_score for chunk in chunks])
+            retrieval_confidence = float(np.dot(decay, scores))
+        else:
+            retrieval_confidence = 0.0
+
+        answer_support_confidence = 0.0
+        if answer_text and docs:
+            qa_text = f"{question} {answer_text[:2000]}"
+            qa_vec = np.asarray(self.embeddings.embed_query(qa_text), dtype="float32")
+            doc_vecs = [
+                np.asarray(doc.metadata["embedding"], dtype="float32")
+                for doc in docs
+            ]
+            support_scores = [
+                float(
+                    np.dot(qa_vec, doc_vec)
+                    / (np.linalg.norm(qa_vec) * np.linalg.norm(doc_vec))
+                )
+                for doc_vec in doc_vecs
+            ]
+            sorted_support = sorted(support_scores, reverse=True)
+            top_n = min(2, len(sorted_support))
+            answer_support_confidence = max(0.0, float(np.mean(sorted_support[:top_n])))
+
+        top_score = chunks[0].combined_score if chunks else 0.0
+        confidence = min(
+            0.99,
+            0.35 * retrieval_confidence + 0.40 * answer_support_confidence + 0.25 * top_score,
+        )
+
+        # ── Strip tags (same as _generate_mcq) ──
+        cited_chunk_ids: set[str] = set()
+        cited_figure_ids: set[str] = set()
+
+        figures_match = re.search(r'<figures>(.*?)</figures>', answer_text, re.DOTALL)
+        if figures_match:
+            cited_figure_ids.update({p.strip() for p in figures_match.group(1).split(',')})
+            answer_text = answer_text[:figures_match.start()].rstrip()
+
+        plaintext_figures_match = re.search(
+            r'(?:\*\*|__)?Figures?:?(?:\*\*|__)?\s+((?:figure_[a-f0-9]+(?:,\s*)?)+)',
+            answer_text, re.IGNORECASE,
+        )
+        if plaintext_figures_match:
+            cited_figure_ids.update({p.strip() for p in plaintext_figures_match.group(1).split(',')})
+            answer_text = answer_text[:plaintext_figures_match.start()].rstrip()
+
+        sources_match = re.search(r'<sources>(.*?)</sources>', answer_text, re.DOTALL)
+        if sources_match:
+            sources_content = sources_match.group(1)
+            answer_text = answer_text[:sources_match.start()].rstrip()
+            for chunk in chunks:
+                if chunk.chunk_id and chunk.chunk_id in sources_content:
+                    cited_chunk_ids.add(chunk.chunk_id)
+
+        added_images: set[str] = set()
+        for chunk in chunks:
+            if chunk.chunk_id not in cited_chunk_ids:
+                continue
+            for el in chunk.elements:
+                if el.get('type') in ('image', 'figure'):
+                    img_path = el.get('relative_file_path') or el.get('file_path')
+                    elem_id = el.get('elem_id', '')
+                    if img_path and img_path not in added_images and elem_id in cited_figure_ids:
+                        caption = el.get('caption', '').strip() or 'Figure'
+                        answer_text += f"\n\n![{caption}](/artifact/{chunk.book_slug}/{img_path})\n\n"
+                        added_images.add(img_path)
+
+        return {
+            "query": question,
+            "model": STRONG_MODEL,
+            "confidence_threshold": CONFIDENCE_THRESHOLD,
+            "question_type": profile.question_type,
+            "question_type_label": profile.label,
+            "word_target": profile.word_target,
+            "selected_rewrite": question,
+            "confidence": round(confidence, 3),
+            "retrieval_confidence": round(retrieval_confidence, 3),
+            "answer_support_confidence": round(answer_support_confidence, 3),
+            "iterations_used": 1,
+            "answer_markdown": answer_text,
+            "citations": format_citations(docs),
+            "rewrites_considered": [],
+            "sources": [asdict(chunk) for chunk in chunks],
+        }
+
+    def answer_chapter_question(
+        self,
+        subject_slug: str,
+        class_level: int,
+        chapter_slug: str,
+        query: str,
+        image_data: str = "",
+        conversation_context: str = "",
+    ) -> dict[str, Any]:
+        """Answer a question using only a chapter's preloaded chunks.
+
+        Replicates the full answer_question() logic — follow-up routing,
+        summary/MCQ detection, image OCR, query rewriting, refinement
+        loops, confidence scoring — but operates on a mini FAISS+BM25
+        index built from the chapter's 50 preloaded chunks.
+
+        Does NOT call or modify answer_question().
+        """
+        from chapter_index import get_chapter_info
+
+        chapter_info = get_chapter_info(subject_slug, class_level, chapter_slug)
+        if not chapter_info:
+            return {"error": f"Chapter not found: {subject_slug}/{class_level}/{chapter_slug}"}
+
+        chapter_name = chapter_info["name"]
+        chapter_docs = self._get_chapter_search_space(subject_slug, class_level, chapter_slug)
+
+        if not chapter_docs:
+            return {"error": f"No textbook content found for '{chapter_name}'. Run generate_keywords.py first."}
+
+        # Server-side context cap (same as answer_question)
+        if conversation_context and len(conversation_context) > 2000:
+            conversation_context = conversation_context
+
+        # ── Route: follow-up vs. new retrieval (same as answer_question) ──
+        if conversation_context and not image_data:
+            route_decision = invoke_llm(
+                ROUTER_PROMPT.format(
+                    conversation_context=conversation_context,
+                    question=query,
+                ),
+                model=FAST_MODEL,
+                max_tokens=16,
+            ).strip().upper()
+
+            if "ANSWER" in route_decision and "SEARCH" not in route_decision:
+                # Build map of figure_id -> markdown string from context
+                img_map = {}
+                for match in re.finditer(r'(!\[.*?\]\(\/artifact\/.*?(figure_[a-zA-Z0-9_]+)\.(?:png|jpg|jpeg)\))', conversation_context):
+                    full_md, fig_id = match.groups()
+                    img_map[fig_id] = full_md
+                available_figures_str = ", ".join(img_map.keys()) if img_map else "None"
+
+                profile, format_instructions = classify_and_format(query)
+                follow_up_answer = invoke_llm(
+                    FOLLOW_UP_ANSWER_PROMPT.format(
+                        conversation_context=conversation_context,
+                        question=query,
+                        format_instructions=format_instructions,
+                        available_figures=available_figures_str
+                    ),
+                    model=STRONG_MODEL,
+                    max_tokens=1024,
+                ).strip()
+
+                # Parse figures tag and append matching images from img_map
+                figures_match = re.search(r'<figures>(.*?)</figures>', follow_up_answer, re.DOTALL)
+                cited_figure_ids = set()
+                if figures_match:
+                    cited_figure_ids.update({p.strip() for p in figures_match.group(1).split(',')})
+                else:
+                    plaintext_fig_ids = re.findall(r'figure_[a-f0-9]+', follow_up_answer, re.IGNORECASE)
+                    cited_figure_ids.update(plaintext_fig_ids)
+                
+                for fig_id in cited_figure_ids:
+                    if fig_id in img_map:
+                        follow_up_answer += f"\n\n{img_map[fig_id]}\n\n"
+
+                return {
+                    "query": query,
+                    "model": STRONG_MODEL,
+                    "confidence_threshold": CONFIDENCE_THRESHOLD,
+                    "question_type": profile.question_type,
+                    "question_type_label": profile.label,
+                    "word_target": profile.word_target,
+                    "selected_rewrite": query,
+                    "confidence": 0.99,
+                    "retrieval_confidence": 0.99,
+                    "answer_support_confidence": 0.99,
+                    "iterations_used": 1,
+                    "answer_markdown": follow_up_answer,
+                    "citations": "",
+                    "rewrites_considered": [],
+                    "sources": [],
+                }
+
+        # ── Check if this is a summary or MCQ request (same as answer_question) ──
+        classify_text = image_data if image_data else query
+        profile = classify_and_format(classify_text)[0]
+        if profile.question_type == "summary":
+            return self.get_chapter_summary(subject_slug, class_level, chapter_slug)
+        elif profile.question_type == "mcq_generation":
+            return self._chapter_generate_mcq(query, chapter_docs, image_data)
+
+        # ── For image inputs: extract a clean retrieval query (same as answer_question) ──
+        if image_data:
+            if query and query != image_data and len(query.split()) > 5:
+                retrieval_query = query
+            else:
+                retrieval_query = self._extract_retrieval_query(image_data)
+        else:
+            retrieval_query = query
+
+        if image_data and (not query or len(query.split()) <= 5):
+            display_question = image_data
+        else:
+            display_question = query if query else retrieval_query
+
+        # ── Build chapter mini-indices for hybrid search ──
+        chapter_faiss, chapter_bm25, ch_docs = self._build_chapter_indices(chapter_docs)
+
+        # ── Rewrite + refinement loop (same as answer_question) ──
+        rewrites = [retrieval_query]
+        all_candidates: list[CandidateResult] = []
+        best_candidate: CandidateResult | None = None
+
+        for iteration in range(1, MAX_REFINEMENT_ROUNDS + 1):
+            k = BASE_RETRIEVAL_K + (iteration - 1) * 2
+
+            with ThreadPoolExecutor(max_workers=QUERY_REWRITE_COUNT) as executor:
+                futures = [
+                    executor.submit(
+                        self._chapter_answer_for_rewrite,
+                        display_question,
+                        rewrite,
+                        iteration,
+                        k,
+                        ch_docs,
+                        chapter_faiss,
+                        chapter_bm25,
+                        image_data,
+                    )
+                    for rewrite in rewrites
+                ]
+                candidates = [future.result() for future in futures]
+
+            all_candidates.extend(candidates)
+            iteration_best = max(candidates, key=lambda item: item.confidence)
+            if best_candidate is None or iteration_best.confidence > best_candidate.confidence:
+                best_candidate = iteration_best
+
+            if best_candidate.confidence >= CONFIDENCE_THRESHOLD:
+                break
+
+            if iteration < MAX_REFINEMENT_ROUNDS:
+                rewrites = self.refine_queries(retrieval_query, rewrites, best_candidate)
+
+        assert best_candidate is not None
+
+        # ── Strip <sources> and <figures> tags (same as answer_question) ──
+        answer_text = best_candidate.answer_markdown
+        cited_chunk_ids: set[str] = set()
+        cited_figure_ids: set[str] = set()
+
+        figures_match = re.search(r'<figures>(.*?)</figures>', answer_text, re.DOTALL)
+        if figures_match:
+            cited_figure_ids.update({p.strip() for p in figures_match.group(1).split(',')})
+            answer_text = answer_text[:figures_match.start()].rstrip()
+
+        plaintext_figures_match = re.search(
+            r'(?:\*\*|__)?Figures?:?(?:\*\*|__)?\s+((?:figure_[a-f0-9]+(?:,\s*)?)+)',
+            answer_text, re.IGNORECASE,
+        )
+        if plaintext_figures_match:
+            cited_figure_ids.update({p.strip() for p in plaintext_figures_match.group(1).split(',')})
+            answer_text = answer_text[:plaintext_figures_match.start()].rstrip()
+
+        sources_match = re.search(r'<sources>(.*?)</sources>', answer_text, re.DOTALL)
+        if sources_match:
+            sources_content = sources_match.group(1)
+            answer_text = answer_text[:sources_match.start()].rstrip()
+            for chunk in best_candidate.chunks:
+                if chunk.chunk_id and chunk.chunk_id in sources_content:
+                    cited_chunk_ids.add(chunk.chunk_id)
+
+        # Fallback: strip plaintext "Sources: ..." at the end of the answer
+        plaintext_src_match = re.search(r'\n\s*(?:\*\*|__)?Sources?:?(?:\*\*|__)?(.*)', answer_text, re.IGNORECASE | re.DOTALL)
+        if plaintext_src_match:
+            sources_content = plaintext_src_match.group(1)
+            for chunk in best_candidate.chunks:
+                if chunk.chunk_id and chunk.chunk_id in sources_content:
+                    cited_chunk_ids.add(chunk.chunk_id)
+            answer_text = answer_text[:plaintext_src_match.start()].rstrip()
+
+        # Fallback: strip plaintext "Figures: None" or "Figures: ..." at end
+        plaintext_fig_fallback = re.search(r'\n\s*(?:\*\*|__)?Figures?:?(?:\*\*|__)?(.*)', answer_text, re.IGNORECASE | re.DOTALL)
+        if plaintext_fig_fallback:
+            fig_content = plaintext_fig_fallback.group(1).strip()
+            if fig_content.lower() != 'none':
+                plaintext_fig_ids = re.findall(r'figure_[a-f0-9]+', fig_content, re.IGNORECASE)
+                cited_figure_ids.update(plaintext_fig_ids)
+            answer_text = answer_text[:plaintext_fig_fallback.start()].rstrip()
+
+        # Collect and deduplicate figures from cited chunks
+        seen_figures: set[str] = set()
+        for chunk in best_candidate.chunks:
             if chunk.chunk_id not in cited_chunk_ids:
                 continue
             if _is_ncert_source(chunk.book_slug):
@@ -1168,14 +2227,45 @@ class RAGEngine:
                 img_path = el.get('relative_file_path') or el.get('file_path')
                 if img_path and elem_id in cited_figure_ids:
                     caption = el.get('caption', '').strip() or 'Figure'
-                    img_token = f"\n\n![{caption}](/artifact/{chunk.book_slug}/{img_path})\n\n"
-                    figure_tokens.append(img_token)
+                    answer_text += f"\n\n![{caption}](/artifact/{chunk.book_slug}/{img_path})"
 
-        # Stream figure tokens after the text answer
-        for img_token in figure_tokens:
-            yield f"data: {json.dumps({'type': 'token', 'content': img_token})}\n\n"
+        best_candidate.answer_markdown = answer_text
+
+        # Classify for metadata
+        classify_text = image_data if image_data else display_question
+        profile = classify_and_format(classify_text)[0]
+
+        return {
+            "query": display_question,
+            "model": STRONG_MODEL,
+            "confidence_threshold": CONFIDENCE_THRESHOLD,
+            "question_type": profile.question_type,
+            "question_type_label": profile.label,
+            "word_target": profile.word_target,
+            "selected_rewrite": best_candidate.rewrite,
+            "confidence": round(best_candidate.confidence, 3),
+            "retrieval_confidence": round(best_candidate.retrieval_confidence, 3),
+            "answer_support_confidence": round(best_candidate.answer_support_confidence, 3),
+            "iterations_used": best_candidate.iteration,
+            "answer_markdown": best_candidate.answer_markdown,
+            "citations": best_candidate.citations,
+            "rewrites_considered": [
+                {
+                    "rewrite": candidate.rewrite,
+                    "iteration": candidate.iteration,
+                    "confidence": round(candidate.confidence, 3),
+                    "retrieval_confidence": round(candidate.retrieval_confidence, 3),
+                    "answer_support_confidence": round(candidate.answer_support_confidence, 3),
+                    "citations": candidate.citations,
+                    "chunks": [asdict(chunk) for chunk in candidate.chunks],
+                }
+                for candidate in all_candidates
+            ],
+            "sources": [asdict(chunk) for chunk in best_candidate.chunks],
+        }
 
 
 @lru_cache(maxsize=1)
 def get_engine() -> RAGEngine:
     return RAGEngine()
+
