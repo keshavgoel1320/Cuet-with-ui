@@ -8,7 +8,7 @@
   margin: 0 auto;
   display: flex;
   flex-direction: column;
-  gap: var(--space-8);
+  gap: var(--space-5);
 }
 
 /* ── CUET Countdown Bar ──────────────────────────────── */
@@ -834,6 +834,8 @@
   flex-direction: column;
   gap: var(--space-3);
   transition: all var(--transition-base);
+  position: relative;
+  cursor: default;
 }
 
 .featureCard:hover {
@@ -866,6 +868,19 @@
   color: var(--text-muted);
   font-weight: 500;
   line-height: 1.5;
+}
+
+.featureTooltip {
+  margin-top: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-active);
+  border-radius: var(--radius-md);
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+  font-weight: 500;
+  box-shadow: var(--shadow-sm);
 }
 
 /* ── Responsive ───────────────────────────────────────── */

@@ -1,8 +1,8 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
-import { motion } from 'framer-motion';
+import { motion, AnimatePresence } from 'framer-motion';
 import { Bell, Target, TrendingUp, Zap, ChevronRight } from 'lucide-react';
 import { EXAM_INFO } from '@/lib/constants';
 import styles from './page.module.css';
@@ -35,7 +35,7 @@ function getCountdown(targetYear: number) {
   return { months, days, hours, minutes, totalDays };
 }
 
-export default function HomeClient({ stats, isLoggedIn, targetYear }: { stats: any, isLoggedIn: boolean, targetYear: number }) {
+export default function HomeClient({ stats, isLoggedIn, targetYear, userName }: { stats: any, isLoggedIn: boolean, targetYear: number, userName: string | null }) {
   const percent = Math.min(Math.round((stats.dailyProgress / 30) * 100), 100);
 
   /* ── Live countdown state ── */
@@ -45,6 +45,12 @@ export default function HomeClient({ stats, isLoggedIn, targetYear }: { stats: a
     return () => clearInterval(timer);
   }, [targetYear]);
 
+  /* ── Tooltip state for feature cards ── */
+  const [hoveredFeature, setHoveredFeature] = useState<number | null>(null);
+
+  /* ── Display name: use logged-in user's name or fallback ── */
+  const displayName = userName || 'Student';
+
   const STATS = [
     { icon: <Target size={18} />, value: stats.questionsSolved.toString(), label: 'Questions Solved', bg: 'var(--accent-soft)', color: 'var(--accent)' },
     { icon: <TrendingUp size={18} />, value: `${stats.accuracy}%`, label: 'Accuracy', bg: 'var(--success-soft)', color: 'var(--success)' },
@@ -53,7 +59,26 @@ export default function HomeClient({ stats, isLoggedIn, targetYear }: { stats: a
 
   return (
     <div className={styles.dashboard}>
-      {/* ─── CUET Countdown Bar ───────────────────────── */}
+      {/* ─── Greeting (moved to top) ──────────────────── */}
+      <motion.section
+        className={styles.greeting}
+        variants={stagger}
+        initial="hidden"
+        animate="show"
+      >
+        <motion.div className={styles.greetingLeft} variants={fadeUp}>
+          <h1 className={styles.greetingTitle}>Hey, {displayName}! 👋</h1>
+          <p className={styles.greetingSubtitle}>Let&apos;s crush your preparation today</p>
+        </motion.div>
+
+        <motion.div className={styles.greetingRight} variants={fadeUp}>
+          <span className={styles.examBadge}>
+            🎓 Book Buddy
+          </span>
+        </motion.div>
+      </motion.section>
+
+      {/* ─── CUET Countdown Bar (moved below greeting) ── */}
       <motion.div
         className={styles.countdownBar}
         initial={{ opacity: 0, y: -20 }}
@@ -79,25 +104,6 @@ export default function HomeClient({ stats, isLoggedIn, targetYear }: { stats: a
           </div>
         </div>
       </motion.div>
-
-      {/* ─── Greeting ─────────────────────────────────── */}
-      <motion.section
-        className={styles.greeting}
-        variants={stagger}
-        initial="hidden"
-        animate="show"
-      >
-        <motion.div className={styles.greetingLeft} variants={fadeUp}>
-          <h1 className={styles.greetingTitle}>Hey, Student! 👋</h1>
-          <p className={styles.greetingSubtitle}>Let&apos;s crush your prep today</p>
-        </motion.div>
-
-        <motion.div className={styles.greetingRight} variants={fadeUp}>
-          <span className={styles.examBadge}>
-            🎓 Book Buddy
-          </span>
-        </motion.div>
-      </motion.section>
 
       {/* ─── Daily Goal ───────────────────────────────── */}
       <motion.section className={styles.dailyGoal} variants={fadeUp} initial="hidden" animate="show">
@@ -151,17 +157,35 @@ export default function HomeClient({ stats, isLoggedIn, targetYear }: { stats: a
         </div>
         <div className={styles.featuresGrid}>
           {[
-            { icon: '🧠', bg: 'var(--accent-soft)', color: 'var(--accent)', title: 'AI Explanation on Every Question', desc: 'Stuck on a question? Get a detailed, step-by-step AI explanation instantly — no more guessing why you got it wrong.' },
-            { icon: '💬', bg: 'var(--success-soft)', color: 'var(--success)', title: 'Follow-up Until You Get It', desc: 'Ask follow-up questions on any explanation. The AI keeps going until you actually understand the concept.' },
-            { icon: '📖', bg: 'var(--warning-soft)', color: 'var(--warning)', title: 'Chapter Summaries', desc: 'Before you practice, read an AI-generated summary of the entire chapter — key concepts, formulas, and what CUET loves to ask.' },
-            { icon: '🔍', bg: 'var(--accent-soft)', color: 'var(--accent)', title: 'Ask AI Anything', desc: 'Ask any CUET topic question and get answers grounded in your actual NCERT textbooks, with sources cited.' },
-            { icon: '📚', bg: 'var(--success-soft)', color: 'var(--success)', title: 'Chapter-wise Practice', desc: 'Solve previous year CUET questions organised by chapter, so you can focus on exactly what needs work.' },
-            { icon: '📊', bg: 'var(--warning-soft)', color: 'var(--warning)', title: 'Track What You\'re Weak At', desc: 'See your accuracy chapter-by-chapter and question-by-question so you know exactly where to focus.' },
+            { icon: '🧠', bg: 'var(--accent-soft)', color: 'var(--accent)', title: 'AI Explanation on Every Question', desc: 'Stuck on a question? Get a detailed, step-by-step AI explanation instantly — no more guessing why you got it wrong.', tooltip: 'Every question comes with an AI-generated step-by-step breakdown. Tap the "Explain" button after answering to see why the correct answer is right, why yours was wrong, and the underlying concept — all in simple language.' },
+            { icon: '💬', bg: 'var(--success-soft)', color: 'var(--success)', title: 'Follow-up Until You Get It', desc: 'Ask follow-up questions on any explanation. The AI keeps going until you actually understand the concept.', tooltip: 'Don\'t just read the explanation — ask follow-up questions! The AI will re-explain using analogies, examples, or simpler terms until the concept clicks. It\'s like having a personal tutor available 24/7.' },
+            { icon: '📖', bg: 'var(--warning-soft)', color: 'var(--warning)', title: 'Chapter Summaries', desc: 'Before you practice, read an AI-generated summary of the entire chapter — key concepts, formulas, and what CUET loves to ask.', tooltip: 'Each chapter has a concise AI summary covering all key definitions, formulas, important dates, and frequently tested concepts. Read it before practising to build a strong foundation.' },
+            { icon: '🔍', bg: 'var(--accent-soft)', color: 'var(--accent)', title: 'Ask AI Anything', desc: 'Ask any CUET topic question and get answers grounded in your actual NCERT textbooks, with sources cited.', tooltip: 'Type any doubt — "What is the difference between GDP and GNP?" or "Explain Photoelectric Effect" — and get a clear, NCERT-aligned answer with the exact chapter and page reference so you can verify it yourself.' },
+            { icon: '📚', bg: 'var(--success-soft)', color: 'var(--success)', title: 'Chapter-wise Practice', desc: 'Solve previous year CUET questions organised by chapter, so you can focus on exactly what needs work.', tooltip: 'All previous year CUET questions are sorted chapter-by-chapter across subjects. Pick any chapter, solve questions, and track your progress. No need to hunt through papers — everything is organised for you.' },
+            { icon: '📊', bg: 'var(--warning-soft)', color: 'var(--warning)', title: 'Track What You\'re Weak At', desc: 'See your accuracy chapter-by-chapter and question-by-question so you know exactly where to focus.', tooltip: 'Your dashboard shows accuracy for each chapter and subject. Identify weak areas instantly, revisit those chapters, and watch your scores improve over time. Data-driven preparation = smarter results.' },
           ].map((f, i) => (
-            <div key={i} className={styles.featureCard}>
+            <div
+              key={i}
+              className={styles.featureCard}
+              onMouseEnter={() => setHoveredFeature(i)}
+              onMouseLeave={() => setHoveredFeature(null)}
+            >
               <div className={styles.featureIcon} style={{ background: f.bg, color: f.color }}>{f.icon}</div>
               <div className={styles.featureTitle}>{f.title}</div>
               <div className={styles.featureDesc}>{f.desc}</div>
+              <AnimatePresence>
+                {hoveredFeature === i && (
+                  <motion.div
+                    className={styles.featureTooltip}
+                    initial={{ opacity: 0, y: 8 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0, y: 8 }}
+                    transition={{ duration: 0.2 }}
+                  >
+                    {f.tooltip}
+                  </motion.div>
+                )}
+              </AnimatePresence>
             </div>
           ))}
         </div>

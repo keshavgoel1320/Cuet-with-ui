@@ -43,5 +43,5 @@ export default async function HomePage() {
     };
   }
 
-  return <HomeClient stats={stats} isLoggedIn={!!session?.user?.id} targetYear={targetYear} />;
+  return <HomeClient stats={stats} isLoggedIn={!!session?.user?.id} targetYear={targetYear} userName={session?.user?.name || null} />;
 }
