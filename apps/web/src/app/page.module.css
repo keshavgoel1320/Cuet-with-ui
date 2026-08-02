@@ -870,8 +870,23 @@
   line-height: 1.5;
 }
 
-.featureTooltip {
+.featureTooltipWrap {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+              opacity 0.3s ease,
+              margin-top 0.3s ease;
+  margin-top: 0;
+}
+
+.featureCard:hover .featureTooltipWrap {
+  max-height: 200px;
+  opacity: 1;
   margin-top: var(--space-2);
+}
+
+.featureTooltip {
   padding: var(--space-3) var(--space-4);
   background: var(--bg-tertiary);
   border: 1px solid var(--border-active);

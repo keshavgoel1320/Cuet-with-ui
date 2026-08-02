@@ -1,8 +1,8 @@
 'use client';
 
-import { useState, useEffect, useRef } from 'react';
+import { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { Bell, Target, TrendingUp, Zap, ChevronRight } from 'lucide-react';
 import { EXAM_INFO } from '@/lib/constants';
 import styles from './page.module.css';
@@ -45,8 +45,7 @@ export default function HomeClient({ stats, isLoggedIn, targetYear, userName }: 
     return () => clearInterval(timer);
   }, [targetYear]);
 
-  /* ── Tooltip state for feature cards ── */
-  const [hoveredFeature, setHoveredFeature] = useState<number | null>(null);
+
 
   /* ── Display name: use logged-in user's name or fallback ── */
   const displayName = userName || 'Student';
@@ -308,28 +307,13 @@ export default function HomeClient({ stats, isLoggedIn, targetYear, userName }: 
             { icon: '📚', bg: 'var(--success-soft)', color: 'var(--success)', title: 'Chapter-wise Practice', desc: 'Solve previous year CUET questions organised by chapter, so you can focus on exactly what needs work.', tooltip: 'All previous year CUET questions are sorted chapter-by-chapter across subjects. Pick any chapter, solve questions, and track your progress. No need to hunt through papers — everything is organised for you.' },
             { icon: '📊', bg: 'var(--warning-soft)', color: 'var(--warning)', title: 'Track What You\'re Weak At', desc: 'See your accuracy chapter-by-chapter and question-by-question so you know exactly where to focus.', tooltip: 'Your dashboard shows accuracy for each chapter and subject. Identify weak areas instantly, revisit those chapters, and watch your scores improve over time. Data-driven preparation = smarter results.' },
           ].map((f, i) => (
-            <div
-              key={i}
-              className={styles.featureCard}
-              onMouseEnter={() => setHoveredFeature(i)}
-              onMouseLeave={() => setHoveredFeature(null)}
-            >
+            <div key={i} className={styles.featureCard}>
               <div className={styles.featureIcon} style={{ background: f.bg, color: f.color }}>{f.icon}</div>
               <div className={styles.featureTitle}>{f.title}</div>
               <div className={styles.featureDesc}>{f.desc}</div>
-              <AnimatePresence>
-                {hoveredFeature === i && (
-                  <motion.div
-                    className={styles.featureTooltip}
-                    initial={{ opacity: 0, y: 8 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: 8 }}
-                    transition={{ duration: 0.2 }}
-                  >
-                    {f.tooltip}
-                  </motion.div>
-                )}
-              </AnimatePresence>
+              <div className={styles.featureTooltipWrap}>
+                <div className={styles.featureTooltip}>{f.tooltip}</div>
+              </div>
             </div>
           ))}
         </div>
