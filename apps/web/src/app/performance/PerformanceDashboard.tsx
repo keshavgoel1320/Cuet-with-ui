@@ -173,7 +173,13 @@ export default function PerformanceDashboard({ initialAttempts, isLoggedIn }: { 
         <div className={styles.emptyState}>
           <div className={styles.emptyIcon}>📊</div>
           <h2>No data yet</h2>
-          <p style={{ marginBottom: '16px' }}>Start practicing to see your analytics here.</p>
+          <p style={{ marginBottom: '16px' }}>Once you start practising, this page will show you:</p>
+          <ul className={styles.emptyPreviewList}>
+            <li>📅 A day-by-day chart of how much you practised and how well</li>
+            <li>🎯 Your overall accuracy, split into correct and incorrect</li>
+            <li>📚 A subject-wise breakdown so you can see which subject is lagging</li>
+            <li>🔍 Chapter-level accuracy — your weakest chapters, ranked</li>
+          </ul>
           <Link href="/practice" className="btn btn-primary">
             Start Practicing
           </Link>
