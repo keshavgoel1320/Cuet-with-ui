@@ -77,32 +77,7 @@ export default function HomeClient({ stats, isLoggedIn, targetYear, userName }: 
         </motion.div>
       </motion.section>
 
-      {/* ─── CUET Countdown Bar (moved below greeting) ── */}
-      <motion.div
-        className={styles.countdownBar}
-        initial={{ opacity: 0, y: -20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
-      >
-        <div className={styles.countdownGlow} />
-        <div className={styles.countdownContent}>
-          <span className={styles.countdownLabel}>⏳ {targetYear} Exam Countdown</span>
-          <div className={styles.countdownCenter}>
-            <span className={styles.countdownValue}>{countdown.months}</span>
-            <span className={styles.countdownUnitLabel}>months left</span>
-          </div>
-          <div className={styles.countdownTrack}>
-            <div
-              className={styles.countdownFill}
-              style={{ width: `${Math.min(100, Math.max(2, ((12 - countdown.months) / 12) * 100))}%` }}
-            />
-          </div>
-          <div className={styles.countdownRange}>
-            <span>Jun {targetYear - 1}</span>
-            <span>May {targetYear}</span>
-          </div>
-        </div>
-      </motion.div>
+
 
       {/* ─── Daily Goal ───────────────────────────────── */}
       <motion.section className={styles.dailyGoal} variants={fadeUp} initial="hidden" animate="show">
@@ -318,6 +293,33 @@ export default function HomeClient({ stats, isLoggedIn, targetYear, userName }: 
           ))}
         </div>
       </motion.section>
+
+      {/* ─── Bottom Exam Countdown (repeated for visibility) ── */}
+      <motion.div
+        className={styles.countdownBarBottom}
+        initial={{ opacity: 0, y: 20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.5, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
+      >
+        <div className={styles.countdownGlow} />
+        <div className={styles.countdownContent}>
+          <span className={styles.countdownLabel}>⏳ {targetYear} Exam Countdown</span>
+          <div className={styles.countdownCenter}>
+            <span className={styles.countdownValue}>{countdown.months}</span>
+            <span className={styles.countdownUnitLabel}>months left</span>
+          </div>
+          <div className={styles.countdownTrack}>
+            <div
+              className={styles.countdownFill}
+              style={{ width: `${Math.min(100, Math.max(2, ((12 - countdown.months) / 12) * 100))}%` }}
+            />
+          </div>
+          <div className={styles.countdownRange}>
+            <span>Jun {targetYear - 1}</span>
+            <span>May {targetYear}</span>
+          </div>
+        </div>
+      </motion.div>
 
     </div>
   );
