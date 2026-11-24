@@ -18,8 +18,9 @@ _PROVIDER_DEFAULTS = {
     "sambanova": {
         "base_url": "https://api.sambanova.ai/v1",
         "api_key_env": "SAMBANOVA_API_KEY",
-        "strong_model": "Meta-Llama-3.3-70B-Instruct",
-        "fast_model": "Meta-Llama-3.3-70B-Instruct",
+        # Meta-Llama-3.3-70B-Instruct was retired by SambaNova.
+        "strong_model": "gemma-4-31B-it",
+        "fast_model": "gemma-4-31B-it",
     },
     "groq": {
         "base_url": "https://api.groq.com/openai/v1",
