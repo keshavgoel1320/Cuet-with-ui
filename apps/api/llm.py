@@ -19,6 +19,10 @@ import httpx
 from openai import OpenAI, AsyncOpenAI
 
 from config import (
+    FALLBACK_API_KEY,
+    FALLBACK_BASE_URL,
+    FALLBACK_MODEL,
+    FALLBACK_PROVIDER,
     FAST_MODEL,
     LLM_API_KEY,
     LLM_BASE_URL,
@@ -102,6 +106,39 @@ def get_async_client() -> AsyncOpenAI:
     return _async_client
 
 
+# Fallback (Groq) clients, used only when the primary provider fails.
+_TIMEOUT = httpx.Timeout(connect=5.0, read=120.0, write=10.0, pool=5.0)
+_fallback_client: OpenAI | None = None
+_fallback_async_client: AsyncOpenAI | None = None
+
+
+def get_fallback_client() -> OpenAI:
+    global _fallback_client
+    if _fallback_client is None:
+        _fallback_client = OpenAI(api_key=FALLBACK_API_KEY, base_url=FALLBACK_BASE_URL,
+                                  timeout=_TIMEOUT, max_retries=0)
+    return _fallback_client
+
+
+def get_fallback_async_client() -> AsyncOpenAI:
+    global _fallback_async_client
+    if _fallback_async_client is None:
+        _fallback_async_client = AsyncOpenAI(api_key=FALLBACK_API_KEY, base_url=FALLBACK_BASE_URL,
+                                             timeout=_TIMEOUT, max_retries=0)
+    return _fallback_async_client
+
+
+# Errors that retrying the same provider can't fix (bad key, no credits,
+# unknown model): skip straight to the fallback.
+_NON_RETRYABLE = {400, 401, 402, 403, 404}
+
+_ERROR_TEXT = (
+    "**LLM Service Error:** The AI provider rejected the request "
+    "after multiple attempts (Rate Limit or Server Error). "
+    "Please wait a moment and try again."
+)
+
+
 # ── Latency tracking ────────────────────────────────────
 
 class _CallMetrics:
@@ -181,12 +218,28 @@ def invoke_llm(
     if not model:
         model = FAST_MODEL
 
-    client = get_client()
     messages: list[dict] = []
     if system_prompt:
         messages.append({"role": "system", "content": system_prompt})
     messages.append({"role": "user", "content": prompt})
 
+    text = _call_with_retries(get_client(), model, messages, temperature, max_tokens, max_retries)
+    if text is None and FALLBACK_API_KEY:
+        print(f"[LLM] {LLM_PROVIDER} failed; falling back to {FALLBACK_PROVIDER}/{FALLBACK_MODEL}")
+        text = _call_with_retries(get_fallback_client(), FALLBACK_MODEL, messages,
+                                  temperature, max_tokens, max_retries=2)
+    return text if text is not None else _ERROR_TEXT
+
+
+def _call_with_retries(
+    client: OpenAI,
+    model: str,
+    messages: list[dict],
+    temperature: float,
+    max_tokens: int,
+    max_retries: int,
+) -> str | None:
+    """One provider, with retries. Returns None if every attempt failed."""
     metrics = _CallMetrics()
     metrics.model = model
 
@@ -224,31 +277,27 @@ def invoke_llm(
             err_name = type(exc).__name__
             elapsed_ms = (time.perf_counter() - t0) * 1000
 
-            if attempt < max_retries:
+            retryable = getattr(exc, "status_code", None) not in _NON_RETRYABLE
+            if retryable and attempt < max_retries:
                 # Exponential backoff with jitter: 2s, 4s, 8s + random 0-1s
                 base_wait = 2 * (2 ** (attempt - 1))
                 jitter = random.uniform(0, 1.0)
                 wait = base_wait + jitter
                 print(
                     f"[LLM] {err_name} on attempt {attempt}/{max_retries} "
-                    f"({elapsed_ms:.0f}ms). Retrying in {wait:.1f}s ..."
+                    f"({elapsed_ms:.0f}ms, model={model}): {exc}. Retrying in {wait:.1f}s ..."
                 )
                 time.sleep(wait)
             else:
                 print(
-                    f"[LLM] {err_name} after {max_retries} attempts "
-                    f"({elapsed_ms:.0f}ms). Giving up."
+                    f"[LLM] {err_name} after {attempt} attempt(s) "
+                    f"({elapsed_ms:.0f}ms, model={model}): {exc}. Giving up."
                 )
                 metrics.total_ms = elapsed_ms
                 _record_metrics(metrics)
-                return (
-                    "**LLM Service Error:** The AI provider rejected the request "
-                    "after multiple attempts (Rate Limit or Server Error). "
-                    "Please wait a moment and try again."
-                )
+                return None
 
-    # Should never reach here, but satisfy type checker
-    return ""
+    return None
 
 
 async def invoke_llm_stream(
@@ -263,32 +312,45 @@ async def invoke_llm_stream(
     if not model:
         model = STRONG_MODEL
 
-    client = get_async_client()
     messages: list[dict] = []
     if system_prompt:
         messages.append({"role": "system", "content": system_prompt})
     messages.append({"role": "user", "content": prompt})
 
-    try:
-        response = await client.chat.completions.create(
-            model=model,
-            messages=messages,
-            temperature=temperature,
-            max_tokens=max_tokens,
-            stream=True
-        )
-        
-        async for chunk in response:
-            if chunk.choices and chunk.choices[0].delta.content:
-                yield chunk.choices[0].delta.content
-                
-    except asyncio.CancelledError:
-        print("[LLM] Stream cancelled by client disconnection.")
-        raise
-    except Exception as exc:
-        err_name = type(exc).__name__
-        print(f"[LLM] Stream error: {err_name} - {exc}")
-        yield f"\\n\\n**Error:** The AI service encountered an issue ({err_name})."
+    attempts = [(get_async_client(), model, LLM_PROVIDER)]
+    if FALLBACK_API_KEY:
+        attempts.append((get_fallback_async_client(), FALLBACK_MODEL, FALLBACK_PROVIDER))
+
+    for i, (client, attempt_model, provider) in enumerate(attempts):
+        sent_any = False
+        try:
+            response = await client.chat.completions.create(
+                model=attempt_model,
+                messages=messages,
+                temperature=temperature,
+                max_tokens=max_tokens,
+                stream=True
+            )
+
+            async for chunk in response:
+                if chunk.choices and chunk.choices[0].delta.content:
+                    sent_any = True
+                    yield chunk.choices[0].delta.content
+            return
+
+        except asyncio.CancelledError:
+            print("[LLM] Stream cancelled by client disconnection.")
+            raise
+        except Exception as exc:
+            err_name = type(exc).__name__
+            print(f"[LLM] Stream error ({provider}/{attempt_model}): {err_name} - {exc}")
+            # Fall back only if nothing reached the user yet; a half-written
+            # answer can't be restarted on another model.
+            if not sent_any and i + 1 < len(attempts):
+                print(f"[LLM] Falling back to {FALLBACK_PROVIDER}/{FALLBACK_MODEL}")
+                continue
+            yield f"\\n\\n**Error:** The AI service encountered an issue ({err_name})."
+            return
 
 
 

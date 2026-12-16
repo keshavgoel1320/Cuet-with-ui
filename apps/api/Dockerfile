@@ -26,6 +26,9 @@ RUN uv run python -c "from sentence_transformers import SentenceTransformer; Sen
 # Copy application code
 COPY . .
 
+# Unbuffered stdout so print() shows up in `docker compose logs` immediately
+ENV PYTHONUNBUFFERED=1
+
 EXPOSE 8001
 
 # Use 2 workers for the 4GB droplet; adjust if scaling up

@@ -25,8 +25,10 @@ _PROVIDER_DEFAULTS = {
     "groq": {
         "base_url": "https://api.groq.com/openai/v1",
         "api_key_env": "GROQ_API_KEY",
-        "strong_model": "llama-3.3-70b-versatile",
-        "fast_model": "llama-3.1-8b-instant",
+        # Groq retired the Llama 3.x models. qwen3.8-27b answers without hidden
+        # reasoning tokens, so it fits the tiny max_tokens (4/16) used for routing.
+        "strong_model": "qwen/qwen3.8-27b",
+        "fast_model": "qwen/qwen3.8-27b",
     },
     "openai": {
         "base_url": "https://api.openai.com/v1",
@@ -48,6 +50,15 @@ FAST_MODEL = os.environ.get("LLM_FAST_MODEL") or _defaults["fast_model"]
 
 # ── Legacy aliases (for any old imports) ────────────────
 GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "")
+
+# ── Fallback provider ──────────────────────────────────
+# Used automatically when the primary provider fails (out of credits,
+# bad key, outage). Enabled when GROQ_API_KEY is set and Groq isn't already
+# the primary.
+FALLBACK_PROVIDER = "groq"
+FALLBACK_API_KEY = GROQ_API_KEY if LLM_PROVIDER != "groq" else ""
+FALLBACK_BASE_URL = _PROVIDER_DEFAULTS["groq"]["base_url"]
+FALLBACK_MODEL = os.environ.get("LLM_FALLBACK_MODEL") or _PROVIDER_DEFAULTS["groq"]["strong_model"]
 MODEL_NAME = STRONG_MODEL  # backward compat
 
 # ── OpenRouter API (OCR vision only) ───────────────────
